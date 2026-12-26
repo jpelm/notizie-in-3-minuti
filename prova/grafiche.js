@@ -15,7 +15,7 @@ const G={
  /* d dati, c colore del testo, a colore d'accento, bg fondo */
  apertura(t,d,c){return d.nomi.map((x,i)=>{const k=clamp(t*8-i*.8),h=d.nomi.length>6?58:80,r=h+10,X=20+i%3*122,Yy=(d.nomi.length>6?14:26)+(i/3|0)*r;return `<g opacity="${k}"><rect x="${X}" y="${Yy}" width="116" height="${h}" fill="${i===0?O:[Y,P][(i+(i/3|0))%2]}"/>${txt(X+9,Yy+h-12,x,K,'start',Math.min(18,178/x.length))}</g>`}).join('')},
  titolo(t,d,c){const w=String(d.nome).split(' '),z=Math.min(70,600/Math.max(...w.map(x=>x.length)),190/w.length);return w.map((x,i)=>txt(20,(220-z*(w.length-1))/2+z*.35+i*z,x,c,'start',z*clamp(.9+t*2,0,1),900)).join('')},
- numero:(t,d,c)=>big(d.numero,c)+sub(d.testo,c)+`<rect x="20" y="120" width="${360*clamp(t/.3)}" height="14" fill="${c}"/>`,
+ numero:(t,d,c)=>{const n=String(d.numero??''),z=Math.min(110,520/Math.max(1,n.length));return txt(20,110+z*.3,n,c,'start',z*clamp(.9+t*2,0,1),900)+txt(20,110+z*.52+22,d.testo||'',c,'start',Math.min(20,650/Math.max(1,String(d.testo||'').length)))},
  foto:(t,d)=>/^https:\/\//.test(d.url)?`<image href="${esc(d.url)}" x="0" y="0" width="400" height="220" preserveAspectRatio="xMidYMid slice"/>`:'',
  rotta(t,d,c,a){const k=clamp(t/.45),Q=q=>[330-250*q,104+44*q-22*Math.sin(q*3)],[x,y]=Q(k),fine=k>=1;let p='M330 104',n=d.numero;for(let i=1;i<=30*k;i++)p+='L'+Q(i/30);
   if(d.ora&&d.minuti){const[h,m]=d.ora.split(':').map(Number),z=h*60+m+Math.round(d.minuti*k);n=(fine?'circa ':'')+String((z/60|0)%24).padStart(2,'0')+':'+String(z%60).padStart(2,'0')}
@@ -190,6 +190,6 @@ function leggi(o,suggerisci){
 }
 
 const draw=(o,t)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=O;
-  try{return (G[d.tipo]||G.numero)(t,Object.assign(d,{bg,seme:o.filo||o.titolo}),c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===P&&d.tipo!=='nave'?'#6f6a5e':'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return ''}};
+  try{return (G[d.tipo]||G.numero)(t,Object.assign(d,{bg,seme:o.filo||o.titolo}),c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===P&&d.tipo!=='nave'?'#6f6a5e':'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return G.titolo(1,{nome:o.nome||o.titolo||''},c)}};
 return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi};
 })();
