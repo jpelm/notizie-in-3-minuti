@@ -31,11 +31,11 @@ const story=o=>slide(o,(TOTALE-APERTURA)/S.length,parti(o,m==='calma'));
 /* Orientamento delle fonti: solo conteggi di quelle consultate */
 const VOCI=[['Sinistra','sin','sinistra','sinistra'],['Neutrale','neu','neutrale','neutrali'],['Destra','des','destra','destra'],['Fonte primaria','pri','primaria','primarie']];
 const conta=o=>VOCI.map(([k,c,a,b])=>({c,n:o.fonti.filter(f=>f.orientamento===k).length,a,b})).filter(x=>x.n);
-const biasTesto=o=>{const n=o.fonti.length;return `${n} ${n>1?'fonti':'fonte'}: ${conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`).join(', ')||'orientamento non noto'}`};
+const biasTesto=o=>{const n=o.fonti.length,x=n-o.fonti.filter(f=>VOCE(f.orientamento)>=0).length;return `${n} ${n>1?'fonti':'fonte'}: ${[...conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`),x?`${x} non classificat${x>1?'e':'a'}`:''].filter(Boolean).join(', ')}`};
 /* Loghi delle fonti in ordine di orientamento: la striscia sotto ogni logo e' il bias. Se il logo non arriva restano le iniziali */
 const VOCE=k=>VOCI.findIndex(v=>v[0]===k),sigla=n=>{const p=n.replace(/^(The|Il|La)\s/i,'').split(/[\s\/.,]+/).filter(Boolean);return(p.length>1?p[0][0]+p[1][0]:p[0].slice(0,2)).toUpperCase()};
 const logo=f=>{let d='';try{d=new URL(f.url).hostname.replace(/^www\./,'')}catch{}return `<span class="logo ${VOCI[VOCE(f.orientamento)]?.[1]||''}" title="${esc(f.nome)}${f.orientamento?', '+esc(f.orientamento.toLowerCase()):''}"><b>${esc(sigla(f.nome))}</b>${d?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=64" alt="" referrerpolicy="no-referrer">`:''}</span>`};
-const ordinate=o=>[...o.fonti].sort((x,y)=>(VOCE(x.orientamento)+9)%9-(VOCE(y.orientamento)+9)%9);
+const ordinate=o=>[...o.fonti].sort((x,y)=>(VOCE(x.orientamento)+5)%5-(VOCE(y.orientamento)+5)%5);
 const loghi=(o,max=6)=>{const L=ordinate(o);return `<span class="loghi" aria-hidden="true">${L.slice(0,max).map(logo).join('')}${L.length>max?`<span class="logo"><b>+${L.length-max}</b></span>`:''}</span>`};
 document.addEventListener('error',e=>{if(e.target.matches?.('.logo img'))e.target.remove()},true);
 const apre=(titolo)=>({titolo,grafica:{tipo:'apertura',fondo:'nero',nomi:S.map(o=>o.nome),descrizione:'I temi di oggi: '+S.map(o=>o.nome).join(', ')}});
@@ -182,7 +182,7 @@ const metodo=()=>panel('Come lavoriamo','<p>Una storia entra se ha un impatto co
 /* ---------- Condivisione ---------- */
 const code=o=>E.data+(o?'_'+o.filo:'');
 function share(o){
-  const url=`${BOT}?startapp=${code(o)}`,t=o?`${o.titolo}\n\n${o.fatto.join(' ')}\n\nPerché conta: ${o.conta||''}${o.per_te?'\n\nPer te: '+o.per_te.join(' '):''}`:`Notizie in 3 minuti, ${lunga(E.data)}\n\n`+E.da_raccontare.map(x=>'• '+x).join('\n');
+  const url=location.pathname.includes('/prova')?`${location.origin}${location.pathname}#${code(o)}`:`${BOT}?startapp=${code(o)}`,t=o?`${o.titolo}\n\n${o.fatto.join(' ')}\n\nPerché conta: ${o.conta||''}${o.per_te?'\n\nPer te: '+o.per_te.join(' '):''}`:`Notizie in 3 minuti, ${lunga(E.data)}\n\n`+E.da_raccontare.map(x=>'• '+x).join('\n');
   const link='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent('\n'+t);
   buzz();if(inTg)return tg.openTelegramLink(link);
   if(navigator.share)return navigator.share({text:t,url}).catch(()=>{});

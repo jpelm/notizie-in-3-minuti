@@ -1,13 +1,351 @@
 {
   "data": "2026-12-26",
   "apertura": {
-    "titolo": "La tregua in Ucraina è finita e un missile è stato abbattuto in un Paese NATO",
+    "titolo": "Un morto a Kyiv dopo la tregua. In Italia rubati i dati di 42.000 pagamenti",
     "frasi": [
-      "Oggi conta soprattutto questo.",
-      "Poi: una petroliera colpita, gli occhiali di Meta fermati, una legge cinese sull'AI e i prezzi a Tokyo."
+      "Sono le due cose da sapere subito.",
+      "Poi: la manovra al voto, i dazi rinviati a luglio, il missile in Finlandia ed Ebola in Congo."
     ]
   },
   "storie": [
+    {
+      "filo": "kyiv",
+      "nome": "Kyiv",
+      "titolo": "Finita la tregua, un morto e 13 feriti a Kyiv",
+      "stato": "Aggiornamento",
+      "cambiato": "Stanotte si parlava di esplosioni. Ora ci sono un morto, 13 feriti e gran parte della città senza acqua.",
+      "fatto": [
+        "I missili sono arrivati circa un'ora dopo la fine della tregua, alle 23:01.",
+        "Colpita una struttura energetica: acqua interrotta su tutta la riva est."
+      ],
+      "conta": "Le pause festive gestiscono il rischio, ma non diventano un cessate il fuoco.",
+      "per_te": [
+        "Nessun effetto immediato.",
+        "Se nei tuoi piani per il 2027 contavi su un negoziato vicino, questo segnale va nella direzione opposta."
+      ],
+      "guardare": {
+        "testo": "La prossima tregua prevista, a Capodanno.",
+        "data": "2027-01-01"
+      },
+      "sappiamo": "Gli attacchi sono ripresi circa un'ora dopo la scadenza e hanno interrotto l'acqua in ampie zone della capitale.",
+      "non_sappiamo": "Il bilancio definitivo: il sindaco Klitschko parla di 14 feriti, i soccorsi di 13.",
+      "dettagli": [
+        "La richiesta era arrivata il 24 dicembre da Zelensky e dai leader di Regno Unito, Francia, Germania, Italia e Polonia, con l'UE. Il Cremlino dice di non aver ricevuto «proposte concrete».",
+        "Dopo Capodanno è prevista una terza pausa, per il Natale ortodosso."
+      ],
+      "fonti": [
+        {
+          "nome": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "orientamento": null
+        },
+        {
+          "nome": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Associated Press",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "orientamento": "Sinistra"
+        }
+      ],
+      "grafica": {
+        "tipo": "svolta",
+        "fondo": "carta",
+        "schema": true,
+        "prima": [
+          "48 ore",
+          "di tregua"
+        ],
+        "dopo": [
+          "23:01",
+          "fine della tregua"
+        ],
+        "evento": "Intorno a mezzanotte",
+        "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi",
+        "tono": "sobrio"
+      },
+      "analisi": "La tregua di 48 ore era la prima di tre pause previste durante le feste, con il sostegno degli Stati Uniti. Mosca aveva respinto la richiesta di prolungarla, arrivata da Kyiv, da cinque governi europei, Italia inclusa, e dall'UE. Il bersaglio conta quanto il momento: energia, acqua e trasporti, in pieno inverno. Le pause restano quindi interruzioni a termine, non un passo verso un accordo. Ora si aprono due strade. Se la tregua di Capodanno regge e si allunga, il negoziato riparte. Se finisce allo stesso modo, le feste avranno solo spostato gli attacchi di qualche ora.",
+      "numeri": [
+        "1 morto e 13 feriti, secondo le autorità di Kyiv",
+        "Tregua di 48 ore, scaduta alle 23:01",
+        "3 pause previste durante le feste"
+      ],
+      "verifica": "Dati delle autorità ucraine, ripresi da più testate"
+    },
+    {
+      "filo": "nexi",
+      "nome": "Nexi",
+      "titolo": "Nexi, rubati i dati di 42.000 pagamenti",
+      "stato": "Nuovo",
+      "cambiato": "Il furto è del 10 dicembre, ma Nexi lo ha comunicato a Natale, dopo le notizie sulla stampa.",
+      "fatto": [
+        "Qualcuno è entrato in un sistema di Nexi e ha preso dati di carte.",
+        "In un numero limitato di casi ci sono anche i codici di sicurezza."
+      ],
+      "conta": "È uno dei gruppi che gestisce i pagamenti con carta in Italia.",
+      "per_te": [
+        "Controlla i movimenti della carta.",
+        "Se vedi un pagamento che non riconosci, bloccala e contestalo subito."
+      ],
+      "guardare": {
+        "testo": "Quante carte e quanti clienti sono coinvolti: Nexi non lo ha detto.",
+        "data": null
+      },
+      "sappiamo": "Nexi parla di circa 42.000 transazioni, lo 0,0001% di quelle che gestisce in un anno.",
+      "non_sappiamo": "Quante persone sono coinvolte, chi è entrato e perché i codici di sicurezza fossero accessibili.",
+      "dettagli": [
+        "Secondo Nexi i dati sottratti non bastano a completare un pagamento. L'associazione di consumatori Adusbef ricorda che le operazioni non autorizzate vanno rimborsate.",
+        "Il gruppo gestisce circa 42 miliardi di transazioni l'anno."
+      ],
+      "analisi": "La percentuale è minuscola, ma misura le transazioni e non le persone: con le stesse cifre i clienti toccati potrebbero essere migliaia. Il punto più delicato sono i codici di sicurezza. Le regole internazionali vietano di conservarli dopo l'autorizzazione di un pagamento, salvo eccezioni precise, quindi resta da capire come siano finiti nelle mani di chi è entrato. Pesano anche i tempi: tra la scoperta e la comunicazione pubblica sono passate due settimane. Per chi usa la carta il rischio concreto sono addebiti anomali e messaggi truffa che citano dati veri per sembrare credibili.",
+      "numeri": [
+        "Circa 42.000 transazioni",
+        "0,0001% del totale annuo, secondo Nexi",
+        "Accesso scoperto il 10 dicembre"
+      ],
+      "verifica": "Comunicato dell'azienda ripreso da agenzie e testate, nessuna verifica esterna",
+      "fonti": [
+        {
+          "nome": "AGI",
+          "url": "https://www.agi.it/economia/news/2026-12-25/nexi-hacker-dati-rubati-transazioni-40634585/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "LaPresse",
+          "url": "https://www.lapresse.it/economia/2026/12/26/nexi-attacco-informatico-rubati-i-dati-di-42mila-transazioni-coinvolti-anche-i-cvv/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Domani",
+          "url": "https://www.editorialedomani.it/fatti/nexi-rilevato-accesso-non-autorizzato-ai-nostri-sistemi-wfaezkwu",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Open",
+          "url": "https://www.open.online/2026/12/25/attacco-hacker-nexi-rubati-dati-cosa-succede/",
+          "orientamento": null
+        },
+        {
+          "nome": "Today",
+          "url": "https://today.it/attualita/carte-credito-rischio-hacker.html",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Una carta esce dalla cassaforte.",
+        "descrizione": "Un lucchetto e una carta di pagamento che scivola fuori",
+        "numero": "42.000",
+        "testo": "pagamenti coinvolti",
+        "elementi": [
+          {
+            "cosa": "lucchetto",
+            "x": 108,
+            "y": 152,
+            "misura": 100,
+            "colore": "carta",
+            "interno": "nero"
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 290,
+            "y": 146,
+            "largo": 126,
+            "alto": 80,
+            "gira": 8,
+            "colore": "arancio",
+            "da": {
+              "x": 130,
+              "gira": 0,
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.32
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 293,
+            "y": 128,
+            "largo": 126,
+            "alto": 15,
+            "gira": 8,
+            "colore": "nero",
+            "da": {
+              "x": 133,
+              "gira": 0,
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.32
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 262,
+            "y": 164,
+            "largo": 38,
+            "alto": 8,
+            "gira": 8,
+            "colore": "nero",
+            "da": {
+              "x": 102,
+              "gira": 0,
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.32
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "filo": "manovra",
+      "nome": "Manovra",
+      "titolo": "Manovra, martedì il voto finale al Senato",
+      "stato": "Aggiornamento",
+      "cambiato": "La Camera l'ha approvata il 22 dicembre con 210 sì e 139 no. Manca solo il Senato.",
+      "fatto": [
+        "Il testo non dovrebbe più cambiare.",
+        "Taglia il bollo alle auto fino a 80 kW e abbassa le tasse su alcuni affitti e redditi."
+      ],
+      "conta": "Dal 1° gennaio cambia quanto paghi su auto, casa e lavoro.",
+      "per_te": [
+        "Se il Senato conferma, con un'auto fino a 80 kW non paghi più il bollo.",
+        "Se affitti a canone concordato, la tassa scende dal 10 al 5%."
+      ],
+      "guardare": {
+        "testo": "Il voto finale del Senato sulla manovra, martedì.",
+        "data": "2026-12-29"
+      },
+      "sappiamo": "Lo sconto Irpef per il ceto medio arriva a 500 euro, da 55.000 euro di reddito in su.",
+      "non_sappiamo": "Quali misure saranno rinnovate: diverse valgono solo per il 2027.",
+      "dettagli": [
+        "Per gli affitti a canone concordato firmati nel 2027 la tassa scende ancora, all'1%, se l'inquilino ha meno di 36 anni.",
+        "C'è una pensione anticipata a 64 anni in via sperimentale e un condono edilizio. Raddoppia la tassa sulle transazioni finanziarie."
+      ],
+      "analisi": "È l'ultima legge di bilancio prima delle elezioni, e si vede dalla durata delle misure. Lo stop al bollo per le auto fino a 80 kW è permanente. Altri sconti, come quello sugli affitti a canone concordato, riguardano solo i contratti del 2027. Chi governerà dopo dovrà decidere se rinnovarli e dove trovare i soldi. Ci guadagnano ceto medio, proprietari che affittano a canone calmierato e giovani inquilini. Paga di più chi compra azioni, con il raddoppio della tassa sulle transazioni finanziarie. Il testo passa con la fiducia, quindi il Senato non dovrebbe modificarlo.",
+      "numeri": [
+        "210 sì e 139 no alla Camera",
+        "Fino a 500 euro di sconto Irpef",
+        "Dal 10 al 5% la tassa sugli affitti a canone concordato"
+      ],
+      "verifica": "Fonti concordi su date e misure principali",
+      "fonti": [
+        {
+          "nome": "Adnkronos",
+          "url": "https://www.adnkronos.com/politica/manovra-2027-senato-calendario-lavori_4368wbfbKDfndxVVUEqNMy",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/economia/manovra-cosa-cambia-pensioni-irpef-giovani-ires-condoni-idroelettrico-44a69c98",
+          "orientamento": "Destra"
+        },
+        {
+          "nome": "Il Politico Web",
+          "url": "https://www.ilpoliticoweb.it/manovra-2027-cosa-cambia-guida-misure/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "giallo",
+        "gesto": "equilibrio",
+        "chi": "istituzione",
+        "con": "istituzione",
+        "a": 210,
+        "b": 139,
+        "nome_chi": "210 sì",
+        "nome_con": "139 no",
+        "idea": "Alla Camera il sì pesa di più.",
+        "descrizione": "Una bilancia con 210 sì da un lato e 139 no dall'altro"
+      }
+    },
+    {
+      "filo": "dazi-usa-cina",
+      "nome": "Dazi USA-Cina",
+      "titolo": "Stati Uniti e Cina, tregua sui dazi fino a luglio",
+      "stato": "Aggiornamento",
+      "cambiato": "La tregua scadeva il 10 gennaio. Ora arriva al 10 luglio 2027.",
+      "fatto": [
+        "Washington l'ha annunciata il 23 dicembre, Pechino l'ha confermata il giorno dopo.",
+        "Dura sei mesi in più."
+      ],
+      "conta": "Evita nuovi dazi tra le due economie più grandi del mondo.",
+      "per_te": [
+        "Se compri o vendi prodotti legati a Cina e Stati Uniti, hai sei mesi di regole note.",
+        "Usali per ridurre i rischi, non per rimandare."
+      ],
+      "guardare": {
+        "testo": "La scadenza della tregua sui dazi tra Stati Uniti e Cina.",
+        "data": "2027-07-10"
+      },
+      "sappiamo": "I dazi restano bassi e la Cina tiene allentati i limiti sulle terre rare.",
+      "non_sappiamo": "Se la tregua reggerà alle nuove regole americane sull'export di tecnologia, contestate da Pechino.",
+      "dettagli": [
+        "L'intesa arriva dopo l'incontro di metà dicembre a Miami tra Donald Trump e Xi Jinping. La prima versione era stata firmata in Corea del Sud a fine 2025.",
+        "Le terre rare servono per auto elettriche, aerei da caccia e missili."
+      ],
+      "analisi": "La tregua congela lo scontro, non lo risolve. Nel 2025 i dazi americani sui prodotti cinesi erano arrivati al 145%, con ritorsioni da entrambe le parti. L'accordo scambia dazi bassi con l'accesso alle terre rare, materiali che la Cina controlla e di cui l'industria americana ha bisogno. Il punto debole sono i chip: il Congresso ha approvato nuove regole sull'export e Pechino ha minacciato ritorsioni nelle stesse ore. Due scenari. Se il fronte tecnologico resta separato, la tregua arriva a luglio e può allungarsi ancora. Se i due piani si mescolano, può saltare prima della scadenza.",
+      "numeri": [
+        "Scadenza spostata dal 10 gennaio al 10 luglio 2027",
+        "Dazi fino al 145% nel 2025"
+      ],
+      "verifica": "Confermata da entrambi i governi",
+      "fonti": [
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+          "orientamento": null
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/us-china-agree-extend-trade-truce-six-months/",
+          "orientamento": "Destra"
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "carta",
+        "gesto": "scadenza",
+        "chi": "cubo",
+        "n": 6,
+        "passati": 0,
+        "quando_testo": "10 luglio",
+        "numero": "6 mesi",
+        "testo": "di tregua in più",
+        "idea": "La scadenza si allontana di sei mesi.",
+        "descrizione": "Una linea con sei tappe fino al 10 luglio"
+      }
+    },
     {
       "filo": "finlandia",
       "nome": "Finlandia",
@@ -75,76 +413,75 @@
       "verifica": "4 fonti indipendenti"
     },
     {
-      "filo": "kyiv",
-      "nome": "Kyiv",
-      "titolo": "Ieri tregua. Oggi missili su Kyiv",
+      "filo": "ebola-congo",
+      "nome": "Ebola",
+      "titolo": "Ebola in Congo, superati i 7.000 morti",
       "stato": "Aggiornamento",
-      "cambiato": "Prima: 48 ore di tregua. Ora: tregua scaduta e nuovi attacchi sulla capitale.",
+      "cambiato": "Il 15 dicembre i morti erano 6.635. In undici giorni sono diventati 7.021.",
       "fatto": [
-        "La tregua di Natale è scaduta alle 23:01.",
-        "Circa un'ora dopo i missili erano di nuovo sulla capitale, con luce e acqua interrotte in alcune zone."
+        "Il governo conta 7.021 morti e 13.946 casi confermati.",
+        "Le violenze nell'est del Paese ostacolano le cure."
       ],
-      "conta": "Le pause festive gestiscono il rischio, ma non diventano un cessate il fuoco.",
+      "conta": "È la seconda epidemia di Ebola più grave mai registrata.",
       "per_te": [
-        "Nessun effetto immediato.",
-        "Se nei tuoi piani per il 2027 contavi su un negoziato vicino, questo segnale va nella direzione opposta."
+        "Se non viaggi nella zona, nella tua giornata non cambia nulla.",
+        "Se devi andarci, segui le indicazioni ufficiali."
       ],
       "guardare": {
-        "testo": "La prossima tregua prevista, a Capodanno.",
-        "data": "2027-01-01"
+        "testo": "I risultati delle prove su vaccini e cure contro Ebola.",
+        "data": null
       },
-      "sappiamo": "Mosca ha respinto la richiesta di prolungare la tregua, sostenuta anche dall'Italia.",
-      "non_sappiamo": "Il bilancio reale. Kyiv parla di 2 morti nel Donetsk, Mosca di oltre 3.000 violazioni ucraine.",
+      "sappiamo": "Il virus è di un tipo raro, chiamato Bundibugyo. Non esistono vaccini o cure approvati.",
+      "non_sappiamo": "La dimensione reale: con strutture sotto attacco, molti casi possono sfuggire ai conteggi.",
       "dettagli": [
-        "La richiesta era arrivata il 24 dicembre da Zelensky e dai leader di Regno Unito, Francia, Germania, Italia e Polonia, con l'UE. Il Cremlino dice di non aver ricevuto «proposte concrete».",
-        "Dopo Capodanno è prevista una terza pausa, per il Natale ortodosso."
+        "L'epidemia è stata dichiarata il 15 maggio e interessa otto province. Casi sono arrivati anche in Kenya, Nigeria e Uganda.",
+        "Il capo dell'Organizzazione mondiale della sanità ha visitato la zona e chiesto un cessate il fuoco per far lavorare i medici."
       ],
+      "analisi": "Due problemi si rafforzano a vicenda. Il primo è medico: contro questo tipo di virus non c'è ancora un vaccino approvato, solo prove in corso. Il secondo è la guerra: da maggio sono stati segnalati oltre 130 attacchi a strutture sanitarie. Senza sicurezza non si rintracciano i contatti dei malati, che è il modo in cui di solito si ferma Ebola. Il precedente peggiore è l'Africa occidentale tra il 2014 e il 2016, con oltre 28.600 contagi. Il segnale da seguire non è solo il numero dei morti, ma se i casi rallentano nelle otto province colpite o ne raggiungono altre.",
+      "numeri": [
+        "7.021 morti e 13.946 casi confermati",
+        "3.921 persone guarite",
+        "Oltre 130 attacchi a strutture sanitarie"
+      ],
+      "verifica": "Dati del governo congolese, ripresi da AP e Reuters",
       "fonti": [
         {
-          "nome": "The Hindu / AFP",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "nome": "Associated Press",
+          "url": "https://www.kxnet.com/news/health/ap-health/ap-death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
           "orientamento": "Neutrale"
         },
         {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "nome": "Reuters",
+          "url": "https://whbl.com/2026/12/26/congo-ebola-death-toll-surpasses-7000-government-data-shows/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html",
           "orientamento": "Sinistra"
         },
         {
-          "nome": "The Daily Star / AFP",
-          "url": "https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771",
-          "orientamento": "Neutrale"
-        },
-        {
-          "nome": "Dawn",
-          "url": "https://www.dawn.com/news/2053877",
-          "orientamento": "Neutrale"
+          "nome": "Irish Times",
+          "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/",
+          "orientamento": null
         }
       ],
       "grafica": {
-        "tipo": "svolta",
-        "fondo": "carta",
-        "schema": true,
-        "prima": [
-          "48 ore",
-          "di tregua"
-        ],
-        "dopo": [
-          "23:01",
-          "fine della tregua"
-        ],
-        "evento": "Intorno a mezzanotte",
-        "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi",
-        "tono": "sobrio"
-      },
-      "analisi": "Il ritorno immediato dei missili indica che le tre tregue festive non sono una svolta negoziale. Pesa sulla difesa aerea ucraina e sul sostegno europeo durante l'inverno.",
-      "numeri": [
-        "Tregua scaduta alle 23:01, esplosioni circa un'ora dopo",
-        "2 morti denunciati da Kyiv",
-        "Oltre 3.000 violazioni denunciate da Mosca"
-      ],
-      "verifica": "4 fonti, ma due riprendono gli stessi dispacci AFP"
-    },
+        "tipo": "numero",
+        "fondo": "nero",
+        "tono": "sobrio",
+        "numero": "7.021",
+        "testo": "morti da maggio, secondo il governo",
+        "descrizione": "7.021 morti da maggio"
+      }
+    }
+  ],
+  "da_raccontare": [
+    "La tregua di Natale in Ucraina è finita: un'ora dopo i missili hanno ucciso una persona a Kyiv.",
+    "Nexi ha scoperto un furto di dati su 42.000 pagamenti: vale la pena controllare i movimenti della carta.",
+    "Cinque minuti con un chatbot bastano a far cambiare idea a quasi una persona su tre."
+  ],
+  "altre": [
     {
       "filo": "petroliera",
       "nome": "Golfo",
@@ -438,14 +775,251 @@
         "Tassi all'1,5%, attesi all'1,75% entro marzo"
       ],
       "verifica": "3 fonti, dato statistico ufficiale giapponese"
-    }
-  ],
-  "da_raccontare": [
-    "La tregua di Natale in Ucraina è finita e circa un'ora dopo i missili erano di nuovo su Kyiv.",
-    "La Finlandia ha abbattuto un missile, molto probabilmente russo: è il primo abbattimento dalla Seconda guerra mondiale.",
-    "Un tribunale olandese ha fermato la vendita degli occhiali AI di Meta: per i giudici non è provato che avvisino bene chi viene ripreso."
-  ],
-  "altre": [
+    },
+    {
+      "filo": "sottomarino-corea",
+      "nome": "Corea del Sud",
+      "titolo": "Seul avvia il suo sottomarino a propulsione nucleare",
+      "stato": "Nuovo",
+      "cambiato": "Il presidente Lee ha detto oggi che il processo di costruzione è iniziato.",
+      "fatto": [
+        "La Corea del Sud passa alla progettazione dettagliata e cerca i fondi.",
+        "Per muoverlo serve uranio arricchito, che deve arrivare dagli Stati Uniti."
+      ],
+      "conta": "Cambia gli equilibri militari in una zona già tesa.",
+      "analisi": "Un sottomarino a propulsione nucleare resta immerso molto più a lungo di uno diesel. Seul dice di avere la tecnologia, ma non il carburante: l'accordo con Washington ne limita l'uso militare. I due presidenti si sono intesi nell'ottobre 2025 e ora riprendono i colloqui tecnici. Propulsione nucleare non vuol dire armi nucleari.",
+      "numeri": [
+        "Intesa politica con Washington: ottobre 2025"
+      ],
+      "sappiamo": "Progettazione e ricerca dei fondi sono partite.",
+      "non_sappiamo": "Costi, tempi e condizioni per avere l'uranio dagli Stati Uniti.",
+      "verifica": "Annuncio del presidente su X, ripreso da più testate",
+      "fonti": [
+        {
+          "nome": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Kyunghyang Shinmun",
+          "url": "https://www.khan.co.kr/en/article/202612261837067/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "Il sottomarino c'è, il carburante no.",
+        "descrizione": "Un sottomarino e accanto un serbatoio vuoto tratteggiato",
+        "elementi": [
+          {
+            "cosa": "tracciato",
+            "d": "M-50 6C-50-8-38-12-28-12H-6V-26H8V-12H26C42-12 50-4 50 6C50 16 42 22 26 22H-28C-38 22-50 18-50 6Z",
+            "x": 130,
+            "y": 104,
+            "misura": 196,
+            "colore": "nero",
+            "da": {
+              "x": -120
+            },
+            "quando": [
+              0,
+              0.28
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 320,
+            "y": 108,
+            "misura": 84,
+            "vuoto": true,
+            "spessore": 6,
+            "colore": "arancio",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.24,
+              0.38
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 320,
+            "y": 124,
+            "misura": 46,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.32,
+              0.4
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Sottomarino",
+            "x": 130,
+            "y": 190,
+            "misura": 15,
+            "colore": "nero"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Uranio",
+            "x": 320,
+            "y": 190,
+            "misura": 15,
+            "colore": "nero"
+          }
+        ]
+      }
+    },
+    {
+      "filo": "ai-persuasione",
+      "nome": "AI e opinioni",
+      "titolo": "Cinque minuti con un'AI e quasi uno su tre cambia idea",
+      "stato": "Nuovo",
+      "cambiato": "Lo studio è uscito su PNAS Nexus ed è stato rilanciato il 24 dicembre.",
+      "fatto": [
+        "1.730 americani hanno discusso con un chatbot di una convinzione falsa.",
+        "Dopo cinque minuti il 29% l'aveva abbandonata."
+      ],
+      "conta": "La stessa forza che corregge un errore può diffonderne uno.",
+      "analisi": "Il chatbot, basato su GPT-4o, convinceva di più quando le persone credevano di parlare con un esperto umano. Gli argomenti erano gli stessi: a cambiare era la fiducia. Per chi progetta servizi con AI è un'indicazione concreta: dichiarare che si tratta di una macchina riduce l'effetto, nasconderlo lo aumenta. È anche un motivo per non nasconderlo.",
+      "numeri": [
+        "1.730 partecipanti",
+        "29% ha cambiato idea"
+      ],
+      "sappiamo": "L'effetto è stato misurato subito dopo la conversazione.",
+      "non_sappiamo": "Quanto dura nel tempo e se vale fuori dagli Stati Uniti.",
+      "verifica": "Studio scientifico pubblicato, ripreso da siti di divulgazione",
+      "fonti": [
+        {
+          "nome": "Phys.org",
+          "url": "https://phys.org/news/2026-12-ai-persuasive-people-human-expert.html",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "carta",
+        "gesto": "quota",
+        "n": 29,
+        "su": 100,
+        "numero": "29%",
+        "testo": "ha cambiato idea",
+        "idea": "Ventinove su cento passano dall'altra parte.",
+        "descrizione": "Cento caselle, ventinove colorate"
+      }
+    },
+    {
+      "filo": "cuba",
+      "nome": "Cuba",
+      "titolo": "Cuba teme un attacco, Trump prende tempo",
+      "stato": "Aggiornamento",
+      "cambiato": "Il 24 dicembre Trump ha detto che deciderà nelle prossime settimane.",
+      "fatto": [
+        "Gli Stati Uniti si esercitano vicino all'isola, Cuba aggiorna i piani di difesa.",
+        "Una nave militare americana è stata filmata a 12 km dalla costa."
+      ],
+      "conta": "Un conflitto riaprirebbe una crisi alle porte degli Stati Uniti.",
+      "analisi": "Secondo la stampa americana il Pentagono valuta azioni militari o coperte, anche contro i droni cubani. Trump dice che l'isola non può essere una minaccia, ma non ne ha indicata una precisa. La pressione arriva mentre a Cuba mancano cibo, carburante e medicine. Le sue parole fanno pensare che nulla accada prima di fine anno.",
+      "numeri": [
+        "12 km dalla costa: la nave filmata il 24 dicembre"
+      ],
+      "sappiamo": "Esercitazioni e presenza navale sono documentate.",
+      "non_sappiamo": "Se ci sarà un attacco. Le notizie sui piani vengono da fonti anonime.",
+      "verifica": "Video della nave verificato da Reuters, piani militari da fonti non nominate",
+      "fonti": [
+        {
+          "nome": "Reuters",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-25/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Al Arabiya",
+          "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-",
+          "orientamento": null
+        },
+        {
+          "nome": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/25/trump-says-us-will-decide-within-weeks-on-military-action-against-cuba/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "carta",
+        "tono": "sobrio",
+        "idea": "Una nave ferma davanti alla costa.",
+        "descrizione": "Una nave a 12 chilometri dalla costa",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 200,
+            "y": 460,
+            "largo": 1200,
+            "alto": 600,
+            "colore": "nero"
+          },
+          {
+            "cosa": "nave",
+            "x": 100,
+            "y": 137,
+            "misura": 130,
+            "colore": "nero",
+            "interno": "carta"
+          },
+          {
+            "cosa": "tracciato",
+            "d": "M-50 30C-40-10-20-26 0-20C20-34 44-10 50 30Z",
+            "x": 322,
+            "y": 128,
+            "misura": 116,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "linea",
+            "punti": [
+              [
+                170,
+                96
+              ],
+              [
+                262,
+                96
+              ]
+            ],
+            "spessore": 5,
+            "colore": "arancio",
+            "traccia": 1,
+            "da": {
+              "traccia": 0
+            },
+            "quando": [
+              0.1,
+              0.35
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "12 km",
+            "x": 216,
+            "y": 80,
+            "misura": 26,
+            "colore": "arancio"
+          }
+        ]
+      }
+    },
     {
       "filo": "starship",
       "nome": "Starship",
@@ -763,6 +1337,106 @@
         "idea": "Cento posti, ne restano tre.",
         "descrizione": "Cento caselle, novantasette piene",
         "resto": true
+      }
+    },
+    {
+      "filo": "sudan",
+      "nome": "Sudan",
+      "titolo": "Sudan: attacco dal confine con l'Etiopia",
+      "stato": "Aggiornamento",
+      "cambiato": "L'esercito sudanese dice che i paramilitari sono entrati dall'Etiopia. Il valico di Gallabat è chiuso.",
+      "fatto": [
+        "Il 25 dicembre droni hanno colpito la città di Gedaref: tre morti.",
+        "L'esercito accusa i paramilitari delle RSF."
+      ],
+      "conta": "La guerra civile rischia di coinvolgere un altro Paese.",
+      "analisi": "Esercito e paramilitari si combattono dall'aprile 2023. Gedaref era un rifugio: ospita 273.000 sfollati. Khartum accusa l'Etiopia di sostenere le RSF. Il giorno prima Addis Abeba aveva detto che dal suo territorio non sarebbero partiti attacchi. Se l'accusa fosse confermata, il conflitto diventerebbe regionale.",
+      "numeri": [
+        "3 morti a Gedaref",
+        "273.000 sfollati ospitati in città"
+      ],
+      "sappiamo": "I droni hanno colpito e il valico è chiuso.",
+      "non_sappiamo": "Se l'attacco sia davvero partito dall'Etiopia: lo dice solo una delle parti.",
+      "verifica": "Versione dell'esercito sudanese, droni e vittime riportati da AFP",
+      "fonti": [
+        {
+          "nome": "France 24 / AFP",
+          "url": "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322720",
+          "orientamento": null
+        },
+        {
+          "nome": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "tono": "sobrio",
+        "idea": "Il valico si chiude.",
+        "descrizione": "Una strada interrotta da una barra di confine",
+        "elementi": [
+          {
+            "cosa": "linea",
+            "punti": [
+              [
+                -300,
+                150
+              ],
+              [
+                700,
+                150
+              ]
+            ],
+            "spessore": 5,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 110,
+            "y": 118,
+            "largo": 16,
+            "alto": 64,
+            "colore": "carta"
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 208,
+            "y": 96,
+            "largo": 200,
+            "alto": 14,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.3
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Sudan",
+            "x": 60,
+            "y": 190,
+            "misura": 15,
+            "colore": "carta"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Etiopia",
+            "x": 330,
+            "y": 190,
+            "misura": 15,
+            "colore": "carta"
+          }
+        ]
       }
     },
     {
