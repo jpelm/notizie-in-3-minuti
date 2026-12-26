@@ -41,7 +41,7 @@ Ogni frase che scrivi è di uno di questi quattro tipi, e il lettore deve capire
 | Deduzione | Lo ricavi tu dai fatti | "Potrebbe", "suggerisce" |
 | Contesto | Precedenti, confronti, primati, "mai", "sempre" | Solo se lo dice una fonte aperta oggi, mai a memoria |
 
-Una frase che non sai classificare si toglie.
+Una frase che non sai classificare si toglie. **Analisi, dettagli e grafica seguono le stesse regole del fatto:** ogni numero e ogni nome proprio si trova in una fonte elencata, e i numeri dell'analisi compaiono anche in `numeri`.
 
 ### 4. Smentire
 
@@ -53,7 +53,7 @@ Finita la scrittura, rileggi ogni notizia cercando di dimostrare che è sbagliat
 - **Che cosa manca?** Chiediti quale informazione farebbe cambiare giudizio al lettore: le persone coinvolte, quanto costa, chi decide, da quando. Se esiste e non c'è, aggiungila.
 - **Il titolo promette più del testo?** Allora si abbassa il titolo.
 
-Un dato che non supera la verifica si toglie. Una notizia che non regge senza quel dato si scarta.
+Un dato che non supera la verifica si toglie, **in tutti i campi in cui compare**: cerca nel file prima di chiudere. Dopo ogni taglio rileggi il paragrafo intero: deve restare una frase compiuta. Una notizia che non regge senza quel dato si scarta.
 
 ### 5. Disegnare
 
@@ -61,7 +61,7 @@ La grafica nasce dal testo già verificato, mai prima. Guarda ogni immagine come
 
 ### 6. Rileggere da estraneo
 
-Rileggi tutta l'edizione, meglio in una sessione nuova o con un'altra AI che riceve solo il testo e i link. Il compito è trovare errori, non confermare: frasi non sostenute dalle fonti, contraddizioni tra una notizia e l'altra, passaggi che non si capiscono.
+Rileggi tutta l'edizione, meglio in una sessione nuova o con un'altra AI che riceve solo il testo e i link. Leggi il file pubblicato parola per parola, non la tua memoria di ciò che hai scritto. Il compito è trovare errori, non confermare: frasi non sostenute dalle fonti, contraddizioni tra una notizia e l'altra, passaggi che non si capiscono.
 
 ### 7. Imparare
 
@@ -117,7 +117,7 @@ Per ogni storia:
 | `guardare.data` | Data del segnale (`AAAA-MM-GG`), oppure `null` se non esiste |
 | `sappiamo`, `non_sappiamo` | Una o due frasi ciascuno |
 | `dettagli` | Due o tre paragrafi brevi per chi approfondisce |
-| `fonti` | `nome`, `url` dell'articolo esatto, `orientamento`: `Neutrale`, `Sinistra`, `Destra`, `Fonte primaria` o `null` |
+| `fonti` | `nome`, `url` dell'articolo esatto, `origine` se il fatto viene da un'altra agenzia, testata o nota, `orientamento`: `Neutrale`, `Sinistra`, `Destra`, `Fonte primaria` o `null` |
 | `grafica` | Un modello tra quelli qui sotto |
 
 `fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
@@ -246,7 +246,9 @@ Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alte
 ## Fonti e orientamento
 
 - Almeno 2 fonti indipendenti per notizia, meglio 3 o 4. Con una sola, `stato` è `Da verificare` e il limite va scritto in `non_sappiamo`. Gli approfondimenti possono avere solo la fonte primaria.
-- Due testate che riprendono la stessa agenzia contano come una: `stato` è `Da verificare`, anche se i link sono due.
+- Due testate che riprendono la stessa agenzia contano come una: `stato` è `Da verificare`, anche se i link sono due. Scrivi in `origine` da dove viene il fatto, per esempio `"origine": "AP"`: il controllo lo usa.
+- Se il fatto è un annuncio di chi parla di sé (un'azienda sul proprio incidente, un governo su una propria legge), l'annuncio basta a dire **che lo ha detto**. Non basta a dire che è vero. In questi casi elenca la nota originale come `Fonte primaria`: lo `stato` resta normale, e il testo dice "secondo l'azienda".
+- **`Da verificare` significa che la conferma non esiste, non che non l'hai cercata.** Prima di usarlo cerca altre due testate. Se sono più di 5 in un'edizione, la ricerca non è finita.
 - **Risali all'originale.** Cita l'agenzia, la testata nota o l'ente che ha dato la notizia, non il sito che la riassume. Se non riesci ad aprire l'originale, dillo in `verifica`. Ogni storia ha almeno una fonte di questo tipo.
 - **Prima le persone.** Se una notizia coinvolge vite umane, morti e feriti stanno in `fatto`. Se i bilanci sono diversi, dillo.
 - Apri ogni `url` prima di usarlo: deve portare all'articolo, non alla home.
@@ -267,7 +269,7 @@ La grafica accompagna, non sostituisce. Il testo è sempre visibile subito, ness
 
 ## Cosa resta fuori dall'edizione
 
-Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione. La conferma contiene anche:
+Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione. Si scrive guardando l'edizione online, non ricordando le modifiche fatte. La conferma contiene anche:
 
 - una riga per notizia: fonti aperte, dato principale e dove l'hai letto, esito della prova del titolo coperto;
 - che cosa hai cambiato o tolto nei passaggi 4 e 6. Se non hai trovato niente da correggere, dillo;
