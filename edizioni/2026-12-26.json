@@ -1,0 +1,330 @@
+{
+  "data": "2026-12-26",
+  "apertura": {
+    "titolo": "La tregua in Ucraina è finita e un missile è stato abbattuto in un Paese NATO",
+    "frasi": [
+      "Oggi conta soprattutto questo.",
+      "Poi: una petroliera colpita, gli occhiali di Meta fermati, una legge cinese sull'AI e i prezzi a Tokyo."
+    ]
+  },
+  "storie": [
+    {
+      "filo": "finlandia",
+      "nome": "Finlandia",
+      "titolo": "La Finlandia abbatte un missile, molto probabilmente russo",
+      "fatto": [
+        "Il 23 dicembre è rimasto circa 35 minuti nello spazio aereo finlandese, poi i caccia lo hanno abbattuto.",
+        "Secondo Helsinki aveva esplosivo a bordo."
+      ],
+      "per_te": [
+        "Nella tua giornata non cambia nulla.",
+        "Sale però il rischio che un errore coinvolga la NATO, quindi anche l'Italia."
+      ],
+      "guardare": {
+        "testo": "L'indagine su una seconda sospetta violazione, il 25 dicembre.",
+        "data": null
+      },
+      "sappiamo": "Il missile è stato abbattuto da caccia F/A-18, a circa 30 km da un deposito di munizioni.",
+      "non_sappiamo": "Se l'ingresso fosse voluto. Il presidente Stubb non ne vede le prove, per ora.",
+      "dettagli": [
+        "Per Helsinki era «molto probabilmente» un Kh-101, un missile da crociera che può portare circa 450 kg di esplosivo. L'ambasciatore russo è stato convocato.",
+        "La seconda sospetta violazione riguarda un aereo militare russo sul Golfo di Finlandia, vicino a Porvoo."
+      ],
+      "fonti": [
+        {
+          "nome": "Helsinki Times",
+          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Channel NewsAsia",
+          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Korea Times / Reuters",
+          "url": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "rotta",
+        "fondo": "nero",
+        "schema": true,
+        "ora": "11:18",
+        "minuti": 35,
+        "confine": "Spazio aereo finlandese",
+        "esito": "Abbattuto",
+        "descrizione": "Schema: il missile entra alle 11:18 e viene abbattuto circa 35 minuti dopo"
+      }
+    },
+    {
+      "filo": "kyiv",
+      "nome": "Kyiv",
+      "titolo": "Ieri tregua. Oggi missili su Kyiv",
+      "fatto": [
+        "La tregua di Natale è scaduta alle 23:01.",
+        "Circa un'ora dopo i missili erano di nuovo sulla capitale, con luce e acqua interrotte in alcune zone."
+      ],
+      "per_te": [
+        "Nessun effetto immediato.",
+        "Se nei tuoi piani per il 2027 contavi su un negoziato vicino, questo segnale va nella direzione opposta."
+      ],
+      "guardare": {
+        "testo": "La prossima tregua prevista, a Capodanno.",
+        "data": "2027-01-01"
+      },
+      "sappiamo": "Mosca ha respinto la richiesta di prolungare la tregua, sostenuta anche dall'Italia.",
+      "non_sappiamo": "Il bilancio reale. Kyiv parla di 2 morti nel Donetsk, Mosca di oltre 3.000 violazioni ucraine.",
+      "dettagli": [
+        "La richiesta era arrivata il 24 dicembre da Zelensky e dai leader di Regno Unito, Francia, Germania, Italia e Polonia, con l'UE. Il Cremlino dice di non aver ricevuto «proposte concrete».",
+        "Dopo Capodanno è prevista una terza pausa, per il Natale ortodosso."
+      ],
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "The Hindu / AFP",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Dawn",
+          "url": "https://www.dawn.com/news/2053877",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "svolta",
+        "fondo": "giallo",
+        "schema": true,
+        "prima": [
+          "48 ore",
+          "di tregua"
+        ],
+        "dopo": [
+          "23:01",
+          "fine della tregua"
+        ],
+        "evento": "Intorno a mezzanotte",
+        "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi"
+      }
+    },
+    {
+      "filo": "petroliera",
+      "nome": "Golfo",
+      "titolo": "Un'altra petroliera colpita nel Golfo",
+      "fatto": [
+        "Il 25 dicembre un proiettile di origine ignota ha colpito una petroliera al largo dell'Arabia Saudita.",
+        "L'equipaggio è salvo.",
+        "È il terzo avviso dal 22 dicembre."
+      ],
+      "per_te": [
+        "Se hai costi di energia o trasporto, un aumento è possibile.",
+        "I mercati sono chiusi: nessun prezzo lo conferma ancora."
+      ],
+      "guardare": {
+        "testo": "La riapertura dei mercati, lunedì.",
+        "data": "2026-12-28"
+      },
+      "sappiamo": "L'attacco è avvenuto a 66 miglia nautiche da Al Jubail. L'incendio è stato spento.",
+      "non_sappiamo": "Chi ha colpito e quale nave. Nessuna delle due è stata identificata.",
+      "dettagli": [
+        "L'avviso arriva da UKMTO, l'ente britannico che segue la sicurezza delle navi, e si basa su una segnalazione di terzi.",
+        "L'ultimo prezzo del Brent, 90,80 dollari, è precedente all'attacco: non ne misura l'effetto."
+      ],
+      "fonti": [
+        {
+          "nome": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished/",
+          "orientamento": "Destra"
+        },
+        {
+          "nome": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "nave",
+        "fondo": "arancio",
+        "schema": true,
+        "numero": "3° avviso",
+        "testo": "dal 22 dicembre",
+        "luogo": "Al largo dell'Arabia Saudita",
+        "colpita": true,
+        "descrizione": "Schema: una petroliera colpita al largo dell'Arabia Saudita, terzo avviso dal 22 dicembre"
+      }
+    },
+    {
+      "filo": "meta",
+      "nome": "Occhiali Meta",
+      "titolo": "L'Olanda ferma gli occhiali AI di Meta",
+      "fatto": [
+        "Un tribunale di Amsterdam ne ha bloccato la vendita nei Paesi Bassi.",
+        "Ha vietato anche di usare le immagini dei residenti senza una base legale, per esempio per addestrare l'AI."
+      ],
+      "per_te": [
+        "Se fai prodotti con telecamere o AI, controlla come avvisi chi viene ripreso.",
+        "Se hai già gli occhiali, continuano a funzionare."
+      ],
+      "guardare": {
+        "testo": "Le penali, che partono il 18 gennaio.",
+        "data": "2027-01-18"
+      },
+      "sappiamo": "Gli ordini valgono da subito, anche se Meta ha annunciato appello.",
+      "non_sappiamo": "Come finirà l'appello e se altri Paesi europei seguiranno.",
+      "dettagli": [
+        "Per il tribunale non è provato che il LED bianco basti ad avvisare chi sta intorno. Il LED resta spento durante le richieste vocali «Hey Meta».",
+        "Meta deve confermare di essersi adeguata entro il 17 gennaio. Le penali sono di 100.000 euro al giorno per ogni ordine."
+      ],
+      "fonti": [
+        {
+          "nome": "Compliance Amsterdam",
+          "url": "https://compliance.amsterdam/news/20261224-amsterdam-court-bans-meta-ai-smart-glasses-over-privacy-breaches.html",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Endroid",
+          "url": "https://endroid.com/2026/meta-smart-glasses-ban-netherlands/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "KyberKit",
+          "url": "https://kyberkit.com/en/articles/meta-smart-glasses-sales-ban-netherlands-court",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "stop",
+        "fondo": "nero",
+        "oggetto": "occhiali",
+        "numero": "100.000 €",
+        "testo": "al giorno per ogni ordine, dal 18 gennaio",
+        "descrizione": "Occhiali con telecamera: vendita ferma nei Paesi Bassi, penali da 100.000 euro al giorno per ordine"
+      }
+    },
+    {
+      "filo": "cina-ai",
+      "nome": "Cina e AI",
+      "titolo": "La Cina discute la sua prima legge generale sull'AI",
+      "fatto": [
+        "La proposta arriva in aula a Pechino dal 28 al 31 dicembre.",
+        "Il testo non è pubblico, e discuterla non significa approvarla."
+      ],
+      "per_te": [
+        "Se non vendi in Cina, per ora non devi fare nulla.",
+        "Se ci vendi prodotti con AI, preparati a leggere il testo appena esce."
+      ],
+      "guardare": {
+        "testo": "L'apertura della sessione, lunedì.",
+        "data": "2026-12-28"
+      },
+      "sappiamo": "La proposta è del Consiglio di Stato. Lo riporta l'agenzia ufficiale Xinhua.",
+      "non_sappiamo": "Obblighi, sanzioni e aziende coinvolte: niente è stato pubblicato.",
+      "dettagli": [
+        "Finora la Cina ha usato regole mirate: sui servizi generativi dal 2023, sull'etichettatura dei contenuti AI dal 2025. Una legge quadro sarebbe un passo diverso.",
+        "L'Unione europea ha già l'AI Act."
+      ],
+      "fonti": [
+        {
+          "nome": "Xinhua, agenzia ufficiale",
+          "url": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+          "orientamento": "Fonte primaria"
+        },
+        {
+          "nome": "Economic Times",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/chinas-top-legislature-to-weigh-draft-ai-law-at-year-end-session/136939473",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "AI Frontier Post",
+          "url": "https://aifrontierpost.com/articles/china-draft-ai-law-npc-standing-committee-dec28-dec21/",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "giorni",
+        "fondo": "giallo",
+        "numero": "4 giorni",
+        "testo": "di sessione, testo non pubblico",
+        "giorni": [
+          28,
+          29,
+          30,
+          31
+        ],
+        "descrizione": "Quattro giorni di sessione, dal 28 al 31 dicembre; il testo della legge non è pubblico"
+      }
+    },
+    {
+      "filo": "tokyo",
+      "nome": "Tokyo",
+      "titolo": "A Tokyo i prezzi corrono: più 3,1%",
+      "fatto": [
+        "A novembre era 2,8.",
+        "L'inflazione, esclusi gli alimentari freschi, supera da quattro mesi l'obiettivo del 2 per cento.",
+        "I tassi sono già saliti all'1,5."
+      ],
+      "per_te": [
+        "Se non investi, oggi non cambia nulla.",
+        "Se hai fondi globali, sappi che un altro rialzo in Giappone può muovere i mercati."
+      ],
+      "guardare": {
+        "testo": "La riunione della Banca del Giappone, il 21 e 22 gennaio.",
+        "data": "2027-01-21"
+      },
+      "sappiamo": "Il dato è il più alto da giugno 2025, ma poco sotto le attese del 3,2%.",
+      "non_sappiamo": "Quando arriverà il prossimo rialzo. Gli economisti sentiti da Reuters vedono l'1,75% entro fine marzo.",
+      "dettagli": [
+        "L'energia costa il 12,9% in più di un anno fa. Esclusi alimentari freschi ed energia, i prezzi salgono del 2,6%.",
+        "Il rialzo del 18 dicembre ha portato i tassi al livello più alto da 31 anni."
+      ],
+      "fonti": [
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Capital Times",
+          "url": "https://capitaltimes.asia/economy/growth-inflation/tokyo-core-inflation-3-1-percent-december-boj-march/",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "curva",
+        "fondo": "arancio",
+        "unita": "%",
+        "valori": [
+          {
+            "nome": "Novembre",
+            "v": 2.8
+          },
+          {
+            "nome": "Dicembre",
+            "v": 3.1
+          }
+        ],
+        "riferimento": {
+          "nome": "Obiettivo 2%",
+          "v": 2
+        },
+        "descrizione": "Inflazione di Tokyo: 2,8% a novembre, 3,1% a dicembre, obiettivo 2%"
+      }
+    }
+  ],
+  "da_raccontare": [
+    "La tregua di Natale in Ucraina è finita e circa un'ora dopo i missili erano di nuovo su Kyiv.",
+    "La Finlandia ha abbattuto un missile, molto probabilmente russo: è il primo abbattimento dalla Seconda guerra mondiale.",
+    "Un tribunale olandese ha fermato la vendita degli occhiali AI di Meta: per i giudici non è provato che avvisino bene chi viene ripreso."
+  ]
+}

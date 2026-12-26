@@ -1,0 +1,69 @@
+# Istruzioni per chi scrive l'edizione
+
+Ogni mattina **si crea un solo file di contenuti**. `index.html` e `app.js` non si toccano e non si rigenerano.
+
+## Ogni giorno, entro le 8:00
+
+1. Leggi l'ultima edizione in `edizioni/`, per dare continuità alle storie.
+2. Crea `edizioni/AAAA-MM-GG.json`. Usa come modello `edizioni/2026-12-26.json`.
+3. Esegui `python3 controlla.py`: verifica il file e aggiorna `edizioni/indice.json`.
+   Se non puoi eseguirlo, aggiungi a mano la nuova data in cima a `indice.json`.
+4. Se ci sono errori, correggili. Poi pubblica solo i file dentro `edizioni/`.
+
+Le edizioni vecchie non si cancellano: formano l'archivio.
+
+## Per chi si scrive
+
+Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole capire le conseguenze. Non è un analista: niente gergo, sigle spiegate, frasi brevi.
+
+## Struttura
+
+| Campo | Contenuto |
+|---|---|
+| `data` | Uguale al nome del file |
+| `apertura.titolo` | La cosa più importante di oggi, in una frase |
+| `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
+| `storie` | 6 storie (ammesse da 5 a 7), dalla più importante |
+| `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
+
+Per ogni storia:
+
+| Campo | Contenuto |
+|---|---|
+| `filo` | Codice stabile della vicenda, per esempio `cina-ai`. **Se la storia continua, usa lo stesso codice**: chi la segue viene avvisato |
+| `nome` | Etichetta breve, massimo 14 caratteri |
+| `titolo` | Massimo 62 caratteri. Se la storia continua, dice cosa è cambiato |
+| `fatto` | Elenco di frasi: cosa è successo |
+| `per_te` | Conseguenza concreta. Se non cambia nulla, scrivilo. Niente consigli di investimento |
+| `guardare.testo` | Un solo segnale da tenere d'occhio, comprensibile anche fuori dalla storia |
+| `guardare.data` | Data del segnale (`AAAA-MM-GG`), oppure `null` se non esiste |
+| `sappiamo`, `non_sappiamo` | Una o due frasi ciascuno |
+| `dettagli` | Due o tre paragrafi brevi per chi approfondisce |
+| `fonti` | `nome`, `url` dell'articolo esatto, `orientamento`: `Neutrale`, `Sinistra`, `Destra`, `Fonte primaria` o `null` |
+| `grafica` | Un modello tra quelli qui sotto |
+
+`fatto`, `per_te` e `guardare.testo` insieme: circa 55 parole, massimo 75.
+
+## Grafiche
+
+Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per chi non vede. Alterna i fondi.
+
+| `tipo` | Quando | Campi |
+|---|---|---|
+| `curva` | Un valore nel tempo | `unita`, `valori` (`nome`, `v`), `riferimento` facoltativo (`nome`, `v`) |
+| `confronto` | Più quantità, massimo 5 | `unita`, `voci` (`nome`, `v`) |
+| `giorni` | Date vicine | `numero`, `testo`, `giorni` (da 2 a 7) |
+| `svolta` | Calma, poi un evento | `prima` e `dopo` (numero e testo), `evento`, `schema: true` |
+| `rotta` | Qualcosa attraversa un confine | `confine`, `esito`, `numero` oppure `ora` e `minuti`, `schema: true` |
+| `nave` | Fatti in mare | `numero`, `testo`, `luogo`, `colpita`, `schema: true` |
+| `stop` | Divieti e blocchi | `numero`, `testo`, `oggetto`: `occhiali` oppure assente |
+| `foto` | La foto racconta meglio di tutto | `url`, `credito`. Solo foto che possiamo usare |
+| `numero` | Nessun altro modello è adatto | `numero`, `testo` |
+
+## Regole che non si negoziano
+
+- Ogni numero, data e citazione compare in una delle fonti elencate.
+- Se le fonti si contraddicono, va scritto in `non_sappiamo`.
+- Non inventare rotte, luoghi o valori per riempire una grafica.
+- Una supposizione non si presenta come fatto.
+- Niente trattini lunghi, niente emoji.
