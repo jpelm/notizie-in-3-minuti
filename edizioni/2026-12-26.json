@@ -84,7 +84,7 @@
       "nome": "Nexi",
       "titolo": "Nexi, rubati i dati di 42.000 pagamenti",
       "stato": "Nuovo",
-      "cambiato": "Nexi ha scoperto il furto il 10 dicembre, ma lo ha comunicato a Natale, dopo le notizie sulla stampa.",
+      "cambiato": "Nexi ha scoperto il furto il 10 dicembre e lo ha segnalato sul suo sito il 21. A Natale ha detto quanti pagamenti riguarda.",
       "fatto": [
         "Qualcuno è entrato in un sistema di Nexi e ha preso dati di carte.",
         "In un numero limitato di casi ci sono anche i codici di sicurezza."
@@ -104,13 +104,13 @@
         "Secondo Nexi i dati sottratti non bastano a completare un pagamento. L'associazione di consumatori Adusbef ricorda che le operazioni non autorizzate vanno rimborsate.",
         "Il gruppo gestisce circa 42 miliardi di transazioni l'anno."
       ],
-      "analisi": "La percentuale è minuscola, ma misura le transazioni e non le persone: con le stesse cifre i clienti toccati potrebbero essere migliaia. Il punto più delicato sono i codici di sicurezza. Le regole internazionali vietano di conservarli dopo l'autorizzazione di un pagamento, salvo eccezioni precise, quindi resta da capire come siano finiti nelle mani di chi è entrato. Pesano anche i tempi: tra la scoperta e la comunicazione pubblica sono passate due settimane. Per chi usa la carta il rischio concreto sono addebiti anomali e messaggi truffa che citano dati veri per sembrare credibili.",
+      "analisi": "La percentuale è minuscola, ma misura le transazioni e non le persone: con le stesse cifre i clienti toccati potrebbero essere migliaia. Il punto più delicato sono i codici di sicurezza. Le regole internazionali vietano di conservarli dopo l'autorizzazione di un pagamento, salvo eccezioni precise, quindi resta da capire come siano finiti nelle mani di chi è entrato. Pesano anche i tempi: tra la scoperta e l'avviso sul sito sono passati undici giorni, e la dimensione del furto è arrivata solo dopo gli articoli di Natale. Per chi usa la carta il rischio concreto sono addebiti anomali e messaggi truffa che citano dati veri per sembrare credibili.",
       "numeri": [
         "Circa 42.000 transazioni",
         "0,0001% del totale annuo, secondo Nexi",
         "Accesso scoperto il 10 dicembre"
       ],
-      "verifica": "Comunicato dell'azienda ripreso da agenzie e testate, nessuna verifica esterna",
+      "verifica": "Comunicato dell'azienda ripreso da agenzie e testate, nessuna verifica esterna. Corretto il 26 dicembre: il primo avviso è del 21, non di Natale",
       "fonti": [
         {
           "nome": "AGI",
