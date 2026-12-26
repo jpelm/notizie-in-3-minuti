@@ -1,0 +1,1890 @@
+{
+  "data": "2026-12-26",
+  "apertura": {
+    "titolo": "Un morto a Kyiv dopo la tregua. In Italia rubati i dati di 42.000 pagamenti",
+    "frasi": [
+      "Sono le due cose da sapere subito.",
+      "Poi: la manovra al voto, i dazi rinviati a luglio, il missile in Finlandia ed Ebola in Congo."
+    ]
+  },
+  "storie": [
+    {
+      "filo": "kyiv",
+      "nome": "Kyiv",
+      "titolo": "Finita la tregua, un morto e 13 feriti a Kyiv",
+      "stato": "Aggiornamento",
+      "cambiato": "Stanotte si parlava di esplosioni. Ora ci sono un morto, 13 feriti e gran parte della città senza acqua.",
+      "fatto": [
+        "I missili sono arrivati circa un'ora dopo la fine della tregua, alle 23:01.",
+        "Colpita una struttura energetica: acqua interrotta su tutta la riva est."
+      ],
+      "conta": "Le pause festive gestiscono il rischio, ma non diventano un cessate il fuoco.",
+      "per_te": [
+        "Nessun effetto immediato.",
+        "Se nei tuoi piani per il 2027 contavi su un negoziato vicino, questo segnale va nella direzione opposta."
+      ],
+      "guardare": {
+        "testo": "La prossima tregua prevista, a Capodanno.",
+        "data": "2027-01-01"
+      },
+      "sappiamo": "Gli attacchi sono ripresi circa un'ora dopo la scadenza e hanno interrotto l'acqua in ampie zone della capitale.",
+      "non_sappiamo": "Il bilancio definitivo: il sindaco Klitschko parla di 14 feriti, i soccorsi di 13.",
+      "dettagli": [
+        "La richiesta era arrivata il 24 dicembre da Zelensky e dai leader di Regno Unito, Francia, Germania, Italia e Polonia, con l'UE. Il Cremlino dice di non aver ricevuto «proposte concrete».",
+        "Dopo Capodanno è prevista una terza pausa, per il Natale ortodosso."
+      ],
+      "fonti": [
+        {
+          "nome": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "orientamento": null
+        },
+        {
+          "nome": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Associated Press",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "orientamento": "Sinistra"
+        }
+      ],
+      "grafica": {
+        "tipo": "svolta",
+        "fondo": "carta",
+        "schema": true,
+        "prima": [
+          "48 ore",
+          "di tregua"
+        ],
+        "dopo": [
+          "23:01",
+          "fine della tregua"
+        ],
+        "evento": "Intorno a mezzanotte",
+        "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi",
+        "tono": "sobrio"
+      },
+      "analisi": "La tregua di 48 ore era la prima di tre pause previste durante le feste, con il sostegno degli Stati Uniti. Mosca aveva respinto la richiesta di prolungarla, arrivata da Kyiv, da cinque governi europei, Italia inclusa, e dall'UE. Il bersaglio conta quanto il momento: energia, acqua e trasporti, in pieno inverno. Le pause restano quindi interruzioni a termine, non un passo verso un accordo. Ora si aprono due strade. Se la tregua di Capodanno regge e si allunga, il negoziato riparte. Se finisce allo stesso modo, le feste avranno solo spostato gli attacchi di qualche ora.",
+      "numeri": [
+        "1 morto e 13 feriti, secondo le autorità di Kyiv",
+        "Tregua di 48 ore, scaduta alle 23:01",
+        "3 pause previste durante le feste"
+      ],
+      "verifica": "Dati delle autorità ucraine, ripresi da più testate"
+    },
+    {
+      "filo": "nexi",
+      "nome": "Nexi",
+      "titolo": "Nexi, rubati i dati di 42.000 pagamenti",
+      "stato": "Nuovo",
+      "cambiato": "Il furto è del 10 dicembre, ma Nexi lo ha comunicato a Natale, dopo le notizie sulla stampa.",
+      "fatto": [
+        "Qualcuno è entrato in un sistema di Nexi e ha preso dati di carte.",
+        "In un numero limitato di casi ci sono anche i codici di sicurezza."
+      ],
+      "conta": "È uno dei gruppi che gestisce i pagamenti con carta in Italia.",
+      "per_te": [
+        "Controlla i movimenti della carta.",
+        "Se vedi un pagamento che non riconosci, bloccala e contestalo subito."
+      ],
+      "guardare": {
+        "testo": "Quante carte e quanti clienti sono coinvolti: Nexi non lo ha detto.",
+        "data": null
+      },
+      "sappiamo": "Nexi parla di circa 42.000 transazioni, lo 0,0001% di quelle che gestisce in un anno.",
+      "non_sappiamo": "Quante persone sono coinvolte, chi è entrato e perché i codici di sicurezza fossero accessibili.",
+      "dettagli": [
+        "Secondo Nexi i dati sottratti non bastano a completare un pagamento. L'associazione di consumatori Adusbef ricorda che le operazioni non autorizzate vanno rimborsate.",
+        "Il gruppo gestisce circa 42 miliardi di transazioni l'anno."
+      ],
+      "analisi": "La percentuale è minuscola, ma misura le transazioni e non le persone: con le stesse cifre i clienti toccati potrebbero essere migliaia. Il punto più delicato sono i codici di sicurezza. Le regole internazionali vietano di conservarli dopo l'autorizzazione di un pagamento, salvo eccezioni precise, quindi resta da capire come siano finiti nelle mani di chi è entrato. Pesano anche i tempi: tra la scoperta e la comunicazione pubblica sono passate due settimane. Per chi usa la carta il rischio concreto sono addebiti anomali e messaggi truffa che citano dati veri per sembrare credibili.",
+      "numeri": [
+        "Circa 42.000 transazioni",
+        "0,0001% del totale annuo, secondo Nexi",
+        "Accesso scoperto il 10 dicembre"
+      ],
+      "verifica": "Comunicato dell'azienda ripreso da agenzie e testate, nessuna verifica esterna",
+      "fonti": [
+        {
+          "nome": "AGI",
+          "url": "https://www.agi.it/economia/news/2026-12-25/nexi-hacker-dati-rubati-transazioni-40634585/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "LaPresse",
+          "url": "https://www.lapresse.it/economia/2026/12/26/nexi-attacco-informatico-rubati-i-dati-di-42mila-transazioni-coinvolti-anche-i-cvv/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Domani",
+          "url": "https://www.editorialedomani.it/fatti/nexi-rilevato-accesso-non-autorizzato-ai-nostri-sistemi-wfaezkwu",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Open",
+          "url": "https://www.open.online/2026/12/25/attacco-hacker-nexi-rubati-dati-cosa-succede/",
+          "orientamento": null
+        },
+        {
+          "nome": "Today",
+          "url": "https://today.it/attualita/carte-credito-rischio-hacker.html",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Una carta esce dalla cassaforte.",
+        "descrizione": "Un lucchetto e una carta di pagamento che scivola fuori",
+        "numero": "42.000",
+        "testo": "pagamenti coinvolti",
+        "elementi": [
+          {
+            "cosa": "lucchetto",
+            "x": 108,
+            "y": 152,
+            "misura": 100,
+            "colore": "carta",
+            "interno": "nero"
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 290,
+            "y": 146,
+            "largo": 126,
+            "alto": 80,
+            "gira": 8,
+            "colore": "arancio",
+            "da": {
+              "x": 130,
+              "gira": 0,
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.32
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 293,
+            "y": 128,
+            "largo": 126,
+            "alto": 15,
+            "gira": 8,
+            "colore": "nero",
+            "da": {
+              "x": 133,
+              "gira": 0,
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.32
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 262,
+            "y": 164,
+            "largo": 38,
+            "alto": 8,
+            "gira": 8,
+            "colore": "nero",
+            "da": {
+              "x": 102,
+              "gira": 0,
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.32
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "filo": "manovra",
+      "nome": "Manovra",
+      "titolo": "Manovra, martedì il voto finale al Senato",
+      "stato": "Aggiornamento",
+      "cambiato": "La Camera l'ha approvata il 22 dicembre con 210 sì e 139 no. Manca solo il Senato.",
+      "fatto": [
+        "Il testo non dovrebbe più cambiare.",
+        "Taglia il bollo alle auto fino a 80 kW e abbassa le tasse su alcuni affitti e redditi."
+      ],
+      "conta": "Dal 1° gennaio cambia quanto paghi su auto, casa e lavoro.",
+      "per_te": [
+        "Se il Senato conferma, con un'auto fino a 80 kW non paghi più il bollo.",
+        "Se affitti a canone concordato, la tassa scende dal 10 al 5%."
+      ],
+      "guardare": {
+        "testo": "Il voto finale del Senato sulla manovra, martedì.",
+        "data": "2026-12-29"
+      },
+      "sappiamo": "Lo sconto Irpef per il ceto medio arriva a 500 euro, da 55.000 euro di reddito in su.",
+      "non_sappiamo": "Quali misure saranno rinnovate: diverse valgono solo per il 2027.",
+      "dettagli": [
+        "Per gli affitti a canone concordato firmati nel 2027 la tassa scende ancora, all'1%, se l'inquilino ha meno di 36 anni.",
+        "C'è una pensione anticipata a 64 anni in via sperimentale e un condono edilizio. Raddoppia la tassa sulle transazioni finanziarie."
+      ],
+      "analisi": "È l'ultima legge di bilancio prima delle elezioni, e si vede dalla durata delle misure. Lo stop al bollo per le auto fino a 80 kW è permanente. Altri sconti, come quello sugli affitti a canone concordato, riguardano solo i contratti del 2027. Chi governerà dopo dovrà decidere se rinnovarli e dove trovare i soldi. Ci guadagnano ceto medio, proprietari che affittano a canone calmierato e giovani inquilini. Paga di più chi compra azioni, con il raddoppio della tassa sulle transazioni finanziarie. Il testo passa con la fiducia, quindi il Senato non dovrebbe modificarlo.",
+      "numeri": [
+        "210 sì e 139 no alla Camera",
+        "Fino a 500 euro di sconto Irpef",
+        "Dal 10 al 5% la tassa sugli affitti a canone concordato"
+      ],
+      "verifica": "Fonti concordi su date e misure principali",
+      "fonti": [
+        {
+          "nome": "Adnkronos",
+          "url": "https://www.adnkronos.com/politica/manovra-2027-senato-calendario-lavori_4368wbfbKDfndxVVUEqNMy",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/economia/manovra-cosa-cambia-pensioni-irpef-giovani-ires-condoni-idroelettrico-44a69c98",
+          "orientamento": "Destra"
+        },
+        {
+          "nome": "Il Politico Web",
+          "url": "https://www.ilpoliticoweb.it/manovra-2027-cosa-cambia-guida-misure/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "giallo",
+        "gesto": "equilibrio",
+        "chi": "istituzione",
+        "con": "istituzione",
+        "a": 210,
+        "b": 139,
+        "nome_chi": "210 sì",
+        "nome_con": "139 no",
+        "idea": "Alla Camera il sì pesa di più.",
+        "descrizione": "Una bilancia con 210 sì da un lato e 139 no dall'altro"
+      }
+    },
+    {
+      "filo": "dazi-usa-cina",
+      "nome": "Dazi USA-Cina",
+      "titolo": "Stati Uniti e Cina, tregua sui dazi fino a luglio",
+      "stato": "Aggiornamento",
+      "cambiato": "La tregua scadeva il 10 gennaio. Ora arriva al 10 luglio 2027.",
+      "fatto": [
+        "Washington l'ha annunciata il 23 dicembre, Pechino l'ha confermata il giorno dopo.",
+        "Dura sei mesi in più."
+      ],
+      "conta": "Evita nuovi dazi tra le due economie più grandi del mondo.",
+      "per_te": [
+        "Se compri o vendi prodotti legati a Cina e Stati Uniti, hai sei mesi di regole note.",
+        "Usali per ridurre i rischi, non per rimandare."
+      ],
+      "guardare": {
+        "testo": "La scadenza della tregua sui dazi tra Stati Uniti e Cina.",
+        "data": "2027-07-10"
+      },
+      "sappiamo": "I dazi restano bassi e la Cina tiene allentati i limiti sulle terre rare.",
+      "non_sappiamo": "Se la tregua reggerà alle nuove regole americane sull'export di tecnologia, contestate da Pechino.",
+      "dettagli": [
+        "L'intesa arriva dopo l'incontro di metà dicembre a Miami tra Donald Trump e Xi Jinping. La prima versione era stata firmata in Corea del Sud a fine 2025.",
+        "Le terre rare servono per auto elettriche, aerei da caccia e missili."
+      ],
+      "analisi": "La tregua congela lo scontro, non lo risolve. Nel 2025 i dazi americani sui prodotti cinesi erano arrivati al 145%, con ritorsioni da entrambe le parti. L'accordo scambia dazi bassi con l'accesso alle terre rare, materiali che la Cina controlla e di cui l'industria americana ha bisogno. Il punto debole sono i chip: il Congresso ha approvato nuove regole sull'export e Pechino ha minacciato ritorsioni nelle stesse ore. Due scenari. Se il fronte tecnologico resta separato, la tregua arriva a luglio e può allungarsi ancora. Se i due piani si mescolano, può saltare prima della scadenza.",
+      "numeri": [
+        "Scadenza spostata dal 10 gennaio al 10 luglio 2027",
+        "Dazi fino al 145% nel 2025"
+      ],
+      "verifica": "Confermata da entrambi i governi",
+      "fonti": [
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+          "orientamento": null
+        },
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/us-china-agree-extend-trade-truce-six-months/",
+          "orientamento": "Destra"
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "carta",
+        "gesto": "scadenza",
+        "chi": "cubo",
+        "n": 6,
+        "passati": 0,
+        "quando_testo": "10 luglio",
+        "numero": "6 mesi",
+        "testo": "di tregua in più",
+        "idea": "La scadenza si allontana di sei mesi.",
+        "descrizione": "Una linea con sei tappe fino al 10 luglio"
+      }
+    },
+    {
+      "filo": "finlandia",
+      "nome": "Finlandia",
+      "titolo": "La Finlandia abbatte un missile, molto probabilmente russo",
+      "stato": "Nuovo",
+      "cambiato": "Il 25 dicembre Helsinki ha detto che l'oggetto abbattuto era molto probabilmente un missile russo, e ha segnalato una seconda sospetta violazione.",
+      "fatto": [
+        "Il 23 dicembre è rimasto circa 35 minuti nello spazio aereo finlandese, poi i caccia lo hanno abbattuto.",
+        "Secondo Helsinki aveva esplosivo a bordo."
+      ],
+      "conta": "La guerra in Ucraina ha toccato un Paese NATO, con due incidenti in pochi giorni.",
+      "per_te": [
+        "Nella tua giornata non cambia nulla.",
+        "Sale però il rischio che un errore coinvolga la NATO, quindi anche l'Italia."
+      ],
+      "guardare": {
+        "testo": "L'indagine su una seconda sospetta violazione, il 25 dicembre.",
+        "data": null
+      },
+      "sappiamo": "Il missile è stato abbattuto da caccia F/A-18, a circa 30 km da un deposito di munizioni.",
+      "non_sappiamo": "Se l'ingresso fosse voluto. Il presidente Stubb non ne vede le prove, per ora.",
+      "dettagli": [
+        "Per Helsinki era «molto probabilmente» un Kh-101, un missile da crociera che può portare circa 450 kg di esplosivo. L'ambasciatore russo è stato convocato.",
+        "La seconda sospetta violazione riguarda un aereo militare russo sul Golfo di Finlandia, vicino a Porvoo."
+      ],
+      "fonti": [
+        {
+          "nome": "Korea Times / Reuters",
+          "url": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "CNN",
+          "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Channel NewsAsia",
+          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Helsinki Times",
+          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "rotta",
+        "fondo": "nero",
+        "schema": true,
+        "ora": "11:18",
+        "minuti": 35,
+        "confine": "Spazio aereo finlandese",
+        "esito": "Abbattuto",
+        "descrizione": "Schema: il missile entra alle 11:18 e viene abbattuto circa 35 minuti dopo",
+        "tono": "sobrio"
+      },
+      "analisi": "Il rischio principale è un'escalation involontaria. Cresce anche la pressione per integrare la difesa aerea finlandese nel sistema NATO a inizio 2027.",
+      "numeri": [
+        "Circa 35 minuti nello spazio aereo finlandese",
+        "Fino a circa 450 kg di esplosivo per un Kh-101",
+        "1.340 km di confine con la Russia"
+      ],
+      "verifica": "4 fonti indipendenti"
+    },
+    {
+      "filo": "ebola-congo",
+      "nome": "Ebola",
+      "titolo": "Ebola in Congo, superati i 7.000 morti",
+      "stato": "Aggiornamento",
+      "cambiato": "Il 15 dicembre i morti erano 6.635. In undici giorni sono diventati 7.021.",
+      "fatto": [
+        "Il governo conta 7.021 morti e 13.946 casi confermati.",
+        "Le violenze nell'est del Paese ostacolano le cure."
+      ],
+      "conta": "È la seconda epidemia di Ebola più grave mai registrata.",
+      "per_te": [
+        "Se non viaggi nella zona, nella tua giornata non cambia nulla.",
+        "Se devi andarci, segui le indicazioni ufficiali."
+      ],
+      "guardare": {
+        "testo": "I risultati delle prove su vaccini e cure contro Ebola.",
+        "data": null
+      },
+      "sappiamo": "Il virus è di un tipo raro, chiamato Bundibugyo. Non esistono vaccini o cure approvati.",
+      "non_sappiamo": "La dimensione reale: con strutture sotto attacco, molti casi possono sfuggire ai conteggi.",
+      "dettagli": [
+        "L'epidemia è stata dichiarata il 15 maggio e interessa otto province. Casi sono arrivati anche in Kenya, Nigeria e Uganda.",
+        "Il capo dell'Organizzazione mondiale della sanità ha visitato la zona e chiesto un cessate il fuoco per far lavorare i medici."
+      ],
+      "analisi": "Due problemi si rafforzano a vicenda. Il primo è medico: contro questo tipo di virus non c'è ancora un vaccino approvato, solo prove in corso. Il secondo è la guerra: da maggio sono stati segnalati oltre 130 attacchi a strutture sanitarie. Senza sicurezza non si rintracciano i contatti dei malati, che è il modo in cui di solito si ferma Ebola. Il precedente peggiore è l'Africa occidentale tra il 2014 e il 2016, con oltre 28.600 contagi. Il segnale da seguire non è solo il numero dei morti, ma se i casi rallentano nelle otto province colpite o ne raggiungono altre.",
+      "numeri": [
+        "7.021 morti e 13.946 casi confermati",
+        "3.921 persone guarite",
+        "Oltre 130 attacchi a strutture sanitarie"
+      ],
+      "verifica": "Dati del governo congolese, ripresi da AP e Reuters",
+      "fonti": [
+        {
+          "nome": "Associated Press",
+          "url": "https://www.kxnet.com/news/health/ap-health/ap-death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Reuters",
+          "url": "https://whbl.com/2026/12/26/congo-ebola-death-toll-surpasses-7000-government-data-shows/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Irish Times",
+          "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "numero",
+        "fondo": "nero",
+        "tono": "sobrio",
+        "numero": "7.021",
+        "testo": "morti da maggio, secondo il governo",
+        "descrizione": "7.021 morti da maggio"
+      }
+    }
+  ],
+  "da_raccontare": [
+    "La tregua di Natale in Ucraina è finita: un'ora dopo i missili hanno ucciso una persona a Kyiv.",
+    "Nexi ha scoperto un furto di dati su 42.000 pagamenti: vale la pena controllare i movimenti della carta.",
+    "Cinque minuti con un chatbot bastano a far cambiare idea a quasi una persona su tre."
+  ],
+  "altre": [
+    {
+      "filo": "petroliera",
+      "nome": "Golfo",
+      "titolo": "Un'altra petroliera colpita nel Golfo",
+      "stato": "Aggiornamento",
+      "cambiato": "È il terzo avviso dal 22 dicembre, dopo gli incidenti in Oman del 24.",
+      "fatto": [
+        "Il 25 dicembre un proiettile di origine ignota ha colpito una petroliera al largo dell'Arabia Saudita.",
+        "L'equipaggio è salvo.",
+        "È il terzo avviso dal 22 dicembre."
+      ],
+      "conta": "Gli attacchi ora sono segnalati anche dentro il Golfo, non solo a Hormuz e in Oman.",
+      "per_te": [
+        "Se hai costi di energia o trasporto, un aumento è possibile.",
+        "I mercati sono chiusi: nessun prezzo lo conferma ancora."
+      ],
+      "guardare": {
+        "testo": "La riapertura dei mercati, lunedì.",
+        "data": "2026-12-28"
+      },
+      "sappiamo": "L'attacco è avvenuto a 66 miglia nautiche da Al Jubail. L'incendio è stato spento.",
+      "non_sappiamo": "Chi ha colpito e quale nave. Nessuna delle due è stata identificata.",
+      "dettagli": [
+        "L'avviso arriva da UKMTO, l'ente britannico che segue la sicurezza delle navi, e si basa su una segnalazione di terzi.",
+        "L'ultimo prezzo del Brent, 90,80 dollari, è precedente all'attacco: non ne misura l'effetto."
+      ],
+      "fonti": [
+        {
+          "nome": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished/",
+          "orientamento": "Destra"
+        },
+        {
+          "nome": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "nave",
+        "fondo": "giallo",
+        "schema": true,
+        "numero": "3° avviso",
+        "testo": "dal 22 dicembre",
+        "luogo": "Al largo dell'Arabia Saudita",
+        "colpita": true,
+        "descrizione": "Schema: una petroliera colpita al largo dell'Arabia Saudita, terzo avviso dal 22 dicembre",
+        "tono": "sobrio"
+      },
+      "analisi": "L'effetto si potrà leggere lunedì, con la riapertura dei mercati: prezzo del Brent, gas europeo, costi di assicurazione e trasporto delle navi.",
+      "numeri": [
+        "66 miglia nautiche a nord-est di Al Jubail",
+        "Colpita alle 12:30 GMT del 25 dicembre",
+        "Brent a 90,80 dollari prima dell'attacco"
+      ],
+      "verifica": "3 fonti sull'avviso UKMTO, responsabile ignoto"
+    },
+    {
+      "filo": "meta",
+      "nome": "Occhiali Meta",
+      "titolo": "L'Olanda ferma gli occhiali AI di Meta",
+      "stato": "Nuovo",
+      "cambiato": "Il 24 dicembre sono arrivate due sentenze: una ferma la vendita, l'altra limita l'uso delle immagini.",
+      "fatto": [
+        "Un tribunale di Amsterdam ne ha bloccato la vendita nei Paesi Bassi.",
+        "Ha vietato anche di usare le immagini dei residenti senza una base legale, per esempio per addestrare l'AI."
+      ],
+      "conta": "È il primo stop nell'UE a un dispositivo AI per come è progettato.",
+      "per_te": [
+        "Se fai prodotti con telecamere o AI, controlla come avvisi chi viene ripreso.",
+        "Se hai già gli occhiali, continuano a funzionare."
+      ],
+      "guardare": {
+        "testo": "Le penali, che partono il 18 gennaio.",
+        "data": "2027-01-18"
+      },
+      "sappiamo": "Gli ordini valgono da subito, anche se Meta ha annunciato appello.",
+      "non_sappiamo": "Come finirà l'appello e se altri Paesi europei seguiranno.",
+      "dettagli": [
+        "Per il tribunale non è provato che il LED bianco basti ad avvisare chi sta intorno. Il LED resta spento durante le richieste vocali «Hey Meta».",
+        "Meta deve confermare di essersi adeguata entro il 17 gennaio. Le penali sono di 100.000 euro al giorno per ogni ordine."
+      ],
+      "fonti": [
+        {
+          "nome": "Compliance Amsterdam",
+          "url": "https://compliance.amsterdam/news/20261224-amsterdam-court-bans-meta-ai-smart-glasses-over-privacy-breaches.html",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Endroid",
+          "url": "https://endroid.com/2026/meta-smart-glasses-ban-netherlands/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "KyberKit",
+          "url": "https://kyberkit.com/en/articles/meta-smart-glasses-sales-ban-netherlands-court",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "nero",
+        "gesto": "blocca",
+        "chi": "occhiali",
+        "con": "martelletto",
+        "nome_chi": "Occhiali Meta",
+        "nome_con": "Tribunale",
+        "idea": "Il tribunale ferma gli occhiali.",
+        "descrizione": "Un paio di occhiali si ferma davanti a un martelletto da giudice"
+      },
+      "analisi": "Il ragionamento si basa sul GDPR, le regole europee sulla privacy, quindi potrebbe essere ripreso in altri Paesi. Meta e i concorrenti dovrebbero allora ripensare avvisi e consenso di chi viene ripreso.",
+      "numeri": [
+        "100.000 euro al giorno di penale per ogni ordine",
+        "17 gennaio: termine per confermare la conformità"
+      ],
+      "verifica": "3 fonti specialistiche concordi sulle sentenze. Riportano tetti diversi per le penali: qui non li indichiamo"
+    },
+    {
+      "filo": "cina-ai",
+      "nome": "Cina e AI",
+      "titolo": "La Cina discute la sua prima legge generale sull'AI",
+      "stato": "Nuovo",
+      "cambiato": "La proposta è entrata nel calendario della sessione di fine dicembre.",
+      "fatto": [
+        "La proposta arriva in aula a Pechino dal 28 al 31 dicembre.",
+        "Il testo non è pubblico, e discuterla non significa approvarla."
+      ],
+      "conta": "Pechino passerebbe da regole mirate a una legge quadro.",
+      "per_te": [
+        "Se non vendi in Cina, per ora non devi fare nulla.",
+        "Se ci vendi prodotti con AI, preparati a leggere il testo appena esce."
+      ],
+      "guardare": {
+        "testo": "L'apertura della sessione, lunedì.",
+        "data": "2026-12-28"
+      },
+      "sappiamo": "La proposta è del Consiglio di Stato. Lo riporta l'agenzia ufficiale Xinhua.",
+      "non_sappiamo": "Obblighi, sanzioni e aziende coinvolte: niente è stato pubblicato.",
+      "dettagli": [
+        "Finora la Cina ha usato regole mirate: sui servizi generativi dal 2023, sull'etichettatura dei contenuti AI dal 2025. Una legge quadro sarebbe un passo diverso.",
+        "L'Unione europea ha già l'AI Act."
+      ],
+      "fonti": [
+        {
+          "nome": "Xinhua",
+          "url": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+          "orientamento": "Fonte primaria"
+        },
+        {
+          "nome": "Economic Times Enterprise AI",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/chinas-top-legislature-to-weigh-draft-ai-law-at-year-end-session/136939473",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "AI Frontier Post",
+          "url": "https://aifrontierpost.com/articles/china-draft-ai-law-npc-standing-committee-dec28-dec21/",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "La legge arriva in aula, ma la pagina è bianca.",
+        "descrizione": "Una pagina vuota davanti a un palazzo delle istituzioni",
+        "elementi": [
+          {
+            "cosa": "istituzione",
+            "x": 292,
+            "y": 118,
+            "misura": 176,
+            "colore": "nero"
+          },
+          {
+            "cosa": "pagina_vuota",
+            "x": 100,
+            "y": 128,
+            "misura": 136,
+            "colore": "carta",
+            "interno": "nero",
+            "da": {
+              "x": -90,
+              "gira": -14
+            },
+            "quando": [
+              0,
+              0.25
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 100,
+            "y": 152,
+            "misura": 70,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.28,
+              0.38
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "28-31 dicembre",
+            "x": 292,
+            "y": 26,
+            "misura": 19,
+            "colore": "nero"
+          }
+        ]
+      },
+      "analisi": "L'UE ha già l'AI Act, gli Stati Uniti procedono con leggi separate. Il testo cinese, quando uscirà, definirà gli obblighi per chi vende o usa AI in Cina.",
+      "numeri": [
+        "4 giorni di sessione, dal 28 al 31 dicembre"
+      ],
+      "verifica": "1 fonte ufficiale cinese e 2 secondarie, testo della legge non pubblicato"
+    },
+    {
+      "filo": "tokyo",
+      "nome": "Tokyo",
+      "titolo": "A Tokyo i prezzi corrono: più 3,1%",
+      "stato": "Nuovo",
+      "cambiato": "L'inflazione è salita dal 2,8% di novembre al 3,1% di dicembre.",
+      "fatto": [
+        "L'inflazione, esclusi gli alimentari freschi, supera da quattro mesi l'obiettivo del 2 per cento.",
+        "I tassi sono già saliti all'1,5."
+      ],
+      "conta": "I rincari dell'energia importata si stanno allargando ai servizi.",
+      "per_te": [
+        "Se non investi, oggi non cambia nulla.",
+        "Se hai fondi globali, sappi che un altro rialzo in Giappone può muovere i mercati."
+      ],
+      "guardare": {
+        "testo": "La riunione della Banca del Giappone, il 21 e 22 gennaio.",
+        "data": "2027-01-21"
+      },
+      "sappiamo": "Il dato è il più alto da giugno 2025, ma poco sotto le attese del 3,2%.",
+      "non_sappiamo": "Quando arriverà il prossimo rialzo. Gli economisti sentiti da Reuters vedono l'1,75% entro fine marzo.",
+      "dettagli": [
+        "L'energia costa il 12,9% in più di un anno fa. Esclusi alimentari freschi ed energia, i prezzi salgono del 2,6%.",
+        "Il rialzo del 18 dicembre ha portato i tassi al livello più alto da 31 anni."
+      ],
+      "fonti": [
+        {
+          "nome": "MWC Radio / Reuters",
+          "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/1564401/?refer-section=business",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Capital Times",
+          "url": "https://capitaltimes.asia/economy/growth-inflation/tokyo-core-inflation-3-1-percent-december-boj-march/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "curva",
+        "fondo": "carta",
+        "unita": "%",
+        "valori": [
+          {
+            "nome": "Novembre",
+            "v": 2.8
+          },
+          {
+            "nome": "Dicembre",
+            "v": 3.1
+          }
+        ],
+        "riferimento": {
+          "nome": "Obiettivo 2%",
+          "v": 2
+        },
+        "descrizione": "Inflazione di Tokyo: 2,8% a novembre, 3,1% a dicembre, obiettivo 2%"
+      },
+      "analisi": "Con lo yen debole il Giappone si avvicina a nuovi rialzi. A gennaio l'attenzione va ai titoli di Stato giapponesi e a chi si indebita in yen per investire altrove.",
+      "numeri": [
+        "Inflazione di Tokyo: +3,1%",
+        "Energia: +12,9%",
+        "Tassi all'1,5%, attesi all'1,75% entro marzo"
+      ],
+      "verifica": "3 fonti, dato statistico ufficiale giapponese"
+    },
+    {
+      "filo": "sottomarino-corea",
+      "nome": "Corea del Sud",
+      "titolo": "Seul avvia il suo sottomarino a propulsione nucleare",
+      "stato": "Nuovo",
+      "cambiato": "Il presidente Lee ha detto oggi che il processo di costruzione è iniziato.",
+      "fatto": [
+        "La Corea del Sud passa alla progettazione dettagliata e cerca i fondi.",
+        "Per muoverlo serve uranio arricchito, che deve arrivare dagli Stati Uniti."
+      ],
+      "conta": "Cambia gli equilibri militari in una zona già tesa.",
+      "analisi": "Un sottomarino a propulsione nucleare resta immerso molto più a lungo di uno diesel. Seul dice di avere la tecnologia, ma non il carburante: l'accordo con Washington ne limita l'uso militare. I due presidenti si sono intesi nell'ottobre 2025 e ora riprendono i colloqui tecnici. Propulsione nucleare non vuol dire armi nucleari.",
+      "numeri": [
+        "Intesa politica con Washington: ottobre 2025"
+      ],
+      "sappiamo": "Progettazione e ricerca dei fondi sono partite.",
+      "non_sappiamo": "Costi, tempi e condizioni per avere l'uranio dagli Stati Uniti.",
+      "verifica": "Annuncio del presidente su X, ripreso da più testate",
+      "fonti": [
+        {
+          "nome": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Kyunghyang Shinmun",
+          "url": "https://www.khan.co.kr/en/article/202612261837067/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "Il sottomarino c'è, il carburante no.",
+        "descrizione": "Un sottomarino e accanto un serbatoio vuoto tratteggiato",
+        "elementi": [
+          {
+            "cosa": "tracciato",
+            "d": "M-50 6C-50-8-38-12-28-12H-6V-26H8V-12H26C42-12 50-4 50 6C50 16 42 22 26 22H-28C-38 22-50 18-50 6Z",
+            "x": 130,
+            "y": 104,
+            "misura": 196,
+            "colore": "nero",
+            "da": {
+              "x": -120
+            },
+            "quando": [
+              0,
+              0.28
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 320,
+            "y": 108,
+            "misura": 84,
+            "vuoto": true,
+            "spessore": 6,
+            "colore": "arancio",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.24,
+              0.38
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 320,
+            "y": 124,
+            "misura": 46,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.32,
+              0.4
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Sottomarino",
+            "x": 130,
+            "y": 190,
+            "misura": 15,
+            "colore": "nero"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Uranio",
+            "x": 320,
+            "y": 190,
+            "misura": 15,
+            "colore": "nero"
+          }
+        ]
+      }
+    },
+    {
+      "filo": "ai-persuasione",
+      "nome": "AI e opinioni",
+      "titolo": "Cinque minuti con un'AI e quasi uno su tre cambia idea",
+      "stato": "Nuovo",
+      "cambiato": "Lo studio è uscito su PNAS Nexus ed è stato rilanciato il 24 dicembre.",
+      "fatto": [
+        "1.730 americani hanno discusso con un chatbot di una convinzione falsa.",
+        "Dopo cinque minuti il 29% l'aveva abbandonata."
+      ],
+      "conta": "La stessa forza che corregge un errore può diffonderne uno.",
+      "analisi": "Il chatbot, basato su GPT-4o, convinceva di più quando le persone credevano di parlare con un esperto umano. Gli argomenti erano gli stessi: a cambiare era la fiducia. Per chi progetta servizi con AI è un'indicazione concreta: dichiarare che si tratta di una macchina riduce l'effetto, nasconderlo lo aumenta. È anche un motivo per non nasconderlo.",
+      "numeri": [
+        "1.730 partecipanti",
+        "29% ha cambiato idea"
+      ],
+      "sappiamo": "L'effetto è stato misurato subito dopo la conversazione.",
+      "non_sappiamo": "Quanto dura nel tempo e se vale fuori dagli Stati Uniti.",
+      "verifica": "Studio scientifico pubblicato, ripreso da siti di divulgazione",
+      "fonti": [
+        {
+          "nome": "Phys.org",
+          "url": "https://phys.org/news/2026-12-ai-persuasive-people-human-expert.html",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "carta",
+        "gesto": "quota",
+        "n": 29,
+        "su": 100,
+        "numero": "29%",
+        "testo": "ha cambiato idea",
+        "idea": "Ventinove su cento passano dall'altra parte.",
+        "descrizione": "Cento caselle, ventinove colorate"
+      }
+    },
+    {
+      "filo": "cuba",
+      "nome": "Cuba",
+      "titolo": "Cuba teme un attacco, Trump prende tempo",
+      "stato": "Aggiornamento",
+      "cambiato": "Il 24 dicembre Trump ha detto che deciderà nelle prossime settimane.",
+      "fatto": [
+        "Gli Stati Uniti si esercitano vicino all'isola, Cuba aggiorna i piani di difesa.",
+        "Una nave militare americana è stata filmata a 12 km dalla costa."
+      ],
+      "conta": "Un conflitto riaprirebbe una crisi alle porte degli Stati Uniti.",
+      "analisi": "Secondo la stampa americana il Pentagono valuta azioni militari o coperte, anche contro i droni cubani. Trump dice che l'isola non può essere una minaccia, ma non ne ha indicata una precisa. La pressione arriva mentre a Cuba mancano cibo, carburante e medicine. Le sue parole fanno pensare che nulla accada prima di fine anno.",
+      "numeri": [
+        "12 km dalla costa: la nave filmata il 24 dicembre"
+      ],
+      "sappiamo": "Esercitazioni e presenza navale sono documentate.",
+      "non_sappiamo": "Se ci sarà un attacco. Le notizie sui piani vengono da fonti anonime.",
+      "verifica": "Video della nave verificato da Reuters, piani militari da fonti non nominate",
+      "fonti": [
+        {
+          "nome": "Reuters",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-25/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Al Arabiya",
+          "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-",
+          "orientamento": null
+        },
+        {
+          "nome": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/25/trump-says-us-will-decide-within-weeks-on-military-action-against-cuba/",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "carta",
+        "tono": "sobrio",
+        "idea": "Una nave ferma davanti alla costa.",
+        "descrizione": "Una nave a 12 chilometri dalla costa",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 200,
+            "y": 460,
+            "largo": 1200,
+            "alto": 600,
+            "colore": "nero"
+          },
+          {
+            "cosa": "nave",
+            "x": 100,
+            "y": 137,
+            "misura": 130,
+            "colore": "nero",
+            "interno": "carta"
+          },
+          {
+            "cosa": "tracciato",
+            "d": "M-50 30C-40-10-20-26 0-20C20-34 44-10 50 30Z",
+            "x": 322,
+            "y": 128,
+            "misura": 116,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "linea",
+            "punti": [
+              [
+                170,
+                96
+              ],
+              [
+                262,
+                96
+              ]
+            ],
+            "spessore": 5,
+            "colore": "arancio",
+            "traccia": 1,
+            "da": {
+              "traccia": 0
+            },
+            "quando": [
+              0.1,
+              0.35
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "12 km",
+            "x": 216,
+            "y": 80,
+            "misura": 26,
+            "colore": "arancio"
+          }
+        ]
+      }
+    },
+    {
+      "filo": "starship",
+      "nome": "Starship",
+      "titolo": "Starship recupera per la prima volta tutto il razzo",
+      "stato": "Nuovo",
+      "cambiato": "È del 21 e 22 dicembre, ma non era entrata nelle edizioni precedenti.",
+      "fatto": [
+        "Il 21 dicembre SpaceX ha ripreso il primo stadio con i bracci della torre, dopo circa 6,5 minuti.",
+        "Il giorno dopo ha ripreso anche lo stadio superiore, rimasto circa 22 ore in orbita."
+      ],
+      "conta": "Se il riuso completo diventa normale, portare un carico in orbita costerà molto meno.",
+      "analisi": "Cambierebbero i conti di costellazioni di satelliti, difesa spaziale e missioni Artemis. L'europeo Ariane 6, che non si riutilizza, resterebbe indietro sul prezzo.",
+      "numeri": [
+        "Circa 22 ore in orbita",
+        "24 satelliti Starlink V3 rilasciati"
+      ],
+      "sappiamo": "SpaceX parla del primo recupero completo di un sistema orbitale nella stessa missione.",
+      "non_sappiamo": "Quanto costa rimetterlo in condizione di volare: lo stadio superiore non è ancora stato riutilizzato.",
+      "fonti": [
+        {
+          "nome": "SpaceX",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "orientamento": "Fonte primaria"
+        },
+        {
+          "nome": "USA Today",
+          "url": "https://www.usatoday.com/story/tech/space/2026/12/22/spacex-starship-holy-grail-rocketry-double-catch-launch/93348489007/",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "verifica": "1 fonte aziendale e 1 testata indipendente",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Due bracci prendono il razzo al volo.",
+        "descrizione": "Un razzo scende e i bracci di una torre lo afferrano",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 338,
+            "y": 110,
+            "largo": 26,
+            "alto": 1200,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "razzo",
+            "x": 236,
+            "y": 112,
+            "misura": 150,
+            "interno": "nero",
+            "da": {
+              "y": -90
+            },
+            "quando": [
+              0,
+              0.28
+            ],
+            "colore": "arancio"
+          },
+          {
+            "cosa": "fiamma",
+            "x": 236,
+            "y": 208,
+            "misura": 44,
+            "gira": 180,
+            "colore": "giallo",
+            "interno": "carta",
+            "opaco": 0,
+            "da": {
+              "y": 6,
+              "opaco": 1
+            },
+            "quando": [
+              0,
+              0.28
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 270,
+            "y": 100,
+            "largo": 116,
+            "alto": 11,
+            "colore": "carta",
+            "da": {
+              "x": 330
+            },
+            "quando": [
+              0.2,
+              0.32
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 270,
+            "y": 126,
+            "largo": 116,
+            "alto": 11,
+            "colore": "carta",
+            "da": {
+              "x": 330
+            },
+            "quando": [
+              0.2,
+              0.32
+            ]
+          }
+        ],
+        "numero": "2 su 2",
+        "testo": "parti del razzo riprese"
+      }
+    },
+    {
+      "filo": "cloudflare",
+      "nome": "Cloudflare",
+      "titolo": "Cloudflare: richieste di aiuto per attacchi su del 3.000%",
+      "stato": "Nuovo",
+      "cambiato": "Il report è del 22 dicembre e misura le chiamate dal 1° dicembre.",
+      "fatto": [
+        "Cloudflare segnala un forte aumento delle richieste di intervento, con attaccanti che usano agenti AI.",
+        "I bersagli preferiti sono gli ambienti di prova, spesso meno protetti dei siti principali."
+      ],
+      "conta": "Attaccare costa meno, e il rischio si sposta sui sistemi dimenticati.",
+      "analisi": "Per un'azienda con anteprime pubbliche e vecchie chiavi di accesso, gli ambienti di prova vanno protetti come quelli veri. In un caso descritto da Cloudflare la difesa principale ha retto 3,5 ore, poi l'ingresso è avvenuto da un'anteprima.",
+      "numeri": [
+        "+3.000% di chiamate dal 1° dicembre",
+        "Oltre 28 GB sottratti in circa 10 ore con una sola chiave di lettura"
+      ],
+      "sappiamo": "Il dato viene dalla squadra di intervento di Cloudflare.",
+      "non_sappiamo": "Il numero di partenza: Cloudflare non lo pubblica, e vende servizi di sicurezza.",
+      "fonti": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Cloudflare",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+          "orientamento": "Fonte primaria"
+        },
+        {
+          "nome": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-warns-of-ai-powered-hackers-targeting-companies-reports-3000-jump-in-attack-response-calls/articleshow/137012131.cms",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "verifica": "1 fonte aziendale interessata e 2 testate",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "Il portone è blindato, la porta sul retro è aperta.",
+        "descrizione": "Le frecce si fermano contro un muro con il lucchetto, una entra da una porticina laterale",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 182,
+            "y": 118,
+            "largo": 120,
+            "alto": 150,
+            "colore": "nero"
+          },
+          {
+            "cosa": "lucchetto",
+            "x": 182,
+            "y": 112,
+            "misura": 66,
+            "colore": "giallo",
+            "interno": "nero"
+          },
+          {
+            "cosa": "porta",
+            "x": 330,
+            "y": 151,
+            "misura": 84,
+            "colore": "nero",
+            "interno": "carta"
+          },
+          {
+            "cosa": "freccia",
+            "x": 82,
+            "y": 72,
+            "misura": 46,
+            "colore": "nero",
+            "da": {
+              "x": -40
+            },
+            "quando": [
+              0.02,
+              0.14
+            ],
+            "poi": {
+              "x": 58,
+              "gira": -12
+            },
+            "quando_poi": [
+              0.16,
+              0.22
+            ]
+          },
+          {
+            "cosa": "freccia",
+            "x": 82,
+            "y": 118,
+            "misura": 46,
+            "colore": "nero",
+            "da": {
+              "x": -40
+            },
+            "quando": [
+              0.07,
+              0.19
+            ],
+            "poi": {
+              "x": 58,
+              "gira": 0
+            },
+            "quando_poi": [
+              0.21000000000000002,
+              0.27
+            ]
+          },
+          {
+            "cosa": "freccia",
+            "x": 82,
+            "y": 164,
+            "misura": 46,
+            "colore": "nero",
+            "da": {
+              "x": -40
+            },
+            "quando": [
+              0.12000000000000001,
+              0.24000000000000002
+            ],
+            "poi": {
+              "x": 58,
+              "gira": 12
+            },
+            "quando_poi": [
+              0.26,
+              0.32
+            ]
+          },
+          {
+            "cosa": "freccia",
+            "x": 330,
+            "y": 160,
+            "misura": 40,
+            "colore": "arancio",
+            "da": {
+              "x": 262,
+              "opaco": 0
+            },
+            "quando": [
+              0.32,
+              0.45
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Sito vero",
+            "x": 182,
+            "y": 32,
+            "misura": 15,
+            "colore": "nero"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Copia di prova",
+            "x": 330,
+            "y": 96,
+            "misura": 15,
+            "colore": "nero"
+          }
+        ]
+      }
+    },
+    {
+      "filo": "tsmc",
+      "nome": "TSMC",
+      "titolo": "Chip: le fabbriche avanzate di TSMC quasi piene",
+      "stato": "Da verificare",
+      "cambiato": "La stima è del 24 dicembre.",
+      "fatto": [
+        "Secondo East Asia Brief le linee più avanzate di TSMC lavorano al 97%.",
+        "La capacità sarebbe già assegnata fino a fine 2027, con prezzi in aumento del 5-10% dal 1° gennaio."
+      ],
+      "conta": "Se è vero, i chip per l'AI nel 2027 costeranno di più e arriveranno più tardi a chi non ha prenotato.",
+      "analisi": "Non è solo un problema di chip: toccherebbe prezzo e disponibilità della potenza di calcolo.",
+      "numeri": [
+        "97% di utilizzo stimato",
+        "Investimenti 2026: 60-64 miliardi di dollari",
+        "Linea a 2 nm: da circa 120.000 a 180.000 wafer al mese entro fine 2027"
+      ],
+      "sappiamo": "La stima è di una sola testata.",
+      "non_sappiamo": "L'utilizzo reale: TSMC non lo pubblica per singola linea.",
+      "fonti": [
+        {
+          "nome": "East Asia Brief",
+          "url": "https://eastasiabrief.com/semiconductors/tsmc-leading-edge-fab-utilization-hits-97-ai-chip-2624",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "verifica": "1 sola fonte: da prendere con cautela",
+      "grafica": {
+        "tipo": "idea",
+        "fondo": "carta",
+        "gesto": "quota",
+        "n": 97,
+        "su": 100,
+        "numero": "97%",
+        "testo": "occupato, secondo una sola stima",
+        "idea": "Cento posti, ne restano tre.",
+        "descrizione": "Cento caselle, novantasette piene",
+        "resto": true
+      }
+    },
+    {
+      "filo": "sudan",
+      "nome": "Sudan",
+      "titolo": "Sudan: attacco dal confine con l'Etiopia",
+      "stato": "Aggiornamento",
+      "cambiato": "L'esercito sudanese dice che i paramilitari sono entrati dall'Etiopia. Il valico di Gallabat è chiuso.",
+      "fatto": [
+        "Il 25 dicembre droni hanno colpito la città di Gedaref: tre morti.",
+        "L'esercito accusa i paramilitari delle RSF."
+      ],
+      "conta": "La guerra civile rischia di coinvolgere un altro Paese.",
+      "analisi": "Esercito e paramilitari si combattono dall'aprile 2023. Gedaref era un rifugio: ospita 273.000 sfollati. Khartum accusa l'Etiopia di sostenere le RSF. Il giorno prima Addis Abeba aveva detto che dal suo territorio non sarebbero partiti attacchi. Se l'accusa fosse confermata, il conflitto diventerebbe regionale.",
+      "numeri": [
+        "3 morti a Gedaref",
+        "273.000 sfollati ospitati in città"
+      ],
+      "sappiamo": "I droni hanno colpito e il valico è chiuso.",
+      "non_sappiamo": "Se l'attacco sia davvero partito dall'Etiopia: lo dice solo una delle parti.",
+      "verifica": "Versione dell'esercito sudanese, droni e vittime riportati da AFP",
+      "fonti": [
+        {
+          "nome": "France 24 / AFP",
+          "url": "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322720",
+          "orientamento": null
+        },
+        {
+          "nome": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
+          "orientamento": null
+        }
+      ],
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "tono": "sobrio",
+        "idea": "Il valico si chiude.",
+        "descrizione": "Una strada interrotta da una barra di confine",
+        "elementi": [
+          {
+            "cosa": "linea",
+            "punti": [
+              [
+                -300,
+                150
+              ],
+              [
+                700,
+                150
+              ]
+            ],
+            "spessore": 5,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 110,
+            "y": 118,
+            "largo": 16,
+            "alto": 64,
+            "colore": "carta"
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 208,
+            "y": 96,
+            "largo": 200,
+            "alto": 14,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.05,
+              0.3
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Sudan",
+            "x": 60,
+            "y": 190,
+            "misura": 15,
+            "colore": "carta"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Etiopia",
+            "x": 330,
+            "y": 190,
+            "misura": 15,
+            "colore": "carta"
+          }
+        ]
+      }
+    },
+    {
+      "filo": "libano",
+      "nome": "Libano",
+      "titolo": "Israele dice di aver distrutto cinque tunnel di Hezbollah",
+      "stato": "Da verificare",
+      "cambiato": "L'annuncio è del 25 dicembre.",
+      "fatto": [
+        "L'esercito israeliano parla di cinque passaggi sotterranei a Wadi Zibqin, nel sud del Libano.",
+        "Fonti libanesi dicono che erano già stati svuotati e sigillati dopo la guerra del 2024."
+      ],
+      "conta": "Le operazioni continuano mentre ritiro e disarmo restano fragili.",
+      "analisi": "Se i tunnel erano vuoti, il messaggio conta più del danno militare a Hezbollah.",
+      "numeri": [
+        "5 passaggi, per centinaia di metri complessivi"
+      ],
+      "sappiamo": "Israele rivendica l'operazione. Media libanesi riportano raid nella zona, senza vittime.",
+      "non_sappiamo": "Se i tunnel fossero ancora in uso: manca una conferma indipendente.",
+      "fonti": [
+        {
+          "nome": "Shafaq News",
+          "url": "https://shafaq.com/en/Middle-East/Israel-says-it-destroyed-five-Hezbollah-tunnels-in-southern-Lebanon",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Dearborn.org",
+          "url": "https://dearborn.org/preview/israeli-occupation-continues-airstrikes-and-blasts-in-southern-lebanon-here-is-the-truth-behind-the-enemys-claims-about-the-zibqin-facilities-92057",
+          "orientamento": "Sinistra"
+        }
+      ],
+      "verifica": "2 fonti con versioni opposte",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Sotto terra ci sono cinque passaggi. Dentro non si sa.",
+        "descrizione": "Cinque cavità sotto la linea del terreno, ognuna con un punto interrogativo",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 200,
+            "y": 497,
+            "largo": 1200,
+            "alto": 800,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 52,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.02,
+              0.12
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 52,
+            "y": 172,
+            "misura": 34,
+            "colore": "arancio",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 126,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.07,
+              0.16999999999999998
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 126,
+            "y": 172,
+            "misura": 34,
+            "colore": "arancio",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 200,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.12000000000000001,
+              0.22
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 200,
+            "y": 172,
+            "misura": 34,
+            "colore": "arancio",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 274,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.17,
+              0.27
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 274,
+            "y": 172,
+            "misura": 34,
+            "colore": "arancio",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 348,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.22,
+              0.32
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 348,
+            "y": 172,
+            "misura": 34,
+            "colore": "arancio",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          }
+        ],
+        "numero": "5 tunnel",
+        "tono": "sobrio"
+      }
+    }
+  ],
+  "approfondimenti": [
+    {
+      "filo": "esa-celeste",
+      "nome": "ESA Celeste",
+      "titolo": "L'Europa prova una navigazione satellitare più difficile da disturbare",
+      "fatto": [
+        "I primi 2 degli 11 satelliti sperimentali Celeste hanno concluso sei mesi di prove da orbita bassa.",
+        "I prossimi due sono previsti nella seconda metà del 2027."
+      ],
+      "conta": "È la risposta europea a chi disturba o falsifica i segnali di posizione.",
+      "analisi": "Un livello in orbita bassa accanto a Galileo servirebbe a difesa, aviazione e sistemi che dipendono da un orario preciso.",
+      "numeri": [
+        "2 satelliti su 11",
+        "6 mesi di prove"
+      ],
+      "limiti": "È una dimostrazione, non un servizio attivo: il sistema è ancora da finanziare e costruire.",
+      "fonti": [
+        {
+          "nome": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-year-in-review-rnc-highlights-2026",
+          "orientamento": "Fonte primaria"
+        }
+      ],
+      "verifica": "Fonte primaria",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Undici posti in orbita, i primi due sono occupati.",
+        "descrizione": "Undici posizioni attorno alla Terra, due con un satellite",
+        "elementi": [
+          {
+            "cosa": "pianeta",
+            "x": 200,
+            "y": 300,
+            "misura": 300,
+            "colore": "carta"
+          },
+          {
+            "cosa": "cerchio",
+            "x": -2,
+            "y": 188,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 22,
+            "y": 142,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 56,
+            "y": 102,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 99,
+            "y": 72,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "satellite",
+            "x": 148,
+            "y": 53,
+            "misura": 40,
+            "gira": -14,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0,
+              "misura": 10
+            },
+            "quando": [
+              0.05,
+              0.2
+            ]
+          },
+          {
+            "cosa": "satellite",
+            "x": 200,
+            "y": 47,
+            "misura": 40,
+            "gira": 0,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0,
+              "misura": 10
+            },
+            "quando": [
+              0.13,
+              0.28
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 252,
+            "y": 53,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 301,
+            "y": 72,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 344,
+            "y": 102,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 378,
+            "y": 142,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 402,
+            "y": 188,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "testo",
+            "testo": "2 satelliti su 11",
+            "x": 200,
+            "y": 204,
+            "misura": 20,
+            "colore": "nero"
+          }
+        ]
+      }
+    },
+    {
+      "filo": "memoria-robot",
+      "nome": "Robot e memoria",
+      "titolo": "Robot più svelti grazie a una memoria allenata prima",
+      "fatto": [
+        "Ricercatori di MIT e Carnegie Mellon usano grandi modelli AI solo durante l'allenamento.",
+        "Al lavoro, il braccio robotico usa un modulo leggero e pianifica in millisecondi."
+      ],
+      "conta": "Robot reattivi senza computer molto potenti a bordo o sempre collegati al cloud.",
+      "analisi": "Spostare il costo dell'AI dall'uso all'allenamento è un passaggio importante per i robot in fabbrica e in casa.",
+      "numeri": [
+        "Circa 92% di successo",
+        "Circa 25 punti sopra il miglior metodo confrontato"
+      ],
+      "limiti": "Le prove riguardano cubi e un braccio robotico. Il funzionamento in ambienti disordinati non è dimostrato.",
+      "fonti": [
+        {
+          "nome": "MIT Schwarzman College of Computing",
+          "url": "https://computing.mit.edu/news/a-new-form-of-memory-helps-robots-learn-complex-skills/",
+          "orientamento": "Fonte primaria"
+        }
+      ],
+      "verifica": "Fonte primaria",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "Il cervello grande allena quello piccolo, che lavora da solo.",
+        "descrizione": "Un grande blocco si riduce a un piccolo modulo che entra nel braccio robotico",
+        "elementi": [
+          {
+            "cosa": "cubo",
+            "x": 84,
+            "y": 112,
+            "misura": 126,
+            "colore": "nero",
+            "interno": "giallo",
+            "opaco": 0.18
+          },
+          {
+            "cosa": "braccio",
+            "x": 296,
+            "y": 108,
+            "misura": 150,
+            "colore": "nero",
+            "interno": "giallo"
+          },
+          {
+            "cosa": "cubo",
+            "x": 248,
+            "y": 90,
+            "misura": 30,
+            "colore": "arancio",
+            "interno": "giallo",
+            "da": {
+              "x": 84,
+              "y": 112,
+              "misura": 126
+            },
+            "quando": [
+              0.05,
+              0.35
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Allenamento",
+            "x": 84,
+            "y": 206,
+            "misura": 15,
+            "colore": "nero"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Lavoro",
+            "x": 290,
+            "y": 206,
+            "misura": 15,
+            "colore": "nero"
+          }
+        ]
+      }
+    }
+  ],
+  "blindspot": {
+    "filo": "cloudflare",
+    "testo": "Tra le 3 fonti consultate non ce n'è nessuna di destra, e una è l'azienda stessa. Leggila con questo limite in mente."
+  }
+}
