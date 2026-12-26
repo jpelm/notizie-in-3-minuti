@@ -78,11 +78,55 @@ Una buona analisi risponde ad almeno tre di queste domande:
 
 Ogni passaggio poggia su una fonte elencata. Le deduzioni si presentano come tali: "potrebbe", "secondo". Se le fonti non bastano per arrivare a 80 parole, meglio un'analisi più corta che una riempita.
 
-## Grafiche
+## Grafiche: un'idea per ogni notizia
 
-Chi scrive l'edizione sceglie il modello e fornisce i dati. Il disegno lo fa l'app: non servono immagini né codice. Obbligatoria nelle `storie`, facoltativa nelle altre: se manca, l'app mostra il `nome` in grande.
+L'immagine deve far capire la notizia **senza leggere il titolo**. Non si illustra l'argomento, si mostra **cosa cambia**. Gli argomenti sono infiniti, i modi in cui le cose cambiano no.
 
-Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per chi non vede. Alterna i fondi.
+### Come trovare l'idea
+
+1. **Riduci la notizia a una frase con un verbo concreto.** "Due bracci prendono il razzo al volo", non "successo per SpaceX".
+2. **Trova che cosa cambia.** Quasi sempre è uno di questi: arriva o se ne va, cresce o cala, si rompe o si unisce, si apre o si chiude, si riempie o si svuota, supera un limite, manca qualcosa, sono due contro uno, non si sa cosa c'è dentro.
+3. **Scegli l'oggetto più specifico possibile.** Il pane, non l'economia. La porta sul retro, non la sicurezza informatica.
+4. **Scrivi tre idee diverse e scarta la prima**, che di solito è la più banale. Tieni quella che si capisce più in fretta.
+5. **Togli.** Un'immagine, un movimento, un accento di colore. Se un elemento si può togliere senza perdere il senso, toglilo.
+
+Esempi del 26 dicembre: gli attacchi agli ambienti di prova sono un portone blindato con la porta sul retro aperta. Le fabbriche piene sono cento posti di cui ne restano tre. I tunnel contestati sono cinque buchi con un punto interrogativo.
+
+### La prova del titolo coperto
+
+Apri `grafiche.html` (in locale o sul sito): mostra tutte le grafiche senza titoli. Falle guardare a chi non ha letto la notizia, anche a un'altra AI a cui dai solo l'immagine, e chiedi: "Di cosa parla?". Se la risposta è lontana, cambia idea. Controlla anche che nulla si sovrapponga o esca dal riquadro.
+
+### Da evitare
+
+- Lampadine, strette di mano, ingranaggi, cervelli digitali, frecce che salgono senza un dato.
+- Marchi, volti di persone reali, personaggi, bandiere usate come decorazione.
+- **Ironia e giochi visivi su morti, feriti, violenza o malattia.** Lì servono sobrietà e pochi elementi: un numero, una data, un luogo.
+- La stessa idea del giorno prima.
+
+Se un'idea buona non c'è, ometti `grafica` in `altre` e `approfondimenti`: l'app mostra il `nome` in grande. È meglio di un'immagine generica. Nelle `storie` è obbligatoria.
+
+### `scena`: lo strumento principale
+
+Riquadro 400 x 220, con 0,0 in alto a sinistra. Campi: `tipo: "scena"`, `fondo`, `idea` (la frase con il verbo), `descrizione`, `elementi`, e se serve `numero` e `testo`, che occupano l'angolo in alto a sinistra.
+
+```json
+{"tipo": "scena", "fondo": "nero", "idea": "Due bracci prendono il razzo al volo.",
+ "descrizione": "Un razzo scende e i bracci di una torre lo afferrano",
+ "elementi": [
+  {"cosa": "razzo", "x": 236, "y": 112, "misura": 150, "da": {"y": -90}, "quando": [0, 0.28]},
+  {"cosa": "rettangolo", "x": 270, "y": 100, "largo": 116, "alto": 11, "colore": "giallo", "da": {"x": 330}, "quando": [0.2, 0.32]}]}
+```
+
+- I valori principali dicono **come finisce**. `da` dice come inizia. `quando` va da 0 a 1 sul tempo della storia: chiudi entro 0.45. Per un secondo movimento: `poi` e `quando_poi`.
+- Si possono animare `x`, `y`, `misura`, `gira`, `opaco`, `largo`, `alto`, `accesi`, `traccia`.
+- `colore` e `interno`: `carta`, `nero`, `giallo`, `arancio`, `grigio`. Gli elementi si disegnano nell'ordine scritto.
+- **Forme:** `cerchio` e `rettangolo` (anche `vuoto`), `linea` (`punti`, `spessore`, `tratteggio`, `traccia`), `testo` (`testo`, `misura`, `allinea`), `griglia` (`colonne`, `righe`, `passo`, `accesi`, `oggetto`) per mostrare quantità contandole.
+- **Oggetti pronti:** persona, casa, istituzione, fabbrica, documento, pagina_vuota, lucchetto, porta, porta_chiusa, chip, razzo, fiamma, satellite, aereo, missile, nave, auto, treno, occhiali, telefono, moneta, banconota, barile, goccia, scudo, bilancia, martelletto, urna, microfono, braccio, cubo, pianeta, nuvola, albero, fulmine, batteria, occhio, orologio, pillola, provetta, pallone, gru, freccia, croce, spunta.
+- **L'oggetto non c'è? Disegnalo** con `tracciato`: `d` è un path SVG in un riquadro 100 x 100 centrato su 0,0. Forme piene, poche curve, riconoscibile dalla sagoma.
+
+### Modelli pronti, quando il dato è già l'idea
+
+Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione`. Alterna i fondi e non usare lo stesso modello più di 3 volte per edizione.
 
 | `tipo` | Quando | Campi |
 |---|---|---|

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Foglio di prova grafiche</title>
+<style>body{margin:0;padding:20px;background:#f5f1e8;color:#111;font:600 15px/1.35 "Inter Tight",Inter,Arial,sans-serif}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}h1{margin:0 0 4px;font-size:30px;font-weight:900}p{margin:4px 0 16px;max-width:70ch}figure{margin:0}svg{display:block;width:100%;aspect-ratio:400/220;font:700 15px "Inter Tight",Inter,Arial,sans-serif;overflow:hidden}figcaption{padding-top:6px}details summary{cursor:pointer;min-height:32px}.f{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:3px}</style></head><body>
+<h1>Foglio di prova</h1><p>Guarda ogni immagine senza leggere il titolo. Se non capisci di cosa parla la notizia, l'idea non funziona. Grande: come finisce. Piccole: inizio e metà. Edizione diversa: aggiungi <b>#AAAA-MM-GG</b> all'indirizzo.</p><main></main>
+<script src="grafiche.js"></script><script>
+(async()=>{const g=async u=>(await fetch(u,{cache:'no-cache'})).json(),i=(await g('edizioni/indice.json')).sort().reverse(),e=await g(`edizioni/${location.hash.slice(1)||i[0]}.json`);
+for(const o of [...e.storie,...(e.altre||[]),...(e.approfondimenti||[])]){const x=document.createElement('figure');
+ if(!o.grafica){x.textContent='Senza grafica: '+o.titolo;document.querySelector('main').append(x);continue}
+ const s=t=>`<svg viewBox="0 0 400 220" style="background:${Grafiche.FONDI[o.grafica.fondo]}">${Grafiche.draw(o,t)}</svg>`;
+ x.innerHTML=s(1)+`<div class="f">${s(.02)+s(.2)}</div><figcaption><details><summary>Di cosa parla?</summary><span></span></details></figcaption>`;x.querySelector('span').textContent=o.titolo+(o.grafica.idea?' / Idea: '+o.grafica.idea:'');document.querySelector('main').append(x)}
+})()</script></body></html>

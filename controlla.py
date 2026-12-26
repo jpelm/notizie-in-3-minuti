@@ -4,9 +4,12 @@ Esce con errore se un'edizione non e' valida: in quel caso non pubblicare."""
 import datetime as dt, json, pathlib, re, sys
 
 DIR = pathlib.Path(__file__).parent / 'edizioni'
-OBBL = {'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
+OBBL = {'scena': ['elementi', 'idea'], 'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
+OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
+FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
+TINTE = {'carta', 'nero', 'giallo', 'arancio', 'grigio'}
 STATI = {'Nuovo', 'Aggiornamento', 'Da verificare'}
 errori, avvisi = [], []
 parole = lambda *t: sum(len(x.split()) for x in t)
@@ -29,10 +32,30 @@ def lunghezze(s, avv, q, lo=40, hi=70):
     for d in s.get('dettagli') or []:
         if parole(d) > 60: avv(q + f'dettaglio di {parole(d)} parole: massimo 60')
 
+def scena(g, err, q):
+    el = g.get('elementi') or []
+    if len(el) > 24: err(q + f'scena con {len(el)} elementi: massimo 24')
+    for n, x in enumerate(el, 1):
+        z = q + f'elemento {n} ({x.get("cosa")}): '
+        if x.get('cosa') not in OGGETTI | FORME: err(z + 'oggetto sconosciuto: usa il catalogo oppure "tracciato"'); continue
+        for k in ('colore', 'interno'):
+            if x.get(k) and x[k] not in TINTE: err(z + f'{k} non valido: {x[k]}')
+        if x['cosa'] == 'testo' and x.get('colore') == g.get('fondo') and not any(y.get('cosa') in OGGETTI | {'cerchio', 'rettangolo', 'tracciato'} for y in el[:n]): err(z + 'testo dello stesso colore del fondo')
+        if x['cosa'] == 'testo':
+            if not x.get('testo') or len(x['testo']) > 24: err(z + 'il testo va da 1 a 24 caratteri')
+            if x.get('misura', 80) < 14: err(z + 'testo troppo piccolo: minimo 14')
+        if x['cosa'] == 'tracciato' and not re.fullmatch(r'[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+', x.get('d') or ''): err(z + '"d" non e\' un tracciato valido')
+        if x['cosa'] == 'linea' and len(x.get('punti') or []) < 2: err(z + 'servono almeno 2 punti')
+        for t in ('quando', 'quando_poi'):
+            v = x.get(t)
+            if v and not (len(v) == 2 and v[0] < v[1] <= .6): err(z + f'{t}: due valori crescenti, entro 0.6')
+        if x['cosa'] != 'rettangolo' and x.get('misura', 80) < 200 and not x.get('poi') and x.get('opaco', 1) and not (-20 <= x.get('x', 200) <= 420 and -20 <= x.get('y', 110) <= 240): err(z + 'finisce fuori dal riquadro 400x220')
+
 def grafica(g, err, q):
     if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); return
     for k in OBBL[g['tipo']] + ['descrizione']:
         if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
+    if g['tipo'] == 'scena': scena(g, err, q)
     if g.get('fondo') not in ('nero', 'giallo', 'arancio'): err(q + 'fondo: nero, giallo o arancio')
     if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
     if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
@@ -91,6 +114,12 @@ def controlla(p):
         elif tot != 20: avv(f'"Ho tempo" ha {tot} notizie: l\'obiettivo e\' 20')
     if not 1 <= len(e.get('approfondimenti') or []) <= 2: err('servono 1 o 2 approfondimenti')
     if not e.get('blindspot'): avv('manca il blindspot: va bene solo se nessuna copertura e\' sbilanciata')
+    if p.stem > '2026-12-26':
+        tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
+        tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte]
+        if tipi.count(None) > 4: avv(f'{tipi.count(None)} notizie senza grafica: meglio non piu\' di 4')
+        for x in set(tipi) - {None, 'scena'}:
+            if tipi.count(x) > 3: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 

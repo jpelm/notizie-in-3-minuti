@@ -304,17 +304,58 @@
         }
       ],
       "grafica": {
-        "tipo": "giorni",
+        "tipo": "scena",
         "fondo": "giallo",
-        "numero": "4 giorni",
-        "testo": "di sessione, testo non pubblico",
-        "giorni": [
-          28,
-          29,
-          30,
-          31
-        ],
-        "descrizione": "Quattro giorni di sessione, dal 28 al 31 dicembre; il testo della legge non è pubblico"
+        "idea": "La legge arriva in aula, ma la pagina è bianca.",
+        "descrizione": "Una pagina vuota davanti a un palazzo delle istituzioni",
+        "elementi": [
+          {
+            "cosa": "istituzione",
+            "x": 292,
+            "y": 118,
+            "misura": 176,
+            "colore": "nero"
+          },
+          {
+            "cosa": "pagina_vuota",
+            "x": 100,
+            "y": 128,
+            "misura": 136,
+            "colore": "carta",
+            "interno": "nero",
+            "da": {
+              "x": -90,
+              "gira": -14
+            },
+            "quando": [
+              0,
+              0.25
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 100,
+            "y": 152,
+            "misura": 70,
+            "colore": "arancio",
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.28,
+              0.38
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "28-31 dicembre",
+            "x": 292,
+            "y": 26,
+            "misura": 19,
+            "colore": "nero"
+          }
+        ]
       },
       "analisi": "L'UE ha già l'AI Act, gli Stati Uniti procedono con leggi separate. Il testo cinese, quando uscirà, definirà gli obblighi per chi vende o usa AI in Cina.",
       "numeri": [
@@ -429,7 +470,87 @@
           "orientamento": "Neutrale"
         }
       ],
-      "verifica": "1 fonte aziendale e 1 testata indipendente"
+      "verifica": "1 fonte aziendale e 1 testata indipendente",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Due bracci prendono il razzo al volo.",
+        "descrizione": "Un razzo scende e i bracci di una torre lo afferrano",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 338,
+            "y": 110,
+            "largo": 26,
+            "alto": 1200,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "razzo",
+            "x": 236,
+            "y": 112,
+            "misura": 150,
+            "interno": "nero",
+            "da": {
+              "y": -90
+            },
+            "quando": [
+              0,
+              0.28
+            ]
+          },
+          {
+            "cosa": "fiamma",
+            "x": 236,
+            "y": 208,
+            "misura": 44,
+            "gira": 180,
+            "colore": "arancio",
+            "interno": "giallo",
+            "opaco": 0,
+            "da": {
+              "y": 6,
+              "opaco": 1
+            },
+            "quando": [
+              0,
+              0.28
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 270,
+            "y": 100,
+            "largo": 116,
+            "alto": 11,
+            "colore": "giallo",
+            "da": {
+              "x": 330
+            },
+            "quando": [
+              0.2,
+              0.32
+            ]
+          },
+          {
+            "cosa": "rettangolo",
+            "x": 270,
+            "y": 126,
+            "largo": 116,
+            "alto": 11,
+            "colore": "giallo",
+            "da": {
+              "x": 330
+            },
+            "quando": [
+              0.2,
+              0.32
+            ]
+          }
+        ],
+        "numero": "2 su 2",
+        "testo": "parti del razzo riprese"
+      }
     },
     {
       "filo": "cloudflare",
@@ -466,7 +587,136 @@
           "orientamento": "Neutrale"
         }
       ],
-      "verifica": "1 fonte aziendale interessata e 2 testate"
+      "verifica": "1 fonte aziendale interessata e 2 testate",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "Il portone è blindato, la porta sul retro è aperta.",
+        "descrizione": "Le frecce si fermano contro un muro con il lucchetto, una entra da una porticina laterale",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 182,
+            "y": 118,
+            "largo": 120,
+            "alto": 150,
+            "colore": "nero"
+          },
+          {
+            "cosa": "lucchetto",
+            "x": 182,
+            "y": 112,
+            "misura": 66,
+            "colore": "giallo",
+            "interno": "nero"
+          },
+          {
+            "cosa": "porta",
+            "x": 330,
+            "y": 151,
+            "misura": 84,
+            "colore": "nero",
+            "interno": "carta"
+          },
+          {
+            "cosa": "freccia",
+            "x": 82,
+            "y": 72,
+            "misura": 46,
+            "colore": "nero",
+            "da": {
+              "x": -40
+            },
+            "quando": [
+              0.02,
+              0.14
+            ],
+            "poi": {
+              "x": 58,
+              "gira": -12
+            },
+            "quando_poi": [
+              0.16,
+              0.22
+            ]
+          },
+          {
+            "cosa": "freccia",
+            "x": 82,
+            "y": 118,
+            "misura": 46,
+            "colore": "nero",
+            "da": {
+              "x": -40
+            },
+            "quando": [
+              0.07,
+              0.19
+            ],
+            "poi": {
+              "x": 58,
+              "gira": 0
+            },
+            "quando_poi": [
+              0.21000000000000002,
+              0.27
+            ]
+          },
+          {
+            "cosa": "freccia",
+            "x": 82,
+            "y": 164,
+            "misura": 46,
+            "colore": "nero",
+            "da": {
+              "x": -40
+            },
+            "quando": [
+              0.12000000000000001,
+              0.24000000000000002
+            ],
+            "poi": {
+              "x": 58,
+              "gira": 12
+            },
+            "quando_poi": [
+              0.26,
+              0.32
+            ]
+          },
+          {
+            "cosa": "freccia",
+            "x": 330,
+            "y": 160,
+            "misura": 40,
+            "colore": "arancio",
+            "da": {
+              "x": 262,
+              "opaco": 0
+            },
+            "quando": [
+              0.32,
+              0.45
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Sito vero",
+            "x": 182,
+            "y": 32,
+            "misura": 15,
+            "colore": "nero"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Copia di prova",
+            "x": 330,
+            "y": 96,
+            "misura": 15,
+            "colore": "nero"
+          }
+        ]
+      }
     },
     {
       "filo": "tsmc",
@@ -494,7 +744,34 @@
           "orientamento": "Neutrale"
         }
       ],
-      "verifica": "1 sola fonte: da prendere con cautela"
+      "verifica": "1 sola fonte: da prendere con cautela",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "arancio",
+        "idea": "Cento posti, ne restano tre.",
+        "descrizione": "Cento caselle, novantasette piene",
+        "elementi": [
+          {
+            "cosa": "griglia",
+            "x": 200,
+            "y": 152,
+            "colonne": 20,
+            "righe": 5,
+            "passo": 18,
+            "accesi": 97,
+            "colore": "nero",
+            "da": {
+              "accesi": 0
+            },
+            "quando": [
+              0,
+              0.35
+            ]
+          }
+        ],
+        "numero": "97%",
+        "testo": "occupato, secondo una sola stima"
+      }
     },
     {
       "filo": "libano",
@@ -525,7 +802,174 @@
           "orientamento": "Sinistra"
         }
       ],
-      "verifica": "2 fonti con versioni opposte"
+      "verifica": "2 fonti con versioni opposte",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Sotto terra ci sono cinque passaggi. Dentro non si sa.",
+        "descrizione": "Cinque cavità sotto la linea del terreno, ognuna con un punto interrogativo",
+        "elementi": [
+          {
+            "cosa": "rettangolo",
+            "x": 200,
+            "y": 497,
+            "largo": 1200,
+            "alto": 800,
+            "colore": "giallo"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 52,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.02,
+              0.12
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 52,
+            "y": 172,
+            "misura": 34,
+            "colore": "carta",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 126,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.07,
+              0.16999999999999998
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 126,
+            "y": 172,
+            "misura": 34,
+            "colore": "carta",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 200,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.12000000000000001,
+              0.22
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 200,
+            "y": 172,
+            "misura": 34,
+            "colore": "carta",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 274,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.17,
+              0.27
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 274,
+            "y": 172,
+            "misura": 34,
+            "colore": "carta",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 348,
+            "y": 160,
+            "misura": 58,
+            "colore": "nero",
+            "da": {
+              "misura": 0
+            },
+            "quando": [
+              0.22,
+              0.32
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "?",
+            "x": 348,
+            "y": 172,
+            "misura": 34,
+            "colore": "carta",
+            "opaco": 1,
+            "da": {
+              "opaco": 0
+            },
+            "quando": [
+              0.3,
+              0.4
+            ]
+          }
+        ],
+        "numero": "5 tunnel"
+      }
     }
   ],
   "approfondimenti": [
@@ -551,7 +995,143 @@
           "orientamento": "Fonte primaria"
         }
       ],
-      "verifica": "Fonte primaria"
+      "verifica": "Fonte primaria",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "nero",
+        "idea": "Undici posti in orbita, i primi due sono occupati.",
+        "descrizione": "Undici posizioni attorno alla Terra, due con un satellite",
+        "elementi": [
+          {
+            "cosa": "pianeta",
+            "x": 200,
+            "y": 300,
+            "misura": 300,
+            "colore": "carta"
+          },
+          {
+            "cosa": "cerchio",
+            "x": -2,
+            "y": 188,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 22,
+            "y": 142,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 56,
+            "y": 102,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 99,
+            "y": 72,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "satellite",
+            "x": 148,
+            "y": 53,
+            "misura": 40,
+            "gira": -14,
+            "colore": "giallo",
+            "da": {
+              "opaco": 0,
+              "misura": 10
+            },
+            "quando": [
+              0.05,
+              0.2
+            ]
+          },
+          {
+            "cosa": "satellite",
+            "x": 200,
+            "y": 47,
+            "misura": 40,
+            "gira": 0,
+            "colore": "giallo",
+            "da": {
+              "opaco": 0,
+              "misura": 10
+            },
+            "quando": [
+              0.13,
+              0.28
+            ]
+          },
+          {
+            "cosa": "cerchio",
+            "x": 252,
+            "y": 53,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 301,
+            "y": 72,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 344,
+            "y": 102,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 378,
+            "y": 142,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "cerchio",
+            "x": 402,
+            "y": 188,
+            "misura": 12,
+            "vuoto": true,
+            "spessore": 3,
+            "colore": "grigio"
+          },
+          {
+            "cosa": "testo",
+            "testo": "2 satelliti su 11",
+            "x": 200,
+            "y": 204,
+            "misura": 20,
+            "colore": "nero"
+          }
+        ]
+      }
     },
     {
       "filo": "memoria-robot",
@@ -575,7 +1155,65 @@
           "orientamento": "Fonte primaria"
         }
       ],
-      "verifica": "Fonte primaria"
+      "verifica": "Fonte primaria",
+      "grafica": {
+        "tipo": "scena",
+        "fondo": "giallo",
+        "idea": "Il cervello grande allena quello piccolo, che lavora da solo.",
+        "descrizione": "Un grande blocco si riduce a un piccolo modulo che entra nel braccio robotico",
+        "elementi": [
+          {
+            "cosa": "cubo",
+            "x": 84,
+            "y": 112,
+            "misura": 126,
+            "colore": "nero",
+            "interno": "giallo",
+            "opaco": 0.18
+          },
+          {
+            "cosa": "braccio",
+            "x": 296,
+            "y": 108,
+            "misura": 150,
+            "colore": "nero",
+            "interno": "giallo"
+          },
+          {
+            "cosa": "cubo",
+            "x": 248,
+            "y": 90,
+            "misura": 30,
+            "colore": "arancio",
+            "interno": "giallo",
+            "da": {
+              "x": 84,
+              "y": 112,
+              "misura": 126
+            },
+            "quando": [
+              0.05,
+              0.35
+            ]
+          },
+          {
+            "cosa": "testo",
+            "testo": "Allenamento",
+            "x": 84,
+            "y": 206,
+            "misura": 15,
+            "colore": "nero"
+          },
+          {
+            "cosa": "testo",
+            "testo": "Lavoro",
+            "x": 290,
+            "y": 206,
+            "misura": 15,
+            "colore": "nero"
+          }
+        ]
+      }
     }
   ],
   "blindspot": {
