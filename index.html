@@ -77,6 +77,12 @@ figure img{height:320px}
 .slide{min-height:calc(100dvh - 130px)}
 h1{font-size:72px}
 }
+#decknav{position:fixed;left:0;right:0;bottom:64px;display:flex;gap:8px;align-items:center;padding:8px 14px;background:#f4f1ea;border-top:3px solid #111;z-index:65}
+#decknav button{border:3px solid #111;background:#fff;font-weight:900;font-size:15px;padding:12px 14px;cursor:pointer;min-height:50px}
+#decknav button.next{background:#ff4d00;color:#fff;flex:1}
+#deckpos{font-family:ui-monospace,monospace;font-size:13px;font-weight:700}
+body{padding-bottom:150px}
+@media(min-width:700px){#decknav{max-width:560px;left:50%;transform:translateX(-50%);width:100%}}
 </style></head><body>
 <div id="segments"></div>
 <main class="view on" id="view-oggi"><section class="slide cover">
@@ -314,6 +320,7 @@ h1{font-size:72px}
 <div class="metric">📊 5 rotte sotterranee rivendicate dall&#x27;IDF; stato precedente contestato.</div><div class="biaslab">⚖️ L 1 · N 1 · R 0 — 2 fonti, distribuzione non calcolabile</div>
 <h3>📰 Copertura · 2 fonti consultate</h3><a class="src" href="https://shafaq.com/en/Middle-East/Israel-says-it-destroyed-five-Hezbollah-tunnels-in-southern-Lebanon" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=shafaq.com&sz=64" alt=""><span>Shafaq News</span><em>neutral</em><b>↗</b></a><a class="src" href="https://dearborn.org/preview/israeli-occupation-continues-airstrikes-and-blasts-in-southern-lebanon-here-is-the-truth-behind-the-enemys-claims-about-the-zibqin-facilities-92057" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=dearborn.org&sz=64" alt=""><span>Dearborn.org</span><em>left</em><b>↗</b></a>
 <div class="indep">✓ 2 fonti di parte contrapposte; nessuna conferma indipendente · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div>
+<div id="decknav"><button onclick="go(cur-1)">← Indietro</button><span id="deckpos"></span><button onclick="go(slides.length-1)">💬 Feedback</button><button class="next" onclick="go(cur+1)">Avanti →</button></div>
 <nav class="bottom">
 <button class="on" onclick="showView('oggi',this)"><span>⚡</span>Oggi</button>
 <button onclick="showView('lista',this)"><span>📰</span>Lista</button>
@@ -360,5 +367,6 @@ document.getElementById('fin-streak').textContent=days.length;}
 function share(){const url='https://t.me/TreMinuti_bot/Notizie3';const text='Notizie in 3 minuti — sabato 26 dicembre 2026';
 if(tg&&tg.openTelegramLink)tg.openTelegramLink('https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text));
 else location.href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);}
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});
 paint();
 </script></body></html>
