@@ -142,7 +142,7 @@ Tu dici **che cosa succede, a chi e con quali numeri**. Il motore compone da sol
 | `rompe`, `unisce`, `scontro` | Si spacca, si mette insieme, si affronta | `con` per gli ultimi due |
 | `trasforma` | Diventa altro | `con` |
 | `cattura` | **`chi` è quello che viene preso** | |
-| `apre`, `chiude` | Si rivela, sparisce | |
+| `apre`, `chiude` | Due ante si aprono o si chiudono su `chi`: si rivela, sparisce. Non con `lucchetto`: per un furto usa `rompe` | |
 | `arriva`, `parte`, `percorso` | Verso, via da, lungo una strada | `con` |
 | `ignoto` | Non si sa | `n` |
 
@@ -182,18 +182,21 @@ Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alte
 |---|---|---|
 | `curva` | Un valore nel tempo | `unita`, `valori` (`nome`, `v`), `riferimento` facoltativo (`nome`, `v`) |
 | `confronto` | Più quantità, massimo 5 | `unita`, `voci` (`nome`, `v`) |
-| `giorni` | Date vicine | `numero`, `testo`, `giorni` (da 2 a 7) |
+| `giorni` | Date vicine | `numero`, `testo`, `giorni`: elenco da 2 a 7 date, per esempio `[27, 28, 29]` |
 | `svolta` | Calma, poi un evento | `prima` e `dopo` (numero e testo), `evento`, `schema: true` |
 | `rotta` | Qualcosa attraversa un confine | `confine`, `esito`, `numero` oppure `ora` e `minuti`, `schema: true` |
 | `nave` | Fatti in mare | `numero`, `testo`, `luogo`, `colpita`, `schema: true` |
 | `stop` | Divieti e blocchi | `numero`, `testo`, `oggetto`: `occhiali` oppure assente |
 | `foto` | La foto racconta meglio di tutto | `url`, `credito`. Solo foto che possiamo usare |
-| `numero` | Nessun altro modello è adatto | `numero`, `testo` |
+| `numero` | Nessun altro modello è adatto, massimo 2 volte per edizione | `numero`, `testo` |
 
 ## Fonti e orientamento
 
 - Almeno 2 fonti indipendenti per notizia, meglio 3 o 4. Con una sola, `stato` è `Da verificare` e il limite va scritto in `non_sappiamo`. Gli approfondimenti possono avere solo la fonte primaria.
-- Due testate che riprendono la stessa agenzia contano come una: scrivilo in `verifica`.
+- Due testate che riprendono la stessa agenzia contano come una: `stato` è `Da verificare`, anche se i link sono due.
+- **Risali all'originale.** Cita l'agenzia, la testata nota o l'ente che ha dato la notizia, non il sito che la riassume. Se un riassunto dice "secondo il New York Times", la fonte è il New York Times. Ogni storia ha almeno una fonte di questo tipo.
+- **Prima le persone.** In guerre, attacchi e disastri cerca sempre morti e feriti nell'aggiornamento più recente e mettili in `fatto`. Se i bilanci sono diversi, dillo.
+- "È la prima volta", "mai", "sempre": solo se lo dice una fonte. Altrimenti togli la frase.
 - Apri ogni `url` prima di usarlo: deve portare all'articolo, non alla home.
 - Scrivi con parole tue. Citazioni brevi, tra virgolette e attribuite.
 

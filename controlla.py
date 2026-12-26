@@ -97,6 +97,11 @@ def grafica(g, err, q, testo=''):
     if g.get('fondo') not in ('nero', 'giallo', 'carta'): err(q + 'fondo: nero, giallo o carta. L\'arancio indica solo cio\' che cambia')
     if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
     if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
+    ELENCHI = {'giorni': ('giorni', 2, 7), 'confronto': ('voci', 2, 5), 'curva': ('valori', 2, 12), 'svolta': ('prima', 2, 2)}
+    if g['tipo'] in ELENCHI:
+        k, lo, hi = ELENCHI[g['tipo']]
+        if not isinstance(g.get(k), list) or not lo <= len(g[k]) <= hi: err(q + f'{g["tipo"]}: "{k}" e\' un elenco da {lo} a {hi} elementi, per esempio {{"giorni": [27, 28, 29]}}' if k == 'giorni' else q + f'{g["tipo"]}: "{k}" e\' un elenco da {lo} a {hi} elementi'); return
+    if g['tipo'] == 'idea' and g.get('gesto') in ('apre', 'chiude') and g.get('chi') == 'lucchetto': err(q + '"apre" e "chiude" muovono due ante, non il lucchetto: per dati o fondi rubati usa "rompe" o "scena"')
     if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
 
 
@@ -157,10 +162,17 @@ def controlla(p):
         tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte]
         if tipi.count(None) > 4: avv(f'{tipi.count(None)} notizie senza grafica: meglio non piu\' di 4')
         ges = [(s.get('grafica') or {}).get('gesto') for s in tutte]
+        coppie = [(g['gesto'], str(g.get('chi'))) for s in tutte if (g := s.get('grafica') or {}).get('gesto')]
+        for x in set(coppie):
+            if coppie.count(x) > 1: avv(f'stessa grafica ({x[0]} + {x[1][:20]}) in {coppie.count(x)} notizie: distinguile')
+        senza = [s.get('filo') for s in tutte if s.get('fonti') and all(f.get('orientamento') is None for f in s['fonti'])]
+        if len(senza) > 4: avv(f'{len(senza)} notizie hanno solo fonti non classificate ({", ".join(senza)}): risali alla testata originale o a un\'agenzia')
+        for s in st:
+            if s.get('filo') in senza: avv(f'storia ({s["filo"]}): nessuna fonte riconosciuta, aggiungi un\'agenzia, una testata nota o la fonte primaria')
         for x in set(ges) - {None}:
             if ges.count(x) > 3: avv(f'gesto "{x}" usato {ges.count(x)} volte: varia')
         for x in set(tipi) - {None, 'scena', 'idea'}:
-            if tipi.count(x) > 3: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
+            if tipi.count(x) > 2: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 
