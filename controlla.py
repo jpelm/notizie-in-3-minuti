@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Controlla le edizioni e ricostruisce edizioni/indice.json. Uso: python3 controlla.py
+Esce con errore se un'edizione non e' valida: in quel caso non pubblicare."""
+import datetime as dt, json, pathlib, re, sys
+
+DIR = pathlib.Path(__file__).parent / 'edizioni'
+OBBL = {'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
+        'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
+ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
+errori, avvisi = [], []
+parole = lambda *t: sum(len(x.split()) for x in t)
+
+def data_ok(s):
+    try: return bool(re.fullmatch(r'\d{4}-\d\d-\d\d', s)) and bool(dt.date.fromisoformat(s))
+    except (TypeError, ValueError): return False
+
+def frasi(v): return isinstance(v, list) and bool(v) and all(isinstance(x, str) and x.strip() for x in v)
+
+def controlla(p):
+    err = lambda m: errori.append(f'{p.name}: {m}')
+    avv = lambda m: avvisi.append(f'{p.name}: {m}')
+    e = json.loads(p.read_text('utf-8'))
+    if e.get('data') != p.stem or not data_ok(p.stem): err('"data" e nome del file devono coincidere (AAAA-MM-GG)')
+    a = e.get('apertura') or {}
+    if not a.get('titolo') or not frasi(a.get('frasi')): err('apertura: servono "titolo" e "frasi"')
+    if not frasi(e.get('da_raccontare')) or len(e['da_raccontare']) != 3: err('"da_raccontare" deve avere 3 frasi')
+    if '\u2014' in p.read_text('utf-8'): avv('contiene trattini lunghi: usa virgola o due punti')
+    st = e.get('storie') or []
+    if not 5 <= len(st) <= 7: err(f'servono da 5 a 7 storie, meglio 6 (ora {len(st)})')
+    visti = set()
+    for n, s in enumerate(st, 1):
+        q = f'storia {n} ({s.get("filo")}): '
+        if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or ''): err(q + '"filo" ammette solo lettere minuscole, numeri e trattini')
+        if s.get('filo') in visti: err(q + 'filo ripetuto')
+        visti.add(s.get('filo'))
+        for k in ('nome', 'titolo', 'sappiamo', 'non_sappiamo'):
+            if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
+        manca = [k for k in ('fatto', 'per_te', 'dettagli') if not frasi(s.get(k))]
+        if manca: err(q + f'servono elenchi di frasi in {manca}'); continue
+        g = s.get('guardare') or {}
+        if not g.get('testo'): err(q + 'manca "guardare.testo"'); continue
+        if g.get('data') is not None and not data_ok(g['data']): err(q + '"guardare.data" deve essere AAAA-MM-GG oppure null')
+        w = parole(*s['fatto'], *s['per_te'], g['testo'])
+        if w > 75: err(q + f'{w} parole: il massimo e\' 75')
+        elif w > 65: avv(q + f'{w} parole: meglio sotto 65')
+        if len(s.get('titolo') or '') > 62: avv(q + 'titolo oltre 62 caratteri')
+        if len(s.get('nome') or '') > 14: avv(q + 'nome oltre 14 caratteri')
+        fo = s.get('fonti') or []
+        if not fo: err(q + 'serve almeno una fonte')
+        for f in fo:
+            if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
+            if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
+        g = s.get('grafica') or {}
+        if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); continue
+        for k in OBBL[g['tipo']] + ['descrizione']:
+            if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
+        if g.get('fondo') not in ('nero', 'giallo', 'arancio'): err(q + 'fondo: nero, giallo o arancio')
+        if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
+        if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
+        if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
+
+ed = sorted(p for p in DIR.glob('*.json') if p.name != 'indice.json')
+for p in ed:
+    try: controlla(p)
+    except Exception as x: errori.append(f'{p.name}: non leggibile ({x})')
+for x in avvisi: print('AVVISO ', x)
+for x in errori: print('ERRORE ', x)
+if errori or not ed: sys.exit('Non pubblicare: correggi gli errori.')
+(DIR / 'indice.json').write_text(json.dumps([p.stem for p in reversed(ed)]) + '\n', 'utf-8')
+print(f'Tutto a posto: {len(ed)} edizioni, ultima {ed[-1].stem}.')

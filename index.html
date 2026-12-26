@@ -1,382 +1,116 @@
-<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Notizie in 3 minuti</title>
+<meta name="description" content="Le notizie che contano, in 3 minuti: cosa è successo, cosa cambia per te, cosa guardare.">
+<meta property="og:title" content="Notizie in 3 minuti">
+<meta property="og:image" content="https://jpelm.github.io/notizie-in-3-minuti/cover.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Notizie in 3 minuti — sabato 26 dicembre 2026</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;900&display=swap">
 <style>
-*{box-sizing:border-box;margin:0}body{background:#f4f1ea;color:#111;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;padding:0 14px 92px}
-.tag,.badge,.metric,.biaslab,.indep,.chip,.limits,.date,.hint{font-family:ui-monospace,"SF Mono",Menlo,monospace}
-#segments{position:fixed;top:0;left:0;right:0;display:flex;gap:3px;padding:8px 10px;background:#111;z-index:60}
-#segments i{flex:1;height:5px;background:#444}#segments i.on{background:#ff4d00}#segments i.done{background:#ffd400}
-.view{display:none;padding-top:34px}.view.on{display:block}
-.slide{display:none;min-height:calc(100dvh - 130px);flex-direction:column}
-.slide.on{display:flex;animation:in .3s ease}@keyframes in{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
-.kicker{display:inline-block;background:#111;color:#ffd400;font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.12em;padding:6px 9px;align-self:flex-start}
-.kicker.dark{background:#ff4d00;color:#fff}
-h1{font-size:clamp(46px,14vw,76px);line-height:.92;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;margin:16px 0 8px}
-h1.small{font-size:clamp(40px,12vw,60px)}h1 .three{background:#ff4d00;color:#f4f1ea;padding:0 10px}
-.date{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);border:3px solid #111;background:#fff;box-shadow:6px 6px 0 #111;margin:18px 0}
-.metrics div{padding:10px 6px;border-right:3px solid #111;text-align:center}.metrics div:last-child{border:0}
-.metrics b{display:block;font-size:19px}.metrics span{font-family:ui-monospace,monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.06em}
-h3{font-size:22px;font-weight:900;text-transform:uppercase;margin:18px 0 12px}
-.signal{display:flex;gap:14px;background:#fff;border:3px solid #111;box-shadow:5px 5px 0 #111;padding:13px;margin-bottom:12px}
-.signal b{font-size:40px;line-height:1;color:#ff4d00;font-weight:900}.signal p{font-size:15.5px;line-height:1.45;font-weight:600}
-.cta{width:100%;background:#ff4d00;color:#fff;border:3px solid #111;box-shadow:6px 6px 0 #111;font-size:18px;font-weight:900;padding:16px;margin-top:auto;cursor:pointer;min-height:56px}
-.cta.ghost{background:#fff;color:#111;margin-top:12px;box-shadow:4px 4px 0 #111}
-.hint{font-size:11.5px;text-align:center;margin-top:12px;color:#555}
-.cardhead{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
-.num{font-size:30px;font-weight:900;color:#ff4d00;line-height:1}
-.tag{background:#ffd400;border:2px solid #111;padding:3px 7px;font-size:11px;font-weight:700}
-.badge{font-size:11px;border:2px solid #111;padding:3px 7px;background:#fff}
-.scorechip{margin-left:auto;font-weight:900;font-size:14px}
-h2{font-size:clamp(25px,6.8vw,34px);line-height:1.08;font-weight:900;margin-bottom:12px}
-.score{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;margin-bottom:12px}
-.score .bar{flex:1;height:14px;border:3px solid #111;background:#fff}.score .bar i{display:block;height:100%}
-figure{margin:0 -14px 14px}figure img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-top:3px solid #111;border-bottom:3px solid #111}
-figcaption{font-size:12px;line-height:1.4;padding:8px 14px 0;color:#444}
-.nophoto{border:3px dashed #111;background:#fff;font-family:ui-monospace,monospace;font-size:12px;padding:18px;text-align:center;margin-bottom:14px}
-.summary{font-size:16.5px;line-height:1.55;margin-bottom:14px}
-.why{background:#ffd400;border:3px solid #111;padding:12px 14px;margin-bottom:12px}
-.why span{font-family:ui-monospace,monospace;font-size:11px;font-weight:700;letter-spacing:.1em}
-.why p{font-size:15.5px;line-height:1.45;font-weight:600;margin-top:4px}
-.metric{font-size:13px;line-height:1.5;border-left:6px solid #ff4d00;padding:4px 0 4px 10px;margin-bottom:12px}
-.limits{font-size:13px;line-height:1.5;margin-bottom:12px}
-.biasbar{display:flex;height:16px;border:3px solid #111;overflow:hidden;background:#fff;margin-bottom:6px}.biasbar i{display:block;height:100%}
-.biaslab{font-size:12px;margin-bottom:12px}
-.actions{display:flex;gap:8px;margin-top:auto}
-.actions button{border:3px solid #111;background:#fff;font-size:15px;font-weight:800;padding:10px 12px;cursor:pointer;min-height:52px;display:flex;align-items:center;gap:10px}
-.actions button:first-child{flex:1;justify-content:center}
-.actions button.icon{width:52px;justify-content:center;font-size:18px}
-.actions button.on{background:#111;color:#ffd400}
-.logos{display:flex}.logos img{width:26px;height:26px;border:2px solid #111;background:#fff;margin-right:-8px}
-.plus{width:26px;height:26px;border:2px solid #111;background:#111;color:#ffd400;font-size:11px;display:flex;align-items:center;justify-content:center}
-.indep{font-size:11.5px;margin-top:10px;color:#555}
-.blind{background:#111;color:#f4f1ea;margin:0 -14px;padding:34px 14px 20px;min-height:calc(100dvh - 96px)}
-.blind .biaslab{color:#ffd400}.blind .actions button{background:#ffd400}
-.sheet{position:fixed;inset:auto 0 0 0;max-height:88dvh;overflow:auto;background:#f4f1ea;border-top:5px solid #111;padding:20px 16px 40px;z-index:80;transform:translateY(105%);transition:transform .35s ease}
-.sheet.open{transform:none;box-shadow:0 -8px 0 rgba(0,0,0,.25)}
-.sheet .close{position:sticky;top:0;float:right;width:44px;height:44px;border:3px solid #111;background:#ff4d00;color:#fff;font-size:18px;font-weight:900;cursor:pointer}
-.src{display:flex;align-items:center;gap:10px;padding:12px;color:#111;text-decoration:none;border:3px solid #111;background:#fff;font-size:15px;font-weight:600;min-height:50px;margin-bottom:8px}
-.src img{width:24px;height:24px;border:2px solid #111;background:#fff}
-.src em{font-family:ui-monospace,monospace;font-style:normal;font-size:11px;text-transform:uppercase;border:2px solid #111;padding:2px 6px}
-.src b{margin-left:auto}
-nav.bottom{position:fixed;left:0;right:0;bottom:0;background:#111;display:flex;z-index:70;border-top:4px solid #ff4d00}
-nav.bottom button{flex:1;background:none;border:0;color:#f4f1ea;font-size:12px;font-weight:800;padding:10px 0 calc(10px + env(safe-area-inset-bottom));cursor:pointer;min-height:56px}
-nav.bottom button.on{color:#ffd400}nav.bottom span{display:block;font-size:20px}
-.row{width:100%;display:flex;gap:12px;align-items:center;background:#fff;border:3px solid #111;box-shadow:4px 4px 0 #111;padding:12px;margin-bottom:12px;text-align:left;cursor:pointer}
-.row b{font-size:15.5px;line-height:1.3;display:block}.row small{font-family:ui-monospace,monospace;font-size:11.5px;color:#555}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#fff;border:3px solid #111;padding:11px 14px;font-size:14px;font-weight:700;cursor:pointer;min-height:48px}
-.chip.on{background:#111;color:#ffd400}
-.method p{font-size:15.5px;line-height:1.55;margin-bottom:12px}
-@media(min-width:700px){
-body{max-width:560px;margin:0 auto;border-left:4px solid #111;border-right:4px solid #111;min-height:100dvh;background:#f4f1ea;box-shadow:0 0 0 100vmax #e8e2d4}
-#segments,nav.bottom{max-width:560px;left:50%;transform:translateX(-50%);width:100%}
-.sheet{max-width:560px;left:50%;transform:translate(-50%,105%)}.sheet.open{transform:translate(-50%,0)}
-figure img{height:320px}
-.slide{min-height:calc(100dvh - 130px)}
-h1{font-size:72px}
-}
-#decknav{position:fixed;left:0;right:0;bottom:64px;display:flex;gap:8px;align-items:center;padding:8px 14px;background:#f4f1ea;border-top:3px solid #111;z-index:65}
-#decknav button{border:3px solid #111;background:#fff;font-weight:900;font-size:15px;padding:12px 14px;cursor:pointer;min-height:50px}
-#decknav button.next{background:#ff4d00;color:#fff;flex:1}
-#deckpos{font-family:ui-monospace,monospace;font-size:13px;font-weight:700}
-body{padding-bottom:150px}
-@media(min-width:700px){#decknav{max-width:560px;left:50%;transform:translateX(-50%);width:100%}}
-</style></head><body>
-<div id="segments"></div>
-<main class="view on" id="view-oggi"><section class="slide cover">
-<span class="kicker">⚡ IL MONDO IN TRE MINUTI · 08:00</span>
-<h1>Notizie<br>in <span class="three">3</span> minuti</h1>
-<div class="date">sabato 26 dicembre 2026 · verifica 26 dic, ore 08:00 CET</div>
-<div class="metrics"><div><b>12</b><span>Storie</span></div><div><b>3 min</b><span>Lettura</span></div><div><b>28</b><span>Fonti</span></div></div>
-<h3>⚡ I 3 segnali</h3>
-<div class="signal"><b>1</b><p>La Finlandia ha abbattuto un missile da crociera russo Kh-101 con esplosivo, primo abbattimento dal 1944-45, e la sera di Natale ha registrato una nuova sospetta violazione: la guerra in Ucraina entra cineticamente in territorio NATO.</p></div><div class="signal"><b>2</b><p>La tregua di Natale è finita a mezzanotte e un&#x27;ora dopo i missili balistici russi erano di nuovo su Kyiv: le pause festive non diventano cessate il fuoco, Mosca ha respinto l&#x27;estensione chiesta da Kyiv e dai leader europei, Italia inclusa.</p></div><div class="signal"><b>3</b><p>Un tribunale olandese ferma la vendita degli occhiali AI di Meta e vieta il training sui filmati; Starship ha recuperato per la prima volta un intero sistema orbitale. Regole europee e riuso totale ridisegnano due mercati.</p></div>
-<button class="cta" onclick="go(1)">Inizia · 3 minuti →</button>
-<p class="hint">Swipe o tap a destra per avanzare · tap a sinistra per tornare</p></section><section class="slide">
-<div class="cardhead"><span class="num">01</span><span class="tag">POLITICA</span><span class="badge">🆕 Nuovo</span></div>
-<h2>Finlandia: abbattuto un missile russo Kh-101 con esplosivo, nuova violazione la sera di Natale</h2>
-<div class="score"><span>🔴 Alto</span><span class="bar"><i style="width:88%;background:#ff4d00"></i></span></div>
-<figure><img src="https://newsimg.koreatimes.co.kr/2026/12/26/415f220d-f259-470e-bc5e-63dc953dc5be.jpg?w=728" alt=""><figcaption>La scena dell&#x27;intercettazione a Havukkamäki, Finlandia centrale, fotografata dal pilota del caccia il 23 dicembre 2026. <b>Reuters-Yonhap via Korea Times</b></figcaption></figure>
-<p class="summary">Helsinki ha detto il 25 dicembre che l&#x27;oggetto abbattuto il 23 dicembre era «molto probabilmente» un missile da crociera russo Kh-101 con esplosivo, lanciato da aereo: entrato alle 11:18, circa 35 minuti nello spazio aereo finlandese, abbattuto da F/A-18 a circa 30 km dal deposito munizioni di Haapajärvi Primo abbattimento finlandese dalla Seconda guerra mondiale.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>La guerra in Ucraina produce un abbattimento cinetico dentro la NATO e un secondo incidente in 48 ore: rischio di escalation involontaria e pressione per integrare la difesa aerea finlandese nel sistema NATO a inizio 2027.</p></div>
-<div class="metric">📊 Kh-101 fino a circa 450 kg di esplosivo; 35 minuti in spazio aereo finlandese; confine con la Russia 1.340 km.</div>
-<div class="biaslab">📰 4 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(0)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=koreatimes.co.kr&sz=64" alt="Korea Times/Reuters"><img src="https://www.google.com/s2/favicons?domain=cnn.com&sz=64" alt="CNN"><img src="https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=64" alt="Channel NewsAsia"><span class="plus">+1</span></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,0)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 4 fonti indipendenti · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">02</span><span class="tag">POLITICA</span><span class="badge">🔄 Aggiornamento</span></div>
-<h2>Ucraina: la tregua di Natale finisce, missili balistici su Kyiv un&#x27;ora dopo</h2>
-<div class="score"><span>🔴 Alto</span><span class="bar"><i style="width:84%;background:#ff4d00"></i></span></div>
-<figure><img src="https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/Ukraine.jpg.avif" alt=""><figcaption>La tregua di Natale in Ucraina, finita poco prima dell&#x27;attacco missilistico su Kyiv nella notte tra 25 e 26 dicembre. <b>AFP via The Daily Star</b></figcaption></figure>
-<p class="summary">Cosa è cambiato: la tregua di 48 ore è scaduta alle 23:01 di Kyiv il 25 dicembre; intorno a mezzanotte almeno due esplosioni nella capitale, sindaco Klitschko: «La capitale è sotto attacco missilistico balistico», colpita un&#x27;infrastruttura, blackout di luce e acqua in parti della città, migliaia di famiglie già senza riscaldamento Mosca aveva respinto l&#x27;estensione chiesta il 24 dicembre da Zelensky e dai leader di Regno Unito, Francia, Germania, Italia e Polonia con l&#x27;UE: il Cremlino dice di non aver ricevuto «proposte concrete».</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>La pausa non si converte in cessate il fuoco continuo: il ritorno immediato dei missili sulla capitale conferma che le tre tregue festive sono gestione del rischio, non svolta negoziale, con effetto diretto su difesa aerea e sostegno invernale europeo.</p></div>
-<div class="metric">📊 Tregua scaduta 23:01, esplosioni circa un&#x27;ora dopo; oltre 3.000 violazioni denunciate da Mosca, 2 morti denunciati da Kyiv.</div>
-<div class="biaslab">📰 4 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(1)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=thehindu.com&sz=64" alt="The Hindu/AFP"><img src="https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64" alt="Al Jazeera"><img src="https://www.google.com/s2/favicons?domain=thedailystar.net&sz=64" alt="The Daily Star/AFP"><span class="plus">+1</span></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,1)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 4 fonti, dispacci AFP condivisi da due testate · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">03</span><span class="tag">TECNOLOGIA</span><span class="badge">🆕 Nuovo</span></div>
-<h2>Corte olandese ferma le vendite degli occhiali AI di Meta e vieta il training sui filmati</h2>
-<div class="score"><span>🔴 Alto</span><span class="bar"><i style="width:84%;background:#ff4d00"></i></span></div>
-<figure><img src="https://compliance.amsterdam/assets/img/redactie/ai-vendor-meta-ai.jpg" alt=""><figcaption>Immagine dell&#x27;articolo Compliance Amsterdam sulla sentenza olandese contro gli occhiali AI di Meta. <b>Compliance Amsterdam</b></figcaption></figure>
-<p class="summary">Il Tribunale di Amsterdam, con due sentenze sommarie del 24 dicembre, ha ordinato lo stop immediato all&#x27;offerta nei Paesi Bassi degli occhiali con camera Meta/Ray-Ban/Oakley, anche tramite terzi, e ha vietato a Meta Ireland di trattare, incluso il training AI, immagini e audio riconducibili a residenti olandesi senza base giuridica GDPR Il LED bianco non è provato come avviso ai bystander e resta spento durante le query vocali «Hey Meta».</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Primo stop UE alla vendita di un wearable AI per design: il ragionamento GDPR è esportabile in tutta l&#x27;UE, quindi Meta e concorrenti devono riprogettare indicatori e consenso dei bystander o accettare mercati a macchia.</p></div>
-<div class="metric">📊 Penali 100.000 €/giorno per ordine, tetto complessivo 30 mln €; conformità entro 17 gen 2027.</div>
-<div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(2)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=compliance.amsterdam&sz=64" alt="Compliance Amsterdam"><img src="https://www.google.com/s2/favicons?domain=endroid.com&sz=64" alt="Endroid"><img src="https://www.google.com/s2/favicons?domain=kyberkit.com&sz=64" alt="KyberKit"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,2)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 3 fonti specialistiche convergenti sulle sentenze ECLI 12601/12602 · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">04</span><span class="tag">VC, STARTUP, SPACE &AMP; DEFENSE</span><span class="badge">🆕 Nuovo</span></div>
-<h2>Starship Flight 16: primo recupero integrale di un sistema orbitale (21-22 dicembre)</h2>
-<div class="score"><span>🔴 Alto</span><span class="bar"><i style="width:84%;background:#ff4d00"></i></span></div>
-<figure><img src="https://content.spacex.com/cms-assets/assets/Flight_16_Website_Desktop_2_f2ce835ffe.jpg" alt=""><figcaption>Starship Flight 16 nella pagina SpaceX della missione. <b>SpaceX</b></figcaption></figure>
-<p class="summary">Lancio il 21 dicembre da Starbase: booster Super Heavy V3 catturato dai bracci della torre a circa 6,5 minuti, upper stage rientrato e catturato il 22 dicembre dopo circa 22 ore in orbita, 24 Starlink V3 dispiegati SpaceX: prima volta che un intero sistema di lancio orbitale viene recuperato nella stessa missione.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Se il riuso totale diventa routine, il costo marginale per kg in orbita bassa crolla e cambia l&#x27;economia di costellazioni, difesa spaziale e Artemis; l&#x27;Europa con Ariane 6 expendable resta strutturalmente indietro sul prezzo.</p></div>
-<div class="metric">📊 Booster catturato a circa 6,5 minuti; upper stage dopo circa 22 ore; 24 Starlink V3.</div>
-<div class="biaslab">📰 2 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(3)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=spacex.com&sz=64" alt="SpaceX (primaria)"><img src="https://www.google.com/s2/favicons?domain=usatoday.com&sz=64" alt="USA Today"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,3)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 1 primaria aziendale + 1 testata indipendente · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">05</span><span class="tag">TECNOLOGIA</span><span class="badge">🔄 Nuovo · dato vendor</span></div>
-<h2>Cloudflare: chiamate di incident response +3.000% dal 1° dicembre, attaccanti con agenti AI</h2>
-<div class="score"><span>⚪ Medio-alto</span><span class="bar"><i style="width:76%;background:#111"></i></span></div>
+:root{color-scheme:light;--ink:#111;--paper:#f5f1e8;--dim:#79746a;--orange:#ff4d00;--yellow:#ffd400;--g:max(5vw,18px);--st:max(env(safe-area-inset-top,0px),calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px)));--sb:max(env(safe-area-inset-bottom,0px),var(--tg-safe-area-inset-bottom,0px))}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--yellow);color:var(--ink);font:500 17px/1.45 "Inter Tight",Inter,Arial,sans-serif;transition:background .5s;-webkit-tap-highlight-color:transparent}
+body.play{background:var(--paper)}body.end{background:var(--ink);color:var(--paper)}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:900;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+button{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0 14px;min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-<p class="summary">Report Cloudflare del 22 dicembre: la REACT Incident Response Unit ha registrato un aumento del 3.000% delle chiamate dal 1° dicembre, attori multipli inclusi nation-state contro target governativi, con framework offensivi agentici Target preferiti: staging, sviluppo, test e QA senza difese di produzione.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Il costo dell&#x27;attacco agentico crolla e si sposta sugli ambienti dimenticati: per ogni azienda con preview pubbliche e token vecchi, la superficie da difendere diventa equivalente alla produzione subito, non al prossimo audit.</p></div>
-<div class="metric">📊 +3.000% di chiamate dal 1° dic, base non divulgata; un token read-only ha esfiltrato oltre 28 GB in circa 10 ore.</div>
-<div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(4)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64" alt="TechCrunch"><img src="https://www.google.com/s2/favicons?domain=blog.cloudflare.com&sz=64" alt="Cloudflare (primaria vendor)"><img src="https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=64" alt="Times of India"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,4)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 1 primaria vendor + 2 testate; base del +3.000% non divulgata · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">06</span><span class="tag">POLITICA</span><span class="badge">🔄 Aggiornamento</span></div>
-<h2>Petroliera colpita dentro il Golfo il giorno di Natale: il premio di rischio energia resta vivo</h2>
-<div class="score"><span>🔴 Alto</span><span class="bar"><i style="width:76%;background:#ff4d00"></i></span></div>
-<figure><img src="https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_514721933e7da4997655641555572570.jpg" alt=""><figcaption>Foto d&#x27;archivio dell&#x27;articolo Anadolu sull&#x27;attacco alla petroliera: non è necessariamente la nave colpita. <b>Anadolu Agency</b></figcaption></figure>
-<p class="summary">UKMTO: petroliera colpita da proiettile ignoto 66 miglia nautiche a nord-est di Al Jubail, Arabia Saudita, alle 12:30 GMT del 25 dicembre; incendio spento, equipaggio salvo, nessun impatto ambientale riportato, nave e attaccante non identificati, segnalazione di terza parte È il terzo avviso UKMTO di attacco a petroliera nel Golfo settentrionale dal 22 dicembre, dopo gli incidenti in Oman del 24.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Gli attacchi sono ora riportati dentro il Golfo, non solo a Hormuz e in Oman: la riapertura di lunedì di Brent e gas europeo e i costi di assicurazione e noli sono dove questo fatto atterra.</p></div>
-<div class="metric">📊 66 miglia nautiche NE di Al Jubail, 12:30 GMT 25 dic; terzo avviso dal 22 dic.</div>
-<div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(5)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=aa.com.tr&sz=64" alt="Anadolu Agency"><img src="https://www.google.com/s2/favicons?domain=timesofisrael.com&sz=64" alt="Times of Israel (liveblog)"><img src="https://www.google.com/s2/favicons?domain=gulfnews.com&sz=64" alt="Gulf News"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,5)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 3 fonti sull&#x27;avviso UKMTO; attribuzione ignota · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">07</span><span class="tag">FINANZA E IMPRENDITORIA</span><span class="badge">🆕 Nuovo</span></div>
-<h2>Tokyo: inflazione core 3,1%, la più veloce da un anno e mezzo, altri rialzi BoJ in vista</h2>
-<div class="score"><span>⚪ Medio-alto</span><span class="bar"><i style="width:72%;background:#111"></i></span></div>
-<figure><img src="https://image-service.radiocms.mwcradio.com/resize/750/https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/24/2026-12-24T234000Z_1_LYNXMPEMBN169_RTROPTP_3_JAPAN-ECONOMY-INFLATION.JPG" alt=""><figcaption>Quartiere commerciale di Tokyo, 23 ottobre 2026, nella foto Reuters dell&#x27;articolo. <b>Reuters via MWC Radio</b></figcaption></figure>
-<p class="summary">Inflazione core di Tokyo (esclusi alimentari freschi) +3,1% annuo a dicembre, contro attese 3,2% e 2,8% di novembre: massimo da giugno 2025, quarto mese sopra il target BoJ del 2% Esclusi freschi ed energia +2,6%; energia +12,9% annuo.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Il sentiero di stretta giapponese si indurisce con yen debole: carry trade e rendimenti JGB verso gennaio, mentre l&#x27;inflazione da energia importata si allarga ai servizi.</p></div>
-<div class="metric">📊 Core Tokyo +3,1%; energia +12,9%; BoJ 1,5%, atteso 1,75% entro marzo.</div>
-<div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(6)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=cpanel.mwcradio.com&sz=64" alt="MWC Radio/Reuters"><img src="https://www.google.com/s2/favicons?domain=capitaltimes.asia&sz=64" alt="Capital Times"><img src="https://www.google.com/s2/favicons?domain=investinglive.com&sz=64" alt="investingLive"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,6)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 3 fonti, dato statistico ufficiale giapponese · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">08</span><span class="tag">TECNOLOGIA</span><span class="badge">🔄 Nuovo · da seguire</span></div>
-<h2>Cina: la prima legge generale sull&#x27;AI arriva in aula il 28-31 dicembre, testo non pubblicato</h2>
-<div class="score"><span>⚪ Medio-alto</span><span class="bar"><i style="width:72%;background:#111"></i></span></div>
-<figure><img src="https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/B0CJGWC2WfcTOucf.jpg" alt=""><figcaption>Zhao Leji nella foto istituzionale Xinhua dell&#x27;articolo sulla sessione legislativa. <b>Pang Xinglei/Xinhua</b></figcaption></figure>
-<p class="summary">La proposta del Consiglio di Stato per una legge quadro sull&#x27;intelligenza artificiale sarà deliberata nella sessione del Comitato permanente del Congresso nazionale del popolo dal 28 al 31 dicembre a Pechino, secondo Xinhua Nessun testo, perimetro o sanzione pubblicati nelle fonti trovate: prima deliberazione non è adozione.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Pechino passa da regole mirate a una legge quadro mentre l&#x27;UE ha già l&#x27;AI Act e gli USA legiferano a pezzi: il testo, quando esce, definisce gli obblighi per chiunque venda o deployi AI in Cina.</p></div>
-<div class="metric">📊 Sessione 28-31 dic; testo non pubblicato.</div>
-<div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(7)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=english.news.cn&sz=64" alt="Xinhua (ufficiale cinese)"><img src="https://www.google.com/s2/favicons?domain=enterpriseai.economictimes.indiatimes.com&sz=64" alt="Economic Times Enterprise AI"><img src="https://www.google.com/s2/favicons?domain=aifrontierpost.com&sz=64" alt="AI Frontier Post"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,7)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 1 ufficiale cinese + 2 secondarie; testo della legge non pubblicato · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">09</span><span class="tag">TECNOLOGIA</span><span class="badge">🔄 Nuovo · Da verificare</span></div>
-<h2>TSMC: fab leading-edge stimati al 97%, capacità allocata fino a fine 2027 — da verificare</h2>
-<div class="score"><span>⚪ Medio-alto</span><span class="bar"><i style="width:72%;background:#111"></i></span></div>
-<figure><img src="https://eastasiabrief.com/media/2026-12-24-f6674c716177.webp" alt=""><figcaption>Immagine dell&#x27;articolo East Asia Brief sull&#x27;utilizzo dei fab TSMC. <b>East Asia Brief</b></figcaption></figure>
-<p class="summary">Stima East Asia Brief del 24 dicembre: utilizzo dei nodi 2/3/5 nm al 97%, capacità leading-edge allocata fino a fine 2027, rialzo prezzi wafer 5-10% dal 1° gennaio 2027 HPC è il 68% dei ricavi TSMC, nodi leading-edge il 79% dei ricavi wafer del terzo trimestre; capex 2026 60-64 miliardi di dollari; capacità 2 nm da circa 120.000 a 180.000 wafer al mese entro fine 2027.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Se regge, ogni acceleratore AI del 2027 costa di più e chi non ha allocazione slitta di trimestri: prezzo e disponibilità del compute, non solo dei chip.</p></div>
-<div class="metric">📊 Utilizzo stimato 97%; wafer +5-10% dal 1° gen 2027; fonte singola sul 97%.</div>
-<div class="biaslab">📰 1 fonte consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(8)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=eastasiabrief.com&sz=64" alt="East Asia Brief"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,8)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 1 sola fonte sul 97% e sul rialzo: da verificare · verifica 26 dic, ore 08:00 CET</div></section><section class="slide">
-<div class="cardhead"><span class="num">10</span><span class="tag">POLITICA</span><span class="badge">🔄 Nuovo · Da verificare</span></div>
-<h2>Libano sud: Israele dice di aver distrutto 5 tunnel Hezbollah — da verificare</h2>
-<div class="score"><span>🟠 Medio</span><span class="bar"><i style="width:60%;background:#ff9500"></i></span></div>
-<figure><img src="https://media.shafaq.com/media/arcella/1701669186852.png" alt=""><figcaption>Immagine dell&#x27;articolo Shafaq News sull&#x27;operazione israeliana nel Libano meridionale. <b>Shafaq News</b></figcaption></figure>
-<p class="summary">L&#x27;IDF ha annunciato il 25 dicembre la distruzione di 5 rotte sotterranee a Wadi Zibqin, centinaia di metri complessivi, con alloggi, postazioni e decine di armi; media libanesi riportano raid aerei su Wadi Zibqin e Mayfadoun senza vittime riportate Contestazione: fonti libanesi citate in rassegna dicono che i tunnel erano già stati svuotati dall&#x27;esercito libanese dopo la guerra del 2024 e sigillati, quindi il valore militare attuale è disputato.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Israele continua operazioni cinetiche nella zona cuscinetto mentre ritiro e disarmo restano fragili; se i tunnel erano vuoti, è segnalazione deterrente più che degradazione di Hezbollah.</p></div>
-<div class="metric">📊 5 rotte sotterranee rivendicate dall&#x27;IDF; stato precedente contestato.</div>
-<div class="biaslab">📰 2 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(9)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=shafaq.com&sz=64" alt="Shafaq News"><img src="https://www.google.com/s2/favicons?domain=dearborn.org&sz=64" alt="Dearborn.org"></span> Analisi e fonti</button>
-<button class="icon" onclick="saveStory(this,9)" aria-label="Salva">🔖</button>
-<button class="icon" onclick="feedback(this,'piu')" aria-label="Più così">＋</button>
-<button class="icon" onclick="feedback(this,'meno')" aria-label="Meno così">－</button></div>
-<div class="indep">✓ 2 fonti di parte contrapposte; nessuna conferma indipendente · verifica 26 dic, ore 08:00 CET</div></section><section class="slide blind">
-<span class="kicker dark">👁 BLINDSPOT DEL GIORNO</span>
-<h2>Cloudflare: chiamate di incident response +3.000% dal 1° dicembre, attaccanti con agenti AI</h2>
-<p class="summary">Copertura più sbilanciata dell'edizione: <b>L 1 · N 1 · R 0</b> su 3 fonti consultate. È la storia che una parte racconta e l'altra quasi ignora: guardala da entrambi i lati.</p>
-<div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<div class="actions"><button onclick="openSheet(4)"><span class="logos"><img src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64" alt="TechCrunch"><img src="https://www.google.com/s2/favicons?domain=blog.cloudflare.com&sz=64" alt="Cloudflare (primaria vendor)"><img src="https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=64" alt="Times of India"></span> Confronta le coperture</button></div>
-</section><section class="slide">
-<div class="cardhead"><span class="num">A1</span><span class="tag">🔬 APPROFONDIMENTO</span><span class="badge">Fonte primaria</span></div>
-<h2>ESA Celeste: chiude la prima demo di navigazione LEO europea, resiliente al jamming</h2><figure><img src="https://media.esa.int/legacy/web/images/esa_multimedia/images/2026/03/celeste_iod-1_separating_from_electron_artist_impression/27150564-1-eng-GB/296448/image-thumb__296448__fit_medium/Celeste_IOD-1_separating_from_Electron_artist_impression.edfb73e1.webp" alt=""><figcaption>Impressione artistica dichiarata: Celeste IOD-1 si separa dal razzo Electron. <b>ESA</b></figcaption></figure>
-<p class="summary">Review ESA del 22 dicembre: i primi 2 di 11 satelliti Celeste IOD, lanciati a marzo 2026, hanno trasmesso i primi segnali di navigazione da orbita bassa in aprile e chiuso sei mesi di dimostrazione prima del decommissionamento; prossimi 2 Pathfinder B mirati alla seconda metà del 2027 Programma con GMV/OHB e Thales Alenia Space, partecipa anche la Svezia.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Un layer di navigazione in orbita bassa accanto a Galileo è la risposta europea a jamming e spoofing GNSS: capacità dual-use per difesa, aviazione e timing critico.</p></div>
-<div class="metric">📊 2 satelliti demo, 6 mesi di test; Pathfinder B seconda metà 2027.</div>
-<div class="limits">⚠️ Limiti: È una dimostrazione, non un servizio operativo: risultati preliminari e sistema pre-operativo ancora da finanziare e costruire.</div>
-<a class="src primary" href="https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-year-in-review-rnc-highlights-2026" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=esa.int&sz=64" alt=""><span>ESA — fonte primaria</span><b>↗</b></a>
-</section><section class="slide">
-<div class="cardhead"><span class="num">A2</span><span class="tag">🔬 APPROFONDIMENTO</span><span class="badge">Fonte primaria</span></div>
-<h2>MIT CSAIL/CMU: «Workspace Models», memoria robotica distillata al 92% di successo (2 dicembre)</h2>
-<p class="summary">Ricercatori MIT CSAIL e Carnegie Mellon, presentati a CoRL a novembre e pubblicati il 2 dicembre: grandi modelli vision-language ragionano offline in training e insegnano a un modulo leggero a comprimere la storia visiva in vettori latenti; a runtime il braccio robotico pianifica in millisecondi Test virtuali e reali: circa 92% di successo nel pick-and-stow di cubi, circa 25 punti sopra il miglior approccio agentico.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Spostare il costo AI dei robot dal loop di controllo al training è il prerequisito per robot di fabbrica e casa reattivi senza GPU frontier a bordo o in cloud continuo.</p></div>
-<div class="metric">📊 Circa 92% di successo, +25 punti sul confronto; pianificazione in millisecondi.</div>
-<div class="limits">⚠️ Limiti: Task dimostrativi ristretti a cubi e braccio robotico; compute che scala con sequenze lunghe; generalizzazione nel mondo reale disordinato non dimostrata.</div>
-<a class="src primary" href="https://computing.mit.edu/news/a-new-form-of-memory-helps-robots-learn-complex-skills/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=computing.mit.edu&sz=64" alt=""><span>MIT Schwarzman College of Computing — fonte primaria</span><b>↗</b></a>
-</section><section class="slide finale">
-<span class="kicker">✅ SEI AGGIORNATO</span>
-<h1 class="small">Fatto.<br>3 minuti.</h1>
-<div class="metrics"><div><b id="fin-read">0/12</b><span>Card viste</span></div><div><b id="fin-time">–</b><span>Tempo</span></div><div><b id="fin-streak">1</b><span>Giorni di fila</span></div><div><b>19,2/25</b><span>Rilevanza</span></div></div>
-<h3>⚡ Da ricordare</h3>
-<div class="signal"><b>1</b><p>La Finlandia ha abbattuto un missile da crociera russo Kh-101 con esplosivo, primo abbattimento dal 1944-45, e la sera di Natale ha registrato una nuova sospetta violazione: la guerra in Ucraina entra cineticamente in territorio NATO.</p></div><div class="signal"><b>2</b><p>La tregua di Natale è finita a mezzanotte e un&#x27;ora dopo i missili balistici russi erano di nuovo su Kyiv: le pause festive non diventano cessate il fuoco, Mosca ha respinto l&#x27;estensione chiesta da Kyiv e dai leader europei, Italia inclusa.</p></div><div class="signal"><b>3</b><p>Un tribunale olandese ferma la vendita degli occhiali AI di Meta e vieta il training sui filmati; Starship ha recuperato per la prima volta un intero sistema orbitale. Regole europee e riuso totale ridisegnano due mercati.</p></div>
-<div style="background:#ffd400;border:3px solid #111;padding:14px;margin:16px 0 12px"><p style="font-weight:900;text-transform:uppercase;margin-bottom:10px">💬 Il tuo feedback</p><div class="actions" style="margin-bottom:8px">
-<a class="src" style="flex:1;justify-content:center" href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti&body=Edizione%20di%20oggi%3A%20mi%20%C3%A8%20piaciuta%20perch%C3%A9...">👍 Mi è piaciuta</a>
-<a class="src" style="flex:1;justify-content:center" href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti&body=Edizione%20di%20oggi%3A%20da%20migliorare...">👎 Da migliorare</a></div>
-<a class="src" style="justify-content:center" href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti&body=Il%20mio%20feedback%3A%20">✍️ Scrivi un feedback</a></div>
-<button class="cta" onclick="share()">Condividi l'edizione ↗</button>
-<button class="cta ghost" onclick="go(0)">Rileggi da capo</button>
-<p class="hint">Domani alle 8:00 la prossima edizione, qui e nel canale.</p></section></main>
-<main class="view" id="view-lista"><h3>📰 Tutte le storie</h3><button class="row" onclick="showView('oggi');go(1)"><span class="num">01</span><span><b>Finlandia: abbattuto un missile russo Kh-101 con esplosivo, nuova violazione la sera di Natale</b><small>Politica · ⭐ 22/25 · 4 fonti</small></span></button><button class="row" onclick="showView('oggi');go(2)"><span class="num">02</span><span><b>Ucraina: la tregua di Natale finisce, missili balistici su Kyiv un&#x27;ora dopo</b><small>Politica · ⭐ 21/25 · 4 fonti</small></span></button><button class="row" onclick="showView('oggi');go(3)"><span class="num">03</span><span><b>Corte olandese ferma le vendite degli occhiali AI di Meta e vieta il training sui filmati</b><small>Tecnologia · ⭐ 21/25 · 3 fonti</small></span></button><button class="row" onclick="showView('oggi');go(4)"><span class="num">04</span><span><b>Starship Flight 16: primo recupero integrale di un sistema orbitale (21-22 dicembre)</b><small>VC, startup, space &amp; defense · ⭐ 21/25 · 2 fonti</small></span></button><button class="row" onclick="showView('oggi');go(5)"><span class="num">05</span><span><b>Cloudflare: chiamate di incident response +3.000% dal 1° dicembre, attaccanti con agenti AI</b><small>Tecnologia · ⭐ 19/25 · 3 fonti</small></span></button><button class="row" onclick="showView('oggi');go(6)"><span class="num">06</span><span><b>Petroliera colpita dentro il Golfo il giorno di Natale: il premio di rischio energia resta vivo</b><small>Politica · ⭐ 19/25 · 3 fonti</small></span></button><button class="row" onclick="showView('oggi');go(7)"><span class="num">07</span><span><b>Tokyo: inflazione core 3,1%, la più veloce da un anno e mezzo, altri rialzi BoJ in vista</b><small>Finanza e imprenditoria · ⭐ 18/25 · 3 fonti</small></span></button><button class="row" onclick="showView('oggi');go(8)"><span class="num">08</span><span><b>Cina: la prima legge generale sull&#x27;AI arriva in aula il 28-31 dicembre, testo non pubblicato</b><small>Tecnologia · ⭐ 18/25 · 3 fonti</small></span></button><button class="row" onclick="showView('oggi');go(9)"><span class="num">09</span><span><b>TSMC: fab leading-edge stimati al 97%, capacità allocata fino a fine 2027 — da verificare</b><small>Tecnologia · ⭐ 18/25 · 1 fonti</small></span></button><button class="row" onclick="showView('oggi');go(10)"><span class="num">10</span><span><b>Libano sud: Israele dice di aver distrutto 5 tunnel Hezbollah — da verificare</b><small>Politica · ⭐ 15/25 · 2 fonti</small></span></button></main>
-<main class="view" id="view-archivio"><h3>🗂 Archivio</h3>
-<div class="row"><span class="num">●</span><span><b>sabato 26 dicembre 2026</b><small>Edizione di oggi · 10+2 storie · rilevanza 19,2/25</small></span></div>
-<p class="summary">Ogni edizione resta qui: da domani l'archivio cresce di un giorno alla volta, con ricerca per tema e storia.</p></main>
-<main class="view" id="view-temi"><h3>🎯 I tuoi temi</h3>
-<p class="summary">Segui i temi che contano per te: la selezione resta bilanciata, ma i segnali deboli su questi temi salgono in classifica.</p>
-<div class="chips"><button class="chip" data-tema="Politica" onclick="follow(this)">Politica</button><button class="chip" data-tema="Tecnologia" onclick="follow(this)">Tecnologia</button><button class="chip" data-tema="VC, startup, space &amp; defense" onclick="follow(this)">VC, startup, space &amp; defense</button><button class="chip" data-tema="Finanza e imprenditoria" onclick="follow(this)">Finanza e imprenditoria</button></div>
-<h3>🔖 Salvate</h3><p class="summary" id="saved-list">Nessuna storia salvata, per ora. Tocca 🔖 su una card.</p></main>
-<main class="view method" id="view-metodo"><h3>⚖️ Metodo</h3>
-<p>Ogni storia entra solo con rilevanza ≥14/25 — impatto sistemico, novità reale, prossimità, irreversibilità, segnale futuro — e una conseguenza concreta. Oggi 18 candidate scartate.</p>
-<p>Le fonti mostrate sono quelle consultate e contate: ogni logo apre l'articolo specifico di quella testata, mai la homepage. La barra del bias usa solo quei conteggi (L/N/R su N); sotto 5 fonti niente percentuali, solo conteggi.</p>
-<p>Il <b>Blindspot</b> è la storia con la copertura più sbilanciata dell'edizione. Foto vere dagli articoli sorgente, con credito: 10 card su 12 con foto verificata.</p>
-<p>«Più così / Meno così» e i temi seguiti tarano la selezione senza creare una bolla: il mix resta bilanciato.</p></main>
-<div class="sheet" id="sheet-0"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">POLITICA</span><h2>Finlandia: abbattuto un missile russo Kh-101 con esplosivo, nuova violazione la sera di Natale</h2>
-<p class="summary">Helsinki ha detto il 25 dicembre che l&#x27;oggetto abbattuto il 23 dicembre era «molto probabilmente» un missile da crociera russo Kh-101 con esplosivo, lanciato da aereo: entrato alle 11:18, circa 35 minuti nello spazio aereo finlandese, abbattuto da F/A-18 a circa 30 km dal deposito munizioni di Haapajärvi. Primo abbattimento finlandese dalla Seconda guerra mondiale. Il presidente Stubb: nessuna prova, per ora, di atto deliberato contro la Finlandia, ma incidente «estremamente serio ed eccezionale»; ambasciatore russo convocato, solidarietà di NATO, UE e Paesi nordico-baltici. La sera del 25 dicembre nuova sospetta violazione di un aereo militare russo sul Golfo di Finlandia vicino a Porvoo, indagine aperta.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>La guerra in Ucraina produce un abbattimento cinetico dentro la NATO e un secondo incidente in 48 ore: rischio di escalation involontaria e pressione per integrare la difesa aerea finlandese nel sistema NATO a inizio 2027.</p></div>
-<div class="metric">📊 Kh-101 fino a circa 450 kg di esplosivo; 35 minuti in spazio aereo finlandese; confine con la Russia 1.340 km.</div><div class="biaslab">📰 4 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 4 fonti consultate</h3><a class="src" href="https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=koreatimes.co.kr&sz=64" alt=""><span>Korea Times/Reuters</span><em>neutral</em><b>↗</b></a><a class="src" href="https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=cnn.com&sz=64" alt=""><span>CNN</span><em>left</em><b>↗</b></a><a class="src" href="https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=64" alt=""><span>Channel NewsAsia</span><em>neutral</em><b>↗</b></a><a class="src" href="https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=helsinkitimes.com&sz=64" alt=""><span>Helsinki Times</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 4 fonti indipendenti · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-1"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">POLITICA</span><h2>Ucraina: la tregua di Natale finisce, missili balistici su Kyiv un&#x27;ora dopo</h2>
-<p class="summary">Cosa è cambiato: la tregua di 48 ore è scaduta alle 23:01 di Kyiv il 25 dicembre; intorno a mezzanotte almeno due esplosioni nella capitale, sindaco Klitschko: «La capitale è sotto attacco missilistico balistico», colpita un&#x27;infrastruttura, blackout di luce e acqua in parti della città, migliaia di famiglie già senza riscaldamento. Mosca aveva respinto l&#x27;estensione chiesta il 24 dicembre da Zelensky e dai leader di Regno Unito, Francia, Germania, Italia e Polonia con l&#x27;UE: il Cremlino dice di non aver ricevuto «proposte concrete». Bilancio contestato della tregua: Kyiv dice 2 morti nel Donetsk, Mosca accusa oltre 3.000 violazioni ucraine. Prossime pause: Capodanno e Natale ortodosso.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>La pausa non si converte in cessate il fuoco continuo: il ritorno immediato dei missili sulla capitale conferma che le tre tregue festive sono gestione del rischio, non svolta negoziale, con effetto diretto su difesa aerea e sostegno invernale europeo.</p></div>
-<div class="metric">📊 Tregua scaduta 23:01, esplosioni circa un&#x27;ora dopo; oltre 3.000 violazioni denunciate da Mosca, 2 morti denunciati da Kyiv.</div><div class="biaslab">📰 4 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 4 fonti consultate</h3><a class="src" href="https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=thehindu.com&sz=64" alt=""><span>The Hindu/AFP</span><em>neutral</em><b>↗</b></a><a class="src" href="https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64" alt=""><span>Al Jazeera</span><em>left</em><b>↗</b></a><a class="src" href="https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=thedailystar.net&sz=64" alt=""><span>The Daily Star/AFP</span><em>neutral</em><b>↗</b></a><a class="src" href="https://www.dawn.com/news/2053877" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=dawn.com&sz=64" alt=""><span>Dawn</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 4 fonti, dispacci AFP condivisi da due testate · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-2"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">TECNOLOGIA</span><h2>Corte olandese ferma le vendite degli occhiali AI di Meta e vieta il training sui filmati</h2>
-<p class="summary">Il Tribunale di Amsterdam, con due sentenze sommarie del 24 dicembre, ha ordinato lo stop immediato all&#x27;offerta nei Paesi Bassi degli occhiali con camera Meta/Ray-Ban/Oakley, anche tramite terzi, e ha vietato a Meta Ireland di trattare, incluso il training AI, immagini e audio riconducibili a residenti olandesi senza base giuridica GDPR. Il LED bianco non è provato come avviso ai bystander e resta spento durante le query vocali «Hey Meta». Penali da 100.000 euro al giorno per ordine, tetto 10 milioni ciascuno, dal 18 gennaio 2027; conferma di conformità entro il 17 gennaio. Gli occhiali già venduti non vengono disattivati; Meta annuncia appello, ordini efficaci nel frattempo.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Primo stop UE alla vendita di un wearable AI per design: il ragionamento GDPR è esportabile in tutta l&#x27;UE, quindi Meta e concorrenti devono riprogettare indicatori e consenso dei bystander o accettare mercati a macchia.</p></div>
-<div class="metric">📊 Penali 100.000 €/giorno per ordine, tetto complessivo 30 mln €; conformità entro 17 gen 2027.</div><div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 3 fonti consultate</h3><a class="src" href="https://compliance.amsterdam/news/20261224-amsterdam-court-bans-meta-ai-smart-glasses-over-privacy-breaches.html" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=compliance.amsterdam&sz=64" alt=""><span>Compliance Amsterdam</span><em>neutral</em><b>↗</b></a><a class="src" href="https://endroid.com/2026/meta-smart-glasses-ban-netherlands/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=endroid.com&sz=64" alt=""><span>Endroid</span><em>neutral</em><b>↗</b></a><a class="src" href="https://kyberkit.com/en/articles/meta-smart-glasses-sales-ban-netherlands-court" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=kyberkit.com&sz=64" alt=""><span>KyberKit</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 3 fonti specialistiche convergenti sulle sentenze ECLI 12601/12602 · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-3"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">VC, STARTUP, SPACE &AMP; DEFENSE</span><h2>Starship Flight 16: primo recupero integrale di un sistema orbitale (21-22 dicembre)</h2>
-<p class="summary">Lancio il 21 dicembre da Starbase: booster Super Heavy V3 catturato dai bracci della torre a circa 6,5 minuti, upper stage rientrato e catturato il 22 dicembre dopo circa 22 ore in orbita, 24 Starlink V3 dispiegati. SpaceX: prima volta che un intero sistema di lancio orbitale viene recuperato nella stessa missione. Data dichiarata: è del 21-22 dicembre, fuori finestra 24 ore, ma non era entrata nelle edizioni precedenti. Limite: recupero non è ancora riuso rapido ed economico dimostrato, nessun reflown dell&#x27;upper stage, costi di refurbishment ignoti.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Se il riuso totale diventa routine, il costo marginale per kg in orbita bassa crolla e cambia l&#x27;economia di costellazioni, difesa spaziale e Artemis; l&#x27;Europa con Ariane 6 expendable resta strutturalmente indietro sul prezzo.</p></div>
-<div class="metric">📊 Booster catturato a circa 6,5 minuti; upper stage dopo circa 22 ore; 24 Starlink V3.</div><div class="biaslab">📰 2 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 2 fonti consultate</h3><a class="src" href="https://www.spacex.com/launches/starship-flight-16" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=spacex.com&sz=64" alt=""><span>SpaceX (primaria)</span><em>primary</em><b>↗</b></a><a class="src" href="https://www.usatoday.com/story/tech/space/2026/12/22/spacex-starship-holy-grail-rocketry-double-catch-launch/93348489007/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=usatoday.com&sz=64" alt=""><span>USA Today</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 1 primaria aziendale + 1 testata indipendente · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-4"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">TECNOLOGIA</span><h2>Cloudflare: chiamate di incident response +3.000% dal 1° dicembre, attaccanti con agenti AI</h2>
-<p class="summary">Report Cloudflare del 22 dicembre: la REACT Incident Response Unit ha registrato un aumento del 3.000% delle chiamate dal 1° dicembre, attori multipli inclusi nation-state contro target governativi, con framework offensivi agentici. Target preferiti: staging, sviluppo, test e QA senza difese di produzione. Caso anonimizzato di circa 25 ore: perimetro tiene 3,5 ore, poi preview di pull request numerate (3.000 tentativi, circa 800 risposte, oltre 4.200 report), dominio default non protetto, token API mai revocato. Limite dichiarato: nessun numero assoluto né baseline, dato vendor interessato.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Il costo dell&#x27;attacco agentico crolla e si sposta sugli ambienti dimenticati: per ogni azienda con preview pubbliche e token vecchi, la superficie da difendere diventa equivalente alla produzione subito, non al prossimo audit.</p></div>
-<div class="metric">📊 +3.000% di chiamate dal 1° dic, base non divulgata; un token read-only ha esfiltrato oltre 28 GB in circa 10 ore.</div><div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 3 fonti consultate</h3><a class="src" href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64" alt=""><span>TechCrunch</span><em>left</em><b>↗</b></a><a class="src" href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=blog.cloudflare.com&sz=64" alt=""><span>Cloudflare (primaria vendor)</span><em>primary</em><b>↗</b></a><a class="src" href="https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-warns-of-ai-powered-hackers-targeting-companies-reports-3000-jump-in-attack-response-calls/articleshow/137012131.cms" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=64" alt=""><span>Times of India</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 1 primaria vendor + 2 testate; base del +3.000% non divulgata · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-5"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">POLITICA</span><h2>Petroliera colpita dentro il Golfo il giorno di Natale: il premio di rischio energia resta vivo</h2>
-<p class="summary">UKMTO: petroliera colpita da proiettile ignoto 66 miglia nautiche a nord-est di Al Jubail, Arabia Saudita, alle 12:30 GMT del 25 dicembre; incendio spento, equipaggio salvo, nessun impatto ambientale riportato, nave e attaccante non identificati, segnalazione di terza parte. È il terzo avviso UKMTO di attacco a petroliera nel Golfo settentrionale dal 22 dicembre, dopo gli incidenti in Oman del 24. I mercati occidentali erano chiusi il 25 e restano chiusi il 26: il Brent a 90,80 dollari di ieri precede l&#x27;attacco e non è una reazione.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Gli attacchi sono ora riportati dentro il Golfo, non solo a Hormuz e in Oman: la riapertura di lunedì di Brent e gas europeo e i costi di assicurazione e noli sono dove questo fatto atterra.</p></div>
-<div class="metric">📊 66 miglia nautiche NE di Al Jubail, 12:30 GMT 25 dic; terzo avviso dal 22 dic.</div><div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 3 fonti consultate</h3><a class="src" href="https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=aa.com.tr&sz=64" alt=""><span>Anadolu Agency</span><em>neutral</em><b>↗</b></a><a class="src" href="https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=timesofisrael.com&sz=64" alt=""><span>Times of Israel (liveblog)</span><em>right</em><b>↗</b></a><a class="src" href="https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=gulfnews.com&sz=64" alt=""><span>Gulf News</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 3 fonti sull&#x27;avviso UKMTO; attribuzione ignota · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-6"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">FINANZA E IMPRENDITORIA</span><h2>Tokyo: inflazione core 3,1%, la più veloce da un anno e mezzo, altri rialzi BoJ in vista</h2>
-<p class="summary">Inflazione core di Tokyo (esclusi alimentari freschi) +3,1% annuo a dicembre, contro attese 3,2% e 2,8% di novembre: massimo da giugno 2025, quarto mese sopra il target BoJ del 2%. Esclusi freschi ed energia +2,6%; energia +12,9% annuo. La BoJ ha alzato al 1,5% il 18 dicembre, massimo da 31 anni; sondaggio Reuters: economisti vedono 1,75% entro fine marzo, prossima riunione 21-22 gennaio. USD/JPY quasi fermo intorno a 161,9.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Il sentiero di stretta giapponese si indurisce con yen debole: carry trade e rendimenti JGB verso gennaio, mentre l&#x27;inflazione da energia importata si allarga ai servizi.</p></div>
-<div class="metric">📊 Core Tokyo +3,1%; energia +12,9%; BoJ 1,5%, atteso 1,75% entro marzo.</div><div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 3 fonti consultate</h3><a class="src" href="https://cpanel.mwcradio.com/news/articles/2026/dec/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/1564401/?refer-section=business" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=cpanel.mwcradio.com&sz=64" alt=""><span>MWC Radio/Reuters</span><em>neutral</em><b>↗</b></a><a class="src" href="https://capitaltimes.asia/economy/growth-inflation/tokyo-core-inflation-3-1-percent-december-boj-march/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=capitaltimes.asia&sz=64" alt=""><span>Capital Times</span><em>neutral</em><b>↗</b></a><a class="src" href="https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=investinglive.com&sz=64" alt=""><span>investingLive</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 3 fonti, dato statistico ufficiale giapponese · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-7"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">TECNOLOGIA</span><h2>Cina: la prima legge generale sull&#x27;AI arriva in aula il 28-31 dicembre, testo non pubblicato</h2>
-<p class="summary">La proposta del Consiglio di Stato per una legge quadro sull&#x27;intelligenza artificiale sarà deliberata nella sessione del Comitato permanente del Congresso nazionale del popolo dal 28 al 31 dicembre a Pechino, secondo Xinhua. Nessun testo, perimetro o sanzione pubblicati nelle fonti trovate: prima deliberazione non è adozione. Contesto: misure interim sui servizi generativi dal 2023 e regole di etichettatura dei contenuti AI dal 2025. Evento imminente, non ancora accaduto: da seguire dal 28 dicembre.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Pechino passa da regole mirate a una legge quadro mentre l&#x27;UE ha già l&#x27;AI Act e gli USA legiferano a pezzi: il testo, quando esce, definisce gli obblighi per chiunque venda o deployi AI in Cina.</p></div>
-<div class="metric">📊 Sessione 28-31 dic; testo non pubblicato.</div><div class="biaslab">📰 3 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 3 fonti consultate</h3><a class="src" href="https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=english.news.cn&sz=64" alt=""><span>Xinhua (ufficiale cinese)</span><em>primary</em><b>↗</b></a><a class="src" href="https://enterpriseai.economictimes.indiatimes.com/news/industry/chinas-top-legislature-to-weigh-draft-ai-law-at-year-end-session/136939473" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=enterpriseai.economictimes.indiatimes.com&sz=64" alt=""><span>Economic Times Enterprise AI</span><em>neutral</em><b>↗</b></a><a class="src" href="https://aifrontierpost.com/articles/china-draft-ai-law-npc-standing-committee-dec28-dec21/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=aifrontierpost.com&sz=64" alt=""><span>AI Frontier Post</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 1 ufficiale cinese + 2 secondarie; testo della legge non pubblicato · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-8"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">TECNOLOGIA</span><h2>TSMC: fab leading-edge stimati al 97%, capacità allocata fino a fine 2027 — da verificare</h2>
-<p class="summary">Stima East Asia Brief del 24 dicembre: utilizzo dei nodi 2/3/5 nm al 97%, capacità leading-edge allocata fino a fine 2027, rialzo prezzi wafer 5-10% dal 1° gennaio 2027. HPC è il 68% dei ricavi TSMC, nodi leading-edge il 79% dei ricavi wafer del terzo trimestre; capex 2026 60-64 miliardi di dollari; capacità 2 nm da circa 120.000 a 180.000 wafer al mese entro fine 2027. Caveat: TSMC non pubblica l&#x27;utilizzo per nodo, il 97% è una stima della testata e finora è fonte singola sul numero chiave.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Se regge, ogni acceleratore AI del 2027 costa di più e chi non ha allocazione slitta di trimestri: prezzo e disponibilità del compute, non solo dei chip.</p></div>
-<div class="metric">📊 Utilizzo stimato 97%; wafer +5-10% dal 1° gen 2027; fonte singola sul 97%.</div><div class="biaslab">📰 1 fonte consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 1 fonti consultate</h3><a class="src" href="https://eastasiabrief.com/semiconductors/tsmc-leading-edge-fab-utilization-hits-97-ai-chip-2624" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=eastasiabrief.com&sz=64" alt=""><span>East Asia Brief</span><em>neutral</em><b>↗</b></a>
-<div class="indep">✓ 1 sola fonte sul 97% e sul rialzo: da verificare · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div><div class="sheet" id="sheet-9"><button class="close" onclick="closeSheets()">✕</button>
-<span class="tag">POLITICA</span><h2>Libano sud: Israele dice di aver distrutto 5 tunnel Hezbollah — da verificare</h2>
-<p class="summary">L&#x27;IDF ha annunciato il 25 dicembre la distruzione di 5 rotte sotterranee a Wadi Zibqin, centinaia di metri complessivi, con alloggi, postazioni e decine di armi; media libanesi riportano raid aerei su Wadi Zibqin e Mayfadoun senza vittime riportate. Contestazione: fonti libanesi citate in rassegna dicono che i tunnel erano già stati svuotati dall&#x27;esercito libanese dopo la guerra del 2024 e sigillati, quindi il valore militare attuale è disputato. Claim di parte contrapposte, nessuna conferma indipendente.</p>
-<div class="why"><span>💡 PERCHÉ CONTA</span><p>Israele continua operazioni cinetiche nella zona cuscinetto mentre ritiro e disarmo restano fragili; se i tunnel erano vuoti, è segnalazione deterrente più che degradazione di Hezbollah.</p></div>
-<div class="metric">📊 5 rotte sotterranee rivendicate dall&#x27;IDF; stato precedente contestato.</div><div class="biaslab">📰 2 fonti consultate · orientamento in Analisi</div>
-<h3>📰 Copertura · 2 fonti consultate</h3><a class="src" href="https://shafaq.com/en/Middle-East/Israel-says-it-destroyed-five-Hezbollah-tunnels-in-southern-Lebanon" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=shafaq.com&sz=64" alt=""><span>Shafaq News</span><em>neutral</em><b>↗</b></a><a class="src" href="https://dearborn.org/preview/israeli-occupation-continues-airstrikes-and-blasts-in-southern-lebanon-here-is-the-truth-behind-the-enemys-claims-about-the-zibqin-facilities-92057" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=dearborn.org&sz=64" alt=""><span>Dearborn.org</span><em>left</em><b>↗</b></a>
-<div class="indep">✓ 2 fonti di parte contrapposte; nessuna conferma indipendente · verifica 26 dic, ore 08:00 CET · ogni logo apre l'articolo specifico</div></div>
-<div id="decknav"><button onclick="go(cur-1)">← Indietro</button><span id="deckpos"></span><button onclick="go(slides.length-1)">💬 Feedback</button><button class="next" onclick="go(cur+1)">Avanti →</button></div>
-<nav class="bottom">
-<button class="on" onclick="showView('oggi',this)"><span>⚡</span>Oggi</button>
-<button onclick="showView('archivio',this)"><span>🗂</span>Archivio</button>
-<button onclick="showView('temi',this)"><span>🔖</span>Salvate</button></nav>
-<script>
-const tg=window.Telegram&&window.Telegram.WebApp; if(tg){tg.ready();tg.expand();}
-function haptic(){try{tg&&tg.HapticFeedback.impactOccurred('light')}catch(e){}}
-const slides=[...document.querySelectorAll('.slide')];let cur=0;const t0=Date.now();const seen=new Set([0]);
-const seg=document.getElementById('segments');slides.forEach(()=>seg.appendChild(document.createElement('i')));
-function paint(){slides.forEach((s,i)=>s.classList.toggle('on',i===cur));
-[...seg.children].forEach((el,i)=>el.className=i<cur?'done':i===cur?'on':'');
-if(cur===slides.length-1)finale();}
-function go(i){cur=Math.max(0,Math.min(slides.length-1,i));seen.add(cur);haptic();paint();scrollTo(0,0);}
-let tx=null;
-addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
-addEventListener('touchend',e=>{if(tx===null||document.querySelector('.sheet.open'))return;const dx=e.changedTouches[0].clientX-tx;
-if(Math.abs(dx)>50)go(cur+(dx<0?1:-1));tx=null;},{passive:true});
-document.getElementById('view-oggi').addEventListener('click',e=>{
-if(e.target.closest('button,a,.sheet'))return;const x=e.clientX/innerWidth;
-if(x>.72)go(cur+1);else if(x<.28)go(cur-1);});
-function openSheet(i){haptic();document.getElementById('sheet-'+i).classList.add('open');}
-function closeSheets(){document.querySelectorAll('.sheet').forEach(s=>s.classList.remove('open'));}
-function showView(name,btn){haptic();document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='view-'+name));
-document.querySelectorAll('nav.bottom button').forEach(b=>b.classList.remove('on'));
-if(btn)btn.classList.add('on');else document.querySelector('nav.bottom button').classList.add('on');scrollTo(0,0);}
-function store(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-function load(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}}
-let saved=load('saved',[]),followed=load('temi',[]),fb=load('feedback',{});
-function saveStory(btn,i){haptic();saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];store('saved',saved);btn.classList.toggle('on',saved.includes(i));paintSaved();}
-function feedback(btn,kind){haptic();btn.classList.toggle('on');}
-function follow(btn){haptic();const t=btn.dataset.tema;followed=followed.includes(t)?followed.filter(x=>x!==t):[...followed,t];store('temi',followed);btn.classList.toggle('on',followed.includes(t));}
-document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',followed.includes(c.dataset.tema)));
-const titles=["Finlandia: abbattuto un missile russo Kh-101 con esplosivo, nuova violazione la sera di Natale", "Ucraina: la tregua di Natale finisce, missili balistici su Kyiv un'ora dopo", "Corte olandese ferma le vendite degli occhiali AI di Meta e vieta il training sui filmati", "Starship Flight 16: primo recupero integrale di un sistema orbitale (21-22 dicembre)", "Cloudflare: chiamate di incident response +3.000% dal 1° dicembre, attaccanti con agenti AI", "Petroliera colpita dentro il Golfo il giorno di Natale: il premio di rischio energia resta vivo", "Tokyo: inflazione core 3,1%, la più veloce da un anno e mezzo, altri rialzi BoJ in vista", "Cina: la prima legge generale sull'AI arriva in aula il 28-31 dicembre, testo non pubblicato", "TSMC: fab leading-edge stimati al 97%, capacità allocata fino a fine 2027 — da verificare", "Libano sud: Israele dice di aver distrutto 5 tunnel Hezbollah — da verificare"];
-function paintSaved(){document.getElementById('saved-list').textContent=saved.length?saved.map(i=>'🔖 '+titles[i]).join('\n'):'Nessuna storia salvata, per ora. Tocca 🔖 su una card.';}
-paintSaved();
-function finale(){const mins=Math.max(1,Math.round((Date.now()-t0)/60000));
-document.getElementById('fin-read').textContent=Math.min(seen.size-2,12)+'/12';
-document.getElementById('fin-time').textContent=mins+' min';
-const today=new Date().toDateString();let days=load('days',[]);
-if(!days.includes(today)){days.push(today);store('days',days);}
-document.getElementById('fin-streak').textContent=days.length;}
-function share(){const url='https://t.me/TreMinuti_bot/Notizie3';const text='Notizie in 3 minuti — sabato 26 dicembre 2026';
-if(tg&&tg.openTelegramLink)tg.openTelegramLink('https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text));
-else location.href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);}
-addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});
-paint();
-</script></body></html>
+<style>
+/* line-height .73 fa coincidere il riquadro con la cifra, cosi lo svuotamento e preciso */
+#three{--p:0;--r:0deg;position:fixed;z-index:5;padding:0;min-height:0;font-weight:900;line-height:.73;left:50%;top:43%;transform:translate(-50%,-50%) rotate(var(--r));font-size:min(62dvh,98vw);color:rgba(17,17,17,.13);touch-action:none;transition:left .6s cubic-bezier(.7,0,.2,1),top .6s cubic-bezier(.7,0,.2,1),font-size .6s cubic-bezier(.7,0,.2,1),transform .3s}
+#three::after{content:attr(data-n);position:absolute;inset:0;color:var(--orange);clip-path:inset(calc(var(--p)*104% - 2%) -5% -5% -5%)}
+#three::before{content:"";position:absolute;inset:-8px}
+#three[data-n="30"]{font-size:min(56dvh,68vw);letter-spacing:-.05em}
+.play #three{left:40px;top:calc(36px + var(--st));font-size:58px}.play #three[data-n="30"]{font-size:46px}
+.end #three{color:#262626;z-index:0;pointer-events:none;top:50%}.end #three::after{display:none}
+#cover{position:fixed;inset:0;pointer-events:none}
+#cover h1{font-size:clamp(34px,8.5vw,72px)}
+#cover h1 span{position:absolute;left:var(--g);top:calc(max(3.5dvh,18px) + var(--st))}
+#cover h1 span+span{left:auto;top:auto;right:var(--g);bottom:calc(158px + var(--sb))}
+#cover div{position:absolute;left:var(--g);right:var(--g);bottom:calc(16px + var(--sb))}
+#cover p{font-size:15px;line-height:1.35;margin-top:10px;min-height:41px}
+#modes{pointer-events:auto;display:flex;border:3px solid var(--ink)}
+#modes button{flex:1;padding:0 4px;min-height:50px}#modes button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
+</style>
+<button id="three" data-n="3" aria-label="Avvia l'edizione">3</button>
+<section id="cover">
+  <h1><span>Notizie in</span> <span id="unit">minuti</span></h1>
+  <div><section id="modes" aria-label="Quanto tempo hai?"><button data-m="breve">30 secondi</button><button data-m="tre">3 minuti</button><button data-m="calma">Con calma</button></section>
+  <p id="note"></p></div>
+</section>
+
+<style>
+#player{position:fixed;inset:0;padding:var(--st) 0 var(--sb);display:grid;grid-template-rows:72px minmax(0,1fr) auto 34px}
+.bar{display:flex;align-items:center;justify-content:flex-end;gap:4px;padding:0 8px 0 84px}
+#state{margin-right:auto;font-weight:700;font-size:15px}
+#stage{display:grid;grid-template-rows:minmax(84px,1fr) auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer;overflow:hidden}
+#pic{position:relative;overflow:hidden;transition:background .4s}
+#pic svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;font:700 15px "Inter Tight",Inter,Arial,sans-serif}
+#credit{position:absolute;right:0;bottom:0;background:var(--ink);color:var(--paper);font-size:13px;padding:2px 8px}#credit:empty{display:none}
+#txt{padding:clamp(10px,2dvh,28px) var(--g) 8px}
+#txt h2{font-size:clamp(23px,min(7vw,4.1dvh),52px);margin-bottom:clamp(6px,1.2dvh,18px)}
+#words{font-size:clamp(15px,min(4.6vw,2.3dvh),24px);line-height:1.34;font-weight:600;color:var(--dim)}
+#words p+p{margin-top:clamp(6px,1.2dvh,16px)}
+#words b{background:var(--ink);color:var(--paper);padding:1px 7px;margin-right:3px}#words p:nth-child(2) b{background:var(--yellow);color:var(--ink)}
+#words i{font-style:normal;transition:color .25s}#words i.on{color:var(--ink)}
+.in{animation:in .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{transform:translateX(calc(var(--d,1)*36px));opacity:0}}
+.keys{display:flex;gap:6px;padding:0 var(--g)}.keys button{padding:0 8px;font-size:16px}
+.keys #more,.keys #follow{flex:1 1 auto;padding:0 4px;white-space:nowrap;border:3px solid var(--ink)}
+#follow[aria-pressed=true]{background:var(--orange)}#more{background:var(--ink);color:var(--paper)}
+.keys svg{width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:3}
+#line{display:flex;gap:4px;padding:13px var(--g);cursor:ew-resize;touch-action:none}
+#line span{height:8px;background:rgba(17,17,17,.16)}
+#line b{display:block;height:100%;width:0;background:var(--orange)}
+@media(min-width:860px){
+#stage{grid-template:minmax(0,1fr)/1.15fr 1fr}#txt{align-self:center;padding:24px 5vw}
+#txt h2{font-size:clamp(32px,3.5vw,58px)}#words{font-size:clamp(17px,1.5vw,24px)}
+.keys{justify-content:space-between}.keys #more,.keys #follow{flex:0 1 240px}.keys #follow{margin-left:auto}.keys #more{margin-right:auto}}
+</style>
+<main id="player" hidden>
+  <div class="bar"><span id="state" role="status"></span><button id="voice" aria-pressed="false">Ascolta</button><button id="pause">Pausa</button></div>
+  <div id="stage"><div id="pic"><svg viewBox="0 0 400 220" role="img"></svg><span id="credit"></span></div><article id="txt"><h2></h2><div id="words"></div></article></div>
+  <div class="keys"><button id="prev" aria-label="Storia precedente"><svg viewBox="0 0 24 24"><path d="M21 12H4M11 5l-7 7 7 7"/></svg></button><button id="follow" aria-pressed="false">Segui il filo</button><button id="more">Approfondisci</button><button id="next" aria-label="Storia successiva"><svg viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button></div>
+  <div id="line" aria-hidden="true"></div>
+</main>
+
+<style>
+#shade{position:fixed;inset:0;z-index:8;background:rgba(17,17,17,.55)}
+#sheet{position:absolute;inset:auto 0 0;max-height:88%;overflow:auto;overscroll-behavior:contain;background:var(--yellow);color:var(--ink);padding:20px var(--g) calc(28px + var(--sb));animation:up .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(100%)}}
+#sheet header{display:flex;justify-content:space-between;align-items:start;gap:16px;margin-bottom:14px}
+#sheet h2{font-size:clamp(24px,5vw,38px);padding-top:6px}
+#sheet header button,#send{background:var(--ink);color:var(--paper);flex:none}
+#sheet p{max-width:66ch;margin-bottom:12px}
+.know{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:16px}
+.know p{margin:0;padding:12px 14px;background:var(--ink);color:var(--paper);max-width:none}.know p+p{background:var(--paper);color:var(--ink)}
+.know b{display:block;font-weight:900}
+#sheet a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;border-top:2px solid var(--ink);color:inherit;font-weight:700}
+#sheet small{font-size:14px;font-weight:600}.ed{display:block;width:100%;text-align:left;padding:0;min-height:52px;border-top:2px solid var(--ink)}.ed::first-letter{text-transform:uppercase}
+#fin nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px}#fin nav button,#fin nav a{display:inline-flex;align-items:center;min-height:44px;padding:0;font-size:16px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:4px}
+#send{margin-top:8px;width:100%}
+#fin{position:fixed;inset:0;z-index:2;overflow:auto;padding:calc(max(4dvh,20px) + var(--st)) var(--g) calc(24px + var(--sb))}
+#fin h1{font-size:clamp(38px,9vw,76px);margin-bottom:20px}
+#fin h3{font-size:17px;font-weight:700;color:var(--yellow);margin:0 0 6px}
+#fin ul{list-style:none;margin:0 0 14px;padding:0}#fin li{padding:9px 0;border-top:2px solid #444;font-size:clamp(17px,1.6vw,22px);line-height:1.3;font-weight:600}
+#fin li b{display:block;color:var(--orange)}
+#fin .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px 5vw}
+#fin .cols button{background:var(--yellow);color:var(--ink);padding:0 20px}
+#fin footer{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:26px;font-size:19px;font-weight:700}
+#again{background:var(--orange);color:var(--ink);padding:0 20px}
+</style>
+<div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true" aria-labelledby="st"><header><h2 id="st"></h2><button id="close">Chiudi</button></header><div id="body"></div><button id="send">Manda questa storia</button></section></div>
+<section id="fin" hidden><h1>Sei aggiornato.</h1><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav></section>
+
+<script src="app.js"></script>
+</body>
+</html>
