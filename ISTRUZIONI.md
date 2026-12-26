@@ -55,7 +55,7 @@ Per ogni storia:
 
 `fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
 
-`analisi`: da 25 a 60 parole. `dettagli`: 2 o 3 paragrafi, massimo 45 parole ciascuno, con fatti nuovi e non ripetizioni. Se non c'è altro da dire, fermati prima.
+`analisi`: massimo 60 parole nelle storie, circa 30 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 45 parole ciascuno, con fatti nuovi e non ripetizioni. Se non c'è altro da dire, fermati prima.
 
 ## Grafiche
 
