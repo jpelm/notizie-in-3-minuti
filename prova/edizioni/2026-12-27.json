@@ -84,7 +84,10 @@
       },
       "sappiamo": "Il missile era molto probabilmente un Kh-101 armato, abbattuto dai caccia finlandesi.",
       "non_sappiamo": "Se l'ingresso in Finlandia fosse voluto: Stubb dice di non vederne le prove, per ora.",
-      "dettagli": [],
+      "dettagli": [
+        "L'identificazione resta probabilistica e l'indagine è in corso, secondo le autorità finlandesi citate da CNN.",
+        "La Russia non ha confermato la versione finlandese."
+      ],
       "fonti": [
         {
           "nome": "CNN",
