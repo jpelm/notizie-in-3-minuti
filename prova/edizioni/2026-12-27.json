@@ -42,7 +42,7 @@
       ],
       "fonti": [
         {
-          "nome": "Boursorama (AFP)",
+          "nome": "Boursorama",
           "url": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384",
           "orientamento": "Neutrale"
         },
@@ -88,8 +88,7 @@
       ],
       "verifica": "Conferma ufficiale finlandese, intenzione russa non provata",
       "per_te": [
-        "Nella tua giornata non cambia nulla.",
-        "Ma il confine orientale della NATO è diventato un luogo dove si spara davvero."
+        "Nella tua giornata non cambia nulla."
       ],
       "guardare": {
         "testo": "L'esito dell'indagine sulla seconda sospetta violazione del 25 dicembre.",
@@ -203,8 +202,7 @@
       ],
       "verifica": "Una sola parte afferma, l'altra nega: da verificare",
       "per_te": [
-        "Non cambia nulla oggi.",
-        "Alla riapertura dei mercati, lunedì, benzina e gas possono risentirne se la notizia si conferma."
+        "Non cambia nulla oggi."
       ],
       "guardare": {
         "testo": "Nomi delle navi o conferma del centro britannico per la sicurezza marittima.",
@@ -218,7 +216,7 @@
       ],
       "fonti": [
         {
-          "nome": "Xinhua (People's Daily)",
+          "nome": "Xinhua",
           "url": "https://peoplesdaily.pdnews.cn/world/er/30053857681",
           "orientamento": null
         },
@@ -264,8 +262,7 @@
       ],
       "verifica": "Comunicazione aziendale ripresa da ANSA, autori ignoti",
       "per_te": [
-        "Se hai pagato con carta a dicembre, diffida di messaggi su rimborsi Nexi.",
-        "Controlla i movimenti e usa solo i canali della tua banca."
+        "Se hai pagato con carta a dicembre, diffida di messaggi su rimborsi Nexi."
       ],
       "guardare": {
         "testo": "Se Nexi pubblica numero di carte e persone coinvolte.",
@@ -279,7 +276,7 @@
       ],
       "fonti": [
         {
-          "nome": "Corriere delle Alpi (ANSA)",
+          "nome": "Corriere delle Alpi",
           "url": "https://www.corrierealpi.it/italia/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni-ef7an733",
           "orientamento": "Neutrale"
         },
@@ -297,12 +294,12 @@
       "grafica": {
         "tipo": "idea",
         "fondo": "nero",
-        "gesto": "apre",
-        "chi": "lucchetto",
+        "gesto": "rompe",
+        "chi": "telefono",
         "numero": "42 mila",
-        "testo": "transazioni",
-        "idea": "Un lucchetto si apre sui dati delle carte.",
-        "descrizione": "Un lucchetto aperto sopra una carta"
+        "testo": "transazioni coinvolte",
+        "idea": "Un attacco rompe la difesa dei dati delle carte.",
+        "descrizione": "Un telefono che si rompe"
       }
     },
     {
@@ -324,8 +321,7 @@
       ],
       "verifica": "Calendario ufficiale, esito del voto da confermare",
       "per_te": [
-        "Le misure fiscali e per le imprese partono il 1 gennaio con questo testo.",
-        "Se hai scadenze di fine anno, non aspettarti modifiche dell'ultimo minuto."
+        "Le misure fiscali e per le imprese partono il 1 gennaio con questo testo."
       ],
       "guardare": {
         "testo": "Il voto finale al Senato, senza modifiche al testo.",
@@ -359,7 +355,11 @@
         "fondo": "giallo",
         "numero": "29",
         "testo": "dicembre, voto finale",
-        "giorni": 3,
+        "giorni": [
+          27,
+          28,
+          29
+        ],
         "descrizione": "Tre giorni al voto finale"
       }
     }
@@ -438,7 +438,7 @@
           "orientamento": "Neutrale"
         },
         {
-          "nome": "AP (WFMJ)",
+          "nome": "AP",
           "url": "https://wfmj.producer.immergo.tv/story/370539144/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news",
           "orientamento": "Neutrale"
         }
@@ -471,7 +471,7 @@
       "non_sappiamo": "Chi ha colpito e il bilancio esatto: le versioni sono opposte.",
       "fonti": [
         {
-          "nome": "Deccan Herald (Reuters)",
+          "nome": "Deccan Herald",
           "url": "https://deccanherald-web.quintype.io/world/west-asia/airstrike-hits-fuel-vessel-at-yemens-ras-isa-port-military-sources-say-4267954",
           "orientamento": "Neutrale"
         },
@@ -551,7 +551,7 @@
       "non_sappiamo": "Se Pechino renderà gli ingressi una routine settimanale.",
       "fonti": [
         {
-          "nome": "GlobalSecurity (CNA)",
+          "nome": "GlobalSecurity",
           "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-261224-cna02.htm",
           "orientamento": null
         },
@@ -590,7 +590,7 @@
       "non_sappiamo": "I nomi dei 146 e gli effetti pratici dei divieti.",
       "fonti": [
         {
-          "nome": "Xinhua (China Economic Net)",
+          "nome": "Xinhua",
           "url": "https://en.ce.cn/main/latest/202612/t20261225_3342058.shtml",
           "orientamento": "Neutrale"
         },
@@ -671,7 +671,7 @@
       "non_sappiamo": "Se il consiglio BCE seguirà Stournaras o i mercati.",
       "fonti": [
         {
-          "nome": "Business News Malaysia (Reuters)",
+          "nome": "Business News Malaysia",
           "url": "https://businessnews.com.my/ecb-pause-rate-hikes-stournaras/",
           "orientamento": "Neutrale"
         },
@@ -724,12 +724,12 @@
       "grafica": {
         "tipo": "idea",
         "fondo": "giallo",
-        "gesto": "apre",
-        "chi": "lucchetto",
+        "gesto": "rompe",
+        "chi": "moneta",
         "numero": "80 milioni",
         "testo": "di dollari stimati",
-        "idea": "Un lucchetto si apre sui fondi aziendali.",
-        "descrizione": "Un lucchetto aperto"
+        "idea": "Un bug rompe la cassaforte aziendale di Coinbase.",
+        "descrizione": "Una moneta che si rompe"
       }
     },
     {
@@ -752,7 +752,7 @@
       "non_sappiamo": "Quando la miniera riparte davvero e a che ritmo.",
       "fonti": [
         {
-          "nome": "OE Digital (Reuters)",
+          "nome": "OE Digital",
           "url": "https://energynews.oedigital.com/mineral-resources/2026/12/24/copper-clocks-best-week-since-october-after-chile-mine-halt-uschina-trade-truce",
           "orientamento": "Neutrale"
         },
@@ -864,7 +864,7 @@
         "Il rover Curiosity ha superato i 5.112 giorni marziani di attività, uno più del precedente record di Opportunity."
       ],
       "conta": "Hardware nucleare ben progettato lavora per decenni senza manutenzione.",
-      "analisi": "Il record è di durata, non di scoperta, ma la durata è scienza: ogni anno in più aggiunge misure su clima e geologia marziana con strumenti tarati da tempo. Il meccanismo è l'energia nucleare a bordo, che cala lentamente e costringe a scegliere quali strumenti accendere. Per chi progetta missioni, la lezione è che margini e semplicità pagano più delle prestazioni di picco. La NASA ha pubblicato anche un nuovo autoritratto del rover.",
+      "analisi": "Il record è di durata, non di scoperta, ma la durata è scienza: ogni anno in più aggiunge misure su clima e geologia marziana. Il meccanismo è l'energia nucleare a bordo, che cala lentamente e costringe a scegliere quali strumenti accendere. Per chi progetta missioni, margini e semplicità pagano più delle prestazioni di picco.",
       "numeri": [
         "5.112 giorni marziani di attività"
       ],
