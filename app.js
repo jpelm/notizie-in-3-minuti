@@ -237,8 +237,8 @@ async function boot(q,filo){
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
     S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;
-    /* senza grafica propria, la notizia mostra il suo nome in grande */
-    tutte().forEach((o,n)=>o.grafica??={tipo:'titolo',fondo:['nero','giallo','arancio'][n%3],nome:o.nome,descrizione:o.nome});home();
+    /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
+    tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','arancio'][n%3],descrizione:o.titolo});home();
     const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}
   }catch(err){console.error(err);E=null;$('note').textContent='Non riesco a caricare l\'edizione. Tocca il 3 per riprovare.'}
 }

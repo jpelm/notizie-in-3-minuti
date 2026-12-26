@@ -247,12 +247,15 @@
         }
       ],
       "grafica": {
-        "tipo": "stop",
+        "tipo": "idea",
         "fondo": "nero",
-        "oggetto": "occhiali",
-        "numero": "100.000 €",
-        "testo": "al giorno per ogni ordine, dal 18 gennaio",
-        "descrizione": "Occhiali con telecamera: vendita ferma nei Paesi Bassi, penali da 100.000 euro al giorno per ordine"
+        "gesto": "blocca",
+        "chi": "occhiali",
+        "con": "martelletto",
+        "nome_chi": "Occhiali Meta",
+        "nome_con": "Tribunale",
+        "idea": "Il tribunale ferma gli occhiali.",
+        "descrizione": "Un paio di occhiali si ferma davanti a un martelletto da giudice"
       },
       "analisi": "Il ragionamento si basa sul GDPR, le regole europee sulla privacy, quindi potrebbe essere ripreso in altri Paesi. Meta e i concorrenti dovrebbero allora ripensare avvisi e consenso di chi viene ripreso.",
       "numeri": [
@@ -746,31 +749,15 @@
       ],
       "verifica": "1 sola fonte: da prendere con cautela",
       "grafica": {
-        "tipo": "scena",
+        "tipo": "idea",
         "fondo": "arancio",
-        "idea": "Cento posti, ne restano tre.",
-        "descrizione": "Cento caselle, novantasette piene",
-        "elementi": [
-          {
-            "cosa": "griglia",
-            "x": 200,
-            "y": 152,
-            "colonne": 20,
-            "righe": 5,
-            "passo": 18,
-            "accesi": 97,
-            "colore": "nero",
-            "da": {
-              "accesi": 0
-            },
-            "quando": [
-              0,
-              0.35
-            ]
-          }
-        ],
+        "gesto": "quota",
+        "n": 97,
+        "su": 100,
         "numero": "97%",
-        "testo": "occupato, secondo una sola stima"
+        "testo": "occupato, secondo una sola stima",
+        "idea": "Cento posti, ne restano tre.",
+        "descrizione": "Cento caselle, novantasette piene"
       }
     },
     {

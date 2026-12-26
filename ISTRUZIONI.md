@@ -105,7 +105,44 @@ Apri `grafiche.html` (in locale o sul sito): mostra tutte le grafiche senza tito
 
 Se un'idea buona non c'è, ometti `grafica` in `altre` e `approfondimenti`: l'app mostra il `nome` in grande. È meglio di un'immagine generica. Nelle `storie` è obbligatoria.
 
-### `scena`: lo strumento principale
+### `idea`: lo strumento principale
+
+Tu dici **che cosa succede, a chi e con quali numeri**. Il motore compone da solo spazio, proporzioni, colori e movimento. Nessuna coordinata.
+
+```json
+{"tipo": "idea", "fondo": "nero", "gesto": "blocca", "chi": "occhiali", "con": "martelletto",
+ "nome_chi": "Occhiali Meta", "nome_con": "Tribunale",
+ "idea": "Il tribunale ferma gli occhiali.", "descrizione": "Un paio di occhiali si ferma davanti a un martelletto da giudice"}
+```
+
+| `gesto` | Quando | Oltre a `chi` |
+|---|---|---|
+| `quota` | n su tanti | `n`, `su`, `perde: true` se erano tutti |
+| `cresce` | Un valore sale o scende | `da`, `a`, `valori: true` e `unita` per scriverli |
+| `livello` | Si riempie o si svuota | `da`, `a` in percentuale, oppure con `su` |
+| `supera` | Passa o non raggiunge un limite | `valore`, `limite`, `unita`, `nome_limite` |
+| `equilibrio` | Due pesi a confronto | `a`, `b`, `con` |
+| `manca` | Ne mancano alcuni | `n` mancanti, `su` totale |
+| `scadenza` | Il tempo corre | `n` giorni, `passati`, `quando_testo` |
+| `diffonde` | Si allarga | `n`, `con` |
+| `blocca` | **`chi` è quello che viene fermato**, `con` chi lo ferma | `con` |
+| `passa` | Uno trova il varco, gli altri no | |
+| `rompe`, `unisce`, `scontro` | Si spacca, si mette insieme, si affronta | `con` per gli ultimi due |
+| `trasforma` | Diventa altro | `con` |
+| `cattura` | **`chi` è quello che viene preso** | |
+| `apre`, `chiude` | Si rivela, sparisce | |
+| `arriva`, `parte`, `percorso` | Verso, via da, lungo una strada | `con` |
+| `ignoto` | Non si sa | `n` |
+
+- `chi` e `con`: un oggetto del catalogo, oppure `{"d": "..."}`, un tracciato disegnato per quella notizia in un riquadro 100 x 100 centrato su 0,0. Forma piena, riconoscibile dalla sagoma.
+- `numero` e `testo`: il dato grande in alto, facoltativi. `nome_chi` e `nome_con`: etichette, massimo 18 caratteri.
+- `tono: "sobrio"` **obbligatorio** con morti, feriti, violenza o malattia: niente impatti né accenti, solo una comparsa lenta.
+- **Ogni numero disegnato deve comparire nel testo della notizia**, altrimenti il controllo si ferma. Non inventare quantità per usare un gesto.
+- Prima di scegliere il gesto chiediti chi subisce l'azione: "il tribunale blocca i telefoni" ha `chi: "telefono"`.
+
+### `scena`: quando l'idea è unica
+
+Se nessun gesto rende l'idea, componi tu la scena. Usala per 2 o 3 notizie al giorno, quelle con l'intuizione migliore.
 
 Riquadro 400 x 220, con 0,0 in alto a sinistra. Campi: `tipo: "scena"`, `fondo`, `idea` (la frase con il verbo), `descrizione`, `elementi`, e se serve `numero` e `testo`, che occupano l'angolo in alto a sinistra.
 

@@ -84,27 +84,109 @@ const OGG={
 };
 /* ---------- Scena: elementi con stato finale, stato iniziale ("da") e, se serve, uno successivo ("poi") ---------- */
 const TINTE={carta:P,nero:K,giallo:Y,arancio:O,grigio:'#8d887c'},liscio=k=>k*k*(3-2*k);
-const BASE={x:200,y:110,misura:80,gira:0,opaco:1,largo:80,alto:80,accesi:0,traccia:1};
+const BASE={x:200,y:110,misura:80,gira:0,opaco:1,largo:80,alto:80,accesi:0,traccia:1,livello:1,avanza:0};
+let uid=0;
 function elemento(e,t,d,c){
   const v={...BASE,...e},[q0,q1]=e.quando||[0,.35],k=liscio(clamp((t-q0)/(q1-q0||.01)));
   for(const n in e.da||{})if(n in BASE)v[n]=e.da[n]+(v[n]-e.da[n])*k;
   if(e.poi){const[p0,p1]=e.quando_poi||[.4,.55],j=liscio(clamp((t-p0)/(p1-p0||.01)));for(const n in e.poi)if(n in BASE)v[n]+=(e.poi[n]-v[n])*j}
-  const col=TINTE[e.colore]||c,b=TINTE[e.interno]||d.bg,s=v.misura/100;let h='';
+  if(e.avanza!=null&&e.punti&&e.cosa!=='linea'){const p=e.punti,u=clamp(v.avanza,0,1)*(p.length-1),i=Math.min(p.length-2,u|0),w=u-i;v.x=p[i][0]+(p[i+1][0]-p[i][0])*w;v.y=p[i][1]+(p[i+1][1]-p[i][1])*w}
+  const col=TINTE[e.colore]||(/^#/.test(e.colore||'')?e.colore:c),b=TINTE[e.interno]||d.bg,s=v.misura/100;let h='';
   if(e.cosa==='testo')return `<text x="${v.x}" y="${v.y}" opacity="${v.opaco}" fill="${col}" text-anchor="${{sinistra:'start',centro:'middle',destra:'end'}[e.allinea]||'middle'}" style="font-size:${v.misura}px;font-weight:${v.misura>22?900:700}">${esc(e.testo)}</text>`;
-  if(e.cosa==='linea')return `<path d="M${(e.punti||[]).map(p=>p.map(Number).join(' ')).join('L')}" pathLength="1" ${v.traccia<1?`stroke-dasharray="${Math.max(0,v.traccia)} 1"`:e.tratteggio?'stroke-dasharray=".012 .02"':''} opacity="${v.opaco}" fill="none" stroke="${col}" stroke-width="${+e.spessore||6}" stroke-linejoin="round"/>`;
-  if(e.cosa==='griglia'){const r=e.righe||1,q=e.colonne||10,p=e.passo||18,n=Math.round(v.accesi);
-    for(let i=0;i<r*q;i++){const X=(i%q-(q-1)/2)*p,Z=((i/q|0)-(r-1)/2)*p,z=p*.78;h+=e.oggetto&&OGG[e.oggetto]?`<g opacity="${i<n?1:.22}" transform="translate(${X} ${Z}) scale(${z/100})">${OGG[e.oggetto](col,b)}</g>`:`<rect x="${X-z/2}" y="${Z-z/2}" width="${z}" height="${z}" fill="${i<n?col:'none'}" stroke="${col}" stroke-width="2"/>`}
+  if(e.cosa==='lampo')return v.misura>1?`<g transform="translate(${v.x} ${v.y}) scale(${v.misura/76})">${burst(0,0,1,col)}</g>`:'';
+  if(e.cosa==='linea')return `<path ${e.relativa?`transform="translate(${v.x} ${v.y})"`:''} d="M${(e.punti||[]).map(p=>p.map(Number).join(' ')).join('L')}" pathLength="1" ${v.traccia<1?`stroke-dasharray="${Math.max(0,v.traccia)} 1"`:e.tratteggio?'stroke-dasharray=".012 .02"':''} opacity="${v.opaco}" fill="none" stroke="${col}" stroke-width="${+e.spessore||6}" stroke-linejoin="round"/>`;
+  if(e.cosa==='griglia'){const r=e.righe||1,q=e.colonne||10,p=e.passo||18,n=Math.round(v.accesi),W=e.oggetto?.d?`<path d="${e.oggetto.d}" fill="${col}"/>`:OGG[e.oggetto]?OGG[e.oggetto](col,b):'';
+    for(let i=0;i<(e.totale||r*q);i++){const X=(i%q-(q-1)/2)*p,Z=((i/q|0)-(r-1)/2)*p,z=p*.78;h+=W?`<g opacity="${i<n?1:.22}" transform="translate(${X} ${Z}) scale(${z/100})">${W}</g>`:`<rect x="${X-z/2}" y="${Z-z/2}" width="${z}" height="${z}" fill="${i<n?col:'none'}" stroke="${col}" stroke-width="2"/>`}
     return `<g transform="translate(${v.x} ${v.y})" opacity="${v.opaco}">${h}</g>`}
   const f=e.vuoto?`fill="none" stroke="${col}" stroke-width="${(+e.spessore||5)}"`:`fill="${col}"`;
   if(e.cosa==='cerchio')h=`<circle r="${v.misura/2}" ${f}/>`;
   else if(e.cosa==='rettangolo')h=`<rect x="${-v.largo/2}" y="${-v.alto/2}" width="${v.largo}" height="${v.alto}" ${f}/>`;
   else if(e.cosa==='tracciato')h=/^[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+$/.test(e.d||'')?`<path transform="scale(${s})" d="${e.d}" ${f}/>`:'';
   else if(OGG[e.cosa])h=`<g transform="scale(${s*(e.specchio?-1:1)} ${s})">${OGG[e.cosa](col,b)}</g>`;
+  /* mezza sagoma o riempimento: ritaglio in unita dell'oggetto */
+  if(e.meta||e.livello!=null){const id='r'+(++uid),q=v.misura/2*1.1,k=e.meta?`M0 ${-q}L${q*.16} ${-q*.5}L${-q*.12} ${-q*.1}L${q*.14} ${q*.35}L0 ${q}${e.meta==='sx'?`H${-q}V${-q}Z`:`H${q}V${-q}Z`}`:`M${-q} ${q}H${q}V${v.misura/2-v.misura*v.livello}H${-q}Z`;
+    h=`<clipPath id="${id}"><path d="${k}"/></clipPath><g clip-path="url(#${id})">${h}</g>`}
   return `<g transform="translate(${v.x} ${v.y}) rotate(${v.gira})" opacity="${v.opaco}">${h}</g>`;
 }
 G.scena=(t,d,c)=>(d.elementi||[]).map(e=>elemento(e,t,d,c)).join('')+(d.numero?big(d.numero,c)+sub(d.testo,c):'');
 
+/* ---------- Motore: dal significato alla scena ----------
+   L'edizione dice CHE COSA SUCCEDE (gesto), A CHI (chi, con) e con QUALI NUMERI.
+   Ogni gesto compone una scena: spazio, scala, quantita, direzione e tempi derivano dai dati.
+   Lo stesso contenuto da sempre la stessa immagine, contenuti diversi danno varianti diverse. */
+const SINONIMI={nave:'petroliera|traghetto|barca|porto|mercantile|cargo|marina',istituzione:'governo|parlamento|tribunale|corte|banca|ministero|senato|commissione|congresso|museo|universit',documento:'legge|accordo|contratto|trattato|report|rapporto|sentenza|norma|decreto|bilancio|firma',pagina_vuota:'bozza',fabbrica:'stabiliment|industria|impianto|produzione',casa:'affitt|mutu|abitazion|immobil|quartiere',persona:'lavorator|dipendent|cittadin|student|pazient|abitant|migrant|person|candidat|medic|insegnant',chip:'semicondutt|processor|nvidia|tsmc|calcolo',razzo:'starship|lancio spaziale|spacex|vettore',satellite:'orbita|starlink|galileo',missile:'drone|attacco aereo|razzi',aereo:'volo|voli|aeroport|compagnia aerea|caccia',auto:'automobil|veicol|guida autonoma|traffico',treno:'ferrovi|metro|sciopero dei treni',telefono:'smartphone|app|social|iphone',moneta:'euro(?![a-z])|dollar|prezz|inflazion|tassi|yen|costo|costi|stipend|salari|multa|penal',banconota:'miliardi|milioni di euro|investiment|finanziament|debito',barile:'petrolio|greggio|brent|opec',goccia:'acqua|siccit|pioggia|alluvion|fiume|inquinament',fiamma:'incendi|gas|calor|caldo',albero:'foresta|bosco|clima|natura|piant',fulmine:'energia|elettric|blackout|corrente',batteria:'accumul|ricarica',scudo:'difesa|sicurezza|protezion|nato',lucchetto:'cyber|hacker|password|privacy|dati personali',bilancia:'giustizia|equilibrio|equit',martelletto:'giudic|condann|process|sentenz',urna:'elezion|voto|voti|referendum|sondaggi',microfono:'discorso|intervista|podcast|concerto|cantant|musica',braccio:'robot|automazion',pianeta:'terra|mondo|globale|luna|marte',nuvola:'cloud|meteo|temporal|emission',occhio:'sorveglian|telecamer|controllo|spia',occhiali:'visore|smart glasses',orologio:'scadenza|ritardo|ore|attesa',pillola:'farmac|medicin|vaccin|cura|terapia',provetta:'ricerca|laborator|scienziat|scopert|esperiment|studio',pallone:'calcio|partita|campionato|mondiali|squadra',gru:'cantier|costruzion|ponte|infrastruttur',cubo:'pacco|merci|dazi|export|import|magazzin',porta:'accesso|ingresso|confine|frontier'};
+const SIN=Object.entries(SINONIMI).map(([k,v])=>[k,new RegExp('(^|[^a-zà-ù])('+k.replace('_',' ')+'|'+v+')','i')]);
+const oggettoPer=t=>OGG[t]?t:(SIN.find(([,r])=>r.test(t||''))||[])[0];
+const seme=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}};
+const fmt=(v,u='')=>(Math.abs(v)>=1e4||Number.isInteger(v)?v.toLocaleString('it-IT'):num(v,dec(v)))+u;
+/* un protagonista: oggetto del catalogo, sinonimo, oppure {d:'tracciato'} disegnato per la notizia */
+const ente=(x,p)=>x&&x.d?{cosa:'tracciato',d:x.d,...p}:oggettoPer(x)?{cosa:oggettoPer(x),...p}:{cosa:'cerchio',...p,misura:(p.misura||80)*.8};
+/* celle piu grandi possibile, ma a parita quasi di misura vincono le righe complete */
+const griglia=(n,A)=>{let b={v:0};for(let q=1;q<=n;q++){const r=Math.ceil(n/q),p=Math.min(A.w/q,A.h/r),v=p*(n%q?1:1.22);if(v>b.v+.01)b={p,q,r,v}}return b};
+/* A spazio libero, z tinte (c forte, a accento, g tenue), r caso ripetibile, et etichetta sotto un punto */
+const GESTI={
+ quota(d,A,r,z){const g=griglia(d.su,A),og=d.su<=40&&d.chi&&(d.chi.d?d.chi:oggettoPer(d.chi));return [{cosa:'griglia',x:A.x+A.w/2,y:A.y+A.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:d.su,accesi:d.n,oggetto:og||undefined,colore:z.a===O?z.c:z.a,da:{accesi:d.perde?d.su:0},quando:[.04,.36]}]},
+ cresce(d,A,r,z,et){const k=d.a/d.da,su=k>=1,m=su?k:1/k;
+  if(m>12){const n=Math.min(120,Math.round(m)),w=A.w*.2,B={x:A.x+w+18,y:A.y,w:A.w-w-18,h:A.h},g=griglia(n,B),one=Math.min(w,g.p),uno={cosa:'rettangolo',x:A.x+w/2,y:A.y+A.h/2,largo:one*.78,alto:one*.78,colore:z.c},tanti={cosa:'griglia',x:B.x+B.w/2,y:B.y+B.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:n,accesi:su?n:0,colore:z.a,da:{accesi:su?0:n},quando:[.08,.4]};return [uno,tanti]}
+  const h=A.h*.94,big=Math.min(h,A.w*.46),min=big*Math.sqrt(1/m),[p,q]=su?[min,big]:[big,min],y0=A.y+A.h*.97;
+  if(su||d.valori)return [ente(d.chi,{x:A.x+A.w*.26,y:y0-p/2,misura:p,colore:z.g}),ente(d.chi,{x:A.x+A.w*.72,y:y0-q/2,misura:q,colore:z.c===K?z.c:z.a,da:{misura:p,y:y0-p/2,x:A.x+A.w*.26},quando:[.06,.34]}),...(d.valori?[et(fmt(d.da,d.unita),A.x+A.w*.26,y0+16),et(fmt(d.a,d.unita),A.x+A.w*.72,y0+16)]:[])];
+  const x=A.x+A.w/2,y=A.y+A.h/2;return [ente(d.chi,{x,y,misura:q,colore:z.c===K?z.c:z.a,da:{misura:p},quando:[.06,.34]}),{...ente(d.chi,{x,y,misura:p}),colore:z.c,opaco:.22}]},
+ livello(d,A,r,z){const s=Math.min(A.h,A.w*.8),x=A.x+A.w/2,y=A.y+A.h/2,M=d.su||100;return [ente(d.chi,{x,y,misura:s,colore:z.g,opaco:.45}),ente(d.chi,{x,y,misura:s,colore:z.a,livello:d.a/M,da:{livello:d.da/M},quando:[.05,.38]})]},
+ supera(d,A,r,z,et){const L=A.y+A.h*.5,k=clamp((d.valore-d.limite)/Math.abs(d.limite||1)*1.6,-.8,.8)||.3,s=A.h*.46,x=A.x+A.w*(.4+r()*.2),y=L-(k>0?s*.56+k*A.h*.06:-s*.56+k*A.h*.06);return [{cosa:'linea',punti:[[-300,L],[700,L]],spessore:4,tratteggio:true,colore:z.c},ente(d.chi,{x,y,misura:s,colore:z.a,da:{y:k>0?A.y+A.h+s:A.y-s},quando:[.05,.35]}),et(d.nome_limite||'Limite '+fmt(d.limite,d.unita),A.x+A.w-46,L+(k>0?20:-9))]},
+ blocca(d,A,r,z){const v=r()<.5?1:-1,x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.62,A.w*.36);const muro=d.con?ente(d.con,{x:x+v*A.w*.25,y,misura:Math.min(A.h*.95,A.w*.42),colore:z.c}):{cosa:'rettangolo',x:x+v*A.w*.12,y,largo:22,alto:A.h*1.02,colore:z.c};
+  return [{...muro,da:{y:-A.h},quando:[.04,.2]},ente(d.chi,{x:x-v*A.w*.27,y,misura:s,colore:z.a,specchio:v<0,gira:0,da:{x:x-v*(A.w*.5+s+60)},quando:[.1,.28],poi:{x:x-v*A.w*.33,gira:-7*v},quando_poi:[.28,.4]})]},
+ passa(d,A,r,z){const v=r()<.5?1:-1,x=A.x+A.w/2,n=4,gap=Math.floor(r()*n),h=A.h/n,s=h*.9,el=[];for(let i=0;i<n;i++){const y=A.y+h*(i+.5);if(i!==gap)el.push({cosa:'rettangolo',x,y,largo:24,alto:h+1,colore:z.c});el.push(ente(d.chi,i===gap?{x:x+v*A.w*.3,y,misura:s,colore:z.a,specchio:v<0,da:{x:x-v*A.w*.75},quando:[.2,.44]}:{x:x-v*(s*.5+22),y,misura:s,colore:z.g,specchio:v<0,da:{x:x-v*A.w*.75},quando:[.04+i*.03,.2+i*.03]}))}return el},
+ rompe(d,A,r,z){const s=Math.min(A.h,A.w*.6),x=A.x+A.w/2,y=A.y+A.h/2,g=s*.13;return [ente(d.chi,{x:x-g,y,misura:s,gira:-9,meta:'sx',colore:z.c,da:{x,gira:0},quando:[.18,.32]}),ente(d.chi,{x:x+g,y,misura:s,gira:9,meta:'dx',colore:z.c,da:{x,gira:0},quando:[.18,.32]})]},
+ unisce(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2;if(d.con){const s=Math.min(A.h*.8,A.w*.32);return [{cosa:'linea',punti:[[x-s*.75,y],[x+s*.75,y]],spessore:10,colore:z.a,traccia:1,da:{traccia:0},quando:[.28,.42]},ente(d.chi,{x:x-s*.85,y,misura:s,colore:z.c,da:{x:A.x-s},quando:[.04,.28]}),ente(d.con,{x:x+s*.85,y,misura:s,colore:z.c,da:{x:A.x+A.w+s},quando:[.04,.28]})]}
+  const s=Math.min(A.h,A.w*.6);return ['sx','dx'].map((m,i)=>ente(d.chi,{x,y,misura:s,meta:m,colore:z.c,da:{x:x+(i?1:-1)*A.w*.3,gira:(i?1:-1)*14},quando:[.06,.34]}))},
+ scontro(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.74,A.w*.36);return [ente(d.chi,{x:x-s*.72,y,misura:s,colore:z.c,da:{x:A.x-s},quando:[.04,.24]}),ente(d.con||d.chi,{x:x+s*.72,y,misura:s,colore:z.c,specchio:true,da:{x:A.x+A.w+s},quando:[.04,.24]}),{cosa:'lampo',x,y,misura:s*.8,colore:z.a,da:{misura:0},quando:[.23,.32]}]},
+ equilibrio(d,A,r,z){const x=A.x+A.w/2,py=A.y+A.h*.68,W=A.w*.33,s=Math.min(A.h*.5,A.w*.26),k=clamp((d.b-d.a)/((d.a+d.b)||1)*1.6,-1,1)*17,R0=k*Math.PI/180,q=[.12,.36];return [{cosa:'tracciato',d:'M0-50L44 50H-44Z',x,y:py+A.h*.17,misura:A.h*.32,colore:z.c},{cosa:'rettangolo',x,y:py,largo:W*2+s*.7,alto:9,gira:k,colore:z.c,da:{gira:0},quando:q},...[-1,1].map((v,i)=>ente(i?d.con||d.chi:d.chi,{x:x+v*W,y:py+v*W*Math.sin(R0)-s*.55,misura:s,gira:k,colore:(i?d.b>d.a:d.a>d.b)?z.a:z.c,da:{y:py-s*.55,gira:0},quando:q}))]},
+ trasforma(d,A,r,z){const y=A.y+A.h/2,s=Math.min(A.h*.9,A.w*.36),l=A.x+A.w*.2,R1=A.x+A.w*.8;return [ente(d.chi,{x:l,y,misura:s,colore:z.c,opaco:.3,da:{opaco:1},quando:[.12,.34]}),{cosa:'freccia',x:A.x+A.w/2,y,misura:s*.42,colore:z.c,opaco:1,da:{opaco:0,x:A.x+A.w*.4},quando:[.1,.24]},ente(d.con,{x:R1,y,misura:s,colore:z.a,da:{misura:0,x:l},quando:[.14,.36]})]},
+ cattura(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.72,A.w*.4),g=s*.66;return [ente(d.chi,{x,y,misura:s,colore:z.c,da:r()<.5?{y:A.y-s}:{x:A.x-s},quando:[.02,.26]}),...[-1,1].map(v=>({cosa:'linea',punti:[[v*-14,-s*.6],[0,-s*.6],[0,s*.6],[v*-14,s*.6]],spessore:11,relativa:true,x:x+v*g,y,colore:z.a,da:{x:x+v*(A.w*.5+30)},quando:[.2,.34]}))]},
+ ignoto(d,A,r,z){const n=Math.min(8,d.n||1),g=griglia(n,A),s=g.p*.86,el=[];for(let i=0;i<n;i++){const x=A.x+A.w/2+((i%g.q)-(g.q-1)/2)*g.p,y=A.y+A.h/2+((i/g.q|0)-(g.r-1)/2)*g.p,q=[.02+i*.04,.14+i*.04];el.push(ente(d.chi,{x,y,misura:s,colore:z.c,da:{misura:0},quando:q}),{cosa:'cerchio',x,y,misura:s*.62,colore:z.a,da:{misura:0},quando:[.3,.4]},{cosa:'testo',testo:'?',x,y:y+s*.17,misura:s*.5,colore:z.sua,da:{opaco:0},quando:[.34,.42]})}return el},
+ scadenza(d,A,r,z,et){const n=clamp(d.n||5,2,14),y=A.y+A.h*.62,p=A.w*.86/(n-1),x0=A.x+A.w*.07,s=Math.min(A.h*.5,64),X=x0+p*(n-1),q=clamp((d.passati||0)/(n-1));return [{cosa:'linea',punti:[[x0,y],[X,y]],spessore:5,colore:z.c},...[...Array(n)].map((_,i)=>({cosa:'cerchio',x:x0+i*p,y,misura:i===n-1?26:13,colore:i===n-1?z.a:z.c})),ente(d.chi||'orologio',{x:x0+(X-x0)*q,y:y-s*.72,misura:s,colore:z.c,da:{x:x0-A.w*.3},quando:[.04,.36]}),et(d.quando_testo||'',X-18,y+34)]},
+ diffonde(d,A,r,z){const n=clamp(d.n||14,3,40),x=A.x+A.w/2,y=A.y+A.h/2,m=clamp(150/Math.sqrt(n),15,44),o=r()*6.28,el=[];for(let i=1;i<=n;i++){const a=o+i*2.39996,k=Math.sqrt((i+n*.12+1.5)/(n*1.12+1.5)),X=x+Math.cos(a)*k*(A.w/2-m/2),W=y+Math.sin(a)*k*(A.h/2-m/2);el.push(ente(d.con||d.chi,{x:X,y:W,misura:m,colore:z.a,da:{x,y,misura:0},quando:[.06+.24*k,.18+.24*k]}))}return [...el,ente(d.chi,{x,y,misura:m*1.9,colore:z.c})]},
+ manca(d,A,r,z){const n=clamp(d.su||5,2,40),k=d.n||1,g=griglia(n,A),el=[],via=new Set();while(via.size<Math.min(k,n))via.add(r()*n|0);for(let i=0;i<n;i++){const x=A.x+A.w/2+((i%g.q)-(g.q-1)/2)*g.p,y=A.y+A.h/2+((i/g.q|0)-(g.r-1)/2)*g.p,s=g.p*.82;el.push(via.has(i)?{cosa:'cerchio',x,y,misura:s*.8,vuoto:true,spessore:3,colore:z.a}:ente(d.chi,{x,y,misura:s,colore:z.c}));if(via.has(i))el.push(ente(d.chi,{x,y:300,misura:s,gira:40,colore:z.a,da:{y,gira:0},quando:[.14,.36]}))}return el},
+ percorso(d,A,r,z){const n=6,s=Math.min(A.h*.42,70),b=r()<.5?1:-1,pt=[...Array(n+1)].map((_,i)=>{const k=i/n;return[A.x+s*.5+(A.w-s)*k,A.y+A.h/2+b*Math.sin(k*3.14*(1+r()*.12))*A.h*.27+(r()-.5)*A.h*.07]}),K1=pt[n],K0=pt[0];return [{cosa:'linea',punti:pt,spessore:5,colore:z.a,da:{traccia:0},quando:[.05,.4]},{cosa:'cerchio',x:K0[0],y:K0[1],misura:18,colore:z.c},d.con?ente(d.con,{x:K1[0],y:K1[1],misura:s,colore:z.c}):{cosa:'cerchio',x:K1[0],y:K1[1],misura:22,vuoto:true,colore:z.c},ente(d.chi,{punti:pt,avanza:d.con?.66:1,misura:s*.86,colore:z.c,da:{avanza:0},quando:[.05,.4]})]},
+ apre(d,A,r,z){return ante(d,A,z,true)},
+ chiude(d,A,r,z){return ante(d,A,z,false)},
+ arriva(d,A,r,z){return moto(d,A,r,z,true)},
+ parte(d,A,r,z){return moto(d,A,r,z,false)}
+};
+const ante=(d,A,z,su)=>{const x=A.x+A.w/2,y=A.y+A.h/2,w=Math.min(A.w*.3,A.h*.62),h=A.h*1.02,s=Math.min(A.h*.8,w*1.5),q=[.1,.36],ap=x0=>x0*(w*1.45),ch=x0=>x0*w*.5;return [ente(d.chi,{x,y,misura:s,colore:z.a}),...[-1,1].map(v=>({cosa:'rettangolo',x:x+(su?ap(v):ch(v)),y,largo:w-2,alto:h,colore:z.c,da:{x:x+(su?ch(v):ap(v))},quando:q})),...[-1,1].map(v=>({cosa:'cerchio',x:x+(su?ap(v)-v*w*.33:v*w*.17),y,misura:11,colore:z.sua,da:{x:x+(su?v*w*.17:ap(v)-v*w*.33)},quando:q}))]};
+const moto=(d,A,r,z,su)=>{const y=A.y+A.h*.88,s=Math.min(A.h*.7,A.w*.36),S=Math.min(A.h*.95,A.w*.46),v=r()<.5?1:-1,x=A.x+A.w/2,dst=d.con?x-v*A.w*.27:x,out=v>0?A.x-s*1.4:A.x+A.w+s*1.4;return [...(d.con?[ente(d.con,{x:x+v*A.w*.22,y:y-S*.46,misura:S,colore:z.c})]:[]),{cosa:'rettangolo',x:200,y:y+3,largo:1200,alto:5,colore:z.c},ente(d.chi,{x:su?dst:out,y:y-s*.48,misura:s,specchio:su?v<0:v>0,colore:z.a,da:{x:su?out:dst},quando:[.06,.36]})]};
+
+function componi(d,c){
+  const buio=d.bg===K,z={c,a:buio?Y:d.bg===Y?O:P,g:'#8d887c',sua:d.bg},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
+  /* spazio: il numero si prende la fascia alta oppure il lato sinistro, la scena usa il resto */
+  let A={x:20,y:16,w:360,h:188};const N=String(d.numero||''),lw=N.length*Math.min(54,620/(N.length||1))*.6,tw=String(d.testo||'').length*7.4;
+  if(N)A=Math.max(lw,tw)<150&&!/quota|percorso|scadenza|cresce|equilibrio|unisce|scontro|passa|trasforma/.test(d.gesto)?{x:196,y:18,w:188,h:184}:{x:20,y:d.testo?98:78,w:360,h:d.testo?108:128};
+  const nomi=d.nome_chi||d.nome_con;if(nomi||d.valori)A.h-=20;
+  const et=(t,x,y)=>({cosa:'testo',testo:t,x:clamp(x,14+t.length*3.9,386-t.length*3.9),y:Math.min(y,214),misura:15,colore:c});
+  let el=GESTI[d.gesto](d,A,r,z,et);
+  if(nomi){const po=el.filter(e=>e.cosa!=='testo'&&e.cosa!=='linea'&&e.cosa!=='rettangolo'&&e.x!=null).map(e=>e.x),uno=/^(livello|rompe|cattura|ignoto|quota|apre|chiude)$/.test(d.gesto)||!d.nome_con;const a=el.find(e=>e.colore===z.a&&e.cosa!=='testo')?.x,xs=uno?[A.x+A.w/2]:[Math.min(...po),Math.max(...po)];
+    if(uno)el.push(et(d.nome_chi||d.nome_con,xs[0],214));else{const inv=/^(blocca|arriva|parte)$/.test(d.gesto)&&a>A.x+A.w/2;el.push(et(inv?d.nome_con:d.nome_chi||'',xs[0],214),et(inv?d.nome_chi||'':d.nome_con,xs[1],214))}}
+  /* tono sobrio: niente rincorse ne lampi, solo comparsa lenta */
+  if(d.tono==='sobrio')el=el.filter(e=>e.cosa!=='lampo').map(e=>({...e,colore:e.colore===z.a?c:e.colore,poi:null,da:{opaco:0},quando:[.02,.3]}));
+  return el.filter(e=>e.cosa!=='testo'||e.testo);
+}
+G.idea=(t,d,c)=>{const k=d.elementi_cache||(d.elementi_cache=componi(d,c));return G.scena(t,{...d,elementi:k},c)};
+
+/* ---------- Lettura automatica del testo. Nell'app si usa solo se nel testo c'e' una quantita' (gesti con numeri):
+   chi fa cosa a chi si puo' fraintendere, quindi gli altri casi sono solo suggerimenti nel foglio di prova ---------- */
+const VERBI=[['quota',/(\d+) (?:su|satelliti su|degli) (\d+)/],['blocca',/\b(ferma|blocc|viet|sospend|stop|bocci|proib|fermat)/i],['rompe',/\b(cris[ie]|rott|romp|croll|spacc|fallisc|fallit|divis)/i],['unisce',/\b(accord|allean|fusion|unisc|insieme|intesa|pace)/i],['scontro',/\b(scontr|contro|sfid|rival|guerra comm|duell)/i],['cattura',/\b(riprend|recuper|cattur|arrest|sequestr|ritrova)/i],['chiude',/\b(chiu[ds]|serrat|stop ai)/i],['apre',/\b(apr[eio]|apert|inaugur|debutt|lanci)/i],['diffonde',/\b(diffond|contag|epidemi|espand|ovunque|diffus)/i],['manca',/\b(manc|carenz|scars|perd|spar)/i],['ignoto',/\b(mister|sconosci|ignot|da verificare|non si sa|contes)/i],['parte',/\b(lasci|addio|dimission|esc[eo]|part[eo]no|fug)/i],['arriva',/\b(arriv|entra|torn|sbarc|raggiung)/i]];
+const GRAVE=/\b(mort|vittim|ferit|uccis|strage|suicid|malat|cancro|abus|attentat|bombard)/i;
+function leggi(o,suggerisci){
+  const T=o.titolo||'',tutto=[T,...(o.fatto||[])].join(' '),chi=oggettoPer(o.nome||'')||(SIN.find(([,x])=>x.test(T))||[])[0]||(SIN.find(([,x])=>x.test(tutto))||[])[0];
+  if(!chi)return null;const q=tutto.match(VERBI[0][1]);
+  const base={tipo:'idea',chi,automatica:true,...(GRAVE.test(tutto)?{tono:'sobrio'}:{})};
+  if(q&&+q[2]>+q[1]&&+q[2]<=200)return {...base,gesto:'quota',n:+q[1],su:+q[2],numero:`${q[1]} su ${q[2]}`};
+  const p=T.match(/(\d+(?:[.,]\d+)?)\s?%/);if(p){const v=parseFloat(p[1].replace(/\.(?=\d{3})/g,'').replace(',','.')),giu=/\b(cal|scend|giù|men|perd|taglia|ridu)/i.test(T);if(/\b(su|sal|cresc|aument|più|cal|scend|giù|men|taglia|ridu|corr)/i.test(T)&&v>0&&(!giu||v<100))return {...base,gesto:'cresce',da:100,a:giu?100-v:100+v,numero:(giu?'-':'+')+p[1]+'%'}}
+  if(!suggerisci)return null;
+  const g=VERBI.slice(1).filter(([k])=>k!=='manca').find(([,x])=>x.test(T));return g?{...base,gesto:g[0]}:null;
+}
+
 const draw=(o,t)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=bg===K?Y:K;
-  try{return (G[d.tipo]||G.numero)(t,{...d,bg},c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===O&&d.tipo!=='nave'?K:'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return ''}};
-return {P,K,Y,O,FONDI,OGG,draw};
+  try{return (G[d.tipo]||G.numero)(t,Object.assign(d,{bg,seme:o.filo||o.titolo}),c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===O&&d.tipo!=='nave'?K:'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return ''}};
+return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi};
 })();
