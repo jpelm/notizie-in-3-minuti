@@ -36,6 +36,23 @@ def fonti(s, err, q):
 def tutto(s):
     return ' '.join(str(s.get(k) or '') if not isinstance(s.get(k), list) else ' '.join(map(str, s[k])) for k in ('titolo', 'fatto', 'cambiato', 'conta', 'analisi', 'numeri', 'dettagli', 'sappiamo', 'non_sappiamo', 'limiti'))
 
+NUM = re.compile(r'\d+(?:[.,:]\d+)*')
+MESI = 'gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre'
+def cifre(t): return {n for n in NUM.findall(re.sub(rf'\d+°? (?:e \d+ )?(?:{MESI})', '', str(t))) if not re.fullmatch(r'(19|20)\d\d', n) and (len(n) > 2 or int(n) > 12)}
+
+def testo_intero(s, err, avv, q):
+    """Frasi tagliate, e numeri dell'analisi che non compaiono tra i dati della notizia."""
+    for k in ('conta', 'analisi', 'sappiamo', 'non_sappiamo', 'limiti', 'fatto', 'per_te', 'dettagli'):
+        for t in ([s[k]] if isinstance(s.get(k), str) else s.get(k) or []):
+            t = str(t).strip()
+            if t and (t[-1] not in '.!?»"”)' or re.search(r'[,;:]\.|\.\.(?!\.)|\s\.$', t)): err(q + f'"{k}" sembra tagliato: ...{t[-40:]}')
+            elif k in ('analisi', 'dettagli') and len(re.split(r'(?<=[.!?])\s+', t)[-1].split()) < 3: err(q + f'"{k}" finisce con una frase troppo corta, forse tagliata: ...{t[-40:]}')
+    base = ' '.join(str(s.get(k) or '') for k in ('titolo', 'cambiato', 'fatto', 'numeri', 'sappiamo', 'dettagli'))
+    fuori = sorted(cifre(s.get('analisi')) - cifre(base))
+    if fuori: avv(q + f'numeri solo nell\'analisi ({", ".join(fuori)}): ricontrollali sulla fonte e riportali in "numeri", oppure toglili')
+    ori = [f.get('origine') or f.get('nome') for f in s.get('fonti') or []]
+    if len(ori) > 1 and len(set(ori)) == 1 and 'limiti' not in s and s.get('stato') != 'Da verificare': err(q + f'tutte le fonti hanno la stessa origine ({ori[0]}): "stato" deve essere "Da verificare"')
+
 def lunghezze(s, avv, q, lo=40, hi=70):
     n = parole(s.get('analisi') or '')
     if not lo <= n <= hi: avv(q + f'analisi di {n} parole: da {lo} a {hi}, meno solo se le fonti non bastano')
@@ -129,7 +146,7 @@ def controlla(p):
         g = s.get('guardare') or {}
         if not g.get('testo'): err(q + 'manca "guardare.testo"'); continue
         if g.get('data') is not None and not data_ok(g['data']): err(q + '"guardare.data" deve essere AAAA-MM-GG oppure null')
-        if p.stem > '2026-12-26': lunghezze(s, avv, q, 80, 120)
+        if p.stem > '2026-12-26': lunghezze(s, avv, q, 80, 120); testo_intero(s, err, avv, q)
         w = parole(*s['fatto'], *s['per_te'], s.get('conta') or '', g['testo'])
         if s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
         if w > 85: err(q + f'{w} parole: il massimo e\' 85')
@@ -149,7 +166,7 @@ def controlla(p):
             if s.get('grafica'): grafica(s['grafica'], err, q, tutto(s))
             if gruppo == 'altre' and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
             if gruppo == 'altre' and not s.get('cambiato'): err(q + 'manca "cambiato"')
-            if p.stem > '2026-12-26': lunghezze(s, avv, q)
+            if p.stem > '2026-12-26': lunghezze(s, avv, q); testo_intero(s, err, avv, q)
             fonti(s, err, q)
     tot = len(st) + len(e.get('altre') or []) + len(e.get('approfondimenti') or [])
     if p.stem > '2026-12-26':
@@ -161,6 +178,8 @@ def controlla(p):
         tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
         tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte]
         if tipi.count(None) > 4: avv(f'{tipi.count(None)} notizie senza grafica: meglio non piu\' di 4')
+        dv = sum(s.get('stato') == 'Da verificare' for s in tutte)
+        if dv > 5: avv(f'{dv} notizie "Da verificare": cerca altre conferme prima di pubblicare')
         ges = [(s.get('grafica') or {}).get('gesto') for s in tutte]
         coppie = [(g['gesto'], str(g.get('chi'))) for s in tutte if (g := s.get('grafica') or {}).get('gesto')]
         for x in set(coppie):
