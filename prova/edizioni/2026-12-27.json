@@ -218,7 +218,7 @@
         {
           "nome": "Xinhua",
           "url": "https://peoplesdaily.pdnews.cn/world/er/30053857681",
-          "orientamento": null
+          "orientamento": "Fonte primaria"
         },
         {
           "nome": "The Business Standard",
@@ -592,7 +592,7 @@
         {
           "nome": "Xinhua",
           "url": "https://en.ce.cn/main/latest/202612/t20261225_3342058.shtml",
-          "orientamento": "Neutrale"
+          "orientamento": "Fonte primaria"
         },
         {
           "nome": "Potok Media",
@@ -759,7 +759,7 @@
         {
           "nome": "OE Digital",
           "url": "https://energynews.oedigital.com/mineral-resources/2026/12/25/shanghai-copper-posts-weekly-gain-as-chile-mine-halt-tightens-supply",
-          "orientamento": null
+          "orientamento": "Neutrale"
         }
       ],
       "verifica": "Comunicazione aziendale e prezzi di mercato",
