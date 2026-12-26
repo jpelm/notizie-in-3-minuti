@@ -25,6 +25,11 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
 | `storie` | 6 storie (ammesse da 5 a 7), dalla più importante |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
+| `altre` | Le altre notizie rilevanti, di solito 4: stessi campi delle storie, senza `per_te`, `guardare` e `grafica` |
+| `approfondimenti` | Di solito 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo` |
+| `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca |
+
+**La lettura veloce è breve, l'analisi no.** Il lavoro di ricerca, confronto e bias va tutto conservato: compare nell'approfondimento e in "Tutta l'edizione".
 
 Per ogni storia:
 
@@ -33,7 +38,13 @@ Per ogni storia:
 | `filo` | Codice stabile della vicenda, per esempio `cina-ai`. **Se la storia continua, usa lo stesso codice**: chi la segue viene avvisato |
 | `nome` | Etichetta breve, massimo 14 caratteri |
 | `titolo` | Massimo 62 caratteri. Se la storia continua, dice cosa è cambiato |
+| `stato` | `Nuovo`, `Aggiornamento` o `Da verificare` |
+| `cambiato` | Cosa è cambiato rispetto a prima |
 | `fatto` | Elenco di frasi: cosa è successo |
+| `conta` | Perché conta, in una frase. Compare nella lettura veloce |
+| `analisi` | Perché conta, per esteso: conseguenze, attori, scenari. Solo nell'approfondimento |
+| `numeri` | Elenco dei dati chiave |
+| `verifica` | Quanto sono solide e indipendenti le fonti. Senza punto finale |
 | `per_te` | Conseguenza concreta. Se non cambia nulla, scrivilo. Niente consigli di investimento |
 | `guardare.testo` | Un solo segnale da tenere d'occhio, comprensibile anche fuori dalla storia |
 | `guardare.data` | Data del segnale (`AAAA-MM-GG`), oppure `null` se non esiste |
@@ -42,7 +53,7 @@ Per ogni storia:
 | `fonti` | `nome`, `url` dell'articolo esatto, `orientamento`: `Neutrale`, `Sinistra`, `Destra`, `Fonte primaria` o `null` |
 | `grafica` | Un modello tra quelli qui sotto |
 
-`fatto`, `per_te` e `guardare.testo` insieme: circa 55 parole, massimo 75.
+`fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
 
 ## Grafiche
 
@@ -62,6 +73,8 @@ Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per
 
 ## Regole che non si negoziano
 
+- Elenca tutte le fonti consultate: la barra del bias si calcola da `orientamento`, niente percentuali.
+- Con poche fonti non dire che una parte ignora la notizia. Di' solo quali voci mancano tra quelle consultate.
 - Ogni numero, data e citazione compare in una delle fonti elencate.
 - Se le fonti si contraddicono, va scritto in `non_sappiamo`.
 - Non inventare rotte, luoghi o valori per riempire una grafica.

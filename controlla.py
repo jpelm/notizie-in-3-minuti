@@ -7,6 +7,7 @@ DIR = pathlib.Path(__file__).parent / 'edizioni'
 OBBL = {'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
+STATI = {'Nuovo', 'Aggiornamento', 'Da verificare'}
 errori, avvisi = [], []
 parole = lambda *t: sum(len(x.split()) for x in t)
 
@@ -15,6 +16,12 @@ def data_ok(s):
     except (TypeError, ValueError): return False
 
 def frasi(v): return isinstance(v, list) and bool(v) and all(isinstance(x, str) and x.strip() for x in v)
+
+def fonti(s, err, q):
+    if not s.get('fonti'): err(q + 'serve almeno una fonte')
+    for f in s.get('fonti') or []:
+        if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
+        if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
 
 def controlla(p):
     err = lambda m: errori.append(f'{p.name}: {m}')
@@ -33,23 +40,20 @@ def controlla(p):
         if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or ''): err(q + '"filo" ammette solo lettere minuscole, numeri e trattini')
         if s.get('filo') in visti: err(q + 'filo ripetuto')
         visti.add(s.get('filo'))
-        for k in ('nome', 'titolo', 'sappiamo', 'non_sappiamo'):
+        for k in ('nome', 'titolo', 'conta', 'analisi', 'cambiato', 'verifica', 'sappiamo', 'non_sappiamo'):
             if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
-        manca = [k for k in ('fatto', 'per_te', 'dettagli') if not frasi(s.get(k))]
+        manca = [k for k in ('fatto', 'per_te', 'dettagli', 'numeri') if not frasi(s.get(k))]
         if manca: err(q + f'servono elenchi di frasi in {manca}'); continue
         g = s.get('guardare') or {}
         if not g.get('testo'): err(q + 'manca "guardare.testo"'); continue
         if g.get('data') is not None and not data_ok(g['data']): err(q + '"guardare.data" deve essere AAAA-MM-GG oppure null')
-        w = parole(*s['fatto'], *s['per_te'], g['testo'])
-        if w > 75: err(q + f'{w} parole: il massimo e\' 75')
-        elif w > 65: avv(q + f'{w} parole: meglio sotto 65')
+        w = parole(*s['fatto'], *s['per_te'], s.get('conta') or '', g['testo'])
+        if s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
+        if w > 85: err(q + f'{w} parole: il massimo e\' 85')
+        elif w > 78: avv(q + f'{w} parole: meglio sotto 78')
         if len(s.get('titolo') or '') > 62: avv(q + 'titolo oltre 62 caratteri')
         if len(s.get('nome') or '') > 14: avv(q + 'nome oltre 14 caratteri')
-        fo = s.get('fonti') or []
-        if not fo: err(q + 'serve almeno una fonte')
-        for f in fo:
-            if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
-            if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
+        fonti(s, err, q)
         g = s.get('grafica') or {}
         if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); continue
         for k in OBBL[g['tipo']] + ['descrizione']:
@@ -58,6 +62,20 @@ def controlla(p):
         if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
         if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
         if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
+
+    for gruppo, campi in (('altre', ('sappiamo', 'non_sappiamo')), ('approfondimenti', ('limiti',))):
+        for s in e.get(gruppo) or []:
+            q = f'{gruppo} ({s.get("filo")}): '
+            if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or '') or s['filo'] in visti: err(q + '"filo" assente, non valido o ripetuto')
+            visti.add(s.get('filo'))
+            for k in ('nome', 'titolo', 'conta', 'analisi', 'verifica') + campi:
+                if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
+            if not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
+            fonti(s, err, q)
+    if not e.get('altre'): avv('nessuna notizia in "altre"')
+    if not e.get('approfondimenti'): avv('nessun approfondimento')
+    b = e.get('blindspot')
+    if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 
 ed = sorted(p for p in DIR.glob('*.json') if p.name != 'indice.json')
 for p in ed:
