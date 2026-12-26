@@ -1,6 +1,6 @@
 # Istruzioni per chi scrive l'edizione
 
-Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i file dentro `edizioni/`. Tutto il resto (`index.html`, `app.js`, `grafiche.js`, `grafiche.html`, `controlla.py`, queste istruzioni) non si tocca e non si rigenera: se qualcosa non va, segnalalo a Jacopo.
+Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i file dentro `edizioni/`. Le immagini per Instagram stanno in `caroselli/` e si creano solo con `carosello.py`: le regole sono in `CAROSELLI.md`. Tutto il resto (`index.html`, `app.js`, `grafiche.js`, `grafiche.html`, `controlla.py`, queste istruzioni) non si tocca e non si rigenera: se qualcosa non va, segnalalo a Jacopo.
 
 ## Ogni giorno, entro le 8:00
 
