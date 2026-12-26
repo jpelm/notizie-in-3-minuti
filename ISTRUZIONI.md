@@ -1,6 +1,6 @@
 # Istruzioni per chi scrive l'edizione
 
-Ogni mattina **si crea un solo file di contenuti**. `index.html` e `app.js` non si toccano e non si rigenerano.
+Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i file dentro `edizioni/`. Tutto il resto (`index.html`, `app.js`, `grafiche.js`, `grafiche.html`, `controlla.py`, queste istruzioni) non si tocca e non si rigenera: se qualcosa non va, segnalalo a Jacopo.
 
 ## Ogni giorno, entro le 8:00
 
@@ -8,7 +8,13 @@ Ogni mattina **si crea un solo file di contenuti**. `index.html` e `app.js` non 
 2. Crea `edizioni/AAAA-MM-GG.json`. Usa come modello `edizioni/2026-12-26.json`.
 3. Esegui `python3 controlla.py`: verifica il file e aggiorna `edizioni/indice.json`.
    Se non puoi eseguirlo, aggiungi a mano la nuova data in cima a `indice.json`.
-4. Se ci sono errori, correggili. Poi pubblica solo i file dentro `edizioni/`.
+4. **Con un `ERRORE` non si pubblica.** Correggi e ripeti. Gli `AVVISO` si leggono uno per uno: si correggono, oppure si spiega il motivo nella conferma.
+5. Pubblica su `main` i due file: la nuova edizione e `indice.json`.
+6. Dopo qualche minuto apri il sito e controlla che la copertina mostri la data di oggi. Poi manda la conferma in chat.
+
+**Se non riesci a finire in tempo,** pubblica meno notizie ma verificate, senza scendere sotto 15. Se non arrivi a 15 non pubblicare: resta online l'edizione di ieri, con la sua data. Avvisa Jacopo.
+
+**Se scopri un errore dopo la pubblicazione,** correggilo subito nello stesso file, ripeti il controllo e segnalalo a Jacopo.
 
 Le edizioni vecchie non si cancellano: formano l'archivio.
 
@@ -65,7 +71,7 @@ Per ogni storia:
 
 ## L'analisi: qui serve sostanza
 
-`analisi`: da 80 a 120 parole nelle storie, da 40 a 70 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 60 parole ciascuno. L'edizione del 26 dicembre è più corta: vale come modello per i campi, non per la lunghezza.
+`analisi`: da 80 a 120 parole nelle storie, da 40 a 70 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 60 parole ciascuno. Nell'edizione del 26 dicembre i modelli da seguire sono `nexi`, `manovra`, `dazi-usa-cina` ed `ebola-congo`. Le altre analisi sono più corte del dovuto.
 
 Una buona analisi risponde ad almeno tre di queste domande:
 
@@ -156,10 +162,11 @@ Riquadro 400 x 220, con 0,0 in alto a sinistra. Campi: `tipo: "scena"`, `fondo`,
 {"tipo": "scena", "fondo": "nero", "idea": "Due bracci prendono il razzo al volo.",
  "descrizione": "Un razzo scende e i bracci di una torre lo afferrano",
  "elementi": [
-  {"cosa": "razzo", "x": 236, "y": 112, "misura": 150, "da": {"y": -90}, "quando": [0, 0.28]},
-  {"cosa": "rettangolo", "x": 270, "y": 100, "largo": 116, "alto": 11, "colore": "giallo", "da": {"x": 330}, "quando": [0.2, 0.32]}]}
+  {"cosa": "razzo", "colore": "arancio", "x": 236, "y": 112, "misura": 150, "da": {"y": -90}, "quando": [0, 0.28]},
+  {"cosa": "rettangolo", "x": 270, "y": 100, "largo": 116, "alto": 11, "colore": "carta", "da": {"x": 330}, "quando": [0.2, 0.32]}]}
 ```
 
+- Almeno un elemento è `arancio`: è ciò che cambia.
 - I valori principali dicono **come finisce**. `da` dice come inizia. `quando` va da 0 a 1 sul tempo della storia: chiudi entro 0.45. Per un secondo movimento: `poi` e `quando_poi`.
 - Si possono animare `x`, `y`, `misura`, `gira`, `opaco`, `largo`, `alto`, `accesi`, `traccia`.
 - `colore` e `interno`: `carta`, `nero`, `giallo`, `arancio`, `grigio`. Gli elementi si disegnano nell'ordine scritto.
@@ -183,13 +190,29 @@ Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alte
 | `foto` | La foto racconta meglio di tutto | `url`, `credito`. Solo foto che possiamo usare |
 | `numero` | Nessun altro modello è adatto | `numero`, `testo` |
 
+## Fonti e orientamento
+
+- Almeno 2 fonti indipendenti per notizia, meglio 3 o 4. Con una sola, `stato` è `Da verificare` e il limite va scritto in `non_sappiamo`. Gli approfondimenti possono avere solo la fonte primaria.
+- Due testate che riprendono la stessa agenzia contano come una: scrivilo in `verifica`.
+- Apri ogni `url` prima di usarlo: deve portare all'articolo, non alla home.
+- Scrivi con parole tue. Citazioni brevi, tra virgolette e attribuite.
+
+`orientamento` descrive la testata, non il singolo articolo:
+
+- `Fonte primaria`: governo, azienda, tribunale, ente o studio che parla di sé. Le aziende e i governi hanno interessi: dillo in `verifica`.
+- `Neutrale`: agenzie di stampa (Reuters, AP, AFP, ANSA, AGI, Adnkronos) e testate senza una linea politica riconosciuta.
+- `Sinistra` o `Destra`: solo se la collocazione è riconosciuta da classificazioni pubbliche.
+- `null`: in tutti gli altri casi. **Nel dubbio, `null`.** Il sito scrive "non classificata".
+
+La stessa testata ha sempre lo stesso orientamento: prima di assegnarlo guarda le edizioni precedenti.
+
 ## Prima la notizia, poi l'effetto
 
 La grafica accompagna, non sostituisce. Il testo è sempre visibile subito, nessuna notizia è nascosta dietro un gioco e nessuna si taglia perché manca una bella immagine. Se devi scegliere dove mettere il tempo: prima le fonti, poi l'analisi, poi la grafica.
 
 ## Cosa resta fuori dall'edizione
 
-Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione.
+Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione. Aggiungi anche le testate di cui hai assegnato l'orientamento per la prima volta.
 
 ## Regole che non si negoziano
 

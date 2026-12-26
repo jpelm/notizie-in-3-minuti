@@ -37,7 +37,9 @@ const VOCE=k=>VOCI.findIndex(v=>v[0]===k),sigla=n=>{const p=n.replace(/^(The|Il|
 const logo=f=>{let d='';try{d=new URL(f.url).hostname.replace(/^www\./,'')}catch{}return `<span class="logo ${VOCI[VOCE(f.orientamento)]?.[1]||''}" title="${esc(f.nome)}${f.orientamento?', '+esc(f.orientamento.toLowerCase()):''}"><b>${esc(sigla(f.nome))}</b>${d?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=64" alt="" referrerpolicy="no-referrer">`:''}</span>`};
 const ordinate=o=>[...o.fonti].sort((x,y)=>(VOCE(x.orientamento)+5)%5-(VOCE(y.orientamento)+5)%5);
 const loghi=(o,max=6)=>{const L=ordinate(o);return `<span class="loghi" aria-hidden="true">${L.slice(0,max).map(logo).join('')}${L.length>max?`<span class="logo"><b>+${L.length-max}</b></span>`:''}</span>`};
-document.addEventListener('error',e=>{if(e.target.matches?.('.logo img'))e.target.remove()},true);
+document.addEventListener('error',e=>{const x=e.target;if(x.matches?.('.logo img'))x.remove();
+  /* foto che non arriva: resta il nome in grande */
+  if(x.matches?.('#pic image')&&D[i]){const o=D[i].o;o.grafica={tipo:'titolo',fondo:o.grafica.fondo,nome:o.nome,descrizione:o.titolo};svg.dataset.k='';$('credit').textContent='';svg.setAttribute('preserveAspectRatio','xMidYMid meet');paint()}},true);
 const apre=(titolo)=>({titolo,grafica:{tipo:'apertura',fondo:'nero',nomi:S.map(o=>o.nome),descrizione:'I temi di oggi: '+S.map(o=>o.nome).join(', ')}});
 const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>tutte().map(story)};
 const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
@@ -248,12 +250,16 @@ function tick(t){
   requestAnimationFrame(tick);
 }
 
+const integra=e=>{const T=x=>typeof x==='string'&&x,L=x=>Array.isArray(x)&&x.length&&x.every(T),ok=s=>T(s.filo)&&T(s.nome)&&T(s.titolo)&&L(s.fatto)&&Array.isArray(s.fonti);
+  if(!T(e.data)||!T(e.apertura?.titolo)||!L(e.apertura.frasi)||!L(e.da_raccontare)||!e.storie?.length||!e.storie.every(s=>ok(s)&&L(s.per_te)&&T(s.guardare?.testo))||![...(e.altre||[]),...(e.approfondimenti||[])].every(ok))throw Error('campi mancanti');return e};
 /* Avvio: ultima edizione, oppure quella e la storia indicate dal link (AAAA-MM-GG_filo) */
 async function boot(q,filo){
   $('note').textContent='Carico l\'edizione...';
   try{
     INDICE=(await get('edizioni/indice.json')).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)).sort().reverse();
-    const e=await get(`edizioni/${INDICE.includes(q)?q:INDICE[0]}.json`);
+    /* se l'edizione piu' recente e' rotta si usa la precedente: meglio ieri che niente */
+    let e=null;for(const d of [...(INDICE.includes(q)?[q]:[]),...INDICE]){try{e=integra(await get(`edizioni/${d}.json`));break}catch(x){console.error('Edizione '+d+' non valida',x)}}
+    if(!e)throw Error('nessuna edizione valida');
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
     S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;

@@ -26,6 +26,9 @@ def frasi(v): return isinstance(v, list) and bool(v) and all(isinstance(x, str) 
 
 def fonti(s, err, q):
     if not s.get('fonti'): err(q + 'serve almeno una fonte')
+    if len(s.get('fonti') or []) == 1 and 'limiti' not in s and s.get('stato') != 'Da verificare': err(q + 'una sola fonte: "stato" deve essere "Da verificare"')
+    viste = [f.get('url') for f in s.get('fonti') or []]
+    if len(viste) != len(set(viste)): err(q + 'la stessa fonte compare due volte')
     for f in s.get('fonti') or []:
         if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
         if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
@@ -161,10 +164,23 @@ def controlla(p):
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 
+def coerenza(file):
+    """La stessa testata deve avere sempre lo stesso orientamento, tra notizie ed edizioni."""
+    noti = {}
+    for p in file:
+        e = json.loads(p.read_text('utf-8'))
+        for s in (e.get('storie') or []) + (e.get('altre') or []) + (e.get('approfondimenti') or []):
+            for f in s.get('fonti') or []:
+                n, o = f.get('nome'), f.get('orientamento')
+                if n in noti and noti[n][0] != o: errori.append(f'{p.name}: "{n}" e\' {o} in {s.get("filo")}, ma {noti[n][0]} in {noti[n][1]}')
+                noti.setdefault(n, (o, f'{p.stem}, {s.get("filo")}'))
+
 ed = sorted(p for p in DIR.glob('*.json') if p.name != 'indice.json')
 for p in ed:
     try: controlla(p)
     except Exception as x: errori.append(f'{p.name}: non leggibile ({x})')
+try: coerenza(ed)
+except Exception as x: errori.append(f'orientamenti non controllabili ({x})')
 for x in avvisi: print('AVVISO ', x)
 for x in errori: print('ERRORE ', x)
 if errori or not ed: sys.exit('Non pubblicare: correggi gli errori.')
