@@ -51,7 +51,7 @@ def testo_intero(s, err, avv, q):
     fuori = sorted(cifre(s.get('analisi')) - cifre(base))
     if fuori: avv(q + f'numeri solo nell\'analisi ({", ".join(fuori)}): ricontrollali sulla fonte e riportali in "numeri", oppure toglili')
     ori = [f.get('origine') or f.get('nome') for f in s.get('fonti') or []]
-    if len(ori) > 1 and len(set(ori)) == 1 and 'limiti' not in s and s.get('stato') != 'Da verificare': err(q + f'tutte le fonti hanno la stessa origine ({ori[0]}): "stato" deve essere "Da verificare"')
+    if len(ori) > 1 and len(set(ori)) == 1 and 'limiti' not in s and s.get('stato') != 'Da verificare' and not any(f.get('orientamento') == 'Fonte primaria' for f in s['fonti']): err(q + f'tutte le fonti hanno la stessa origine ({ori[0]}): "stato" deve essere "Da verificare"')
 
 def lunghezze(s, avv, q, lo=40, hi=70):
     n = parole(s.get('analisi') or '')

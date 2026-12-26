@@ -247,7 +247,7 @@ Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alte
 
 - Almeno 2 fonti indipendenti per notizia, meglio 3 o 4. Con una sola, `stato` è `Da verificare` e il limite va scritto in `non_sappiamo`. Gli approfondimenti possono avere solo la fonte primaria.
 - Due testate che riprendono la stessa agenzia contano come una: `stato` è `Da verificare`, anche se i link sono due. Scrivi in `origine` da dove viene il fatto, per esempio `"origine": "AP"`: il controllo lo usa.
-- Se il fatto è un annuncio di chi parla di sé (un'azienda sul proprio incidente, un governo su una propria legge), l'annuncio basta a dire **che lo ha detto**. Non basta a dire che è vero.
+- Se il fatto è un annuncio di chi parla di sé (un'azienda sul proprio incidente, un governo su una propria legge), l'annuncio basta a dire **che lo ha detto**. Non basta a dire che è vero. In questi casi elenca la nota originale come `Fonte primaria`: lo `stato` resta normale, e il testo dice "secondo l'azienda".
 - **`Da verificare` significa che la conferma non esiste, non che non l'hai cercata.** Prima di usarlo cerca altre due testate. Se sono più di 5 in un'edizione, la ricerca non è finita.
 - **Risali all'originale.** Cita l'agenzia, la testata nota o l'ente che ha dato la notizia, non il sito che la riassume. Se non riesci ad aprire l'originale, dillo in `verifica`. Ogni storia ha almeno una fonte di questo tipo.
 - **Prima le persone.** Se una notizia coinvolge vite umane, morti e feriti stanno in `fatto`. Se i bilanci sono diversi, dillo.
