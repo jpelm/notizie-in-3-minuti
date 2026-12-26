@@ -82,6 +82,12 @@ Ogni passaggio poggia su una fonte elencata. Le deduzioni si presentano come tal
 
 L'immagine deve far capire la notizia **senza leggere il titolo**. Non si illustra l'argomento, si mostra **cosa cambia**. Gli argomenti sono infiniti, i modi in cui le cose cambiano no.
 
+### La legge dell'arancio
+
+**L'arancio è solo ciò che cambia oggi.** Il mondo è nero, giallo e carta. In ogni grafica un solo protagonista è arancio: i tre posti rimasti, il razzo ripreso, il punto dove sono arrivati i prezzi. Non è mai un fondo né una decorazione. A ogni notizia l'arancio lascia il numero in alto e diventa quel protagonista.
+
+Con `quota` e `resto: true` l'arancio va su ciò che manca, non su ciò che c'è: usalo quando la notizia è il vuoto.
+
 ### Come trovare l'idea
 
 1. **Riduci la notizia a una frase con un verbo concreto.** "Due bracci prendono il razzo al volo", non "successo per SpaceX".
@@ -117,7 +123,7 @@ Tu dici **che cosa succede, a chi e con quali numeri**. Il motore compone da sol
 
 | `gesto` | Quando | Oltre a `chi` |
 |---|---|---|
-| `quota` | n su tanti | `n`, `su`, `perde: true` se erano tutti |
+| `quota` | n su tanti | `n`, `su`, `perde: true` se erano tutti, `resto: true` se conta chi manca |
 | `cresce` | Un valore sale o scende | `da`, `a`, `valori: true` e `unita` per scriverli |
 | `livello` | Si riempie o si svuota | `da`, `a` in percentuale, oppure con `su` |
 | `supera` | Passa o non raggiunge un limite | `valore`, `limite`, `unita`, `nome_limite` |
@@ -136,7 +142,7 @@ Tu dici **che cosa succede, a chi e con quali numeri**. Il motore compone da sol
 
 - `chi` e `con`: un oggetto del catalogo, oppure `{"d": "..."}`, un tracciato disegnato per quella notizia in un riquadro 100 x 100 centrato su 0,0. Forma piena, riconoscibile dalla sagoma.
 - `numero` e `testo`: il dato grande in alto, facoltativi. `nome_chi` e `nome_con`: etichette, massimo 18 caratteri.
-- `tono: "sobrio"` **obbligatorio** con morti, feriti, violenza o malattia: niente impatti né accenti, solo una comparsa lenta.
+- `tono: "sobrio"` **obbligatorio** con guerra, morti, feriti, violenza o malattia, in ogni tipo di grafica: niente effetti d'ingresso, impatti o accenti.
 - **Ogni numero disegnato deve comparire nel testo della notizia**, altrimenti il controllo si ferma. Non inventare quantità per usare un gesto.
 - Prima di scegliere il gesto chiediti chi subisce l'azione: "il tribunale blocca i telefoni" ha `chi: "telefono"`.
 
@@ -163,7 +169,7 @@ Riquadro 400 x 220, con 0,0 in alto a sinistra. Campi: `tipo: "scena"`, `fondo`,
 
 ### Modelli pronti, quando il dato è già l'idea
 
-Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione`. Alterna i fondi e non usare lo stesso modello più di 3 volte per edizione.
+Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alterna i fondi e non usare lo stesso modello più di 3 volte per edizione.
 
 | `tipo` | Quando | Campi |
 |---|---|---|
@@ -176,6 +182,10 @@ Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione`. Al
 | `stop` | Divieti e blocchi | `numero`, `testo`, `oggetto`: `occhiali` oppure assente |
 | `foto` | La foto racconta meglio di tutto | `url`, `credito`. Solo foto che possiamo usare |
 | `numero` | Nessun altro modello è adatto | `numero`, `testo` |
+
+## Prima la notizia, poi l'effetto
+
+La grafica accompagna, non sostituisce. Il testo è sempre visibile subito, nessuna notizia è nascosta dietro un gioco e nessuna si taglia perché manca una bella immagine. Se devi scegliere dove mettere il tempo: prima le fonti, poi l'analisi, poi la grafica.
 
 ## Cosa resta fuori dall'edizione
 

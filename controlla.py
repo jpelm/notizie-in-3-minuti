@@ -67,6 +67,7 @@ def idea(g, err, q, testo):
 
 def scena(g, err, q):
     el = g.get('elementi') or []
+    if el and not any('arancio' in (x.get('colore'), x.get('interno')) for x in el): err(q + 'nessun elemento arancio: indica che cosa cambia oggi')
     if len(el) > 24: err(q + f'scena con {len(el)} elementi: massimo 24')
     for n, x in enumerate(el, 1):
         z = q + f'elemento {n} ({x.get("cosa")}): '
@@ -90,7 +91,7 @@ def grafica(g, err, q, testo=''):
         if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
     if g['tipo'] == 'scena': scena(g, err, q)
     if g['tipo'] == 'idea': idea(g, err, q, testo)
-    if g.get('fondo') not in ('nero', 'giallo', 'arancio'): err(q + 'fondo: nero, giallo o arancio')
+    if g.get('fondo') not in ('nero', 'giallo', 'carta'): err(q + 'fondo: nero, giallo o carta. L\'arancio indica solo cio\' che cambia')
     if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
     if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
     if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')

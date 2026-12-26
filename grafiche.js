@@ -3,7 +3,8 @@ const Grafiche=(()=>{
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* ---------- Grafiche: modelli disegnati da t (0..1), riempiti dai dati dell'edizione ---------- */
-const P='#f5f1e8',K='#111',Y='#ffd400',O='#ff4d00',FONDI={nero:K,giallo:Y,arancio:O};
+const P='#f5f1e8',K='#111',Y='#ffd400',O='#ff4d00',/* la legge: l'arancio e' SOLO cio' che cambia oggi. Per questo non e' mai un fondo: le vecchie edizioni passano a carta */
+FONDI={nero:K,giallo:Y,carta:P,arancio:P};
 const txt=(x,y,t,c,a='start',z=15,w=700)=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" style="font-size:${z}px;font-weight:${w}">${esc(t)}</text>`;
 const big=(t,c)=>txt(20,62,t,c,'start',Math.min(54,620/Math.max(1,String(t??'').length)),900);
 const sub=(t,c)=>t?txt(20,86,t,c,'start',Math.min(15,650/String(t).length)):'';
@@ -12,24 +13,24 @@ const num=(v,d)=>v.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFracti
 const dec=v=>(String(v).split('.')[1]||'').length;
 const G={
  /* d dati, c colore del testo, a colore d'accento, bg fondo */
- apertura(t,d,c){return d.nomi.map((x,i)=>{const k=clamp(t*8-i*.8),h=d.nomi.length>6?58:80,r=h+10,X=20+i%3*122,Yy=(d.nomi.length>6?14:26)+(i/3|0)*r;return `<g opacity="${k}"><rect x="${X}" y="${Yy}" width="116" height="${h}" fill="${[O,Y,P,Y,P,O,P,O,Y][i%9]}"/>${txt(X+9,Yy+h-12,x,K,'start',Math.min(18,178/x.length))}</g>`}).join('')},
+ apertura(t,d,c){return d.nomi.map((x,i)=>{const k=clamp(t*8-i*.8),h=d.nomi.length>6?58:80,r=h+10,X=20+i%3*122,Yy=(d.nomi.length>6?14:26)+(i/3|0)*r;return `<g opacity="${k}"><rect x="${X}" y="${Yy}" width="116" height="${h}" fill="${i===0?O:[Y,P][(i+(i/3|0))%2]}"/>${txt(X+9,Yy+h-12,x,K,'start',Math.min(18,178/x.length))}</g>`}).join('')},
  titolo(t,d,c){const w=String(d.nome).split(' '),z=Math.min(70,600/Math.max(...w.map(x=>x.length)),190/w.length);return w.map((x,i)=>txt(20,(220-z*(w.length-1))/2+z*.35+i*z,x,c,'start',z*clamp(.9+t*2,0,1),900)).join('')},
  numero:(t,d,c)=>big(d.numero,c)+sub(d.testo,c)+`<rect x="20" y="120" width="${360*clamp(t/.3)}" height="14" fill="${c}"/>`,
  foto:(t,d)=>/^https:\/\//.test(d.url)?`<image href="${esc(d.url)}" x="0" y="0" width="400" height="220" preserveAspectRatio="xMidYMid slice"/>`:'',
  rotta(t,d,c,a){const k=clamp(t/.45),Q=q=>[330-250*q,104+44*q-22*Math.sin(q*3)],[x,y]=Q(k),fine=k>=1;let p='M330 104',n=d.numero;for(let i=1;i<=30*k;i++)p+='L'+Q(i/30);
   if(d.ora&&d.minuti){const[h,m]=d.ora.split(':').map(Number),z=h*60+m+Math.round(d.minuti*k);n=(fine?'circa ':'')+String((z/60|0)%24).padStart(2,'0')+':'+String(z%60).padStart(2,'0')}
-  return `<path d="M300-300V520" stroke="${a}" stroke-width="2" stroke-dasharray="3 8"/>${txt(292,208,d.confine,a,'end')}${big(n,c)}<path d="${p}L${x} ${y}" fill="none" stroke="${d.fondo==='arancio'?K:O}" stroke-width="5"/>${fine?burst(x,y,clamp((t-.45)/.05),a)+txt(128,y+6,d.esito,c):`<circle cx="${x}" cy="${y}" r="9" fill="${c}"/>`}`},
+  return `<path d="M300-300V520" stroke="${c}" stroke-width="2" stroke-dasharray="3 8"/>${txt(292,208,d.confine,c,'end')}${big(n,c)}<path d="${p}L${x} ${y}" fill="none" stroke="${O}" stroke-width="5"/>${fine?burst(x,y,clamp((t-.45)/.05),a)+txt(128,y+6,d.esito,c):`<circle cx="${x}" cy="${y}" r="9" fill="${c}"/>`}`},
  svolta(t,d,c){const e=clamp(t/.4)*640-200,a=[[-200,130],[270,130],[282,60],[294,178],[308,38],[322,186],[338,72],[352,156],[366,96],[380,130],[440,130]];let p='M-200 130';
   for(let i=1;i<a.length;i++){const[u,v]=a[i-1],[x,y]=a[i];if(e>=x)p+=`L${x} ${y}`;else{p+=`L${e} ${v+(y-v)*(e-u)/(x-u)}`;break}}
-  const s=e<220?d.prima:d.dopo;return big(s[0],c)+sub(s[1],c)+(e>220?`<path d="M220 104V156" stroke="${c}" stroke-width="3"/>`:'')+`<path d="${p}" fill="none" stroke="${e>270&&d.fondo!=='arancio'?(d.fondo==='nero'?O:'#d93a00'):c}" stroke-width="7" stroke-linejoin="round"/>`+(e>300?txt(390,208,d.evento,c,'end'):'')},
+  const s=e<220?d.prima:d.dopo;return big(s[0],c)+sub(s[1],c)+(e>220?`<path d="M220 104V156" stroke="${c}" stroke-width="3"/>`:'')+`<path d="${p}" fill="none" stroke="${c}" stroke-width="7" stroke-linejoin="round"/>`+(e>270?`<path d="M270 130${p.split('L').slice(2).map(x=>'L'+x).join('')}" fill="none" stroke="${O}" stroke-width="7" stroke-linejoin="round"/>`:'')+(e>300?txt(390,208,d.evento,c,'end'):'')},
  nave(t,d,c){const k=clamp(t/.3),x=70*(1-k),sea=d.fondo==='nero'?'#333':K;
-  return big(d.numero,c)+sub(d.testo,c)+`<rect x="-400" y="172" width="1200" height="400" fill="${sea}"/><g transform="translate(${-x} 0)"><path d="M120 140H350L332 176H136Z" fill="${sea}"/><path d="M140 108h34v32h-34zM190 126h22v14h-22zM224 126h22v14h-22zM258 126h22v14h-22z" fill="${P}"/></g>`+(d.colpita?(k>=1?burst(300,132,clamp((t-.3)/.05),d.fondo==='giallo'?O:Y):`<path d="M${460-160*k} ${60+72*k}l26-12" stroke="${c}" stroke-width="6"/>`):'')+txt(390,208,d.luogo,P,'end')},
+  return big(d.numero,c)+sub(d.testo,c)+`<rect x="-400" y="172" width="1200" height="400" fill="${sea}"/><g transform="translate(${-x} 0)"><path d="M120 140H350L332 176H136Z" fill="${sea}"/><path d="M140 108h34v32h-34zM190 126h22v14h-22zM224 126h22v14h-22zM258 126h22v14h-22z" fill="${P}"/></g>`+(d.colpita?(k>=1?burst(300,132,clamp((t-.3)/.05),O):`<path d="M${460-160*k} ${60+72*k}l26-12" stroke="${c}" stroke-width="6"/>`):'')+txt(390,208,d.luogo,P,'end')},
  stop(t,d,c,a){const k=clamp((t-.2)/.12),o=d.oggetto==='occhiali'?`<path d="M80 112h96l-8 62q-3 14-18 14h-42q-15 0-18-14zM224 112h96l-10 62q-3 14-18 14h-42q-15 0-18-14zM176 128q24-16 48 0M80 118L30 108M320 118l50-10"/>`:'<rect x="110" y="108" width="180" height="88"/>';
-  return big(d.numero,c)+sub(d.testo,c)+`<g fill="none" stroke="${c}" stroke-width="9" stroke-linejoin="round">${o}</g><path d="M40 200L${40+320*k} ${200-96*k}" stroke="${d.fondo==='arancio'?P:O}" stroke-width="${k?12:0}"/>`},
+  return big(d.numero,c)+sub(d.testo,c)+`<g fill="none" stroke="${c}" stroke-width="9" stroke-linejoin="round">${o}</g><path d="M40 200L${40+320*k} ${200-96*k}" stroke="${O}" stroke-width="${k?12:0}"/>`},
  giorni(t,d,c){const n=d.giorni.length,w=(360-(n-1)*9)/n,h=Math.min(84,w);return big(d.numero,c)+sub(d.testo,c)+d.giorni.map((g,i)=>{const k=clamp(t*9-i*.7),x=20+i*(w+9);return `<rect x="${x}" y="108" width="${w}" height="${h}" fill="none" stroke="${c}" stroke-width="4"/><rect x="${x}" y="${108+h*(1-k)}" width="${w}" height="${h*k}" fill="${c}"/>${txt(x+w/2,108+h*.66,g,k>.6?d.bg:c,'middle',h*.45,900)}`}).join('')},
  curva(t,d,c){const V=d.valori,R=d.riferimento,all=V.map(v=>v.v).concat(R?[R.v]:[]),lo=Math.min(...all),hi=Math.max(...all),y=v=>168-(v-lo)/(hi-lo||1)*121,X=i=>150+190*i/(V.length-1),q=clamp(t/.3)*(V.length-1),j=Math.min(V.length-2,q|0),e=q-j,v=V[j].v+(V[j+1].v-V[j].v)*e,x=X(j+e),D=Math.max(...V.map(z=>dec(z.v)));
   return (R?`<path d="M-300 ${y(R.v)}H700" stroke="${c}" stroke-width="2" stroke-dasharray="3 8"/>${txt(390,y(R.v)+(y(R.v)<60?-8:22),R.nome,c,'end')}`:'')+txt(20,62,num(v,D)+d.unita,c,'start',Math.min(54,190/(num(v,D)+d.unita).length*1.35),900)
-  +`<path d="M${X(0)} ${y(V[0].v)}${V.slice(1,j+1).map((z,i)=>`L${X(i+1)} ${y(z.v)}`).join('')}L${x} ${y(v)}" fill="none" stroke="${c}" stroke-width="7" stroke-linejoin="round"/><circle cx="${X(0)}" cy="${y(V[0].v)}" r="8" fill="${c}"/><circle cx="${x}" cy="${y(v)}" r="12" fill="${P}" stroke="${c}" stroke-width="5"/>`
+  +`<path d="M${X(0)} ${y(V[0].v)}${V.slice(1,j+1).map((z,i)=>`L${X(i+1)} ${y(z.v)}`).join('')}L${x} ${y(v)}" fill="none" stroke="${c}" stroke-width="7" stroke-linejoin="round"/><circle cx="${X(0)}" cy="${y(V[0].v)}" r="8" fill="${c}"/><circle cx="${x}" cy="${y(v)}" r="13" fill="${O}"/>`
   +txt(X(0),y(V[0].v)+(y(V[0].v)>150?-18:30),`${V[0].nome} ${num(V[0].v,D)}${d.unita}`,c,'middle')+(q>=V.length-1?txt(340,y(v)+(y(v)>150?-22:34),V.at(-1).nome,c,'middle'):'')},
  confronto(t,d,c){const m=Math.max(...d.voci.map(v=>v.v)),h=Math.min(56,180/d.voci.length);return d.voci.map((v,i)=>{const k=clamp(t/.3-i*.15),y=20+i*h;return `<rect x="20" y="${y+20}" width="${Math.max(2,270*v.v/m*k)}" height="${h-28}" fill="${c}"/>${txt(20,y+13,v.nome,c)}${txt(28+270*v.v/m*k,y+h-13,num(v.v,dec(v.v))+d.unita,c,'start',19,900)}`}).join('')}
 };
@@ -83,12 +84,12 @@ const OGG={
  spunta:(c)=>L('M-38 2L-10 30L40-30',c,16)
 };
 /* ---------- Scena: elementi con stato finale, stato iniziale ("da") e, se serve, uno successivo ("poi") ---------- */
-const TINTE={carta:P,nero:K,giallo:Y,arancio:O,grigio:'#8d887c'},liscio=k=>k*k*(3-2*k);
+const TINTE={carta:P,nero:K,giallo:Y,arancio:O,grigio:'#8d887c'},liscio=k=>k*k*(3-2*k),peso=k=>k>=1?1:1-Math.exp(-6.2*k)*Math.cos(7.5*k)*(1-k*k);
 const BASE={x:200,y:110,misura:80,gira:0,opaco:1,largo:80,alto:80,accesi:0,traccia:1,livello:1,avanza:0};
 let uid=0;
 function elemento(e,t,d,c){
-  const v={...BASE,...e},[q0,q1]=e.quando||[0,.35],k=liscio(clamp((t-q0)/(q1-q0||.01)));
-  for(const n in e.da||{})if(n in BASE)v[n]=e.da[n]+(v[n]-e.da[n])*k;
+  const v={...BASE,...e},[q0,q1]=e.quando||[0,.35],u0=clamp((t-q0)/(q1-q0||.01)),k=liscio(u0),kp=peso(u0);
+  for(const n in e.da||{})if(n in BASE)v[n]=e.da[n]+(v[n]-e.da[n])*(/^(x|y|gira|misura)$/.test(n)&&!e.sobrio?kp:k);v.misura=Math.max(0,v.misura);
   if(e.poi){const[p0,p1]=e.quando_poi||[.4,.55],j=liscio(clamp((t-p0)/(p1-p0||.01)));for(const n in e.poi)if(n in BASE)v[n]+=(e.poi[n]-v[n])*j}
   if(e.avanza!=null&&e.punti&&e.cosa!=='linea'){const p=e.punti,u=clamp(v.avanza,0,1)*(p.length-1),i=Math.min(p.length-2,u|0),w=u-i;v.x=p[i][0]+(p[i+1][0]-p[i][0])*w;v.y=p[i][1]+(p[i+1][1]-p[i][1])*w}
   const col=TINTE[e.colore]||(/^#/.test(e.colore||'')?e.colore:c),b=TINTE[e.interno]||d.bg,s=v.misura/100;let h='';
@@ -96,7 +97,7 @@ function elemento(e,t,d,c){
   if(e.cosa==='lampo')return v.misura>1?`<g transform="translate(${v.x} ${v.y}) scale(${v.misura/76})">${burst(0,0,1,col)}</g>`:'';
   if(e.cosa==='linea')return `<path ${e.relativa?`transform="translate(${v.x} ${v.y})"`:''} d="M${(e.punti||[]).map(p=>p.map(Number).join(' ')).join('L')}" pathLength="1" ${v.traccia<1?`stroke-dasharray="${Math.max(0,v.traccia)} 1"`:e.tratteggio?'stroke-dasharray=".012 .02"':''} opacity="${v.opaco}" fill="none" stroke="${col}" stroke-width="${+e.spessore||6}" stroke-linejoin="round"/>`;
   if(e.cosa==='griglia'){const r=e.righe||1,q=e.colonne||10,p=e.passo||18,n=Math.round(v.accesi),W=e.oggetto?.d?`<path d="${e.oggetto.d}" fill="${col}"/>`:OGG[e.oggetto]?OGG[e.oggetto](col,b):'';
-    for(let i=0;i<(e.totale||r*q);i++){const X=(i%q-(q-1)/2)*p,Z=((i/q|0)-(r-1)/2)*p,z=p*.78;h+=W?`<g opacity="${i<n?1:.22}" transform="translate(${X} ${Z}) scale(${z/100})">${W}</g>`:`<rect x="${X-z/2}" y="${Z-z/2}" width="${z}" height="${z}" fill="${i<n?col:'none'}" stroke="${col}" stroke-width="2"/>`}
+    for(let i=0;i<(e.totale||r*q);i++){const X=(i%q-(q-1)/2)*p,Z=((i/q|0)-(r-1)/2)*p,z=p*.78;h+=W?`<g opacity="${i<n?1:.22}" transform="translate(${X} ${Z}) scale(${z/100})">${W}</g>`:`<rect x="${X-z/2}" y="${Z-z/2}" width="${z}" height="${z}" fill="${i<n?col:e.resto&&n>=Math.round(e.accesi)?e.resto:'none'}" stroke="${i>=n&&e.resto&&n>=Math.round(e.accesi)?e.resto:col}" stroke-width="2"/>`}
     return `<g transform="translate(${v.x} ${v.y})" opacity="${v.opaco}">${h}</g>`}
   const f=e.vuoto?`fill="none" stroke="${col}" stroke-width="${(+e.spessore||5)}"`:`fill="${col}"`;
   if(e.cosa==='cerchio')h=`<circle r="${v.misura/2}" ${f}/>`;
@@ -125,24 +126,24 @@ const ente=(x,p)=>x&&x.d?{cosa:'tracciato',d:x.d,...p}:oggettoPer(x)?{cosa:ogget
 const griglia=(n,A)=>{let b={v:0};for(let q=1;q<=n;q++){const r=Math.ceil(n/q),p=Math.min(A.w/q,A.h/r),v=p*(n%q?1:1.22);if(v>b.v+.01)b={p,q,r,v}}return b};
 /* A spazio libero, z tinte (c forte, a accento, g tenue), r caso ripetibile, et etichetta sotto un punto */
 const GESTI={
- quota(d,A,r,z){const g=griglia(d.su,A),og=d.su<=40&&d.chi&&(d.chi.d?d.chi:oggettoPer(d.chi));return [{cosa:'griglia',x:A.x+A.w/2,y:A.y+A.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:d.su,accesi:d.n,oggetto:og||undefined,colore:z.a===O?z.c:z.a,da:{accesi:d.perde?d.su:0},quando:[.04,.36]}]},
+ quota(d,A,r,z){const g=griglia(d.su,A),og=d.su<=40&&d.chi&&(d.chi.d?d.chi:oggettoPer(d.chi));return [{cosa:'griglia',x:A.x+A.w/2,y:A.y+A.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:d.su,accesi:d.n,oggetto:og||undefined,colore:d.resto?z.c:z.a,resto:d.resto?z.a:undefined,da:{accesi:d.perde?d.su:0},quando:[.04,.36]}]},
  cresce(d,A,r,z,et){const k=d.a/d.da,su=k>=1,m=su?k:1/k;
   if(m>12){const n=Math.min(120,Math.round(m)),w=A.w*.2,B={x:A.x+w+18,y:A.y,w:A.w-w-18,h:A.h},g=griglia(n,B),one=Math.min(w,g.p),uno={cosa:'rettangolo',x:A.x+w/2,y:A.y+A.h/2,largo:one*.78,alto:one*.78,colore:z.c},tanti={cosa:'griglia',x:B.x+B.w/2,y:B.y+B.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:n,accesi:su?n:0,colore:z.a,da:{accesi:su?0:n},quando:[.08,.4]};return [uno,tanti]}
   const h=A.h*.94,big=Math.min(h,A.w*.46),min=big*Math.sqrt(1/m),[p,q]=su?[min,big]:[big,min],y0=A.y+A.h*.97;
-  if(su||d.valori)return [ente(d.chi,{x:A.x+A.w*.26,y:y0-p/2,misura:p,colore:z.g}),ente(d.chi,{x:A.x+A.w*.72,y:y0-q/2,misura:q,colore:z.c===K?z.c:z.a,da:{misura:p,y:y0-p/2,x:A.x+A.w*.26},quando:[.06,.34]}),...(d.valori?[et(fmt(d.da,d.unita),A.x+A.w*.26,y0+16),et(fmt(d.a,d.unita),A.x+A.w*.72,y0+16)]:[])];
-  const x=A.x+A.w/2,y=A.y+A.h/2;return [ente(d.chi,{x,y,misura:q,colore:z.c===K?z.c:z.a,da:{misura:p},quando:[.06,.34]}),{...ente(d.chi,{x,y,misura:p}),colore:z.c,opaco:.22}]},
+  if(su||d.valori)return [ente(d.chi,{x:A.x+A.w*.26,y:y0-p/2,misura:p,colore:z.g}),ente(d.chi,{x:A.x+A.w*.72,y:y0-q/2,misura:q,colore:z.a,da:{misura:p,y:y0-p/2,x:A.x+A.w*.26},quando:[.06,.34]}),...(d.valori?[et(fmt(d.da,d.unita),A.x+A.w*.26,y0+16),et(fmt(d.a,d.unita),A.x+A.w*.72,y0+16)]:[])];
+  const x=A.x+A.w/2,y=A.y+A.h/2;return [ente(d.chi,{x,y,misura:q,colore:z.a,da:{misura:p},quando:[.06,.34]}),{...ente(d.chi,{x,y,misura:p}),colore:z.c,opaco:.22}]},
  livello(d,A,r,z){const s=Math.min(A.h,A.w*.8),x=A.x+A.w/2,y=A.y+A.h/2,M=d.su||100;return [ente(d.chi,{x,y,misura:s,colore:z.g,opaco:.45}),ente(d.chi,{x,y,misura:s,colore:z.a,livello:d.a/M,da:{livello:d.da/M},quando:[.05,.38]})]},
  supera(d,A,r,z,et){const L=A.y+A.h*.5,k=clamp((d.valore-d.limite)/Math.abs(d.limite||1)*1.6,-.8,.8)||.3,s=A.h*.46,x=A.x+A.w*(.4+r()*.2),y=L-(k>0?s*.56+k*A.h*.06:-s*.56+k*A.h*.06);return [{cosa:'linea',punti:[[-300,L],[700,L]],spessore:4,tratteggio:true,colore:z.c},ente(d.chi,{x,y,misura:s,colore:z.a,da:{y:k>0?A.y+A.h+s:A.y-s},quando:[.05,.35]}),et(d.nome_limite||'Limite '+fmt(d.limite,d.unita),A.x+A.w-46,L+(k>0?20:-9))]},
  blocca(d,A,r,z){const v=r()<.5?1:-1,x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.62,A.w*.36);const muro=d.con?ente(d.con,{x:x+v*A.w*.25,y,misura:Math.min(A.h*.95,A.w*.42),colore:z.c}):{cosa:'rettangolo',x:x+v*A.w*.12,y,largo:22,alto:A.h*1.02,colore:z.c};
   return [{...muro,da:{y:-A.h},quando:[.04,.2]},ente(d.chi,{x:x-v*A.w*.27,y,misura:s,colore:z.a,specchio:v<0,gira:0,da:{x:x-v*(A.w*.5+s+60)},quando:[.1,.28],poi:{x:x-v*A.w*.33,gira:-7*v},quando_poi:[.28,.4]})]},
  passa(d,A,r,z){const v=r()<.5?1:-1,x=A.x+A.w/2,n=4,gap=Math.floor(r()*n),h=A.h/n,s=h*.9,el=[];for(let i=0;i<n;i++){const y=A.y+h*(i+.5);if(i!==gap)el.push({cosa:'rettangolo',x,y,largo:24,alto:h+1,colore:z.c});el.push(ente(d.chi,i===gap?{x:x+v*A.w*.3,y,misura:s,colore:z.a,specchio:v<0,da:{x:x-v*A.w*.75},quando:[.2,.44]}:{x:x-v*(s*.5+22),y,misura:s,colore:z.g,specchio:v<0,da:{x:x-v*A.w*.75},quando:[.04+i*.03,.2+i*.03]}))}return el},
- rompe(d,A,r,z){const s=Math.min(A.h,A.w*.6),x=A.x+A.w/2,y=A.y+A.h/2,g=s*.13;return [ente(d.chi,{x:x-g,y,misura:s,gira:-9,meta:'sx',colore:z.c,da:{x,gira:0},quando:[.18,.32]}),ente(d.chi,{x:x+g,y,misura:s,gira:9,meta:'dx',colore:z.c,da:{x,gira:0},quando:[.18,.32]})]},
+ rompe(d,A,r,z){const s=Math.min(A.h,A.w*.6),x=A.x+A.w/2,y=A.y+A.h/2,g=s*.13;return [ente(d.chi,{x:x-g,y,misura:s,gira:-9,meta:'sx',colore:z.c,da:{x,gira:0},quando:[.18,.32]}),ente(d.chi,{x:x+g,y,misura:s,gira:9,meta:'dx',colore:z.a,da:{x,gira:0},quando:[.18,.32]})]},
  unisce(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2;if(d.con){const s=Math.min(A.h*.8,A.w*.32);return [{cosa:'linea',punti:[[x-s*.75,y],[x+s*.75,y]],spessore:10,colore:z.a,traccia:1,da:{traccia:0},quando:[.28,.42]},ente(d.chi,{x:x-s*.85,y,misura:s,colore:z.c,da:{x:A.x-s},quando:[.04,.28]}),ente(d.con,{x:x+s*.85,y,misura:s,colore:z.c,da:{x:A.x+A.w+s},quando:[.04,.28]})]}
   const s=Math.min(A.h,A.w*.6);return ['sx','dx'].map((m,i)=>ente(d.chi,{x,y,misura:s,meta:m,colore:z.c,da:{x:x+(i?1:-1)*A.w*.3,gira:(i?1:-1)*14},quando:[.06,.34]}))},
  scontro(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.74,A.w*.36);return [ente(d.chi,{x:x-s*.72,y,misura:s,colore:z.c,da:{x:A.x-s},quando:[.04,.24]}),ente(d.con||d.chi,{x:x+s*.72,y,misura:s,colore:z.c,specchio:true,da:{x:A.x+A.w+s},quando:[.04,.24]}),{cosa:'lampo',x,y,misura:s*.8,colore:z.a,da:{misura:0},quando:[.23,.32]}]},
  equilibrio(d,A,r,z){const x=A.x+A.w/2,py=A.y+A.h*.68,W=A.w*.33,s=Math.min(A.h*.5,A.w*.26),k=clamp((d.b-d.a)/((d.a+d.b)||1)*1.6,-1,1)*17,R0=k*Math.PI/180,q=[.12,.36];return [{cosa:'tracciato',d:'M0-50L44 50H-44Z',x,y:py+A.h*.17,misura:A.h*.32,colore:z.c},{cosa:'rettangolo',x,y:py,largo:W*2+s*.7,alto:9,gira:k,colore:z.c,da:{gira:0},quando:q},...[-1,1].map((v,i)=>ente(i?d.con||d.chi:d.chi,{x:x+v*W,y:py+v*W*Math.sin(R0)-s*.55,misura:s,gira:k,colore:(i?d.b>d.a:d.a>d.b)?z.a:z.c,da:{y:py-s*.55,gira:0},quando:q}))]},
  trasforma(d,A,r,z){const y=A.y+A.h/2,s=Math.min(A.h*.9,A.w*.36),l=A.x+A.w*.2,R1=A.x+A.w*.8;return [ente(d.chi,{x:l,y,misura:s,colore:z.c,opaco:.3,da:{opaco:1},quando:[.12,.34]}),{cosa:'freccia',x:A.x+A.w/2,y,misura:s*.42,colore:z.c,opaco:1,da:{opaco:0,x:A.x+A.w*.4},quando:[.1,.24]},ente(d.con,{x:R1,y,misura:s,colore:z.a,da:{misura:0,x:l},quando:[.14,.36]})]},
- cattura(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.72,A.w*.4),g=s*.66;return [ente(d.chi,{x,y,misura:s,colore:z.c,da:r()<.5?{y:A.y-s}:{x:A.x-s},quando:[.02,.26]}),...[-1,1].map(v=>({cosa:'linea',punti:[[v*-14,-s*.6],[0,-s*.6],[0,s*.6],[v*-14,s*.6]],spessore:11,relativa:true,x:x+v*g,y,colore:z.a,da:{x:x+v*(A.w*.5+30)},quando:[.2,.34]}))]},
+ cattura(d,A,r,z){const x=A.x+A.w/2,y=A.y+A.h/2,s=Math.min(A.h*.72,A.w*.4),g=s*.66;return [ente(d.chi,{x,y,misura:s,colore:z.a,da:r()<.5?{y:A.y-s}:{x:A.x-s},quando:[.02,.26]}),...[-1,1].map(v=>({cosa:'linea',punti:[[v*-14,-s*.6],[0,-s*.6],[0,s*.6],[v*-14,s*.6]],spessore:11,relativa:true,x:x+v*g,y,colore:z.c,da:{x:x+v*(A.w*.5+30)},quando:[.2,.34]}))]},
  ignoto(d,A,r,z){const n=Math.min(8,d.n||1),g=griglia(n,A),s=g.p*.86,el=[];for(let i=0;i<n;i++){const x=A.x+A.w/2+((i%g.q)-(g.q-1)/2)*g.p,y=A.y+A.h/2+((i/g.q|0)-(g.r-1)/2)*g.p,q=[.02+i*.04,.14+i*.04];el.push(ente(d.chi,{x,y,misura:s,colore:z.c,da:{misura:0},quando:q}),{cosa:'cerchio',x,y,misura:s*.62,colore:z.a,da:{misura:0},quando:[.3,.4]},{cosa:'testo',testo:'?',x,y:y+s*.17,misura:s*.5,colore:z.sua,da:{opaco:0},quando:[.34,.42]})}return el},
  scadenza(d,A,r,z,et){const n=clamp(d.n||5,2,14),y=A.y+A.h*.62,p=A.w*.86/(n-1),x0=A.x+A.w*.07,s=Math.min(A.h*.5,64),X=x0+p*(n-1),q=clamp((d.passati||0)/(n-1));return [{cosa:'linea',punti:[[x0,y],[X,y]],spessore:5,colore:z.c},...[...Array(n)].map((_,i)=>({cosa:'cerchio',x:x0+i*p,y,misura:i===n-1?26:13,colore:i===n-1?z.a:z.c})),ente(d.chi||'orologio',{x:x0+(X-x0)*q,y:y-s*.72,misura:s,colore:z.c,da:{x:x0-A.w*.3},quando:[.04,.36]}),et(d.quando_testo||'',X-18,y+34)]},
  diffonde(d,A,r,z){const n=clamp(d.n||14,3,40),x=A.x+A.w/2,y=A.y+A.h/2,m=clamp(150/Math.sqrt(n),15,44),o=r()*6.28,el=[];for(let i=1;i<=n;i++){const a=o+i*2.39996,k=Math.sqrt((i+n*.12+1.5)/(n*1.12+1.5)),X=x+Math.cos(a)*k*(A.w/2-m/2),W=y+Math.sin(a)*k*(A.h/2-m/2);el.push(ente(d.con||d.chi,{x:X,y:W,misura:m,colore:z.a,da:{x,y,misura:0},quando:[.06+.24*k,.18+.24*k]}))}return [...el,ente(d.chi,{x,y,misura:m*1.9,colore:z.c})]},
@@ -157,7 +158,7 @@ const ante=(d,A,z,su)=>{const x=A.x+A.w/2,y=A.y+A.h/2,w=Math.min(A.w*.3,A.h*.62)
 const moto=(d,A,r,z,su)=>{const y=A.y+A.h*.88,s=Math.min(A.h*.7,A.w*.36),S=Math.min(A.h*.95,A.w*.46),v=r()<.5?1:-1,x=A.x+A.w/2,dst=d.con?x-v*A.w*.27:x,out=v>0?A.x-s*1.4:A.x+A.w+s*1.4;return [...(d.con?[ente(d.con,{x:x+v*A.w*.22,y:y-S*.46,misura:S,colore:z.c})]:[]),{cosa:'rettangolo',x:200,y:y+3,largo:1200,alto:5,colore:z.c},ente(d.chi,{x:su?dst:out,y:y-s*.48,misura:s,specchio:su?v<0:v>0,colore:z.a,da:{x:su?out:dst},quando:[.06,.36]})]};
 
 function componi(d,c){
-  const buio=d.bg===K,z={c,a:buio?Y:d.bg===Y?O:P,g:'#8d887c',sua:d.bg},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
+  const buio=d.bg===K,z={c,a:O,g:'#8d887c',sua:d.bg},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
   /* spazio: il numero si prende la fascia alta oppure il lato sinistro, la scena usa il resto */
   let A={x:20,y:16,w:360,h:188};const N=String(d.numero||''),lw=N.length*Math.min(54,620/(N.length||1))*.6,tw=String(d.testo||'').length*7.4;
   if(N)A=Math.max(lw,tw)<150&&!/quota|percorso|scadenza|cresce|equilibrio|unisce|scontro|passa|trasforma/.test(d.gesto)?{x:196,y:18,w:188,h:184}:{x:20,y:d.testo?98:78,w:360,h:d.testo?108:128};
@@ -167,7 +168,7 @@ function componi(d,c){
   if(nomi){const po=el.filter(e=>e.cosa!=='testo'&&e.cosa!=='linea'&&e.cosa!=='rettangolo'&&e.x!=null).map(e=>e.x),uno=/^(livello|rompe|cattura|ignoto|quota|apre|chiude)$/.test(d.gesto)||!d.nome_con;const a=el.find(e=>e.colore===z.a&&e.cosa!=='testo')?.x,xs=uno?[A.x+A.w/2]:[Math.min(...po),Math.max(...po)];
     if(uno)el.push(et(d.nome_chi||d.nome_con,xs[0],214));else{const inv=/^(blocca|arriva|parte)$/.test(d.gesto)&&a>A.x+A.w/2;el.push(et(inv?d.nome_con:d.nome_chi||'',xs[0],214),et(inv?d.nome_chi||'':d.nome_con,xs[1],214))}}
   /* tono sobrio: niente rincorse ne lampi, solo comparsa lenta */
-  if(d.tono==='sobrio')el=el.filter(e=>e.cosa!=='lampo').map(e=>({...e,colore:e.colore===z.a?c:e.colore,poi:null,da:{opaco:0},quando:[.02,.3]}));
+  if(d.tono==='sobrio')el=el.filter(e=>e.cosa!=='lampo').map(e=>({...e,colore:e.colore===z.a?c:e.colore,poi:null,sobrio:true,da:{opaco:0},quando:[.02,.3]}));
   return el.filter(e=>e.cosa!=='testo'||e.testo);
 }
 G.idea=(t,d,c)=>{const k=d.elementi_cache||(d.elementi_cache=componi(d,c));return G.scena(t,{...d,elementi:k},c)};
@@ -186,7 +187,7 @@ function leggi(o,suggerisci){
   const g=VERBI.slice(1).filter(([k])=>k!=='manca').find(([,x])=>x.test(T));return g?{...base,gesto:g[0]}:null;
 }
 
-const draw=(o,t)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=bg===K?Y:K;
-  try{return (G[d.tipo]||G.numero)(t,Object.assign(d,{bg,seme:o.filo||o.titolo}),c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===O&&d.tipo!=='nave'?K:'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return ''}};
+const draw=(o,t)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=O;
+  try{return (G[d.tipo]||G.numero)(t,Object.assign(d,{bg,seme:o.filo||o.titolo}),c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===P&&d.tipo!=='nave'?'#6f6a5e':'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return ''}};
 return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi};
 })();

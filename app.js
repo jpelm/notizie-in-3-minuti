@@ -91,7 +91,22 @@ function load(dir){
   words=[...$('words').querySelectorAll('i')];let n=0;words.forEach(w=>{w.at=n/s.len;n+=w.textContent.length+1});
   if(fili[o.filo]&&o.guardare){fili[o.filo]=segui(o);save()}
   const x=$('txt');x.style.setProperty('--d',dir);x.classList.remove('in');void x.offsetWidth;x.classList.add('in');
-  svg.dataset.k='';ui();paint();
+  svg.dataset.k='';ui();paint();goccia();
+}
+/* La goccia: a ogni notizia l'arancio lascia il numero in alto e diventa la grafica. Dura poco e non copre mai il testo */
+const TRE='M-0.3 50.0C23.5 50.0 39.5 37.7 39.5 21.1C39.5 9.6 31.7 -0.7 17.2 -2.2V-2.4C28.2 -3.7 36.5 -11.2 36.5 -23.1C36.5 -38.9 21.5 -50.0 0.0 -50.0C-23.7 -50.0 -37.7 -36.4 -37.7 -18.7H-12.5C-12.5 -25.6 -7.2 -30.5 0.0 -30.5C6.8 -30.5 11.8 -26.0 11.8 -19.8C11.8 -13.5 6.6 -9.8 -2.1 -9.8H-11.4V8.4H-2.1C7.0 8.4 12.7 12.6 12.7 19.1C12.7 25.4 7.3 29.8 -0.4 29.8C-9.0 29.8 -14.2 24.3 -14.2 15.1H-39.5C-39.5 33.2 -28.0 50.0 -0.3 50.0Z';
+function goccia(){
+  document.querySelectorAll('.goccia').forEach(x=>x.remove());
+  if(calm||mode!=='play'||D[i].o.grafica.tono==='sobrio')return; // guerra, vittime, malattia: niente effetti
+  const a=$('three').getBoundingClientRect(),b=$('pic').getBoundingClientRect(),n=document.createElement('div');if(!a.width||!b.width)return;
+  n.className='goccia';n.innerHTML=`<svg viewBox="-50 -50 100 100"><path d="${TRE}"/></svg><i></i>`;
+  const w=Math.min(b.height*.62,150),X0=40,Y0=a.top+a.height/2,X1=b.left+b.width/2,Y1=b.top+b.height/2;
+  n.style.cssText=`left:${-w/2}px;top:${-w/2}px;width:${w}px;height:${w}px`;document.body.append(n);
+  const o={duration:620,fill:'forwards'},k=44/w;
+  n.animate([{transform:`translate(${X0}px,${Y0}px) scale(${k})`,easing:'cubic-bezier(.3,0,.2,1)'},{transform:`translate(${X1}px,${Y1}px) scale(1.12,.9)`,offset:.62},{transform:`translate(${X1}px,${Y1}px) scale(1)`,offset:.78},{transform:`translate(${X1}px,${Y1}px) scale(.2)`}],o);
+  n.firstChild.animate([{opacity:1},{opacity:1,offset:.3},{opacity:0,offset:.55},{opacity:0}],o);
+  n.lastChild.animate([{opacity:0,transform:'scale(.5)'},{opacity:0,transform:'scale(.6)',offset:.25},{opacity:1,transform:'scale(1)',offset:.55},{opacity:1,transform:'scale(1)'}],o).onfinish=()=>n.remove();
+  svg.animate([{opacity:0,transform:'scale(.7)'},{opacity:0,transform:'scale(.7)',offset:.55},{opacity:1,transform:'scale(1.03)',offset:.85},{opacity:1,transform:'none'}],{duration:760});
 }
 function paint(){
   const s=D[i],free=m==='calma'&&!voice,foto=s.o.grafica.tipo==='foto';
@@ -238,7 +253,7 @@ async function boot(q,filo){
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
     S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;
     /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
-    tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','arancio'][n%3],descrizione:o.titolo});home();
+    tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','carta'][n%3],descrizione:o.titolo});home();
     const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}
   }catch(err){console.error(err);E=null;$('note').textContent='Non riesco a caricare l\'edizione. Tocca il 3 per riprovare.'}
 }

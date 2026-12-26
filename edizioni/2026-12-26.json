@@ -63,7 +63,8 @@
         "minuti": 35,
         "confine": "Spazio aereo finlandese",
         "esito": "Abbattuto",
-        "descrizione": "Schema: il missile entra alle 11:18 e viene abbattuto circa 35 minuti dopo"
+        "descrizione": "Schema: il missile entra alle 11:18 e viene abbattuto circa 35 minuti dopo",
+        "tono": "sobrio"
       },
       "analisi": "Il rischio principale è un'escalation involontaria. Cresce anche la pressione per integrare la difesa aerea finlandese nel sistema NATO a inizio 2027.",
       "numeri": [
@@ -122,7 +123,7 @@
       ],
       "grafica": {
         "tipo": "svolta",
-        "fondo": "giallo",
+        "fondo": "carta",
         "schema": true,
         "prima": [
           "48 ore",
@@ -133,7 +134,8 @@
           "fine della tregua"
         ],
         "evento": "Intorno a mezzanotte",
-        "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi"
+        "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi",
+        "tono": "sobrio"
       },
       "analisi": "Il ritorno immediato dei missili indica che le tre tregue festive non sono una svolta negoziale. Pesa sulla difesa aerea ucraina e sul sostegno europeo durante l'inverno.",
       "numeri": [
@@ -188,13 +190,14 @@
       ],
       "grafica": {
         "tipo": "nave",
-        "fondo": "arancio",
+        "fondo": "giallo",
         "schema": true,
         "numero": "3° avviso",
         "testo": "dal 22 dicembre",
         "luogo": "Al largo dell'Arabia Saudita",
         "colpita": true,
-        "descrizione": "Schema: una petroliera colpita al largo dell'Arabia Saudita, terzo avviso dal 22 dicembre"
+        "descrizione": "Schema: una petroliera colpita al largo dell'Arabia Saudita, terzo avviso dal 22 dicembre",
+        "tono": "sobrio"
       },
       "analisi": "L'effetto si potrà leggere lunedì, con la riapertura dei mercati: prezzo del Brent, gas europeo, costi di assicurazione e trasporto delle navi.",
       "numeri": [
@@ -410,7 +413,7 @@
       ],
       "grafica": {
         "tipo": "curva",
-        "fondo": "arancio",
+        "fondo": "carta",
         "unita": "%",
         "valori": [
           {
@@ -500,7 +503,8 @@
             "quando": [
               0,
               0.28
-            ]
+            ],
+            "colore": "arancio"
           },
           {
             "cosa": "fiamma",
@@ -508,8 +512,8 @@
             "y": 208,
             "misura": 44,
             "gira": 180,
-            "colore": "arancio",
-            "interno": "giallo",
+            "colore": "giallo",
+            "interno": "carta",
             "opaco": 0,
             "da": {
               "y": 6,
@@ -526,7 +530,7 @@
             "y": 100,
             "largo": 116,
             "alto": 11,
-            "colore": "giallo",
+            "colore": "carta",
             "da": {
               "x": 330
             },
@@ -541,7 +545,7 @@
             "y": 126,
             "largo": 116,
             "alto": 11,
-            "colore": "giallo",
+            "colore": "carta",
             "da": {
               "x": 330
             },
@@ -750,14 +754,15 @@
       "verifica": "1 sola fonte: da prendere con cautela",
       "grafica": {
         "tipo": "idea",
-        "fondo": "arancio",
+        "fondo": "carta",
         "gesto": "quota",
         "n": 97,
         "su": 100,
         "numero": "97%",
         "testo": "occupato, secondo una sola stima",
         "idea": "Cento posti, ne restano tre.",
-        "descrizione": "Cento caselle, novantasette piene"
+        "descrizione": "Cento caselle, novantasette piene",
+        "resto": true
       }
     },
     {
@@ -802,7 +807,7 @@
             "y": 497,
             "largo": 1200,
             "alto": 800,
-            "colore": "giallo"
+            "colore": "grigio"
           },
           {
             "cosa": "cerchio",
@@ -824,7 +829,7 @@
             "x": 52,
             "y": 172,
             "misura": 34,
-            "colore": "carta",
+            "colore": "arancio",
             "opaco": 1,
             "da": {
               "opaco": 0
@@ -854,7 +859,7 @@
             "x": 126,
             "y": 172,
             "misura": 34,
-            "colore": "carta",
+            "colore": "arancio",
             "opaco": 1,
             "da": {
               "opaco": 0
@@ -884,7 +889,7 @@
             "x": 200,
             "y": 172,
             "misura": 34,
-            "colore": "carta",
+            "colore": "arancio",
             "opaco": 1,
             "da": {
               "opaco": 0
@@ -914,7 +919,7 @@
             "x": 274,
             "y": 172,
             "misura": 34,
-            "colore": "carta",
+            "colore": "arancio",
             "opaco": 1,
             "da": {
               "opaco": 0
@@ -944,7 +949,7 @@
             "x": 348,
             "y": 172,
             "misura": 34,
-            "colore": "carta",
+            "colore": "arancio",
             "opaco": 1,
             "da": {
               "opaco": 0
@@ -955,7 +960,8 @@
             ]
           }
         ],
-        "numero": "5 tunnel"
+        "numero": "5 tunnel",
+        "tono": "sobrio"
       }
     }
   ],
@@ -1038,7 +1044,7 @@
             "y": 53,
             "misura": 40,
             "gira": -14,
-            "colore": "giallo",
+            "colore": "arancio",
             "da": {
               "opaco": 0,
               "misura": 10
@@ -1054,7 +1060,7 @@
             "y": 47,
             "misura": 40,
             "gira": 0,
-            "colore": "giallo",
+            "colore": "arancio",
             "da": {
               "opaco": 0,
               "misura": 10
