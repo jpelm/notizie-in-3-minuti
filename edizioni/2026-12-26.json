@@ -12,10 +12,13 @@
       "filo": "finlandia",
       "nome": "Finlandia",
       "titolo": "La Finlandia abbatte un missile, molto probabilmente russo",
+      "stato": "Nuovo",
+      "cambiato": "Il 25 dicembre Helsinki ha detto che l'oggetto abbattuto era molto probabilmente un missile russo, e ha segnalato una seconda sospetta violazione.",
       "fatto": [
         "Il 23 dicembre è rimasto circa 35 minuti nello spazio aereo finlandese, poi i caccia lo hanno abbattuto.",
         "Secondo Helsinki aveva esplosivo a bordo."
       ],
+      "conta": "La guerra in Ucraina ha toccato un Paese NATO, con due incidenti in pochi giorni.",
       "per_te": [
         "Nella tua giornata non cambia nulla.",
         "Sale però il rischio che un errore coinvolga la NATO, quindi anche l'Italia."
@@ -32,9 +35,14 @@
       ],
       "fonti": [
         {
-          "nome": "Helsinki Times",
-          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html",
+          "nome": "Korea Times / Reuters",
+          "url": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile",
           "orientamento": "Neutrale"
+        },
+        {
+          "nome": "CNN",
+          "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta",
+          "orientamento": "Sinistra"
         },
         {
           "nome": "Channel NewsAsia",
@@ -42,8 +50,8 @@
           "orientamento": "Neutrale"
         },
         {
-          "nome": "Korea Times / Reuters",
-          "url": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile",
+          "nome": "Helsinki Times",
+          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html",
           "orientamento": "Neutrale"
         }
       ],
@@ -56,16 +64,26 @@
         "confine": "Spazio aereo finlandese",
         "esito": "Abbattuto",
         "descrizione": "Schema: il missile entra alle 11:18 e viene abbattuto circa 35 minuti dopo"
-      }
+      },
+      "analisi": "Il rischio principale è un'escalation involontaria. Cresce anche la pressione per integrare la difesa aerea finlandese nel sistema NATO a inizio 2027.",
+      "numeri": [
+        "Circa 35 minuti nello spazio aereo finlandese",
+        "Fino a circa 450 kg di esplosivo per un Kh-101",
+        "1.340 km di confine con la Russia"
+      ],
+      "verifica": "4 fonti indipendenti"
     },
     {
       "filo": "kyiv",
       "nome": "Kyiv",
       "titolo": "Ieri tregua. Oggi missili su Kyiv",
+      "stato": "Aggiornamento",
+      "cambiato": "Prima: 48 ore di tregua. Ora: tregua scaduta e nuovi attacchi sulla capitale.",
       "fatto": [
         "La tregua di Natale è scaduta alle 23:01.",
         "Circa un'ora dopo i missili erano di nuovo sulla capitale, con luce e acqua interrotte in alcune zone."
       ],
+      "conta": "Le pause festive gestiscono il rischio, ma non diventano un cessate il fuoco.",
       "per_te": [
         "Nessun effetto immediato.",
         "Se nei tuoi piani per il 2027 contavi su un negoziato vicino, questo segnale va nella direzione opposta."
@@ -82,13 +100,18 @@
       ],
       "fonti": [
         {
+          "nome": "The Hindu / AFP",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "orientamento": "Neutrale"
+        },
+        {
           "nome": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
           "orientamento": "Sinistra"
         },
         {
-          "nome": "The Hindu / AFP",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "nome": "The Daily Star / AFP",
+          "url": "https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771",
           "orientamento": "Neutrale"
         },
         {
@@ -111,17 +134,27 @@
         ],
         "evento": "Intorno a mezzanotte",
         "descrizione": "Schema: 48 ore di calma, alle 23:01 finisce la tregua, intorno a mezzanotte riprendono gli attacchi"
-      }
+      },
+      "analisi": "Il ritorno immediato dei missili indica che le tre tregue festive non sono una svolta negoziale. Pesa sulla difesa aerea ucraina e sul sostegno europeo durante l'inverno.",
+      "numeri": [
+        "Tregua scaduta alle 23:01, esplosioni circa un'ora dopo",
+        "2 morti denunciati da Kyiv",
+        "Oltre 3.000 violazioni denunciate da Mosca"
+      ],
+      "verifica": "4 fonti, ma due riprendono gli stessi dispacci AFP"
     },
     {
       "filo": "petroliera",
       "nome": "Golfo",
       "titolo": "Un'altra petroliera colpita nel Golfo",
+      "stato": "Aggiornamento",
+      "cambiato": "È il terzo avviso dal 22 dicembre, dopo gli incidenti in Oman del 24.",
       "fatto": [
         "Il 25 dicembre un proiettile di origine ignota ha colpito una petroliera al largo dell'Arabia Saudita.",
         "L'equipaggio è salvo.",
         "È il terzo avviso dal 22 dicembre."
       ],
+      "conta": "Gli attacchi ora sono segnalati anche dentro il Golfo, non solo a Hormuz e in Oman.",
       "per_te": [
         "Se hai costi di energia o trasporto, un aumento è possibile.",
         "I mercati sono chiusi: nessun prezzo lo conferma ancora."
@@ -162,16 +195,26 @@
         "luogo": "Al largo dell'Arabia Saudita",
         "colpita": true,
         "descrizione": "Schema: una petroliera colpita al largo dell'Arabia Saudita, terzo avviso dal 22 dicembre"
-      }
+      },
+      "analisi": "L'effetto si potrà leggere lunedì, con la riapertura dei mercati: prezzo del Brent, gas europeo, costi di assicurazione e trasporto delle navi.",
+      "numeri": [
+        "66 miglia nautiche a nord-est di Al Jubail",
+        "Colpita alle 12:30 GMT del 25 dicembre",
+        "Brent a 90,80 dollari prima dell'attacco"
+      ],
+      "verifica": "3 fonti sull'avviso UKMTO, responsabile ignoto"
     },
     {
       "filo": "meta",
       "nome": "Occhiali Meta",
       "titolo": "L'Olanda ferma gli occhiali AI di Meta",
+      "stato": "Nuovo",
+      "cambiato": "Il 24 dicembre sono arrivate due sentenze: una ferma la vendita, l'altra limita l'uso delle immagini.",
       "fatto": [
         "Un tribunale di Amsterdam ne ha bloccato la vendita nei Paesi Bassi.",
         "Ha vietato anche di usare le immagini dei residenti senza una base legale, per esempio per addestrare l'AI."
       ],
+      "conta": "È il primo stop nell'UE a un dispositivo AI per come è progettato.",
       "per_te": [
         "Se fai prodotti con telecamere o AI, controlla come avvisi chi viene ripreso.",
         "Se hai già gli occhiali, continuano a funzionare."
@@ -210,16 +253,25 @@
         "numero": "100.000 €",
         "testo": "al giorno per ogni ordine, dal 18 gennaio",
         "descrizione": "Occhiali con telecamera: vendita ferma nei Paesi Bassi, penali da 100.000 euro al giorno per ordine"
-      }
+      },
+      "analisi": "Il ragionamento si basa sul GDPR, le regole europee sulla privacy, quindi potrebbe essere ripreso in altri Paesi. Meta e i concorrenti dovrebbero allora ripensare avvisi e consenso di chi viene ripreso.",
+      "numeri": [
+        "100.000 euro al giorno di penale per ogni ordine",
+        "17 gennaio: termine per confermare la conformità"
+      ],
+      "verifica": "3 fonti specialistiche concordi sulle sentenze. Riportano tetti diversi per le penali: qui non li indichiamo"
     },
     {
       "filo": "cina-ai",
       "nome": "Cina e AI",
       "titolo": "La Cina discute la sua prima legge generale sull'AI",
+      "stato": "Nuovo",
+      "cambiato": "La proposta è entrata nel calendario della sessione di fine dicembre.",
       "fatto": [
         "La proposta arriva in aula a Pechino dal 28 al 31 dicembre.",
         "Il testo non è pubblico, e discuterla non significa approvarla."
       ],
+      "conta": "Pechino passerebbe da regole mirate a una legge quadro.",
       "per_te": [
         "Se non vendi in Cina, per ora non devi fare nulla.",
         "Se ci vendi prodotti con AI, preparati a leggere il testo appena esce."
@@ -236,12 +288,12 @@
       ],
       "fonti": [
         {
-          "nome": "Xinhua, agenzia ufficiale",
+          "nome": "Xinhua",
           "url": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
           "orientamento": "Fonte primaria"
         },
         {
-          "nome": "Economic Times",
+          "nome": "Economic Times Enterprise AI",
           "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/chinas-top-legislature-to-weigh-draft-ai-law-at-year-end-session/136939473",
           "orientamento": "Neutrale"
         },
@@ -263,17 +315,24 @@
           31
         ],
         "descrizione": "Quattro giorni di sessione, dal 28 al 31 dicembre; il testo della legge non è pubblico"
-      }
+      },
+      "analisi": "L'UE ha già l'AI Act, gli Stati Uniti procedono con leggi separate. Il testo cinese, quando uscirà, definirà gli obblighi per chi vende o usa AI in Cina.",
+      "numeri": [
+        "4 giorni di sessione, dal 28 al 31 dicembre"
+      ],
+      "verifica": "1 fonte ufficiale cinese e 2 secondarie, testo della legge non pubblicato"
     },
     {
       "filo": "tokyo",
       "nome": "Tokyo",
       "titolo": "A Tokyo i prezzi corrono: più 3,1%",
+      "stato": "Nuovo",
+      "cambiato": "L'inflazione è salita dal 2,8% di novembre al 3,1% di dicembre.",
       "fatto": [
-        "A novembre era 2,8.",
         "L'inflazione, esclusi gli alimentari freschi, supera da quattro mesi l'obiettivo del 2 per cento.",
         "I tassi sono già saliti all'1,5."
       ],
+      "conta": "I rincari dell'energia importata si stanno allargando ai servizi.",
       "per_te": [
         "Se non investi, oggi non cambia nulla.",
         "Se hai fondi globali, sappi che un altro rialzo in Giappone può muovere i mercati."
@@ -290,13 +349,18 @@
       ],
       "fonti": [
         {
-          "nome": "investingLive",
-          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+          "nome": "MWC Radio / Reuters",
+          "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/1564401/?refer-section=business",
           "orientamento": "Neutrale"
         },
         {
           "nome": "Capital Times",
           "url": "https://capitaltimes.asia/economy/growth-inflation/tokyo-core-inflation-3-1-percent-december-boj-march/",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "investingLive",
+          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
           "orientamento": "Neutrale"
         }
       ],
@@ -319,12 +383,203 @@
           "v": 2
         },
         "descrizione": "Inflazione di Tokyo: 2,8% a novembre, 3,1% a dicembre, obiettivo 2%"
-      }
+      },
+      "analisi": "Con lo yen debole il Giappone si avvicina a nuovi rialzi. A gennaio l'attenzione va ai titoli di Stato giapponesi e a chi si indebita in yen per investire altrove.",
+      "numeri": [
+        "Inflazione di Tokyo: +3,1%",
+        "Energia: +12,9%",
+        "Tassi all'1,5%, attesi all'1,75% entro marzo"
+      ],
+      "verifica": "3 fonti, dato statistico ufficiale giapponese"
     }
   ],
   "da_raccontare": [
     "La tregua di Natale in Ucraina è finita e circa un'ora dopo i missili erano di nuovo su Kyiv.",
     "La Finlandia ha abbattuto un missile, molto probabilmente russo: è il primo abbattimento dalla Seconda guerra mondiale.",
     "Un tribunale olandese ha fermato la vendita degli occhiali AI di Meta: per i giudici non è provato che avvisino bene chi viene ripreso."
-  ]
+  ],
+  "altre": [
+    {
+      "filo": "starship",
+      "nome": "Starship",
+      "titolo": "Starship recupera per la prima volta tutto il razzo",
+      "stato": "Nuovo",
+      "cambiato": "È del 21 e 22 dicembre, ma non era entrata nelle edizioni precedenti.",
+      "fatto": [
+        "Il 21 dicembre SpaceX ha ripreso il primo stadio con i bracci della torre, dopo circa 6,5 minuti.",
+        "Il giorno dopo ha ripreso anche lo stadio superiore, rimasto circa 22 ore in orbita."
+      ],
+      "conta": "Se il riuso completo diventa normale, portare un carico in orbita costerà molto meno.",
+      "analisi": "Cambierebbero i conti di costellazioni di satelliti, difesa spaziale e missioni Artemis. L'europeo Ariane 6, che non si riutilizza, resterebbe indietro sul prezzo.",
+      "numeri": [
+        "Circa 22 ore in orbita",
+        "24 satelliti Starlink V3 rilasciati"
+      ],
+      "sappiamo": "SpaceX parla del primo recupero completo di un sistema orbitale nella stessa missione.",
+      "non_sappiamo": "Quanto costa rimetterlo in condizione di volare: lo stadio superiore non è ancora stato riutilizzato.",
+      "fonti": [
+        {
+          "nome": "SpaceX",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "orientamento": "Fonte primaria"
+        },
+        {
+          "nome": "USA Today",
+          "url": "https://www.usatoday.com/story/tech/space/2026/12/22/spacex-starship-holy-grail-rocketry-double-catch-launch/93348489007/",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "verifica": "1 fonte aziendale e 1 testata indipendente"
+    },
+    {
+      "filo": "cloudflare",
+      "nome": "Cloudflare",
+      "titolo": "Cloudflare: richieste di aiuto per attacchi su del 3.000%",
+      "stato": "Nuovo",
+      "cambiato": "Il report è del 22 dicembre e misura le chiamate dal 1° dicembre.",
+      "fatto": [
+        "Cloudflare segnala un forte aumento delle richieste di intervento, con attaccanti che usano agenti AI.",
+        "I bersagli preferiti sono gli ambienti di prova, spesso meno protetti dei siti principali."
+      ],
+      "conta": "Attaccare costa meno, e il rischio si sposta sui sistemi dimenticati.",
+      "analisi": "Per un'azienda con anteprime pubbliche e vecchie chiavi di accesso, gli ambienti di prova vanno protetti come quelli veri. In un caso descritto da Cloudflare la difesa principale ha retto 3,5 ore, poi l'ingresso è avvenuto da un'anteprima.",
+      "numeri": [
+        "+3.000% di chiamate dal 1° dicembre",
+        "Oltre 28 GB sottratti in circa 10 ore con una sola chiave di lettura"
+      ],
+      "sappiamo": "Il dato viene dalla squadra di intervento di Cloudflare.",
+      "non_sappiamo": "Il numero di partenza: Cloudflare non lo pubblica, e vende servizi di sicurezza.",
+      "fonti": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "orientamento": "Sinistra"
+        },
+        {
+          "nome": "Cloudflare",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+          "orientamento": "Fonte primaria"
+        },
+        {
+          "nome": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-warns-of-ai-powered-hackers-targeting-companies-reports-3000-jump-in-attack-response-calls/articleshow/137012131.cms",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "verifica": "1 fonte aziendale interessata e 2 testate"
+    },
+    {
+      "filo": "tsmc",
+      "nome": "TSMC",
+      "titolo": "Chip: le fabbriche avanzate di TSMC quasi piene",
+      "stato": "Da verificare",
+      "cambiato": "La stima è del 24 dicembre.",
+      "fatto": [
+        "Secondo East Asia Brief le linee più avanzate di TSMC lavorano al 97%.",
+        "La capacità sarebbe già assegnata fino a fine 2027, con prezzi in aumento del 5-10% dal 1° gennaio."
+      ],
+      "conta": "Se è vero, i chip per l'AI nel 2027 costeranno di più e arriveranno più tardi a chi non ha prenotato.",
+      "analisi": "Non è solo un problema di chip: toccherebbe prezzo e disponibilità della potenza di calcolo.",
+      "numeri": [
+        "97% di utilizzo stimato",
+        "Investimenti 2026: 60-64 miliardi di dollari",
+        "Linea a 2 nm: da circa 120.000 a 180.000 wafer al mese entro fine 2027"
+      ],
+      "sappiamo": "La stima è di una sola testata.",
+      "non_sappiamo": "L'utilizzo reale: TSMC non lo pubblica per singola linea.",
+      "fonti": [
+        {
+          "nome": "East Asia Brief",
+          "url": "https://eastasiabrief.com/semiconductors/tsmc-leading-edge-fab-utilization-hits-97-ai-chip-2624",
+          "orientamento": "Neutrale"
+        }
+      ],
+      "verifica": "1 sola fonte: da prendere con cautela"
+    },
+    {
+      "filo": "libano",
+      "nome": "Libano",
+      "titolo": "Israele dice di aver distrutto cinque tunnel di Hezbollah",
+      "stato": "Da verificare",
+      "cambiato": "L'annuncio è del 25 dicembre.",
+      "fatto": [
+        "L'esercito israeliano parla di cinque passaggi sotterranei a Wadi Zibqin, nel sud del Libano.",
+        "Fonti libanesi dicono che erano già stati svuotati e sigillati dopo la guerra del 2024."
+      ],
+      "conta": "Le operazioni continuano mentre ritiro e disarmo restano fragili.",
+      "analisi": "Se i tunnel erano vuoti, il messaggio conta più del danno militare a Hezbollah.",
+      "numeri": [
+        "5 passaggi, per centinaia di metri complessivi"
+      ],
+      "sappiamo": "Israele rivendica l'operazione. Media libanesi riportano raid nella zona, senza vittime.",
+      "non_sappiamo": "Se i tunnel fossero ancora in uso: manca una conferma indipendente.",
+      "fonti": [
+        {
+          "nome": "Shafaq News",
+          "url": "https://shafaq.com/en/Middle-East/Israel-says-it-destroyed-five-Hezbollah-tunnels-in-southern-Lebanon",
+          "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Dearborn.org",
+          "url": "https://dearborn.org/preview/israeli-occupation-continues-airstrikes-and-blasts-in-southern-lebanon-here-is-the-truth-behind-the-enemys-claims-about-the-zibqin-facilities-92057",
+          "orientamento": "Sinistra"
+        }
+      ],
+      "verifica": "2 fonti con versioni opposte"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "filo": "esa-celeste",
+      "nome": "ESA Celeste",
+      "titolo": "L'Europa prova una navigazione satellitare più difficile da disturbare",
+      "fatto": [
+        "I primi 2 degli 11 satelliti sperimentali Celeste hanno concluso sei mesi di prove da orbita bassa.",
+        "I prossimi due sono previsti nella seconda metà del 2027."
+      ],
+      "conta": "È la risposta europea a chi disturba o falsifica i segnali di posizione.",
+      "analisi": "Un livello in orbita bassa accanto a Galileo servirebbe a difesa, aviazione e sistemi che dipendono da un orario preciso.",
+      "numeri": [
+        "2 satelliti su 11",
+        "6 mesi di prove"
+      ],
+      "limiti": "È una dimostrazione, non un servizio attivo: il sistema è ancora da finanziare e costruire.",
+      "fonti": [
+        {
+          "nome": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-year-in-review-rnc-highlights-2026",
+          "orientamento": "Fonte primaria"
+        }
+      ],
+      "verifica": "Fonte primaria"
+    },
+    {
+      "filo": "memoria-robot",
+      "nome": "Robot e memoria",
+      "titolo": "Robot più svelti grazie a una memoria allenata prima",
+      "fatto": [
+        "Ricercatori di MIT e Carnegie Mellon usano grandi modelli AI solo durante l'allenamento.",
+        "Al lavoro, il braccio robotico usa un modulo leggero e pianifica in millisecondi."
+      ],
+      "conta": "Robot reattivi senza computer molto potenti a bordo o sempre collegati al cloud.",
+      "analisi": "Spostare il costo dell'AI dall'uso all'allenamento è un passaggio importante per i robot in fabbrica e in casa.",
+      "numeri": [
+        "Circa 92% di successo",
+        "Circa 25 punti sopra il miglior metodo confrontato"
+      ],
+      "limiti": "Le prove riguardano cubi e un braccio robotico. Il funzionamento in ambienti disordinati non è dimostrato.",
+      "fonti": [
+        {
+          "nome": "MIT Schwarzman College of Computing",
+          "url": "https://computing.mit.edu/news/a-new-form-of-memory-helps-robots-learn-complex-skills/",
+          "orientamento": "Fonte primaria"
+        }
+      ],
+      "verifica": "Fonte primaria"
+    }
+  ],
+  "blindspot": {
+    "filo": "cloudflare",
+    "testo": "Tra le 3 fonti consultate non ce n'è nessuna di destra, e una è l'azienda stessa. Leggila con questo limite in mente."
+  }
 }

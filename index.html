@@ -32,12 +32,13 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #three[data-n="30"]{font-size:min(56dvh,68vw);letter-spacing:-.05em}
 .play #three{left:40px;top:calc(36px + var(--st));font-size:58px}.play #three[data-n="30"]{font-size:46px}
 .end #three{color:#262626;z-index:0;pointer-events:none;top:50%}.end #three::after{display:none}
-#cover{position:fixed;inset:0;pointer-events:none}
+/* sopra il 3: la sua area toccabile e piu alta della cifra */
+#cover{position:fixed;inset:0;z-index:6;pointer-events:none}
 #cover h1{font-size:clamp(34px,8.5vw,72px)}
 #cover h1 span{position:absolute;left:var(--g);top:calc(max(3.5dvh,18px) + var(--st))}
 #cover h1 span+span{left:auto;top:auto;right:var(--g);bottom:calc(158px + var(--sb))}
 #cover div{position:absolute;left:var(--g);right:var(--g);bottom:calc(16px + var(--sb))}
-#cover p{font-size:15px;line-height:1.35;margin-top:10px;min-height:41px}
+#cover footer{display:flex;gap:16px;align-items:center;margin-top:8px;min-height:44px}#cover p{flex:1;font-size:15px;line-height:1.35}#all{pointer-events:auto;padding:0;text-decoration:underline;text-underline-offset:4px;flex:none}
 #modes{pointer-events:auto;display:flex;border:3px solid var(--ink)}
 #modes button{flex:1;padding:0 4px;min-height:50px}#modes button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
 </style>
@@ -45,7 +46,7 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 <section id="cover">
   <h1><span>Notizie in</span> <span id="unit">minuti</span></h1>
   <div><section id="modes" aria-label="Quanto tempo hai?"><button data-m="breve">30 secondi</button><button data-m="tre">3 minuti</button><button data-m="calma">Con calma</button></section>
-  <p id="note"></p></div>
+  <footer><p id="note"></p><button id="all">Tutta l'edizione</button></footer></div>
 </section>
 
 <style>
@@ -60,8 +61,11 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #txt h2{font-size:clamp(23px,min(7vw,4.1dvh),52px);margin-bottom:clamp(6px,1.2dvh,18px)}
 #words{font-size:clamp(15px,min(4.6vw,2.3dvh),24px);line-height:1.34;font-weight:600;color:var(--dim)}
 #words p+p{margin-top:clamp(6px,1.2dvh,16px)}
-#words b{background:var(--ink);color:var(--paper);padding:1px 7px;margin-right:3px}#words p:nth-child(2) b{background:var(--yellow);color:var(--ink)}
+#words b{background:var(--ink);color:var(--paper);padding:1px 7px;margin-right:3px}#words .te b{background:var(--yellow);color:var(--ink)}
 #words i{font-style:normal;transition:color .25s}#words i.on{color:var(--ink)}
+.bias{display:inline-flex;width:64px;height:12px;border:2px solid var(--ink);background:#fff;flex:none}.bias u{display:block;text-decoration:none}.sin{background:#3b82f6}.neu{background:#cfd0d8}.des{background:#ef4444}.pri{background:var(--ink)}.bias u+u{border-left:2px solid var(--ink)}
+#src{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;line-height:1.2;margin-top:clamp(7px,1.2dvh,16px)}#src .bias{width:48px}#src:empty{display:none}
+.calma #stage{grid-template-rows:minmax(84px,26dvh) minmax(0,1fr)}.calma #txt{overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain;padding-bottom:20px}.calma #words{font-size:clamp(17px,4.6vw,21px);line-height:1.42}
 .in{animation:in .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes in{from{transform:translateX(calc(var(--d,1)*36px));opacity:0}}
 .keys{display:flex;gap:6px;padding:0 var(--g)}.keys button{padding:0 8px;font-size:16px}
@@ -73,12 +77,12 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #line b{display:block;height:100%;width:0;background:var(--orange)}
 @media(min-width:860px){
 #stage{grid-template:minmax(0,1fr)/1.15fr 1fr}#txt{align-self:center;padding:24px 5vw}
-#txt h2{font-size:clamp(32px,3.5vw,58px)}#words{font-size:clamp(17px,1.5vw,24px)}
+.calma #stage{grid-template-rows:minmax(0,1fr)}.calma #txt{max-height:100%}#txt h2{font-size:clamp(32px,3.5vw,58px)}#words{font-size:clamp(17px,1.5vw,24px)}
 .keys{justify-content:space-between}.keys #more,.keys #follow{flex:0 1 240px}.keys #follow{margin-left:auto}.keys #more{margin-right:auto}}
 </style>
 <main id="player" hidden>
   <div class="bar"><span id="state" role="status"></span><button id="voice" aria-pressed="false">Ascolta</button><button id="pause">Pausa</button></div>
-  <div id="stage"><div id="pic"><svg viewBox="0 0 400 220" role="img"></svg><span id="credit"></span></div><article id="txt"><h2></h2><div id="words"></div></article></div>
+  <div id="stage"><div id="pic"><svg viewBox="0 0 400 220" role="img"></svg><span id="credit"></span></div><article id="txt"><h2></h2><div id="words"></div><p id="src"></p></article></div>
   <div class="keys"><button id="prev" aria-label="Storia precedente"><svg viewBox="0 0 24 24"><path d="M21 12H4M11 5l-7 7 7 7"/></svg></button><button id="follow" aria-pressed="false">Segui il filo</button><button id="more">Approfondisci</button><button id="next" aria-label="Storia successiva"><svg viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button></div>
   <div id="line" aria-hidden="true"></div>
 </main>
@@ -91,11 +95,13 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #sheet h2{font-size:clamp(24px,5vw,38px);padding-top:6px}
 #sheet header button,#send{background:var(--ink);color:var(--paper);flex:none}
 #sheet p{max-width:66ch;margin-bottom:12px}
-.know{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:16px}
+#sheet h3{font-size:19px;font-weight:900;margin:20px 0 4px}#sheet .tag{display:inline-block;background:var(--ink);color:var(--paper);padding:1px 8px;font-weight:700;margin:0}#sheet .bias{width:100%;height:20px;margin:4px 0 6px}#sheet small .bias{width:64px;height:12px;margin:0}#sheet .num{margin:0 0 12px;padding-left:20px}#sheet .blind{background:var(--ink);color:var(--paper);padding:12px 14px}.blind b{display:block;color:var(--yellow)}
+.know{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:16px}
 .know p{margin:0;padding:12px 14px;background:var(--ink);color:var(--paper);max-width:none}.know p+p{background:var(--paper);color:var(--ink)}
 .know b{display:block;font-weight:900}
 #sheet a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;border-top:2px solid var(--ink);color:inherit;font-weight:700}
-#sheet small{font-size:14px;font-weight:600}.ed{display:block;width:100%;text-align:left;padding:0;min-height:52px;border-top:2px solid var(--ink)}.ed::first-letter{text-transform:uppercase}
+#sheet small{font-size:14px;font-weight:600}.ed b{display:block;line-height:1.25}.ed small{display:flex;align-items:center;gap:8px;margin-top:5px;font-size:14px;font-weight:600}.ed:has(b){padding:11px 0!important}#extra{margin-top:26px}#extra h3{margin-top:18px}#extra .ed{border-color:#444;font-size:clamp(17px,1.6vw,22px);line-height:1.3}#extra .bias{border-color:#999;background:none}#extra .pri{background:#fff}
+.ed{display:block;width:100%;text-align:left;padding:0;min-height:52px;border-top:2px solid var(--ink)}.ed::first-letter{text-transform:uppercase}
 #fin nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px}#fin nav button,#fin nav a{display:inline-flex;align-items:center;min-height:44px;padding:0;font-size:16px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:4px}
 #send{margin-top:8px;width:100%}
 #fin{position:fixed;inset:0;z-index:2;overflow:auto;padding:calc(max(4dvh,20px) + var(--st)) var(--g) calc(24px + var(--sb))}
@@ -109,7 +115,7 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #again{background:var(--orange);color:var(--ink);padding:0 20px}
 </style>
 <div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true" aria-labelledby="st"><header><h2 id="st"></h2><button id="close">Chiudi</button></header><div id="body"></div><button id="send">Manda questa storia</button></section></div>
-<section id="fin" hidden><h1>Sei aggiornato.</h1><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav></section>
+<section id="fin" hidden><h1>Sei aggiornato.</h1><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><div id="extra"></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="all2">Tutta l'edizione</button><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav></section>
 
 <script src="app.js"></script>
 </body>
