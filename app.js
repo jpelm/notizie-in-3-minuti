@@ -32,7 +32,12 @@ const story=o=>slide(o,(TOTALE-APERTURA)/S.length,parti(o,m==='calma'));
 const VOCI=[['Sinistra','sin','sinistra','sinistra'],['Neutrale','neu','neutrale','neutrali'],['Destra','des','destra','destra'],['Fonte primaria','pri','primaria','primarie']];
 const conta=o=>VOCI.map(([k,c,a,b])=>({c,n:o.fonti.filter(f=>f.orientamento===k).length,a,b})).filter(x=>x.n);
 const biasTesto=o=>{const n=o.fonti.length;return `${n} ${n>1?'fonti':'fonte'}: ${conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`).join(', ')||'orientamento non noto'}`};
-const biasBar=o=>`<span class="bias" aria-hidden="true">${conta(o).map(x=>`<u class="${x.c}" style="flex:${x.n}"></u>`).join('')}</span>`;
+/* Loghi delle fonti in ordine di orientamento: la striscia sotto ogni logo e' il bias. Se il logo non arriva restano le iniziali */
+const VOCE=k=>VOCI.findIndex(v=>v[0]===k),sigla=n=>{const p=n.replace(/^(The|Il|La)\s/i,'').split(/[\s\/.,]+/).filter(Boolean);return(p.length>1?p[0][0]+p[1][0]:p[0].slice(0,2)).toUpperCase()};
+const logo=f=>{let d='';try{d=new URL(f.url).hostname.replace(/^www\./,'')}catch{}return `<span class="logo ${VOCI[VOCE(f.orientamento)]?.[1]||''}" title="${esc(f.nome)}${f.orientamento?', '+esc(f.orientamento.toLowerCase()):''}"><b>${esc(sigla(f.nome))}</b>${d?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=64" alt="" referrerpolicy="no-referrer">`:''}</span>`};
+const ordinate=o=>[...o.fonti].sort((x,y)=>(VOCE(x.orientamento)+9)%9-(VOCE(y.orientamento)+9)%9);
+const loghi=(o,max=6)=>{const L=ordinate(o);return `<span class="loghi" aria-hidden="true">${L.slice(0,max).map(logo).join('')}${L.length>max?`<span class="logo"><b>+${L.length-max}</b></span>`:''}</span>`};
+document.addEventListener('error',e=>{if(e.target.matches?.('.logo img'))e.target.remove()},true);
 const apre=(titolo)=>({titolo,grafica:{tipo:'apertura',fondo:'nero',nomi:S.map(o=>o.nome),descrizione:'I temi di oggi: '+S.map(o=>o.nome).join(', ')}});
 const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>tutte().map(story)};
 const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
@@ -87,7 +92,7 @@ function load(dir){
   $('credit').textContent=o.grafica.credito||'';
   document.querySelector('#txt h2').textContent=o.titolo;
   let h='';s.c.forEach((c,k)=>{if(c.first)h+=(k?'</p>':'')+(c.l==='Per te'?'<p class="te">':'<p>')+(c.l?`<b>${c.l}</b> `:'');h+=c.t.split(' ').map(w=>`<i>${esc(w)}</i>`).join(' ')+' '});
-  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?biasBar(o)+`<span>${o.stato||o.limiti?esc(o.stato||'Approfondimento')+'. ':''}${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
+  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?loghi(o)+`<span>${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
   words=[...$('words').querySelectorAll('i')];let n=0;words.forEach(w=>{w.at=n/s.len;n+=w.textContent.length+1});
   if(fili[o.filo]&&o.guardare){fili[o.filo]=segui(o);save()}
   const x=$('txt');x.style.setProperty('--d',dir);x.classList.remove('in');void x.offsetWidth;x.classList.add('in');
@@ -162,12 +167,12 @@ function analisi(o,intera){
    +blocco('Limiti',o.limiti)
    +(o.numeri?.length?`<h3>I numeri</h3><ul class="num">${o.numeri.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
    +blocco('Il contesto',o.dettagli)
-   +`<h3>Chi lo racconta</h3>${biasBar(o)}<p>${esc(biasTesto(o))}.${o.verifica?' '+esc(o.verifica)+'.':''}</p>`+(B?`<p class="blind"><b>Punto cieco del giorno</b>${esc(B)}</p>`:'')
-   +o.fonti.filter(x=>/^https?:\/\//.test(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.nome)}</span>${x.orientamento?`<small>${esc(x.orientamento)}</small>`:''}</a>`).join(''),true);
+   +`<h3 id="chi">Chi lo racconta</h3>${loghi(o,20)}<p>${esc(biasTesto(o))}.${o.verifica?' '+esc(o.verifica)+'.':''}</p>`+(B?`<p class="blind"><b>Punto cieco del giorno</b>${esc(B)}</p>`:'')
+   +ordinate(o).filter(x=>/^https?:\/\//.test(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${logo(x)}<span class="nome">${esc(x.nome)}</span>${x.orientamento?`<small>${esc(x.orientamento)}</small>`:''}</a>`).join(''),true);
 }
 function open(){const o=D[i]?.o;if(mode==='play'&&!sheet&&o.filo)analisi(o)}
 const tutte=()=>[...S,...(E.altre||[]),...(E.approfondimenti||[])];
-const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${biasBar(o)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
+const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
 const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti));
 const scegli=e=>{const id=e.target.closest('[data-filo]')?.dataset.filo;if(id){analisi(tutte().find(o=>o.filo===id),true);return true}};
@@ -194,7 +199,7 @@ T.onclick=()=>{if(turned){turned=false;return}if(mode==='play')toggle();else if(
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
 $('again').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=scegli;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
-$('more').onclick=open;$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
+$('more').onclick=open;$('src').onclick=()=>{open();$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
   if(a&&inTg){e.preventDefault();tg.openLink(a.href)}
   if(q){shut();boot(q)}else scegli(e)};
