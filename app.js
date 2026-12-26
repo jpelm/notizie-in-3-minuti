@@ -11,38 +11,7 @@ const buzz=(k='light')=>{try{tg?.HapticFeedback?.impactOccurred(k)}catch{}};
 try{tg?.ready();tg?.expand();if(inTg&&tg.isVersionAtLeast('7.7'))tg.disableVerticalSwipes()}catch{}
 const bar=c=>{try{if(inTg&&tg.isVersionAtLeast('6.9')){tg.setHeaderColor(c);tg.setBackgroundColor(c)}}catch{}};
 
-/* ---------- Grafiche: modelli disegnati da t (0..1), riempiti dai dati dell'edizione ---------- */
-const P='#f5f1e8',K='#111',Y='#ffd400',O='#ff4d00',FONDI={nero:K,giallo:Y,arancio:O};
-const txt=(x,y,t,c,a='start',z=15,w=700)=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" style="font-size:${z}px;font-weight:${w}">${esc(t)}</text>`;
-const big=(t,c)=>txt(20,62,t,c,'start',Math.min(54,620/Math.max(1,String(t??'').length)),900);
-const sub=(t,c)=>t?txt(20,86,t,c,'start',Math.min(15,650/String(t).length)):'';
-const burst=(x,y,r,c)=>[...Array(10)].map((_,i)=>{const a=i*.628,l=(i%2?22:38)*r;return `<path d="M${x+8*Math.cos(a)} ${y+8*Math.sin(a)}L${x+l*Math.cos(a)} ${y+l*Math.sin(a)}" stroke="${c}" stroke-width="6"/>`}).join('');
-const num=(v,d)=>v.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
-const dec=v=>(String(v).split('.')[1]||'').length;
-const G={
- /* d dati, c colore del testo, a colore d'accento, bg fondo */
- apertura(t,d,c){return d.nomi.map((x,i)=>{const k=clamp(t*8-i*.8),h=d.nomi.length>6?58:80,r=h+10,X=20+i%3*122,Yy=(d.nomi.length>6?14:26)+(i/3|0)*r;return `<g opacity="${k}"><rect x="${X}" y="${Yy}" width="116" height="${h}" fill="${[O,Y,P,Y,P,O,P,O,Y][i%9]}"/>${txt(X+9,Yy+h-12,x,K,'start',Math.min(18,178/x.length))}</g>`}).join('')},
- numero:(t,d,c)=>big(d.numero,c)+sub(d.testo,c)+`<rect x="20" y="120" width="${360*clamp(t/.3)}" height="14" fill="${c}"/>`,
- foto:(t,d)=>/^https:\/\//.test(d.url)?`<image href="${esc(d.url)}" x="0" y="0" width="400" height="220" preserveAspectRatio="xMidYMid slice"/>`:'',
- rotta(t,d,c,a){const k=clamp(t/.45),Q=q=>[330-250*q,104+44*q-22*Math.sin(q*3)],[x,y]=Q(k),fine=k>=1;let p='M330 104',n=d.numero;for(let i=1;i<=30*k;i++)p+='L'+Q(i/30);
-  if(d.ora&&d.minuti){const[h,m]=d.ora.split(':').map(Number),z=h*60+m+Math.round(d.minuti*k);n=(fine?'circa ':'')+String((z/60|0)%24).padStart(2,'0')+':'+String(z%60).padStart(2,'0')}
-  return `<path d="M300-300V520" stroke="${a}" stroke-width="2" stroke-dasharray="3 8"/>${txt(292,208,d.confine,a,'end')}${big(n,c)}<path d="${p}L${x} ${y}" fill="none" stroke="${d.fondo==='arancio'?K:O}" stroke-width="5"/>${fine?burst(x,y,clamp((t-.45)/.05),a)+txt(128,y+6,d.esito,c):`<circle cx="${x}" cy="${y}" r="9" fill="${c}"/>`}`},
- svolta(t,d,c){const e=clamp(t/.4)*640-200,a=[[-200,130],[270,130],[282,60],[294,178],[308,38],[322,186],[338,72],[352,156],[366,96],[380,130],[440,130]];let p='M-200 130';
-  for(let i=1;i<a.length;i++){const[u,v]=a[i-1],[x,y]=a[i];if(e>=x)p+=`L${x} ${y}`;else{p+=`L${e} ${v+(y-v)*(e-u)/(x-u)}`;break}}
-  const s=e<220?d.prima:d.dopo;return big(s[0],c)+sub(s[1],c)+(e>220?`<path d="M220 104V156" stroke="${c}" stroke-width="3"/>`:'')+`<path d="${p}" fill="none" stroke="${e>270&&d.fondo!=='arancio'?(d.fondo==='nero'?O:'#d93a00'):c}" stroke-width="7" stroke-linejoin="round"/>`+(e>300?txt(390,208,d.evento,c,'end'):'')},
- nave(t,d,c){const k=clamp(t/.3),x=70*(1-k),sea=d.fondo==='nero'?'#333':K;
-  return big(d.numero,c)+sub(d.testo,c)+`<rect x="-400" y="172" width="1200" height="400" fill="${sea}"/><g transform="translate(${-x} 0)"><path d="M120 140H350L332 176H136Z" fill="${sea}"/><path d="M140 108h34v32h-34zM190 126h22v14h-22zM224 126h22v14h-22zM258 126h22v14h-22z" fill="${P}"/></g>`+(d.colpita?(k>=1?burst(300,132,clamp((t-.3)/.05),d.fondo==='giallo'?O:Y):`<path d="M${460-160*k} ${60+72*k}l26-12" stroke="${c}" stroke-width="6"/>`):'')+txt(390,208,d.luogo,P,'end')},
- stop(t,d,c,a){const k=clamp((t-.2)/.12),o=d.oggetto==='occhiali'?`<path d="M80 112h96l-8 62q-3 14-18 14h-42q-15 0-18-14zM224 112h96l-10 62q-3 14-18 14h-42q-15 0-18-14zM176 128q24-16 48 0M80 118L30 108M320 118l50-10"/>`:'<rect x="110" y="108" width="180" height="88"/>';
-  return big(d.numero,c)+sub(d.testo,c)+`<g fill="none" stroke="${c}" stroke-width="9" stroke-linejoin="round">${o}</g><path d="M40 200L${40+320*k} ${200-96*k}" stroke="${d.fondo==='arancio'?P:O}" stroke-width="${k?12:0}"/>`},
- giorni(t,d,c){const n=d.giorni.length,w=(360-(n-1)*9)/n,h=Math.min(84,w);return big(d.numero,c)+sub(d.testo,c)+d.giorni.map((g,i)=>{const k=clamp(t*9-i*.7),x=20+i*(w+9);return `<rect x="${x}" y="108" width="${w}" height="${h}" fill="none" stroke="${c}" stroke-width="4"/><rect x="${x}" y="${108+h*(1-k)}" width="${w}" height="${h*k}" fill="${c}"/>${txt(x+w/2,108+h*.66,g,k>.6?d.bg:c,'middle',h*.45,900)}`}).join('')},
- curva(t,d,c){const V=d.valori,R=d.riferimento,all=V.map(v=>v.v).concat(R?[R.v]:[]),lo=Math.min(...all),hi=Math.max(...all),y=v=>168-(v-lo)/(hi-lo||1)*121,X=i=>150+190*i/(V.length-1),q=clamp(t/.3)*(V.length-1),j=Math.min(V.length-2,q|0),e=q-j,v=V[j].v+(V[j+1].v-V[j].v)*e,x=X(j+e),D=Math.max(...V.map(z=>dec(z.v)));
-  return (R?`<path d="M-300 ${y(R.v)}H700" stroke="${c}" stroke-width="2" stroke-dasharray="3 8"/>${txt(390,y(R.v)+(y(R.v)<60?-8:22),R.nome,c,'end')}`:'')+txt(20,62,num(v,D)+d.unita,c,'start',Math.min(54,190/(num(v,D)+d.unita).length*1.35),900)
-  +`<path d="M${X(0)} ${y(V[0].v)}${V.slice(1,j+1).map((z,i)=>`L${X(i+1)} ${y(z.v)}`).join('')}L${x} ${y(v)}" fill="none" stroke="${c}" stroke-width="7" stroke-linejoin="round"/><circle cx="${X(0)}" cy="${y(V[0].v)}" r="8" fill="${c}"/><circle cx="${x}" cy="${y(v)}" r="12" fill="${P}" stroke="${c}" stroke-width="5"/>`
-  +txt(X(0),y(V[0].v)+(y(V[0].v)>150?-18:30),`${V[0].nome} ${num(V[0].v,D)}${d.unita}`,c,'middle')+(q>=V.length-1?txt(340,y(v)+(y(v)>150?-22:34),V.at(-1).nome,c,'middle'):'')},
- confronto(t,d,c){const m=Math.max(...d.voci.map(v=>v.v)),h=Math.min(56,180/d.voci.length);return d.voci.map((v,i)=>{const k=clamp(t/.3-i*.15),y=20+i*h;return `<rect x="20" y="${y+20}" width="${Math.max(2,270*v.v/m*k)}" height="${h-28}" fill="${c}"/>${txt(20,y+13,v.nome,c)}${txt(28+270*v.v/m*k,y+h-13,num(v.v,dec(v.v))+d.unita,c,'start',19,900)}`}).join('')}
-};
-const draw=(o,t)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=bg===K?Y:K;
-  try{return (G[d.tipo]||G.numero)(t,{...d,bg},c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===O&&d.tipo!=='nave'?K:'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return ''}};
+const {P,K,Y,FONDI,draw}=Grafiche; // grafiche.js
 
 /* ---------- Edizione ---------- */
 let E=null,S=[],INDICE=[];
@@ -56,17 +25,24 @@ const save=()=>{try{localStorage.setItem('tre.fili',JSON.stringify(fili))}catch{
 const segui=o=>({dal:fili[o.filo]?.dal||E.data,visto:E.data,nome:o.nome,testo:o.guardare.testo,data:o.guardare.data||null});
 
 const slide=(o,dur,parts)=>{const c=[];let n=0;for(const[l,ss]of parts)ss.forEach((x,j)=>{c.push({t:x,l:j?'':l,first:!j,a:n});n+=x.length+1});c.forEach(x=>x.a/=n);return{o,dur,c,len:n}};
-const parti=(o,tutto)=>[['Cosa è cambiato',tutto?[o.cambiato]:[]],['',o.fatto],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te],['Cosa guardare',[o.guardare.testo]]].map(([l,x])=>[l,x.filter(Boolean)]);
+const parti=(o,tutto)=>[['Cosa è cambiato',tutto?[o.cambiato]:[]],['',o.fatto],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te||[]],['Cosa guardare',[o.guardare?.testo]],['Limiti',[o.limiti]]].map(([l,x])=>[l,x.filter(Boolean)]);
 const story=o=>slide(o,(TOTALE-APERTURA)/S.length,parti(o,m==='calma'));
 
 /* Orientamento delle fonti: solo conteggi di quelle consultate */
 const VOCI=[['Sinistra','sin','sinistra','sinistra'],['Neutrale','neu','neutrale','neutrali'],['Destra','des','destra','destra'],['Fonte primaria','pri','primaria','primarie']];
 const conta=o=>VOCI.map(([k,c,a,b])=>({c,n:o.fonti.filter(f=>f.orientamento===k).length,a,b})).filter(x=>x.n);
-const biasTesto=o=>{const n=o.fonti.length;return `${n} ${n>1?'fonti':'fonte'}: ${conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`).join(', ')||'orientamento non noto'}`};
-const biasBar=o=>`<span class="bias" aria-hidden="true">${conta(o).map(x=>`<u class="${x.c}" style="flex:${x.n}"></u>`).join('')}</span>`;
+const biasTesto=o=>{const n=o.fonti.length,x=n-o.fonti.filter(f=>VOCE(f.orientamento)>=0).length;return `${n} ${n>1?'fonti':'fonte'}: ${[...conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`),x?`${x} non classificat${x>1?'e':'a'}`:''].filter(Boolean).join(', ')}`};
+/* Loghi delle fonti in ordine di orientamento: la striscia sotto ogni logo e' il bias. Se il logo non arriva restano le iniziali */
+const VOCE=k=>VOCI.findIndex(v=>v[0]===k),sigla=n=>{const p=n.replace(/^(The|Il|La)\s/i,'').split(/[\s\/.,]+/).filter(Boolean);return(p.length>1?p[0][0]+p[1][0]:p[0].slice(0,2)).toUpperCase()};
+const logo=f=>{let d='';try{d=new URL(f.url).hostname.replace(/^www\./,'')}catch{}return `<span class="logo ${VOCI[VOCE(f.orientamento)]?.[1]||''}" title="${esc(f.nome)}${f.orientamento?', '+esc(f.orientamento.toLowerCase()):''}"><b>${esc(sigla(f.nome))}</b>${d?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=64" alt="" referrerpolicy="no-referrer">`:''}</span>`};
+const ordinate=o=>[...o.fonti].sort((x,y)=>(VOCE(x.orientamento)+5)%5-(VOCE(y.orientamento)+5)%5);
+const loghi=(o,max=6)=>{const L=ordinate(o);return `<span class="loghi" aria-hidden="true">${L.slice(0,max).map(logo).join('')}${L.length>max?`<span class="logo"><b>+${L.length-max}</b></span>`:''}</span>`};
+document.addEventListener('error',e=>{const x=e.target;if(x.matches?.('.logo img'))x.remove();
+  /* foto che non arriva: resta il nome in grande */
+  if(x.matches?.('#pic image')&&D[i]){const o=D[i].o;o.grafica={tipo:'titolo',fondo:o.grafica.fondo,nome:o.nome,descrizione:o.titolo};svg.dataset.k='';$('credit').textContent='';svg.setAttribute('preserveAspectRatio','xMidYMid meet');paint()}},true);
 const apre=(titolo)=>({titolo,grafica:{tipo:'apertura',fondo:'nero',nomi:S.map(o=>o.nome),descrizione:'I temi di oggi: '+S.map(o=>o.nome).join(', ')}});
-const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>S.map(story)};
-const cifra=()=>({breve:'30',tre:'3',calma:String(S.length||6)}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
+const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>tutte().map(story)};
+const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
 
 let m='tre',D=[],mode='cover',i=0,f=0,paused=false,hold=false,sheet=false,voice=false,words=[],fills=[],last=0;
 const svg=document.querySelector('#pic svg'),running=()=>mode==='play'&&!paused&&!hold&&!sheet;
@@ -100,15 +76,16 @@ function ui(){
   $('three').setAttribute('aria-label',mode==='play'?(paused?'Riprendi':'Metti in pausa'):"Avvia l'edizione");
   const id=D[i]?.o.filo,on=!!fili[id];
   $('follow').style.visibility=$('more').style.visibility=id?'':'hidden';
+  $('follow').hidden=!!id&&!D[i].o.guardare;
   $('follow').textContent=on?'Filo seguito':'Segui il filo';$('follow').setAttribute('aria-pressed',on);
   try{if(inTg)(mode==='cover'&&!sheet?tg.BackButton.hide():tg.BackButton.show())}catch{}
 }
 function pick(x){
-  m=x;const n=cifra();$('three').dataset.n=$('three').textContent=n;$('unit').textContent=UNIT[m];
+  m=x;const n=cifra();$('three').dataset.n=$('three').textContent=n;$('three').dataset.w=n.length;$('unit').textContent=UNIT[m];
   document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
   if(!E)return;
   const torna=S.filter(o=>fili[o.filo]&&fili[o.filo].visto<E.data);
-  $('note').textContent=torna.length?`${torna.length>1?'Tornano i tuoi fili':'Torna un tuo filo'}: ${torna.map(o=>o.nome).join(', ')}.`:`Tocca il ${n} per iniziare, giralo per cambiare. ${lunga(E.data).replace(/^./,c=>c.toUpperCase())}.`;
+  $('note').textContent=torna.length?`${torna.length>1?'Tornano i tuoi fili':'Torna un tuo filo'}: ${torna.map(o=>o.nome).join(', ')}.`:`${lunga(E.data).replace(/ \d{4}$/,'').replace(/^./,c=>c.toUpperCase())}. Tocca il ${n} per iniziare.`;
 }
 function load(dir){
   const s=D[i],o=s.o;hush();
@@ -117,11 +94,26 @@ function load(dir){
   $('credit').textContent=o.grafica.credito||'';
   document.querySelector('#txt h2').textContent=o.titolo;
   let h='';s.c.forEach((c,k)=>{if(c.first)h+=(k?'</p>':'')+(c.l==='Per te'?'<p class="te">':'<p>')+(c.l?`<b>${c.l}</b> `:'');h+=c.t.split(' ').map(w=>`<i>${esc(w)}</i>`).join(' ')+' '});
-  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?biasBar(o)+`<span>${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
+  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?loghi(o)+`<span>${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
   words=[...$('words').querySelectorAll('i')];let n=0;words.forEach(w=>{w.at=n/s.len;n+=w.textContent.length+1});
-  if(fili[o.filo]){fili[o.filo]=segui(o);save()}
+  if(fili[o.filo]&&o.guardare){fili[o.filo]=segui(o);save()}
   const x=$('txt');x.style.setProperty('--d',dir);x.classList.remove('in');void x.offsetWidth;x.classList.add('in');
-  svg.dataset.k='';ui();paint();
+  svg.dataset.k='';ui();paint();goccia();
+}
+/* La goccia: a ogni notizia l'arancio lascia il numero in alto e diventa la grafica. Dura poco e non copre mai il testo */
+const TRE='M-0.3 50.0C23.5 50.0 39.5 37.7 39.5 21.1C39.5 9.6 31.7 -0.7 17.2 -2.2V-2.4C28.2 -3.7 36.5 -11.2 36.5 -23.1C36.5 -38.9 21.5 -50.0 0.0 -50.0C-23.7 -50.0 -37.7 -36.4 -37.7 -18.7H-12.5C-12.5 -25.6 -7.2 -30.5 0.0 -30.5C6.8 -30.5 11.8 -26.0 11.8 -19.8C11.8 -13.5 6.6 -9.8 -2.1 -9.8H-11.4V8.4H-2.1C7.0 8.4 12.7 12.6 12.7 19.1C12.7 25.4 7.3 29.8 -0.4 29.8C-9.0 29.8 -14.2 24.3 -14.2 15.1H-39.5C-39.5 33.2 -28.0 50.0 -0.3 50.0Z';
+function goccia(){
+  document.querySelectorAll('.goccia').forEach(x=>x.remove());
+  if(calm||mode!=='play'||D[i].o.grafica.tono==='sobrio')return; // guerra, vittime, malattia: niente effetti
+  const a=$('three').getBoundingClientRect(),b=$('pic').getBoundingClientRect(),n=document.createElement('div');if(!a.width||!b.width)return;
+  n.className='goccia';n.innerHTML=`<svg viewBox="-50 -50 100 100"><path d="${TRE}"/></svg><i></i>`;
+  const w=Math.min(b.height*.62,150),X0=40,Y0=a.top+a.height/2,X1=b.left+b.width/2,Y1=b.top+b.height/2;
+  n.style.cssText=`left:${-w/2}px;top:${-w/2}px;width:${w}px;height:${w}px`;document.body.append(n);
+  const o={duration:620,fill:'forwards'},k=44/w;
+  n.animate([{transform:`translate(${X0}px,${Y0}px) scale(${k})`,easing:'cubic-bezier(.3,0,.2,1)'},{transform:`translate(${X1}px,${Y1}px) scale(1.12,.9)`,offset:.62},{transform:`translate(${X1}px,${Y1}px) scale(1)`,offset:.78},{transform:`translate(${X1}px,${Y1}px) scale(.2)`}],o);
+  n.firstChild.animate([{opacity:1},{opacity:1,offset:.3},{opacity:0,offset:.55},{opacity:0}],o);
+  n.lastChild.animate([{opacity:0,transform:'scale(.5)'},{opacity:0,transform:'scale(.6)',offset:.25},{opacity:1,transform:'scale(1)',offset:.55},{opacity:1,transform:'scale(1)'}],o).onfinish=()=>n.remove();
+  svg.animate([{opacity:0,transform:'scale(.7)'},{opacity:0,transform:'scale(.7)',offset:.55},{opacity:1,transform:'scale(1.03)',offset:.85},{opacity:1,transform:'none'}],{duration:760});
 }
 function paint(){
   const s=D[i],free=m==='calma'&&!voice,foto=s.o.grafica.tipo==='foto';
@@ -177,12 +169,12 @@ function analisi(o,intera){
    +blocco('Limiti',o.limiti)
    +(o.numeri?.length?`<h3>I numeri</h3><ul class="num">${o.numeri.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
    +blocco('Il contesto',o.dettagli)
-   +`<h3>Chi lo racconta</h3>${biasBar(o)}<p>${esc(biasTesto(o))}.${o.verifica?' '+esc(o.verifica)+'.':''}</p>`+(B?`<p class="blind"><b>Punto cieco del giorno</b>${esc(B)}</p>`:'')
-   +o.fonti.filter(x=>/^https?:\/\//.test(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.nome)}</span>${x.orientamento?`<small>${esc(x.orientamento)}</small>`:''}</a>`).join(''),true);
+   +`<h3 id="chi">Chi lo racconta</h3>${loghi(o,20)}<p>${esc(biasTesto(o))}.${o.verifica?' '+esc(o.verifica)+'.':''}</p>`+(B?`<p class="blind"><b>Punto cieco del giorno</b>${esc(B)}</p>`:'')
+   +ordinate(o).filter(x=>/^https?:\/\//.test(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${logo(x)}<span class="nome">${esc(x.nome)}</span>${x.orientamento?`<small>${esc(x.orientamento)}</small>`:''}</a>`).join(''),true);
 }
 function open(){const o=D[i]?.o;if(mode==='play'&&!sheet&&o.filo)analisi(o)}
 const tutte=()=>[...S,...(E.altre||[]),...(E.approfondimenti||[])];
-const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${biasBar(o)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
+const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
 const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti));
 const scegli=e=>{const id=e.target.closest('[data-filo]')?.dataset.filo;if(id){analisi(tutte().find(o=>o.filo===id),true);return true}};
@@ -192,7 +184,7 @@ const metodo=()=>panel('Come lavoriamo','<p>Una storia entra se ha un impatto co
 /* ---------- Condivisione ---------- */
 const code=o=>E.data+(o?'_'+o.filo:'');
 function share(o){
-  const url=`${BOT}?startapp=${code(o)}`,t=o?`${o.titolo}\n\n${o.fatto.join(' ')}\n\nPerché conta: ${o.conta||''}${o.per_te?'\n\nPer te: '+o.per_te.join(' '):''}`:`Notizie in 3 minuti, ${lunga(E.data)}\n\n`+E.da_raccontare.map(x=>'• '+x).join('\n');
+  const url=location.pathname.includes('/prova')?`${location.origin}${location.pathname}#${code(o)}`:`${BOT}?startapp=${code(o)}`,t=o?`${o.titolo}\n\n${o.fatto.join(' ')}\n\nPerché conta: ${o.conta||''}${o.per_te?'\n\nPer te: '+o.per_te.join(' '):''}`:`Notizie in 3 minuti, ${lunga(E.data)}\n\n`+E.da_raccontare.map(x=>'• '+x).join('\n');
   const link='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent('\n'+t);
   buzz();if(inTg)return tg.openTelegramLink(link);
   if(navigator.share)return navigator.share({text:t,url}).catch(()=>{});
@@ -209,7 +201,7 @@ T.onclick=()=>{if(turned){turned=false;return}if(mode==='play')toggle();else if(
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
 $('again').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=scegli;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
-$('more').onclick=open;$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
+$('more').onclick=open;$('src').onclick=()=>{open();$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
   if(a&&inTg){e.preventDefault();tg.openLink(a.href)}
   if(q){shut();boot(q)}else scegli(e)};
@@ -258,16 +250,22 @@ function tick(t){
   requestAnimationFrame(tick);
 }
 
+const integra=e=>{const T=x=>typeof x==='string'&&x,L=x=>Array.isArray(x)&&x.length&&x.every(T),ok=s=>T(s.filo)&&T(s.nome)&&T(s.titolo)&&L(s.fatto)&&Array.isArray(s.fonti);
+  if(!T(e.data)||!T(e.apertura?.titolo)||!L(e.apertura.frasi)||!L(e.da_raccontare)||!e.storie?.length||!e.storie.every(s=>ok(s)&&L(s.per_te)&&T(s.guardare?.testo))||![...(e.altre||[]),...(e.approfondimenti||[])].every(ok))throw Error('campi mancanti');return e};
 /* Avvio: ultima edizione, oppure quella e la storia indicate dal link (AAAA-MM-GG_filo) */
 async function boot(q,filo){
   $('note').textContent='Carico l\'edizione...';
   try{
     INDICE=(await get('edizioni/indice.json')).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)).sort().reverse();
-    const e=await get(`edizioni/${INDICE.includes(q)?q:INDICE[0]}.json`);
+    /* se l'edizione piu' recente e' rotta si usa la precedente: meglio ieri che niente */
+    let e=null;for(const d of [...(INDICE.includes(q)?[q]:[]),...INDICE]){try{e=integra(await get(`edizioni/${d}.json`));break}catch(x){console.error('Edizione '+d+' non valida',x)}}
+    if(!e)throw Error('nessuna edizione valida');
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
-    S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;home();
-    const at=S.findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}else{const o=filo&&tutte().find(o=>o.filo===filo);if(o)analisi(o,true)}
+    S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;
+    /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
+    tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','carta'][n%3],descrizione:o.titolo});home();
+    const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}
   }catch(err){console.error(err);E=null;$('note').textContent='Non riesco a caricare l\'edizione. Tocca il 3 per riprovare.'}
 }
 const [q,filo]=(tg?.initDataUnsafe?.start_param||location.hash.slice(1)).split('_');

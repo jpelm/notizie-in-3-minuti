@@ -1,6 +1,6 @@
 # Istruzioni per chi scrive l'edizione
 
-Ogni mattina **si crea un solo file di contenuti**. `index.html` e `app.js` non si toccano e non si rigenerano.
+Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i file dentro `edizioni/`. Tutto il resto (`index.html`, `app.js`, `grafiche.js`, `grafiche.html`, `controlla.py`, queste istruzioni) non si tocca e non si rigenera: se qualcosa non va, segnalalo a Jacopo.
 
 ## Ogni giorno, entro le 8:00
 
@@ -8,9 +8,23 @@ Ogni mattina **si crea un solo file di contenuti**. `index.html` e `app.js` non 
 2. Crea `edizioni/AAAA-MM-GG.json`. Usa come modello `edizioni/2026-12-26.json`.
 3. Esegui `python3 controlla.py`: verifica il file e aggiorna `edizioni/indice.json`.
    Se non puoi eseguirlo, aggiungi a mano la nuova data in cima a `indice.json`.
-4. Se ci sono errori, correggili. Poi pubblica solo i file dentro `edizioni/`.
+4. **Con un `ERRORE` non si pubblica.** Correggi e ripeti. Gli `AVVISO` si leggono uno per uno: si correggono, oppure si spiega il motivo nella conferma.
+5. Pubblica su `main` i due file: la nuova edizione e `indice.json`.
+6. Dopo qualche minuto apri il sito e controlla che la copertina mostri la data di oggi. Poi manda la conferma in chat.
+
+**Se non riesci a finire in tempo,** pubblica meno notizie ma verificate, senza scendere sotto 15. Se non arrivi a 15 non pubblicare: resta online l'edizione di ieri, con la sua data. Avvisa Jacopo.
+
+**Se scopri un errore dopo la pubblicazione,** correggilo subito nello stesso file, ripeti il controllo e segnalalo a Jacopo.
 
 Le edizioni vecchie non si cancellano: formano l'archivio.
+
+## Le tre letture
+
+- **30 secondi:** le 3 frasi di `da_raccontare`.
+- **3 minuti:** l'apertura e le 6 `storie`.
+- **Ho tempo:** 20 notizie, cioè 6 `storie`, 12 `altre` e 2 `approfondimenti`, senza timer. Se la giornata non ne offre 20 che meritano, meglio fermarsi prima: il minimo è 15.
+
+Nelle 20 varia temi e aree del mondo. Una notizia minore ma verificata vale più di una grande con una sola fonte debole.
 
 ## Per chi si scrive
 
@@ -25,9 +39,9 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
 | `storie` | 6 storie (ammesse da 5 a 7), dalla più importante |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
-| `altre` | Le altre notizie rilevanti, di solito 4: stessi campi delle storie, senza `per_te`, `guardare` e `grafica` |
-| `approfondimenti` | Di solito 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo` |
-| `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca |
+| `altre` | **Obbligatorio.** Di solito 12 altre notizie, in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
+| `approfondimenti` | **Obbligatorio.** 1 o 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
+| `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 
 **La lettura veloce è breve, l'analisi no.** Il lavoro di ricerca, confronto e bias va tutto conservato: compare nell'approfondimento e in "Tutta l'edizione".
 
@@ -55,9 +69,114 @@ Per ogni storia:
 
 `fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
 
-## Grafiche
+## L'analisi: qui serve sostanza
 
-Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per chi non vede. Alterna i fondi.
+`analisi`: da 80 a 120 parole nelle storie, da 40 a 70 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 60 parole ciascuno. Nell'edizione del 26 dicembre i modelli da seguire sono `nexi`, `manovra`, `dazi-usa-cina` ed `ebola-congo`. Le altre analisi sono più corte del dovuto.
+
+Una buona analisi risponde ad almeno tre di queste domande:
+
+- **Perché adesso?** Che cosa ha portato a questo punto.
+- **Come funziona?** Il meccanismo che lega il fatto alle conseguenze.
+- **Chi ci guadagna e chi ci perde?** Nomi, settori, Paesi.
+- **È già successo?** Un precedente utile e com'è finita.
+- **Cosa può succedere ora?** Due scenari e il segnale che li distingue.
+- **Dove le fonti non concordano?** Cosa sottolinea ciascuna.
+
+Ogni passaggio poggia su una fonte elencata. Le deduzioni si presentano come tali: "potrebbe", "secondo". Se le fonti non bastano per arrivare a 80 parole, meglio un'analisi più corta che una riempita.
+
+## Grafiche: un'idea per ogni notizia
+
+L'immagine deve far capire la notizia **senza leggere il titolo**. Non si illustra l'argomento, si mostra **cosa cambia**. Gli argomenti sono infiniti, i modi in cui le cose cambiano no.
+
+### La legge dell'arancio
+
+**L'arancio è solo ciò che cambia oggi.** Il mondo è nero, giallo e carta. In ogni grafica un solo protagonista è arancio: i tre posti rimasti, il razzo ripreso, il punto dove sono arrivati i prezzi. Non è mai un fondo né una decorazione. A ogni notizia l'arancio lascia il numero in alto e diventa quel protagonista.
+
+Con `quota` e `resto: true` l'arancio va su ciò che manca, non su ciò che c'è: usalo quando la notizia è il vuoto.
+
+### Come trovare l'idea
+
+1. **Riduci la notizia a una frase con un verbo concreto.** "Due bracci prendono il razzo al volo", non "successo per SpaceX".
+2. **Trova che cosa cambia.** Quasi sempre è uno di questi: arriva o se ne va, cresce o cala, si rompe o si unisce, si apre o si chiude, si riempie o si svuota, supera un limite, manca qualcosa, sono due contro uno, non si sa cosa c'è dentro.
+3. **Scegli l'oggetto più specifico possibile.** Il pane, non l'economia. La porta sul retro, non la sicurezza informatica.
+4. **Scrivi tre idee diverse e scarta la prima**, che di solito è la più banale. Tieni quella che si capisce più in fretta.
+5. **Togli.** Un'immagine, un movimento, un accento di colore. Se un elemento si può togliere senza perdere il senso, toglilo.
+
+Esempi del 26 dicembre: gli attacchi agli ambienti di prova sono un portone blindato con la porta sul retro aperta. Le fabbriche piene sono cento posti di cui ne restano tre. I tunnel contestati sono cinque buchi con un punto interrogativo.
+
+### La prova del titolo coperto
+
+Apri `grafiche.html` (in locale o sul sito): mostra tutte le grafiche senza titoli. Falle guardare a chi non ha letto la notizia, anche a un'altra AI a cui dai solo l'immagine, e chiedi: "Di cosa parla?". Se la risposta è lontana, cambia idea. Controlla anche che nulla si sovrapponga o esca dal riquadro.
+
+### Da evitare
+
+- Lampadine, strette di mano, ingranaggi, cervelli digitali, frecce che salgono senza un dato.
+- Marchi, volti di persone reali, personaggi, bandiere usate come decorazione.
+- **Ironia e giochi visivi su morti, feriti, violenza o malattia.** Lì servono sobrietà e pochi elementi: un numero, una data, un luogo.
+- La stessa idea del giorno prima.
+
+Se un'idea buona non c'è, ometti `grafica` in `altre` e `approfondimenti`: l'app mostra il `nome` in grande. È meglio di un'immagine generica. Nelle `storie` è obbligatoria.
+
+### `idea`: lo strumento principale
+
+Tu dici **che cosa succede, a chi e con quali numeri**. Il motore compone da solo spazio, proporzioni, colori e movimento. Nessuna coordinata.
+
+```json
+{"tipo": "idea", "fondo": "nero", "gesto": "blocca", "chi": "occhiali", "con": "martelletto",
+ "nome_chi": "Occhiali Meta", "nome_con": "Tribunale",
+ "idea": "Il tribunale ferma gli occhiali.", "descrizione": "Un paio di occhiali si ferma davanti a un martelletto da giudice"}
+```
+
+| `gesto` | Quando | Oltre a `chi` |
+|---|---|---|
+| `quota` | n su tanti | `n`, `su`, `perde: true` se erano tutti, `resto: true` se conta chi manca |
+| `cresce` | Un valore sale o scende | `da`, `a`, `valori: true` e `unita` per scriverli |
+| `livello` | Si riempie o si svuota | `da`, `a` in percentuale, oppure con `su` |
+| `supera` | Passa o non raggiunge un limite | `valore`, `limite`, `unita`, `nome_limite` |
+| `equilibrio` | Due pesi a confronto | `a`, `b`, `con` |
+| `manca` | Ne mancano alcuni | `n` mancanti, `su` totale |
+| `scadenza` | Il tempo corre | `n` giorni, `passati`, `quando_testo` |
+| `diffonde` | Si allarga | `n`, `con` |
+| `blocca` | **`chi` è quello che viene fermato**, `con` chi lo ferma | `con` |
+| `passa` | Uno trova il varco, gli altri no | |
+| `rompe`, `unisce`, `scontro` | Si spacca, si mette insieme, si affronta | `con` per gli ultimi due |
+| `trasforma` | Diventa altro | `con` |
+| `cattura` | **`chi` è quello che viene preso** | |
+| `apre`, `chiude` | Si rivela, sparisce | |
+| `arriva`, `parte`, `percorso` | Verso, via da, lungo una strada | `con` |
+| `ignoto` | Non si sa | `n` |
+
+- `chi` e `con`: un oggetto del catalogo, oppure `{"d": "..."}`, un tracciato disegnato per quella notizia in un riquadro 100 x 100 centrato su 0,0. Forma piena, riconoscibile dalla sagoma.
+- `numero` e `testo`: il dato grande in alto, facoltativi. `nome_chi` e `nome_con`: etichette, massimo 18 caratteri.
+- `tono: "sobrio"` **obbligatorio** con guerra, morti, feriti, violenza o malattia, in ogni tipo di grafica: niente effetti d'ingresso, impatti o accenti.
+- **Ogni numero disegnato deve comparire nel testo della notizia**, altrimenti il controllo si ferma. Non inventare quantità per usare un gesto.
+- Prima di scegliere il gesto chiediti chi subisce l'azione: "il tribunale blocca i telefoni" ha `chi: "telefono"`.
+
+### `scena`: quando l'idea è unica
+
+Se nessun gesto rende l'idea, componi tu la scena. Usala per 2 o 3 notizie al giorno, quelle con l'intuizione migliore.
+
+Riquadro 400 x 220, con 0,0 in alto a sinistra. Campi: `tipo: "scena"`, `fondo`, `idea` (la frase con il verbo), `descrizione`, `elementi`, e se serve `numero` e `testo`, che occupano l'angolo in alto a sinistra.
+
+```json
+{"tipo": "scena", "fondo": "nero", "idea": "Due bracci prendono il razzo al volo.",
+ "descrizione": "Un razzo scende e i bracci di una torre lo afferrano",
+ "elementi": [
+  {"cosa": "razzo", "colore": "arancio", "x": 236, "y": 112, "misura": 150, "da": {"y": -90}, "quando": [0, 0.28]},
+  {"cosa": "rettangolo", "x": 270, "y": 100, "largo": 116, "alto": 11, "colore": "carta", "da": {"x": 330}, "quando": [0.2, 0.32]}]}
+```
+
+- Almeno un elemento è `arancio`: è ciò che cambia.
+- I valori principali dicono **come finisce**. `da` dice come inizia. `quando` va da 0 a 1 sul tempo della storia: chiudi entro 0.45. Per un secondo movimento: `poi` e `quando_poi`.
+- Si possono animare `x`, `y`, `misura`, `gira`, `opaco`, `largo`, `alto`, `accesi`, `traccia`.
+- `colore` e `interno`: `carta`, `nero`, `giallo`, `arancio`, `grigio`. Gli elementi si disegnano nell'ordine scritto.
+- **Forme:** `cerchio` e `rettangolo` (anche `vuoto`), `linea` (`punti`, `spessore`, `tratteggio`, `traccia`), `testo` (`testo`, `misura`, `allinea`), `griglia` (`colonne`, `righe`, `passo`, `accesi`, `oggetto`) per mostrare quantità contandole.
+- **Oggetti pronti:** persona, casa, istituzione, fabbrica, documento, pagina_vuota, lucchetto, porta, porta_chiusa, chip, razzo, fiamma, satellite, aereo, missile, nave, auto, treno, occhiali, telefono, moneta, banconota, barile, goccia, scudo, bilancia, martelletto, urna, microfono, braccio, cubo, pianeta, nuvola, albero, fulmine, batteria, occhio, orologio, pillola, provetta, pallone, gru, freccia, croce, spunta.
+- **L'oggetto non c'è? Disegnalo** con `tracciato`: `d` è un path SVG in un riquadro 100 x 100 centrato su 0,0. Forme piene, poche curve, riconoscibile dalla sagoma.
+
+### Modelli pronti, quando il dato è già l'idea
+
+Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alterna i fondi e non usare lo stesso modello più di 3 volte per edizione.
 
 | `tipo` | Quando | Campi |
 |---|---|---|
@@ -70,6 +189,30 @@ Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per
 | `stop` | Divieti e blocchi | `numero`, `testo`, `oggetto`: `occhiali` oppure assente |
 | `foto` | La foto racconta meglio di tutto | `url`, `credito`. Solo foto che possiamo usare |
 | `numero` | Nessun altro modello è adatto | `numero`, `testo` |
+
+## Fonti e orientamento
+
+- Almeno 2 fonti indipendenti per notizia, meglio 3 o 4. Con una sola, `stato` è `Da verificare` e il limite va scritto in `non_sappiamo`. Gli approfondimenti possono avere solo la fonte primaria.
+- Due testate che riprendono la stessa agenzia contano come una: scrivilo in `verifica`.
+- Apri ogni `url` prima di usarlo: deve portare all'articolo, non alla home.
+- Scrivi con parole tue. Citazioni brevi, tra virgolette e attribuite.
+
+`orientamento` descrive la testata, non il singolo articolo:
+
+- `Fonte primaria`: governo, azienda, tribunale, ente o studio che parla di sé. Le aziende e i governi hanno interessi: dillo in `verifica`.
+- `Neutrale`: agenzie di stampa (Reuters, AP, AFP, ANSA, AGI, Adnkronos) e testate senza una linea politica riconosciuta.
+- `Sinistra` o `Destra`: solo se la collocazione è riconosciuta da classificazioni pubbliche.
+- `null`: in tutti gli altri casi. **Nel dubbio, `null`.** Il sito scrive "non classificata".
+
+La stessa testata ha sempre lo stesso orientamento: prima di assegnarlo guarda le edizioni precedenti.
+
+## Prima la notizia, poi l'effetto
+
+La grafica accompagna, non sostituisce. Il testo è sempre visibile subito, nessuna notizia è nascosta dietro un gioco e nessuna si taglia perché manca una bella immagine. Se devi scegliere dove mettere il tempo: prima le fonti, poi l'analisi, poi la grafica.
+
+## Cosa resta fuori dall'edizione
+
+Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione. Aggiungi anche le testate di cui hai assegnato l'orientamento per la prima volta.
 
 ## Regole che non si negoziano
 

@@ -4,9 +4,16 @@ Esce con errore se un'edizione non e' valida: in quel caso non pubblicare."""
 import datetime as dt, json, pathlib, re, sys
 
 DIR = pathlib.Path(__file__).parent / 'edizioni'
-OBBL = {'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
+OBBL = {'idea': ['gesto', 'idea'], 'scena': ['elementi', 'idea'], 'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
+OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
+GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
+SERVE = {'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
+         'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
+PAROLE = dict(zip('uno due tre quattro cinque sei sette otto nove dieci undici dodici'.split(), range(1, 13))) | {'un': 1, 'una': 1, 'cento': 100, 'venti': 20}
+FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
+TINTE = {'carta', 'nero', 'giallo', 'arancio', 'grigio'}
 STATI = {'Nuovo', 'Aggiornamento', 'Da verificare'}
 errori, avvisi = [], []
 parole = lambda *t: sum(len(x.split()) for x in t)
@@ -19,9 +26,79 @@ def frasi(v): return isinstance(v, list) and bool(v) and all(isinstance(x, str) 
 
 def fonti(s, err, q):
     if not s.get('fonti'): err(q + 'serve almeno una fonte')
+    if len(s.get('fonti') or []) == 1 and 'limiti' not in s and s.get('stato') != 'Da verificare': err(q + 'una sola fonte: "stato" deve essere "Da verificare"')
+    viste = [f.get('url') for f in s.get('fonti') or []]
+    if len(viste) != len(set(viste)): err(q + 'la stessa fonte compare due volte')
     for f in s.get('fonti') or []:
         if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
         if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
+
+def tutto(s):
+    return ' '.join(str(s.get(k) or '') if not isinstance(s.get(k), list) else ' '.join(map(str, s[k])) for k in ('titolo', 'fatto', 'cambiato', 'conta', 'analisi', 'numeri', 'dettagli', 'sappiamo', 'non_sappiamo', 'limiti'))
+
+def lunghezze(s, avv, q, lo=40, hi=70):
+    n = parole(s.get('analisi') or '')
+    if not lo <= n <= hi: avv(q + f'analisi di {n} parole: da {lo} a {hi}, meno solo se le fonti non bastano')
+    for d in s.get('dettagli') or []:
+        if parole(d) > 60: avv(q + f'dettaglio di {parole(d)} parole: massimo 60')
+
+def numeri(t):
+    """Tutti i numeri presenti in un testo italiano, anche scritti in lettere."""
+    v = {float(x.replace('.', '').replace(',', '.')) for x in re.findall(r'\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?', t)}
+    return v | {float(PAROLE[w]) for w in re.findall(r'[a-zà-ù]+', t.lower()) if w in PAROLE}
+
+def idea(g, err, q, testo):
+    """La grafica deve dire quello che dice la notizia: ogni numero disegnato deve comparire nel testo."""
+    k = g.get('gesto')
+    if k not in GESTI: return err(q + f'gesto sconosciuto: {k}')
+    if not g.get('chi') and k != 'quota': err(q + 'manca "chi"')
+    for c in SERVE.get(k, []):
+        if g.get(c) is None: err(q + f'il gesto {k} vuole "{c}"')
+    for c in ('chi', 'con'):
+        x = g.get(c)
+        if isinstance(x, dict):
+            if not re.fullmatch(r'[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+', x.get('d') or ''): err(q + f'{c}: "d" non e\' un tracciato valido')
+        elif x and x not in OGGETTI: err(q + f'{c}: "{x}" non e\' nel catalogo, disegnalo con {{"d": "..."}}')
+    noti = numeri(testo)
+    if k == 'cresce' and g.get('da') and g.get('a') is not None and round(abs(g['a'] / g['da'] - 1) * 100, 1) in noti: noti |= {float(g['da']), float(g['a'])}
+    if '%' in testo or 'per cento' in testo: noti |= {100.0, 0.0}
+    for c in ('n', 'su', 'da', 'a', 'b', 'valore', 'limite'):
+        if isinstance(g.get(c), (int, float)) and float(g[c]) not in noti: err(q + f'"{c}": {g[c]} non compare nel testo della notizia')
+    for x in numeri(str(g.get('numero') or '')) - noti: err(q + f'il numero grande "{g["numero"]}" non compare nel testo')
+    for c in ('nome_chi', 'nome_con'):
+        if len(g.get(c) or '') > 18: err(q + f'{c}: massimo 18 caratteri')
+
+def scena(g, err, q):
+    el = g.get('elementi') or []
+    if el and not any('arancio' in (x.get('colore'), x.get('interno')) for x in el): err(q + 'nessun elemento arancio: indica che cosa cambia oggi')
+    if len(el) > 24: err(q + f'scena con {len(el)} elementi: massimo 24')
+    for n, x in enumerate(el, 1):
+        z = q + f'elemento {n} ({x.get("cosa")}): '
+        if x.get('cosa') not in OGGETTI | FORME: err(z + 'oggetto sconosciuto: usa il catalogo oppure "tracciato"'); continue
+        for k in ('colore', 'interno'):
+            if x.get(k) and x[k] not in TINTE: err(z + f'{k} non valido: {x[k]}')
+        if x['cosa'] == 'testo' and x.get('colore') == g.get('fondo') and not any(y.get('cosa') in OGGETTI | {'cerchio', 'rettangolo', 'tracciato'} for y in el[:n]): err(z + 'testo dello stesso colore del fondo')
+        if x['cosa'] == 'testo':
+            if not x.get('testo') or len(x['testo']) > 24: err(z + 'il testo va da 1 a 24 caratteri')
+            if x.get('misura', 80) < 14: err(z + 'testo troppo piccolo: minimo 14')
+        if x['cosa'] == 'tracciato' and not re.fullmatch(r'[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+', x.get('d') or ''): err(z + '"d" non e\' un tracciato valido')
+        if x['cosa'] == 'linea' and len(x.get('punti') or []) < 2: err(z + 'servono almeno 2 punti')
+        for t in ('quando', 'quando_poi'):
+            v = x.get(t)
+            if v and not (len(v) == 2 and v[0] < v[1] <= .6): err(z + f'{t}: due valori crescenti, entro 0.6')
+        if x['cosa'] != 'rettangolo' and x.get('misura', 80) < 200 and not x.get('poi') and x.get('opaco', 1) and not (-20 <= x.get('x', 200) <= 420 and -20 <= x.get('y', 110) <= 240): err(z + 'finisce fuori dal riquadro 400x220')
+
+def grafica(g, err, q, testo=''):
+    if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); return
+    for k in OBBL[g['tipo']] + ['descrizione']:
+        if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
+    if g['tipo'] == 'scena': scena(g, err, q)
+    if g['tipo'] == 'idea': idea(g, err, q, testo)
+    if g.get('fondo') not in ('nero', 'giallo', 'carta'): err(q + 'fondo: nero, giallo o carta. L\'arancio indica solo cio\' che cambia')
+    if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
+    if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
+    if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
+
 
 def controlla(p):
     err = lambda m: errori.append(f'{p.name}: {m}')
@@ -47,6 +124,7 @@ def controlla(p):
         g = s.get('guardare') or {}
         if not g.get('testo'): err(q + 'manca "guardare.testo"'); continue
         if g.get('data') is not None and not data_ok(g['data']): err(q + '"guardare.data" deve essere AAAA-MM-GG oppure null')
+        if p.stem > '2026-12-26': lunghezze(s, avv, q, 80, 120)
         w = parole(*s['fatto'], *s['per_te'], s.get('conta') or '', g['testo'])
         if s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
         if w > 85: err(q + f'{w} parole: il massimo e\' 85')
@@ -54,15 +132,7 @@ def controlla(p):
         if len(s.get('titolo') or '') > 62: avv(q + 'titolo oltre 62 caratteri')
         if len(s.get('nome') or '') > 14: avv(q + 'nome oltre 14 caratteri')
         fonti(s, err, q)
-        g = s.get('grafica') or {}
-        if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); continue
-        for k in OBBL[g['tipo']] + ['descrizione']:
-            if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
-        if g.get('fondo') not in ('nero', 'giallo', 'arancio'): err(q + 'fondo: nero, giallo o arancio')
-        if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
-        if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
-        if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
-
+        grafica(s.get('grafica') or {}, err, q, tutto(s))
     for gruppo, campi in (('altre', ('sappiamo', 'non_sappiamo')), ('approfondimenti', ('limiti',))):
         for s in e.get(gruppo) or []:
             q = f'{gruppo} ({s.get("filo")}): '
@@ -71,16 +141,46 @@ def controlla(p):
             for k in ('nome', 'titolo', 'conta', 'analisi', 'verifica') + campi:
                 if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
             if not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
+            if s.get('grafica'): grafica(s['grafica'], err, q, tutto(s))
+            if gruppo == 'altre' and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
+            if gruppo == 'altre' and not s.get('cambiato'): err(q + 'manca "cambiato"')
+            if p.stem > '2026-12-26': lunghezze(s, avv, q)
             fonti(s, err, q)
-    if not e.get('altre'): avv('nessuna notizia in "altre"')
-    if not e.get('approfondimenti'): avv('nessun approfondimento')
+    tot = len(st) + len(e.get('altre') or []) + len(e.get('approfondimenti') or [])
+    if p.stem > '2026-12-26':
+        if tot < 15: err(f'"Ho tempo" ha {tot} notizie: ne servono 20, minimo 15')
+        elif tot != 20: avv(f'"Ho tempo" ha {tot} notizie: l\'obiettivo e\' 20')
+    if not 1 <= len(e.get('approfondimenti') or []) <= 2: err('servono 1 o 2 approfondimenti')
+    if not e.get('blindspot'): avv('manca il blindspot: va bene solo se nessuna copertura e\' sbilanciata')
+    if p.stem > '2026-12-26':
+        tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
+        tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte]
+        if tipi.count(None) > 4: avv(f'{tipi.count(None)} notizie senza grafica: meglio non piu\' di 4')
+        ges = [(s.get('grafica') or {}).get('gesto') for s in tutte]
+        for x in set(ges) - {None}:
+            if ges.count(x) > 3: avv(f'gesto "{x}" usato {ges.count(x)} volte: varia')
+        for x in set(tipi) - {None, 'scena', 'idea'}:
+            if tipi.count(x) > 3: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
+
+def coerenza(file):
+    """La stessa testata deve avere sempre lo stesso orientamento, tra notizie ed edizioni."""
+    noti = {}
+    for p in file:
+        e = json.loads(p.read_text('utf-8'))
+        for s in (e.get('storie') or []) + (e.get('altre') or []) + (e.get('approfondimenti') or []):
+            for f in s.get('fonti') or []:
+                n, o = f.get('nome'), f.get('orientamento')
+                if n in noti and noti[n][0] != o: errori.append(f'{p.name}: "{n}" e\' {o} in {s.get("filo")}, ma {noti[n][0]} in {noti[n][1]}')
+                noti.setdefault(n, (o, f'{p.stem}, {s.get("filo")}'))
 
 ed = sorted(p for p in DIR.glob('*.json') if p.name != 'indice.json')
 for p in ed:
     try: controlla(p)
     except Exception as x: errori.append(f'{p.name}: non leggibile ({x})')
+try: coerenza(ed)
+except Exception as x: errori.append(f'orientamenti non controllabili ({x})')
 for x in avvisi: print('AVVISO ', x)
 for x in errori: print('ERRORE ', x)
 if errori or not ed: sys.exit('Non pubblicare: correggi gli errori.')
