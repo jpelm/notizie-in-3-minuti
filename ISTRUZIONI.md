@@ -4,8 +4,8 @@ Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i fil
 
 ## Ogni giorno, entro le 8:00
 
-1. Leggi l'ultima edizione in `edizioni/`, per dare continuità alle storie.
-2. Crea `edizioni/AAAA-MM-GG.json`. Usa come modello `edizioni/2026-12-26.json`.
+1. Aggiorna la tua copia della repo e rileggi queste istruzioni: possono essere cambiate. Leggi l'ultima edizione in `edizioni/`, per dare continuità alle storie.
+2. Segui **Il metodo**, qui sotto, e crea `edizioni/AAAA-MM-GG.json`. Usa come modello `edizioni/2026-12-26.json`.
 3. Esegui `python3 controlla.py`: verifica il file e aggiorna `edizioni/indice.json`.
    Se non puoi eseguirlo, aggiungi a mano la nuova data in cima a `indice.json`.
 4. **Con un `ERRORE` non si pubblica.** Correggi e ripeti. Gli `AVVISO` si leggono uno per uno: si correggono, oppure si spiega il motivo nella conferma.
@@ -17,6 +17,59 @@ Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i fil
 **Se scopri un errore dopo la pubblicazione,** correggilo subito nello stesso file, ripeti il controllo e segnalalo a Jacopo.
 
 Le edizioni vecchie non si cancellano: formano l'archivio.
+
+## Il metodo
+
+Vale per ogni notizia, di qualunque tema. `controlla.py` vede se il file è ben formato, **non se è vero**: quello dipende da questi passaggi. Si fanno nell'ordine, uno alla volta su tutta l'edizione. La raccolta può cominciare la sera prima, la seconda verifica si fa sempre la mattina.
+
+### 1. Scegliere
+
+Raccogli circa il doppio delle notizie che servono, da temi e aree diverse. Tieni quelle che superano tre domande: cambia qualcosa per chi legge o per il mondo in cui vive? C'è un fatto nuovo rispetto a ieri? Si può verificare oggi?
+
+### 2. Leggere
+
+Apri gli articoli e leggili: il riassunto di un motore di ricerca o di un aggregatore serve a trovare la fonte, non è la fonte. Per ogni notizia annota **chi lo dice, quando, e come fa a saperlo**. Se due articoli portano alla stessa origine, hai una fonte sola.
+
+### 3. Pesare
+
+Ogni frase che scrivi è di uno di questi quattro tipi, e il lettore deve capire quale:
+
+| Tipo | Quando | Come si scrive |
+|---|---|---|
+| Fatto | Confermato da fonti indipendenti, o da un atto ufficiale | Senza attributi |
+| Versione | Lo dice una parte, o una sola fonte | "Secondo...", con il nome |
+| Deduzione | Lo ricavi tu dai fatti | "Potrebbe", "suggerisce" |
+| Contesto | Precedenti, confronti, primati, "mai", "sempre" | Solo se lo dice una fonte aperta oggi, mai a memoria |
+
+Una frase che non sai classificare si toglie.
+
+### 4. Smentire
+
+Finita la scrittura, rileggi ogni notizia cercando di dimostrare che è sbagliata:
+
+- **È ancora vera?** Cerca l'aggiornamento più recente, soprattutto per bilanci, voti, prezzi e trattative.
+- **Chi la nega?** Cerca la versione dell'altra parte.
+- **Ogni numero, data, nome e luogo coincide con la fonte?** Riaprila e confronta, non andare a memoria.
+- **Che cosa manca?** Chiediti quale informazione farebbe cambiare giudizio al lettore: le persone coinvolte, quanto costa, chi decide, da quando. Se esiste e non c'è, aggiungila.
+- **Il titolo promette più del testo?** Allora si abbassa il titolo.
+
+Un dato che non supera la verifica si toglie. Una notizia che non regge senza quel dato si scarta.
+
+### 5. Disegnare
+
+La grafica nasce dal testo già verificato, mai prima. Guarda ogni immagine come la vedrà il lettore: c'è, si legge, non esce dal riquadro, dice la stessa cosa del testo, è diversa dalle altre di oggi. Poi falla guardare a chi non conosce la notizia (vedi "La prova del titolo coperto").
+
+### 6. Rileggere da estraneo
+
+Rileggi tutta l'edizione, meglio in una sessione nuova o con un'altra AI che riceve solo il testo e i link. Il compito è trovare errori, non confermare: frasi non sostenute dalle fonti, contraddizioni tra una notizia e l'altra, passaggi che non si capiscono.
+
+### 7. Imparare
+
+Per ogni errore trovato, da te, da Jacopo o da un lettore, chiediti **quale passaggio avrebbe dovuto fermarlo**. Correggi il caso, poi ricontrolla tutta l'edizione cercando altri errori dello stesso tipo. Nella conferma proponi a Jacopo la regola generale che manca, se manca.
+
+### Se il tempo non basta
+
+Si riduce il numero delle notizie, mai i passaggi. Se tutta l'edizione è pronta in pochi minuti, qualche passaggio è stato saltato.
 
 ## Le tre letture
 
@@ -194,9 +247,8 @@ Tutti vogliono `tipo`, `fondo` (`nero`, `giallo`, `carta`) e `descrizione`. Alte
 
 - Almeno 2 fonti indipendenti per notizia, meglio 3 o 4. Con una sola, `stato` è `Da verificare` e il limite va scritto in `non_sappiamo`. Gli approfondimenti possono avere solo la fonte primaria.
 - Due testate che riprendono la stessa agenzia contano come una: `stato` è `Da verificare`, anche se i link sono due.
-- **Risali all'originale.** Cita l'agenzia, la testata nota o l'ente che ha dato la notizia, non il sito che la riassume. Se un riassunto dice "secondo il New York Times", la fonte è il New York Times. Ogni storia ha almeno una fonte di questo tipo.
-- **Prima le persone.** In guerre, attacchi e disastri cerca sempre morti e feriti nell'aggiornamento più recente e mettili in `fatto`. Se i bilanci sono diversi, dillo.
-- "È la prima volta", "mai", "sempre": solo se lo dice una fonte. Altrimenti togli la frase.
+- **Risali all'originale.** Cita l'agenzia, la testata nota o l'ente che ha dato la notizia, non il sito che la riassume. Se non riesci ad aprire l'originale, dillo in `verifica`. Ogni storia ha almeno una fonte di questo tipo.
+- **Prima le persone.** Se una notizia coinvolge vite umane, morti e feriti stanno in `fatto`. Se i bilanci sono diversi, dillo.
 - Apri ogni `url` prima di usarlo: deve portare all'articolo, non alla home.
 - Scrivi con parole tue. Citazioni brevi, tra virgolette e attribuite.
 
@@ -215,7 +267,13 @@ La grafica accompagna, non sostituisce. Il testo è sempre visibile subito, ness
 
 ## Cosa resta fuori dall'edizione
 
-Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione. Aggiungi anche le testate di cui hai assegnato l'orientamento per la prima volta.
+Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione. La conferma contiene anche:
+
+- una riga per notizia: fonti aperte, dato principale e dove l'hai letto, esito della prova del titolo coperto;
+- che cosa hai cambiato o tolto nei passaggi 4 e 6. Se non hai trovato niente da correggere, dillo;
+- i passaggi saltati e i dubbi rimasti, senza abbellire;
+- le testate di cui hai assegnato l'orientamento per la prima volta;
+- il tempo di ogni passaggio.
 
 ## Regole che non si negoziano
 
