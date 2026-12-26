@@ -25,9 +25,9 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
 | `storie` | 6 storie (ammesse da 5 a 7), dalla più importante |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
-| `altre` | Le altre notizie rilevanti, di solito 4: stessi campi delle storie, senza `per_te`, `guardare` e `grafica` |
-| `approfondimenti` | Di solito 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo` |
-| `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca |
+| `altre` | **Obbligatorio.** Da 3 a 5 altre notizie rilevanti: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare`, `dettagli` e `grafica` |
+| `approfondimenti` | **Obbligatorio.** 1 o 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
+| `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 
 **La lettura veloce è breve, l'analisi no.** Il lavoro di ricerca, confronto e bias va tutto conservato: compare nell'approfondimento e in "Tutta l'edizione".
 
@@ -55,6 +55,8 @@ Per ogni storia:
 
 `fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
 
+`analisi`: da 25 a 60 parole. `dettagli`: 2 o 3 paragrafi, massimo 45 parole ciascuno, con fatti nuovi e non ripetizioni. Se non c'è altro da dire, fermati prima.
+
 ## Grafiche
 
 Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per chi non vede. Alterna i fondi.
@@ -70,6 +72,10 @@ Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per
 | `stop` | Divieti e blocchi | `numero`, `testo`, `oggetto`: `occhiali` oppure assente |
 | `foto` | La foto racconta meglio di tutto | `url`, `credito`. Solo foto che possiamo usare |
 | `numero` | Nessun altro modello è adatto | `numero`, `testo` |
+
+## Cosa resta fuori dall'edizione
+
+Punteggi di rilevanza, notizie scartate con il motivo e ora di verifica non si pubblicano: vanno nella conferma in chat a Jacopo, dopo la pubblicazione.
 
 ## Regole che non si negoziano
 

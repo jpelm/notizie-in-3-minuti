@@ -23,6 +23,12 @@ def fonti(s, err, q):
         if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
         if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
 
+def lunghezze(s, avv, q):
+    n = parole(s.get('analisi') or '')
+    if n > 60: avv(q + f'analisi di {n} parole: massimo 60')
+    for d in s.get('dettagli') or []:
+        if parole(d) > 45: avv(q + f'dettaglio di {parole(d)} parole: massimo 45')
+
 def controlla(p):
     err = lambda m: errori.append(f'{p.name}: {m}')
     avv = lambda m: avvisi.append(f'{p.name}: {m}')
@@ -47,6 +53,7 @@ def controlla(p):
         g = s.get('guardare') or {}
         if not g.get('testo'): err(q + 'manca "guardare.testo"'); continue
         if g.get('data') is not None and not data_ok(g['data']): err(q + '"guardare.data" deve essere AAAA-MM-GG oppure null')
+        lunghezze(s, avv, q)
         w = parole(*s['fatto'], *s['per_te'], s.get('conta') or '', g['testo'])
         if s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
         if w > 85: err(q + f'{w} parole: il massimo e\' 85')
@@ -71,9 +78,13 @@ def controlla(p):
             for k in ('nome', 'titolo', 'conta', 'analisi', 'verifica') + campi:
                 if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
             if not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
+            if gruppo == 'altre' and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
+            if gruppo == 'altre' and not s.get('cambiato'): err(q + 'manca "cambiato"')
+            lunghezze(s, avv, q)
             fonti(s, err, q)
-    if not e.get('altre'): avv('nessuna notizia in "altre"')
-    if not e.get('approfondimenti'): avv('nessun approfondimento')
+    if not 3 <= len(e.get('altre') or []) <= 5: err('"altre" deve avere da 3 a 5 notizie')
+    if not 1 <= len(e.get('approfondimenti') or []) <= 2: err('servono 1 o 2 approfondimenti')
+    if not e.get('blindspot'): avv('manca il blindspot: va bene solo se nessuna copertura e\' sbilanciata')
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 
