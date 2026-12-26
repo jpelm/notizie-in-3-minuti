@@ -55,7 +55,20 @@ Per ogni storia:
 
 `fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
 
-`analisi`: massimo 60 parole nelle storie, circa 30 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 45 parole ciascuno, con fatti nuovi e non ripetizioni. Se non c'è altro da dire, fermati prima.
+## L'analisi: qui serve sostanza
+
+`analisi`: da 80 a 120 parole nelle storie, da 40 a 70 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 60 parole ciascuno. L'edizione del 26 dicembre è più corta: vale come modello per i campi, non per la lunghezza.
+
+Una buona analisi risponde ad almeno tre di queste domande:
+
+- **Perché adesso?** Che cosa ha portato a questo punto.
+- **Come funziona?** Il meccanismo che lega il fatto alle conseguenze.
+- **Chi ci guadagna e chi ci perde?** Nomi, settori, Paesi.
+- **È già successo?** Un precedente utile e com'è finita.
+- **Cosa può succedere ora?** Due scenari e il segnale che li distingue.
+- **Dove le fonti non concordano?** Cosa sottolinea ciascuna.
+
+Ogni passaggio poggia su una fonte elencata. Le deduzioni si presentano come tali: "potrebbe", "secondo". Se le fonti non bastano per arrivare a 80 parole, meglio un'analisi più corta che una riempita.
 
 ## Grafiche
 
