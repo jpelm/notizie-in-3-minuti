@@ -87,6 +87,8 @@ const OGG={
 const TINTE={carta:P,nero:K,giallo:Y,arancio:O,grigio:'#8d887c'},liscio=k=>k*k*(3-2*k),peso=k=>k>=1?1:1-Math.exp(-6.2*k)*Math.cos(7.5*k)*(1-k*k);
 const BASE={x:200,y:110,misura:80,gira:0,opaco:1,largo:80,alto:80,accesi:0,traccia:1,livello:1,avanza:0};
 let uid=0;
+/* altezza reale della sagoma: cosi' "18%" riempie il 18% dell'oggetto, anche se e' basso e largo */
+const alte={},altezza=h=>alte[h]??=(()=>{try{const x=document.createElementNS('http://www.w3.org/2000/svg','svg');x.style.cssText='position:absolute;visibility:hidden';x.innerHTML=`<g>${h}</g>`;document.body.append(x);const b=x.firstChild.getBBox();x.remove();return b.height?[b.y,b.y+b.height]:[-50,50]}catch{return[-50,50]}})();
 function elemento(e,t,d,c){
   const v={...BASE,...e},[q0,q1]=e.quando||[0,.35],u0=clamp((t-q0)/(q1-q0||.01)),k=liscio(u0),kp=peso(u0);
   for(const n in e.da||{})if(n in BASE)v[n]=e.da[n]+(v[n]-e.da[n])*(/^(x|y|gira|misura)$/.test(n)&&!e.sobrio?kp:k);v.misura=Math.max(0,v.misura);
@@ -105,7 +107,7 @@ function elemento(e,t,d,c){
   else if(e.cosa==='tracciato')h=/^[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+$/.test(e.d||'')?`<path transform="scale(${s})" d="${e.d}" ${f}/>`:'';
   else if(OGG[e.cosa])h=`<g transform="scale(${s*(e.specchio?-1:1)} ${s})">${OGG[e.cosa](col,b)}</g>`;
   /* mezza sagoma o riempimento: ritaglio in unita dell'oggetto */
-  if(e.meta||e.livello!=null){const id='r'+(++uid),q=v.misura/2*1.1,k=e.meta?`M0 ${-q}L${q*.16} ${-q*.5}L${-q*.12} ${-q*.1}L${q*.14} ${q*.35}L0 ${q}${e.meta==='sx'?`H${-q}V${-q}Z`:`H${q}V${-q}Z`}`:`M${-q} ${q}H${q}V${v.misura/2-v.misura*v.livello}H${-q}Z`;
+  if(e.meta||e.livello!=null){const id='r'+(++uid),q=v.misura/2*1.1,k=e.meta?`M0 ${-q}L${q*.16} ${-q*.5}L${-q*.12} ${-q*.1}L${q*.14} ${q*.35}L0 ${q}${e.meta==='sx'?`H${-q}V${-q}Z`:`H${q}V${-q}Z`}`:(()=>{const[y0,y1]=altezza(e.cosa==='tracciato'?`<path d="${e.d}"/>`:OGG[e.cosa]?.('#000','#fff')||'');return `M${-q} ${q}H${q}V${(y1-(y1-y0)*v.livello)*s}H${-q}Z`})();
     h=`<clipPath id="${id}"><path d="${k}"/></clipPath><g clip-path="url(#${id})">${h}</g>`}
   return `<g transform="translate(${v.x} ${v.y}) rotate(${v.gira})" opacity="${v.opaco}">${h}</g>`;
 }
