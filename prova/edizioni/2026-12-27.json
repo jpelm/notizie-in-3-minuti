@@ -15,17 +15,16 @@
       "stato": "Aggiornamento",
       "cambiato": "La tregua di Natale è scaduta e i raid sono ripresi subito.",
       "fatto": [
-        "La tregua di 48 ore è scaduta il 25 dicembre alle 23:01 ora di Kyiv.",
-        "Circa un'ora dopo missili balistici hanno colpito la capitale, con una seconda ondata nella notte."
+        "La tregua di 48 ore è scaduta a mezzanotte del 26 dicembre.",
+        "Poco dopo missili russi hanno colpito Kyiv: un morto e tra 13 e 14 feriti secondo le autorità locali."
       ],
       "conta": "La pausa non è diventata un percorso verso la pace: la guerra sulle infrastrutture riprende.",
       "analisi": "Perché adesso: Mosca ha rifiutato di prolungare la pausa fino all'8 gennaio, come chiedevano Kyiv e i leader europei, e ha tenuto separate le tre pause festive. Il meccanismo è noto: colpire energia e acqua in inverno alza il costo civile senza dover avanzare al fronte. Chi perde è la popolazione di Kyiv, tra blackout e mezza città senz'acqua secondo le autorità locali. È già successo a ogni tregua breve dal 2022: la pausa serve a riorganizzarsi, non a negoziare. Ora due scenari: nuove pause a Capodanno e al Natale ortodosso, oppure raid continui. Il segnale che li distingue è se le date delle pause vengono confermate da entrambe le parti.",
       "numeri": [
-        "Tregua scaduta il 25 dicembre alle 23:01",
-        "73 droni secondo l'aeronautica ucraina",
-        "Feriti tra 11 e 14 secondo le fonti"
+        "1 morto e 13-14 feriti secondo le autorità di Kyiv",
+        "Tregua di 48 ore scaduta a mezzanotte"
       ],
-      "verifica": "Fonti concordi sul raid, bilanci discordanti",
+      "verifica": "Reuters e The Times aperti, bilancio attribuito alle autorità locali",
       "per_te": [
         "Nella tua giornata non cambia nulla.",
         "Ma ogni raid sulle infrastrutture tiene alti rischio energetico e prezzi in Europa."
@@ -42,18 +41,13 @@
       ],
       "fonti": [
         {
-          "nome": "Boursorama",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384",
+          "nome": "Reuters",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
           "orientamento": "Neutrale"
         },
         {
-          "nome": "NordDaily",
-          "url": "https://norddaily.se/articles/world-russia-kyiv-missile-drone-barrage-after-christmas-truce-expires-guide/",
-          "orientamento": null
-        },
-        {
-          "nome": "TerraWorldNews",
-          "url": "https://terraworldnews.com/en/news/2026/12/26/welt-kiew-raketen-nach-ende-der-waffenruhe-2026-12-26",
+          "nome": "The Times",
+          "url": "https://www.thetimes.com/world/europe/article/russia-ukraine-ceasefire-christmas-2026-76nl56nlt",
           "orientamento": null
         }
       ],
@@ -79,8 +73,8 @@
         "Il presidente Stubb ha detto che l'oggetto abbattuto il 23 dicembre era molto probabilmente un missile da crociera russo Kh-101 con esplosivo.",
         "Lo stesso 25 dicembre un aereo militare russo è sospettato di una nuova violazione vicino a Porvoo."
       ],
-      "conta": "È la prima volta dal 2022 che un Paese NATO abbatte un missile russo nel proprio cielo.",
-      "analisi": "Perché adesso: l'identificazione ufficiale trasforma un incidente in un caso politico, con ambasciatore russo convocato e colloqui con il segretario NATO Rutte. Il meccanismo del rischio è l'errore: un missile fuori rotta, un deposito di munizioni a circa 30 chilometri, una risposta che deve essere rapida ma misurata. Helsinki esclude per ora l'atto deliberato, e questa prudenza conta: chi ci guadagna è chi vuole testare i tempi di reazione NATO senza pagare il prezzo di un attacco dichiarato. È già successo con droni e violazioni aeree in Polonia e nei Baltici, mai con un abbattimento. Ora o Mosca chiarisce la rotta, o ogni violazione diventa più pericolosa.",
+      "conta": "Un Paese NATO ha abbattuto un missile russo nel proprio cielo, con esplosivo a bordo.",
+      "analisi": "Perché adesso: l'identificazione ufficiale trasforma un incidente in un caso politico, con ambasciatore russo convocato e colloqui con il segretario NATO Rutte. Il meccanismo del rischio è l'errore: un missile fuori rotta, un deposito di munizioni a circa 30 chilometri, una risposta che deve essere rapida ma misurata. Helsinki esclude per ora l'atto deliberato, e questa prudenza conta: chi ci guadagna è chi vuole testare i tempi di reazione NATO senza pagare il prezzo di un attacco dichiarato. Secondo CNN è la prima volta dalla Seconda guerra mondiale che la Finlandia abbatte un oggetto nel proprio spazio aereo. Ora o Mosca chiarisce la rotta, o ogni violazione diventa più pericolosa.",
       "numeri": [
         "Circa 35 minuti nello spazio aereo finlandese",
         "Abbattuto a circa 30 km da un deposito di munizioni",
@@ -102,19 +96,14 @@
       ],
       "fonti": [
         {
-          "nome": "Reuters",
-          "url": "https://www.reuters.com/pt/mundo/PWJAZAP5TBJ4RMRX7RMAW4BLS4-2026-12-25/",
-          "orientamento": "Neutrale"
-        },
-        {
           "nome": "CNN",
           "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta",
           "orientamento": "Sinistra"
         },
         {
-          "nome": "Le Monde",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/europe-faces-renewed-threats-after-suspected-russian-missile-shot-down-over-finland_6813160_4.html",
-          "orientamento": "Sinistra"
+          "nome": "Reuters",
+          "url": "https://www.reuters.com/pt/mundo/PWJAZAP5TBJ4RMRX7RMAW4BLS4-2026-12-25/",
+          "orientamento": "Neutrale"
         }
       ],
       "grafica": {
@@ -133,7 +122,7 @@
       "filo": "chip-usa-cina",
       "nome": "Chip",
       "titolo": "Washington stringe sui chip, Pechino minaccia risposta",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Trump firmerà la legge sui controlli, la Cina promette contromisure.",
       "fatto": [
         "Trump ha detto che firmerà la legge che rafforza i controlli sulle esportazioni di chip per intelligenza artificiale.",
@@ -145,7 +134,7 @@
         "Camera 331 a 0",
         "Scadenza per la firma il 1 gennaio 2027"
       ],
-      "verifica": "Annunci ufficiali da entrambe le parti, contromisure non dettagliate",
+      "verifica": "Testo Reuters letto via The Business Standard, originale non restituito dalla ricerca",
       "per_te": [
         "Se lavori con hardware o intelligenza artificiale, prepara forniture alternative.",
         "I prezzi di chip e magneti possono muoversi a gennaio."
@@ -162,14 +151,9 @@
       ],
       "fonti": [
         {
-          "nome": "SemiMap",
-          "url": "https://semimap.ai/en/site/semiconductor-news-db/2026-12-26-b61e/",
-          "orientamento": null
-        },
-        {
-          "nome": "AI in Balance",
-          "url": "https://aibalance.news/article/trump-says-he-will-sign-ai-chip-export-bill-as-china-warns-of-countermeasures",
-          "orientamento": null
+          "nome": "Reuters",
+          "url": "https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation",
+          "orientamento": "Neutrale"
         }
       ],
       "grafica": {
@@ -187,12 +171,12 @@
     {
       "filo": "hormuz",
       "nome": "Hormuz",
-      "titolo": "Quattro petroliere colpite a Hormuz, Washington nega",
+      "titolo": "Quattro petroliere colpite a Hormuz, da verificare",
       "stato": "Da verificare",
       "cambiato": "Nuova rivendicazione iraniana, senza conferme indipendenti.",
       "fatto": [
         "La marina dei Pasdaran dice che quattro petroliere sono esplose il 25 dicembre su mine nello stretto di Hormuz.",
-        "Gli Stati Uniti respingono la rivendicazione e non ci sono nomi delle navi né conferme indipendenti."
+        "Non ci sono nomi delle navi né conferme indipendenti, e le negazioni americane riguardano rivendicazioni precedenti."
       ],
       "conta": "Anche una notizia non verificata muove il prezzo del rischio su energia e trasporti.",
       "analisi": "Perché adesso: la rivendicazione arriva a mercati chiusi, quando le smentite circolano lente e il prezzo del petrolio resta fermo alla chiusura della vigilia, intorno a 90,80 dollari. Il meccanismo è assicurativo prima che fisico: se gli armatori credono alle mine, i premi salgono e le rotte si allungano anche senza un solo affondamento confermato. Chi ci guadagna è chi vende petrolio fuori dal Golfo, chi perde è l'Europa che importa energia. È già successo nelle crisi del Golfo: rivendicazioni opposte per giorni. Ora il segnale che distingue propaganda e fatto è semplice: nomi delle navi, foto, o un rapporto del centro britannico per la sicurezza marittima.",
@@ -200,7 +184,7 @@
         "4 petroliere rivendicate il 25 dicembre",
         "Petrolio Brent intorno a 90,80 dollari alla vigilia"
       ],
-      "verifica": "Una sola parte afferma, l'altra nega: da verificare",
+      "verifica": "Una sola parte afferma, nessuna conferma indipendente: da verificare",
       "per_te": [
         "Non cambia nulla oggi."
       ],
@@ -216,18 +200,8 @@
       ],
       "fonti": [
         {
-          "nome": "Xinhua",
-          "url": "https://peoplesdaily.pdnews.cn/world/er/30053857681",
-          "orientamento": "Fonte primaria"
-        },
-        {
-          "nome": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-four-oil-tankers-explode-after-hitting-naval-mines-hormuz-strait",
-          "orientamento": null
-        },
-        {
-          "nome": "Inside Global Businesses",
-          "url": "https://insideglobalbusinesses.com/news/iran-says-four-more-tankers-hit-mines-hormuz-us-disputes-oil-near-90/",
+          "nome": "Dainik Jagran",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/iran-claims-two-more-oil-tankers-explode-near-strait-of/article-54423",
           "orientamento": null
         }
       ],
@@ -276,19 +250,14 @@
       ],
       "fonti": [
         {
-          "nome": "Corriere delle Alpi",
-          "url": "https://www.corrierealpi.it/italia/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni-ef7an733",
+          "nome": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/italys-nexi-says-card-data-relating-42000-transactions-affected-hack",
           "orientamento": "Neutrale"
         },
         {
-          "nome": "EuroBorsa",
-          "url": "https://euroborsa.it/nexi-incidente-informatico-transazioni-sicurezza-pagamenti-digitali.aspx",
-          "orientamento": null
-        },
-        {
-          "nome": "The Tech Signal",
-          "url": "https://thetechsignal.com/signal/nexi-card-data-42000-transactions-cyber-incident",
-          "orientamento": null
+          "nome": "ANSA",
+          "url": "https://www.corrierealpi.it/italia/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni-ef7an733",
+          "orientamento": "Neutrale"
         }
       ],
       "grafica": {
@@ -335,18 +304,13 @@
       ],
       "fonti": [
         {
+          "nome": "Adnkronos",
+          "url": "https://corrierelivornese.it/italia-mondo/ultima-ora/manovra-rush-finale-in-senato-dopo-natale-martedi-29-atteso-il-via-libera-definitivo/",
+          "orientamento": "Neutrale"
+        },
+        {
           "nome": "Il Politico Web",
           "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
-          "orientamento": null
-        },
-        {
-          "nome": "Un minuto d'Italia",
-          "url": "https://unminutoditalia.it/articolo/cdm-29-dicembre-decreto-ucraina-aiuti-2027",
-          "orientamento": null
-        },
-        {
-          "nome": "Italia Informa",
-          "url": "https://italia-informa.com/manovra-2027-senato-voto-29-dicembre.aspx",
           "orientamento": null
         }
       ],
@@ -441,9 +405,14 @@
           "nome": "AP",
           "url": "https://wfmj.producer.immergo.tv/story/370539144/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news",
           "orientamento": "Neutrale"
+        },
+        {
+          "nome": "Sawa News Agency",
+          "url": "https://palsawa.com/en/palestinian-news/2026/12/26/elderly-woman-injured-by-israeli-fire-as-demolitions-strike-gaza-strip",
+          "orientamento": null
         }
       ],
-      "verifica": "Stessa agenzia ripresa da due testate: conta come una fonte",
+      "verifica": "AP e Sawa concordano su quattro morti e luoghi, bilanci attribuiti ai sanitari",
       "grafica": {
         "tipo": "numero",
         "fondo": "nero",
@@ -457,31 +426,27 @@
       "filo": "yemen",
       "nome": "Yemen",
       "titolo": "Colpita una nave di carburante in Yemen",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Attacco il 25 dicembre a Ras Isa.",
       "fatto": [
-        "Un attacco aereo ha colpito una nave che scaricava carburante nel porto di Ras Isa, con morti e feriti secondo i media Houthi."
+        "Un attacco aereo ha colpito una nave che scaricava carburante nel porto di Ras Isa il 25 dicembre, secondo fonti militari yemenite citate da Reuters.",
+        "Vittime e danni sulla nave non sono confermati da agenzie."
       ],
       "conta": "Il Mar Rosso torna a essere un rischio per energia e navigazione.",
       "analisi": "Gli Houthi accusano l'Arabia Saudita, la coalizione nega di colpire civili e parla di navi che aggirano le ispezioni delle Nazioni Unite. Ras Isa è il terminale carburante delle aree Houthi: colpirlo stringe l'approvvigionamento civile e militare insieme. Le minacce ai porti sauditi alzano il premio assicurativo sulle rotte. Bilanci non verificati in modo indipendente.",
       "numeri": [
-        "2 morti e 10 feriti secondo i media Houthi"
+        "3 navi oggetto dell'azione della coalizione secondo Riad"
       ],
       "sappiamo": "Una nave di carburante è stata colpita a Ras Isa.",
       "non_sappiamo": "Chi ha colpito e il bilancio esatto: le versioni sono opposte.",
       "fonti": [
         {
-          "nome": "Deccan Herald",
-          "url": "https://deccanherald-web.quintype.io/world/west-asia/airstrike-hits-fuel-vessel-at-yemens-ras-isa-port-military-sources-say-4267954",
+          "nome": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/vessel-struck-yemens-ras-isa-port-military-sources-say-2026-12-25/",
           "orientamento": "Neutrale"
-        },
-        {
-          "nome": "Middle East Wire Daily",
-          "url": "https://middleeastwiredaily.com/article/2026-12-26-houthis-accuse-saudi-arabia-of-killing-t/",
-          "orientamento": null
         }
       ],
-      "verifica": "Accuse incrociate, bilancio non verificato",
+      "verifica": "Reuters aperto, bilancio sulla nave non confermato",
       "grafica": {
         "tipo": "idea",
         "fondo": "giallo",
@@ -497,7 +462,7 @@
       "filo": "sudan",
       "nome": "Sudan",
       "titolo": "La guerra in Sudan si allarga verso l'Etiopia",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Scontri al confine orientale il 25 e 26 dicembre.",
       "fatto": [
         "L'esercito sudanese dice di avere respinto incursioni delle forze RSF provenienti dall'Etiopia, dopo attacchi con droni."
@@ -512,17 +477,12 @@
       "non_sappiamo": "Quanto l'Etiopia sia coinvolta davvero: accuse incrociate senza prove pubbliche.",
       "fonti": [
         {
-          "nome": "Paral News",
-          "url": "https://paral.news/a/en/2026-12-25/sudan-nyala-eu-sanctions-unsc-clash-2026-12-25.html",
-          "orientamento": null
-        },
-        {
-          "nome": "CFR Global Conflict Tracker",
-          "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan/alerts",
-          "orientamento": null
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+          "orientamento": "Sinistra"
         }
       ],
-      "verifica": "Fonti secondarie e tracciamento CFR",
+      "verifica": "Al Jazeera aperto, accuse incrociate non verificate, AFP non apribile",
       "grafica": {
         "tipo": "numero",
         "fondo": "nero",
@@ -536,7 +496,7 @@
       "filo": "taiwan",
       "nome": "Taiwan",
       "titolo": "Navi cinesi nelle acque di Kinmen",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Pressione spostata a est di Taiwan e dentro le acque ristrette.",
       "fatto": [
         "Quattro navi della Guardia costiera cinese sono entrate nelle acque ristrette di Kinmen il 24 dicembre, uscendo nel pomeriggio."
@@ -551,17 +511,12 @@
       "non_sappiamo": "Se Pechino renderà gli ingressi una routine settimanale.",
       "fonti": [
         {
-          "nome": "GlobalSecurity",
-          "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-261224-cna02.htm",
-          "orientamento": null
-        },
-        {
-          "nome": "Un minuto d'Italia",
-          "url": "https://unminutoditalia.it/articolo/taiwan-cina-navi-kinmen-operazione-est-isola-2026-12-25",
-          "orientamento": null
+          "nome": "CNA",
+          "url": "https://www.cna.com.tw/news/acn/202612240299.aspx",
+          "orientamento": "Neutrale"
         }
       ],
-      "verifica": "Resoconti taiwanesi e agenzia CNA",
+      "verifica": "CNA originale aperto, contesto sortite da fonte secondaria",
       "grafica": {
         "tipo": "idea",
         "fondo": "giallo",
@@ -616,38 +571,33 @@
       "filo": "gas-europa",
       "nome": "Gas",
       "titolo": "Gas sotto 70 euro, scorte basse",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Prezzo in calo, quadro fisico stretto.",
       "fatto": [
-        "Il gas europeo è sceso sotto 70 euro per megawattora, con una quotazione a 64,42 euro il 25 dicembre.",
-        "Le scorte europee restano intorno al 55 per cento e dal 1 gennaio scatta il divieto sul gas liquefatto russo a contratto lungo."
+        "Il gas europeo è sceso sotto 70 euro per megawattora a metà dicembre, minimo da fine settembre secondo i dati citati.",
+        "Le scorte europee erano al 57,5 per cento il 13 dicembre e dal 1 gennaio scatta il divieto sul gas liquefatto russo a contratto lungo."
       ],
       "conta": "Il prezzo dà respiro, le scorte basse lasciano l'Europa esposta al freddo.",
       "analisi": "Il meccanismo è stagionale: domanda mite e mercati chiusi abbassano il prezzo, ma il magazzino è più vuoto dell'anno scorso e l'offerta russa si restringe per legge. Chi ci guadagna ora sono le bollette variabili, chi rischia è chi dovrà comprare a gennaio con freddo e concorrenza asiatica. Il segnale è la velocità di svuotamento delle scorte nelle prossime due settimane.",
       "numeri": [
-        "Gas a 64,42 euro per megawattora il 25 dicembre",
-        "Scorte europee circa 55 per cento, Italia circa 71"
+        "Scorte europee 57,5 per cento il 13 dicembre",
+        "Gas sotto 70 euro per megawattora a metà dicembre"
       ],
       "sappiamo": "Prezzo in calo e divieto sul gas russo in arrivo.",
       "non_sappiamo": "Quanto freddo farà a gennaio e quanto gas liquefatto arriverà.",
       "fonti": [
         {
-          "nome": "Celsmar",
-          "url": "https://celsmar.com/en/news/2026/12/european-gas-trades-below-70-per-megawatt-hour-as-prices-rise-more-than-130-in",
-          "orientamento": null
-        },
-        {
-          "nome": "EnergyReader",
-          "url": "https://energyreader.io/brief/22284",
+          "nome": "EU Insider",
+          "url": "https://www.euinsider.eu/news/europe-gas-storage-record-low-lng-imports-surge-2026",
           "orientamento": null
         }
       ],
-      "verifica": "Dati di mercato ripresi da testate di settore",
+      "verifica": "Una fonte aperta, dati datati 13 dicembre",
       "grafica": {
         "tipo": "numero",
         "fondo": "giallo",
-        "numero": "55%",
-        "testo": "scorte europee",
+        "numero": "57,5%",
+        "testo": "scorte europee il 13 dicembre",
         "descrizione": "La quota delle scorte"
       }
     },
@@ -655,7 +605,7 @@
       "filo": "bce",
       "nome": "BCE",
       "titolo": "BCE: probabile pausa dopo tre rialzi",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Stournaras segnala una pausa alla prossima riunione.",
       "fatto": [
         "Un membro del consiglio BCE ha detto che molto probabilmente non ci sarà un nuovo rialzo alla prossima riunione.",
@@ -671,14 +621,9 @@
       "non_sappiamo": "Se il consiglio BCE seguirà Stournaras o i mercati.",
       "fonti": [
         {
-          "nome": "Business News Malaysia",
-          "url": "https://businessnews.com.my/ecb-pause-rate-hikes-stournaras/",
+          "nome": "Reuters",
+          "url": "https://www.globalbankingandfinance.com/highlights-reuters-interview-ecb-policymaker-stournaras/",
           "orientamento": "Neutrale"
-        },
-        {
-          "nome": "JAFX",
-          "url": "https://jafx.com/market-pulse/eur/25-12-2026/",
-          "orientamento": null
         }
       ],
       "verifica": "Dichiarazioni a Reuters riprese da testate economiche",
@@ -703,8 +648,8 @@
       "conta": "Per le piattaforme crypto conta la distinzione tra soldi aziendali e soldi dei clienti.",
       "analisi": "Gli analisti che seguono le transazioni stimano oltre 80 milioni di dollari usciti verso decine di portafogli, cifra non confermata dalla società. Il meccanismo, un errore nel trattamento dei depositi, è più imbarazzante di un attacco esterno perché riguarda i controlli interni. Chi perde è la fiducia regolamentare costruita in Europa e Stati Uniti. Il segnale è se Coinbase pubblica importo e causa tecnica.",
       "numeri": [
-        "Stima oltre 80 milioni di dollari sottratti",
-        "Cassa aziendale 8,6 miliardi a settembre"
+        "Stime degli analisti tra 80 e 86 milioni di dollari",
+        "Importo non dichiarato da Coinbase"
       ],
       "sappiamo": "Bug confermato, importo stimato da analisti esterni.",
       "non_sappiamo": "Importo esatto e meccanismo tecnico del bug.",
@@ -740,13 +685,14 @@
       "cambiato": "Stop allungato a Los Bronces.",
       "fatto": [
         "Anglo American ha allungato di 15 giorni lavorativi lo stop alla miniera cilena di Los Bronces per lavori sugli scarichi contaminati.",
-        "Il prezzo del rame è salito a Shanghai e a Londra."
+        "Il prezzo del rame è salito a Shanghai il 25 dicembre."
       ],
       "conta": "Rame caro significa reti elettriche, auto e macchinari più costosi in Europa.",
       "analisi": "L'offerta mineraria è stretta da anni e ogni fermata in Cile, primo produttore mondiale, si scarica sui prezzi. Il rame a Londra ha chiuso la vigilia a 12.061 dollari a tonnellata. Chi ci guadagna sono i produttori attivi, chi perde è l'industria che compra metallo per la transizione elettrica. Il segnale è la data di riavvio confermata.",
       "numeri": [
         "Stop aggiuntivo di 15 giorni lavorativi",
-        "Rame a 12.061 dollari a tonnellata il 24 dicembre"
+        "Produzione Los Bronces 164.600 tonnellate l'anno scorso",
+        "Rame a Shanghai più 1,63 per cento il 25 dicembre"
       ],
       "sappiamo": "Lo stop si allunga e il riavvio resta incerto.",
       "non_sappiamo": "Quando la miniera riparte davvero e a che ritmo.",
@@ -777,11 +723,12 @@
     {
       "filo": "supermicro",
       "nome": "Contrabbando",
-      "titolo": "Server per la Cina via Taiwan e Thailandia",
+      "titolo": "Server deviati in Cina: accusa da 2,5 miliardi",
       "stato": "Da verificare",
       "cambiato": "Inchiesta giornalistica e processo a Singapore.",
       "fatto": [
-        "Secondo il New York Times, server e chip per circa 2,5 miliardi di dollari sono stati dirottati in Cina in circa due anni passando da Taiwan e Thailandia."
+        "Secondo l'accusa dei procuratori di New York, server con chip Nvidia per circa 2,5 miliardi di dollari sono stati deviati in Cina.",
+        "Tre imputati, nessuna azienda imputata: vale la presunzione di innocenza."
       ],
       "conta": "I controlli sui chip valgono quanto la capacità di farli rispettare.",
       "analisi": "Il meccanismo è la triangolazione: comprare in un Paese consentito, rivendere attraverso intermediari, far arrivare i chip dove sono vietati. La nuova legge americana sul tracciamento nasce da casi come questo. Chi rischia sono i produttori di server e i loro clienti. A Singapore un processo collegato si apre il 28 dicembre: il segnale è cosa emergerà in aula.",
@@ -792,12 +739,12 @@
       "non_sappiamo": "Responsabilità dirette delle aziende coinvolte, ancora da provare.",
       "fonti": [
         {
-          "nome": "The K-State Frontier",
-          "url": "https://thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2026-12-26",
-          "orientamento": null
+          "nome": "Procura di New York",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "orientamento": "Fonte primaria"
         }
       ],
-      "verifica": "Una sola fonte secondaria: da verificare con l'inchiesta originale",
+      "verifica": "Atto d'accusa primario aperto, inchiesta NYT non apribile e non citata come letta",
       "grafica": {
         "tipo": "idea",
         "fondo": "giallo",
@@ -814,7 +761,7 @@
       "filo": "vc-europa",
       "nome": "Venture",
       "titolo": "Venture europeo: settimana di Natale quasi ferma",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Dati della settimana di Natale.",
       "fatto": [
         "In Europa sono stati chiusi 6 round per 64,8 milioni di euro nella settimana di Natale, in calo del 94 per cento sulla settimana prima.",
@@ -830,17 +777,12 @@
       "non_sappiamo": "Se gennaio conferma la ripresa o la concentrazione.",
       "fonti": [
         {
-          "nome": "Europe Startup Jobs",
-          "url": "https://europestartupjobs.com/europe-startup-daily-2026-12-26/",
-          "orientamento": null
-        },
-        {
-          "nome": "The Unrented",
-          "url": "https://theunrented.com/posts/european-vc-christmas-week-64m-freeze",
+          "nome": "Sesamers",
+          "url": "https://www.sesamers.com/insights/week-52-funding-recap-2026/",
           "orientamento": null
         }
       ],
-      "verifica": "Dati di settore, non statistiche ufficiali",
+      "verifica": "Dati propri Sesamers aperti, limiti dichiarati dalla fonte",
       "grafica": {
         "tipo": "idea",
         "fondo": "nero",
