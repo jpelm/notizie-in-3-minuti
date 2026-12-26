@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Caroselli Instagram</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;900&display=swap">
+<style>body{margin:0;padding:24px;background:#d9d4c8;color:#111;font:500 16px/1.45 "Inter Tight",Inter,Arial,sans-serif}h1{font-size:28px;font-weight:900;letter-spacing:-.03em;margin:0 0 12px}
+#s{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px 20px;padding:0 24px}#s svg{flex:none;width:min(360px,86vw);height:auto;scroll-snap-align:center;display:block}
+pre{white-space:pre-wrap;font:inherit;background:#f5f1e8;padding:16px;max-width:640px}a{color:inherit;font-weight:700;margin-right:16px}#p{color:#b3122a;font-weight:700}
+.una{padding:0;background:none}.una #s{margin:0;padding:0;display:block}.una #s svg{width:1080px;height:1350px}.una>:not(#s){display:none}</style></head>
+<body><h1>Carosello</h1><p id="n"></p><p id="p"></p><div id="s"></div><pre id="t"></pre>
+<script src="grafiche.js"></script><script src="carosello.js"></script><script>
+/* ?data=AAAA-MM-GG&formato=giorno|storia&filo=nexi,manovra,finlandia&slide=1 */
+(async()=>{const q=new URLSearchParams(location.search),$=i=>document.getElementById(i);
+try{const data=q.get('data')||(await(await fetch('edizioni/indice.json',{cache:'no-store'})).json())[0];
+const e=await(await fetch(`edizioni/${data}.json`,{cache:'no-store'})).json();
+await Promise.all([500,600,700,900].map(w=>document.fonts.load(`${w} 40px "Inter Tight"`))).catch(()=>{});
+const r=Carosello.crea(e,q.get('formato')||'giorno',q.get('filo')||''),k=+q.get('slide');
+$('s').innerHTML=k?r.slide[k-1].svg:r.slide.map(x=>x.svg).join('');if(k)document.body.className='una';
+$('t').textContent=r.testo;$('p').textContent=r.problemi.join(' · ');
+$('n').innerHTML=['giorno','storia'].map(f=>`<a href="?data=${data}&formato=${f}">${f}</a>`).join('')+r.slide.map((_,i)=>`<a href="?${new URLSearchParams({...Object.fromEntries(q),data,slide:i+1})}">${i+1}</a>`).join('');
+window.pronto={testo:r.testo,problemi:r.problemi,alt:r.slide.map(x=>x.alt)}}
+catch(x){$('p').textContent=x.message;window.pronto={problemi:[x.message],alt:[]}}})();
+</script></body></html>
