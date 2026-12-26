@@ -29,8 +29,8 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #three{--p:0;--r:0deg;position:fixed;z-index:5;padding:0;min-height:0;font-weight:900;line-height:.73;left:50%;top:43%;transform:translate(-50%,-50%) rotate(var(--r));font-size:min(62dvh,98vw);color:rgba(17,17,17,.13);touch-action:none;transition:left .6s cubic-bezier(.7,0,.2,1),top .6s cubic-bezier(.7,0,.2,1),font-size .6s cubic-bezier(.7,0,.2,1),transform .3s}
 #three::after{content:attr(data-n);position:absolute;inset:0;color:var(--orange);clip-path:inset(calc(var(--p)*104% - 2%) -5% -5% -5%)}
 #three::before{content:"";position:absolute;inset:-8px}
-#three[data-n="30"]{font-size:min(56dvh,68vw);letter-spacing:-.05em}
-.play #three{left:40px;top:calc(36px + var(--st));font-size:58px}.play #three[data-n="30"]{font-size:46px}
+#three[data-w="2"]{font-size:min(56dvh,68vw);letter-spacing:-.05em}
+.play #three{left:40px;top:calc(36px + var(--st));font-size:58px}.play #three[data-w="2"]{font-size:46px}
 .end #three{color:#262626;z-index:0;pointer-events:none;top:50%}.end #three::after{display:none}
 /* sopra il 3: la sua area toccabile e piu alta della cifra */
 #cover{position:fixed;inset:0;z-index:6;pointer-events:none}
@@ -45,7 +45,7 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 <button id="three" data-n="3" aria-label="Avvia l'edizione">3</button>
 <section id="cover">
   <h1><span>Notizie in</span> <span id="unit">minuti</span></h1>
-  <div><section id="modes" aria-label="Quanto tempo hai?"><button data-m="breve">30 secondi</button><button data-m="tre">3 minuti</button><button data-m="calma">Con calma</button></section>
+  <div><section id="modes" aria-label="Quanto tempo hai?"><button data-m="breve">30 secondi</button><button data-m="tre">3 minuti</button><button data-m="calma">Ho tempo</button></section>
   <footer><p id="note"></p><button id="all">Tutta l'edizione</button></footer></div>
 </section>
 

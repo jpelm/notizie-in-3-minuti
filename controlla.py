@@ -29,6 +29,16 @@ def lunghezze(s, avv, q, lo=40, hi=70):
     for d in s.get('dettagli') or []:
         if parole(d) > 60: avv(q + f'dettaglio di {parole(d)} parole: massimo 60')
 
+def grafica(g, err, q):
+    if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); return
+    for k in OBBL[g['tipo']] + ['descrizione']:
+        if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
+    if g.get('fondo') not in ('nero', 'giallo', 'arancio'): err(q + 'fondo: nero, giallo o arancio')
+    if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
+    if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
+    if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
+
+
 def controlla(p):
     err = lambda m: errori.append(f'{p.name}: {m}')
     avv = lambda m: avvisi.append(f'{p.name}: {m}')
@@ -61,15 +71,7 @@ def controlla(p):
         if len(s.get('titolo') or '') > 62: avv(q + 'titolo oltre 62 caratteri')
         if len(s.get('nome') or '') > 14: avv(q + 'nome oltre 14 caratteri')
         fonti(s, err, q)
-        g = s.get('grafica') or {}
-        if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); continue
-        for k in OBBL[g['tipo']] + ['descrizione']:
-            if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
-        if g.get('fondo') not in ('nero', 'giallo', 'arancio'): err(q + 'fondo: nero, giallo o arancio')
-        if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
-        if g['tipo'] in ('rotta', 'svolta', 'nave') and not g.get('schema'): err(q + f'{g["tipo"]} e\' un disegno: serve "schema": true')
-        if g['tipo'] == 'curva' and len(g.get('valori') or []) < 2: err(q + 'curva: servono almeno 2 valori')
-
+        grafica(s.get('grafica') or {}, err, q)
     for gruppo, campi in (('altre', ('sappiamo', 'non_sappiamo')), ('approfondimenti', ('limiti',))):
         for s in e.get(gruppo) or []:
             q = f'{gruppo} ({s.get("filo")}): '
@@ -78,11 +80,15 @@ def controlla(p):
             for k in ('nome', 'titolo', 'conta', 'analisi', 'verifica') + campi:
                 if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
             if not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
+            if s.get('grafica'): grafica(s['grafica'], err, q)
             if gruppo == 'altre' and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
             if gruppo == 'altre' and not s.get('cambiato'): err(q + 'manca "cambiato"')
             if p.stem > '2026-12-26': lunghezze(s, avv, q)
             fonti(s, err, q)
-    if not 3 <= len(e.get('altre') or []) <= 5: err('"altre" deve avere da 3 a 5 notizie')
+    tot = len(st) + len(e.get('altre') or []) + len(e.get('approfondimenti') or [])
+    if p.stem > '2026-12-26':
+        if tot < 15: err(f'"Ho tempo" ha {tot} notizie: ne servono 20, minimo 15')
+        elif tot != 20: avv(f'"Ho tempo" ha {tot} notizie: l\'obiettivo e\' 20')
     if not 1 <= len(e.get('approfondimenti') or []) <= 2: err('servono 1 o 2 approfondimenti')
     if not e.get('blindspot'): avv('manca il blindspot: va bene solo se nessuna copertura e\' sbilanciata')
     b = e.get('blindspot')

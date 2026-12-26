@@ -12,6 +12,14 @@ Ogni mattina **si crea un solo file di contenuti**. `index.html` e `app.js` non 
 
 Le edizioni vecchie non si cancellano: formano l'archivio.
 
+## Le tre letture
+
+- **30 secondi:** le 3 frasi di `da_raccontare`.
+- **3 minuti:** l'apertura e le 6 `storie`.
+- **Ho tempo:** 20 notizie, cioè 6 `storie`, 12 `altre` e 2 `approfondimenti`, senza timer. Se la giornata non ne offre 20 che meritano, meglio fermarsi prima: il minimo è 15.
+
+Nelle 20 varia temi e aree del mondo. Una notizia minore ma verificata vale più di una grande con una sola fonte debole.
+
 ## Per chi si scrive
 
 Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole capire le conseguenze. Non è un analista: niente gergo, sigle spiegate, frasi brevi.
@@ -25,7 +33,7 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
 | `storie` | 6 storie (ammesse da 5 a 7), dalla più importante |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
-| `altre` | **Obbligatorio.** Da 3 a 5 altre notizie rilevanti: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare`, `dettagli` e `grafica` |
+| `altre` | **Obbligatorio.** Di solito 12 altre notizie, in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
 | `approfondimenti` | **Obbligatorio.** 1 o 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
 | `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 
@@ -71,6 +79,8 @@ Una buona analisi risponde ad almeno tre di queste domande:
 Ogni passaggio poggia su una fonte elencata. Le deduzioni si presentano come tali: "potrebbe", "secondo". Se le fonti non bastano per arrivare a 80 parole, meglio un'analisi più corta che una riempita.
 
 ## Grafiche
+
+Chi scrive l'edizione sceglie il modello e fornisce i dati. Il disegno lo fa l'app: non servono immagini né codice. Obbligatoria nelle `storie`, facoltativa nelle altre: se manca, l'app mostra il `nome` in grande.
 
 Tutte vogliono `tipo`, `fondo` (`nero`, `giallo`, `arancio`) e `descrizione` per chi non vede. Alterna i fondi.
 

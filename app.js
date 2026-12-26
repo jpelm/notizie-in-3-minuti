@@ -22,6 +22,7 @@ const dec=v=>(String(v).split('.')[1]||'').length;
 const G={
  /* d dati, c colore del testo, a colore d'accento, bg fondo */
  apertura(t,d,c){return d.nomi.map((x,i)=>{const k=clamp(t*8-i*.8),h=d.nomi.length>6?58:80,r=h+10,X=20+i%3*122,Yy=(d.nomi.length>6?14:26)+(i/3|0)*r;return `<g opacity="${k}"><rect x="${X}" y="${Yy}" width="116" height="${h}" fill="${[O,Y,P,Y,P,O,P,O,Y][i%9]}"/>${txt(X+9,Yy+h-12,x,K,'start',Math.min(18,178/x.length))}</g>`}).join('')},
+ titolo(t,d,c){const w=String(d.nome).split(' '),z=Math.min(70,600/Math.max(...w.map(x=>x.length)),190/w.length);return w.map((x,i)=>txt(20,(220-z*(w.length-1))/2+z*.35+i*z,x,c,'start',z*clamp(.9+t*2,0,1),900)).join('')},
  numero:(t,d,c)=>big(d.numero,c)+sub(d.testo,c)+`<rect x="20" y="120" width="${360*clamp(t/.3)}" height="14" fill="${c}"/>`,
  foto:(t,d)=>/^https:\/\//.test(d.url)?`<image href="${esc(d.url)}" x="0" y="0" width="400" height="220" preserveAspectRatio="xMidYMid slice"/>`:'',
  rotta(t,d,c,a){const k=clamp(t/.45),Q=q=>[330-250*q,104+44*q-22*Math.sin(q*3)],[x,y]=Q(k),fine=k>=1;let p='M330 104',n=d.numero;for(let i=1;i<=30*k;i++)p+='L'+Q(i/30);
@@ -56,7 +57,7 @@ const save=()=>{try{localStorage.setItem('tre.fili',JSON.stringify(fili))}catch{
 const segui=o=>({dal:fili[o.filo]?.dal||E.data,visto:E.data,nome:o.nome,testo:o.guardare.testo,data:o.guardare.data||null});
 
 const slide=(o,dur,parts)=>{const c=[];let n=0;for(const[l,ss]of parts)ss.forEach((x,j)=>{c.push({t:x,l:j?'':l,first:!j,a:n});n+=x.length+1});c.forEach(x=>x.a/=n);return{o,dur,c,len:n}};
-const parti=(o,tutto)=>[['Cosa è cambiato',tutto?[o.cambiato]:[]],['',o.fatto],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te],['Cosa guardare',[o.guardare.testo]]].map(([l,x])=>[l,x.filter(Boolean)]);
+const parti=(o,tutto)=>[['Cosa è cambiato',tutto?[o.cambiato]:[]],['',o.fatto],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te||[]],['Cosa guardare',[o.guardare?.testo]],['Limiti',[o.limiti]]].map(([l,x])=>[l,x.filter(Boolean)]);
 const story=o=>slide(o,(TOTALE-APERTURA)/S.length,parti(o,m==='calma'));
 
 /* Orientamento delle fonti: solo conteggi di quelle consultate */
@@ -65,8 +66,8 @@ const conta=o=>VOCI.map(([k,c,a,b])=>({c,n:o.fonti.filter(f=>f.orientamento===k)
 const biasTesto=o=>{const n=o.fonti.length;return `${n} ${n>1?'fonti':'fonte'}: ${conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`).join(', ')||'orientamento non noto'}`};
 const biasBar=o=>`<span class="bias" aria-hidden="true">${conta(o).map(x=>`<u class="${x.c}" style="flex:${x.n}"></u>`).join('')}</span>`;
 const apre=(titolo)=>({titolo,grafica:{tipo:'apertura',fondo:'nero',nomi:S.map(o=>o.nome),descrizione:'I temi di oggi: '+S.map(o=>o.nome).join(', ')}});
-const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>S.map(story)};
-const cifra=()=>({breve:'30',tre:'3',calma:String(S.length||6)}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
+const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>tutte().map(story)};
+const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
 
 let m='tre',D=[],mode='cover',i=0,f=0,paused=false,hold=false,sheet=false,voice=false,words=[],fills=[],last=0;
 const svg=document.querySelector('#pic svg'),running=()=>mode==='play'&&!paused&&!hold&&!sheet;
@@ -100,15 +101,16 @@ function ui(){
   $('three').setAttribute('aria-label',mode==='play'?(paused?'Riprendi':'Metti in pausa'):"Avvia l'edizione");
   const id=D[i]?.o.filo,on=!!fili[id];
   $('follow').style.visibility=$('more').style.visibility=id?'':'hidden';
+  $('follow').hidden=!!id&&!D[i].o.guardare;
   $('follow').textContent=on?'Filo seguito':'Segui il filo';$('follow').setAttribute('aria-pressed',on);
   try{if(inTg)(mode==='cover'&&!sheet?tg.BackButton.hide():tg.BackButton.show())}catch{}
 }
 function pick(x){
-  m=x;const n=cifra();$('three').dataset.n=$('three').textContent=n;$('unit').textContent=UNIT[m];
+  m=x;const n=cifra();$('three').dataset.n=$('three').textContent=n;$('three').dataset.w=n.length;$('unit').textContent=UNIT[m];
   document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
   if(!E)return;
   const torna=S.filter(o=>fili[o.filo]&&fili[o.filo].visto<E.data);
-  $('note').textContent=torna.length?`${torna.length>1?'Tornano i tuoi fili':'Torna un tuo filo'}: ${torna.map(o=>o.nome).join(', ')}.`:`Tocca il ${n} per iniziare, giralo per cambiare. ${lunga(E.data).replace(/^./,c=>c.toUpperCase())}.`;
+  $('note').textContent=torna.length?`${torna.length>1?'Tornano i tuoi fili':'Torna un tuo filo'}: ${torna.map(o=>o.nome).join(', ')}.`:`${lunga(E.data).replace(/ \d{4}$/,'').replace(/^./,c=>c.toUpperCase())}. Tocca il ${n} per iniziare.`;
 }
 function load(dir){
   const s=D[i],o=s.o;hush();
@@ -117,9 +119,9 @@ function load(dir){
   $('credit').textContent=o.grafica.credito||'';
   document.querySelector('#txt h2').textContent=o.titolo;
   let h='';s.c.forEach((c,k)=>{if(c.first)h+=(k?'</p>':'')+(c.l==='Per te'?'<p class="te">':'<p>')+(c.l?`<b>${c.l}</b> `:'');h+=c.t.split(' ').map(w=>`<i>${esc(w)}</i>`).join(' ')+' '});
-  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?biasBar(o)+`<span>${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
+  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?biasBar(o)+`<span>${o.stato||o.limiti?esc(o.stato||'Approfondimento')+'. ':''}${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
   words=[...$('words').querySelectorAll('i')];let n=0;words.forEach(w=>{w.at=n/s.len;n+=w.textContent.length+1});
-  if(fili[o.filo]){fili[o.filo]=segui(o);save()}
+  if(fili[o.filo]&&o.guardare){fili[o.filo]=segui(o);save()}
   const x=$('txt');x.style.setProperty('--d',dir);x.classList.remove('in');void x.offsetWidth;x.classList.add('in');
   svg.dataset.k='';ui();paint();
 }
@@ -266,8 +268,10 @@ async function boot(q,filo){
     const e=await get(`edizioni/${INDICE.includes(q)?q:INDICE[0]}.json`);
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
-    S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;home();
-    const at=S.findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}else{const o=filo&&tutte().find(o=>o.filo===filo);if(o)analisi(o,true)}
+    S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;
+    /* senza grafica propria, la notizia mostra il suo nome in grande */
+    tutte().forEach((o,n)=>o.grafica??={tipo:'titolo',fondo:['nero','giallo','arancio'][n%3],nome:o.nome,descrizione:o.nome});home();
+    const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}
   }catch(err){console.error(err);E=null;$('note').textContent='Non riesco a caricare l\'edizione. Tocca il 3 per riprovare.'}
 }
 const [q,filo]=(tg?.initDataUnsafe?.start_param||location.hash.slice(1)).split('_');
