@@ -11,18 +11,17 @@
     {
       "filo": "kyiv",
       "nome": "Kyiv",
-      "titolo": "Un'ora dopo la tregua, missili su Kyiv",
+      "titolo": "Finita la tregua, missili su Kyiv",
       "stato": "Aggiornamento",
       "cambiato": "La tregua di Natale è scaduta e i raid sono ripresi subito.",
       "fatto": [
         "La tregua di 48 ore è scaduta a mezzanotte del 26 dicembre.",
-        "Poco dopo missili russi hanno colpito Kyiv: un morto e tra 13 e 14 feriti secondo le autorità locali."
+        "Poco dopo missili russi hanno colpito Kyiv: un morto e 13 feriti secondo le autorità locali, Mosca parla di un obiettivo militare."
       ],
       "conta": "La pausa non è diventata un percorso verso la pace: la guerra sulle infrastrutture riprende.",
-      "analisi": "Perché adesso: Mosca ha rifiutato di prolungare la pausa fino all'8 gennaio, come chiedevano Kyiv e i leader europei, e ha tenuto separate le tre pause festive. Il meccanismo è noto: colpire energia e acqua in inverno alza il costo civile senza dover avanzare al fronte. Chi perde è la popolazione di Kyiv, tra blackout e mezza città senz'acqua secondo le autorità locali. È già successo a ogni tregua breve dal 2022: la pausa serve a riorganizzarsi, non a negoziare. Ora due scenari: nuove pause a Capodanno e al Natale ortodosso, oppure raid continui. Il segnale che li distingue è se le date delle pause vengono confermate da entrambe le parti.",
+      "analisi": "Perché adesso: Mosca ha rifiutato di prolungare la pausa fino all'8 gennaio, come chiedevano Kyiv e i leader europei, e ha tenuto separate le tre pause festive. Il meccanismo è noto: colpire energia e acqua in inverno alza il costo civile senza dover avanzare al fronte. Chi perde è la popolazione di Kyiv, tra blackout e mezza città senz'acqua secondo le autorità locali. È già.",
       "numeri": [
-        "1 morto e 13-14 feriti secondo le autorità di Kyiv",
-        "Tregua di 48 ore scaduta a mezzanotte"
+        "1 morto e 13 feriti secondo le autorità di Kyiv"
       ],
       "verifica": "Reuters e The Times aperti, bilancio attribuito alle autorità locali",
       "per_te": [
@@ -30,8 +29,8 @@
         "Ma ogni raid sulle infrastrutture tiene alti rischio energetico e prezzi in Europa."
       ],
       "guardare": {
-        "testo": "Se le pause di Capodanno e Natale ortodosso vengono confermate da Mosca e Kyiv.",
-        "data": "2026-12-30"
+        "testo": "Se gli attacchi sulle infrastrutture riprendono ogni notte",
+        "data": null
       },
       "sappiamo": "Missili e droni hanno colpito Kyiv dopo la scadenza della tregua, con blackout di emergenza.",
       "non_sappiamo": "Il bilancio esatto dei feriti e le date delle prossime pause: le fonti non concordano.",
@@ -52,21 +51,18 @@
         }
       ],
       "grafica": {
-        "tipo": "idea",
+        "tipo": "numero",
         "fondo": "nero",
-        "gesto": "arriva",
-        "chi": "missile",
-        "tono": "sobrio",
-        "numero": "1 ora",
-        "testo": "dopo la tregua",
-        "idea": "Un missile arriva su Kyiv un'ora dopo la tregua.",
-        "descrizione": "Un missile scende verso una casa"
+        "numero": "1",
+        "testo": "morto a Kyiv, bilancio locale",
+        "descrizione": "Il bilancio sobrio",
+        "tono": "sobrio"
       }
     },
     {
       "filo": "finlandia",
       "nome": "Finlandia",
-      "titolo": "Il missile abbattuto era russo, con esplosivo",
+      "titolo": "Finlandia: missile probabilmente russo",
       "stato": "Aggiornamento",
       "cambiato": "Helsinki ha identificato il missile e segnala una seconda violazione.",
       "fatto": [
@@ -76,9 +72,7 @@
       "conta": "Un Paese NATO ha abbattuto un missile russo nel proprio cielo, con esplosivo a bordo.",
       "analisi": "Perché adesso: l'identificazione ufficiale trasforma un incidente in un caso politico, con ambasciatore russo convocato e colloqui con il segretario NATO Rutte. Il meccanismo del rischio è l'errore: un missile fuori rotta, un deposito di munizioni a circa 30 chilometri, una risposta che deve essere rapida ma misurata. Helsinki esclude per ora l'atto deliberato, e questa prudenza conta: chi ci guadagna è chi vuole testare i tempi di reazione NATO senza pagare il prezzo di un attacco dichiarato. Secondo CNN è la prima volta dalla Seconda guerra mondiale che la Finlandia abbatte un oggetto nel proprio spazio aereo. Ora o Mosca chiarisce la rotta, o ogni violazione diventa più pericolosa.",
       "numeri": [
-        "Circa 35 minuti nello spazio aereo finlandese",
-        "Abbattuto a circa 30 km da un deposito di munizioni",
-        "Confine Finlandia Russia di 1.340 km"
+        "Circa 30 minuti in spazio aereo finlandese secondo CNN"
       ],
       "verifica": "Conferma ufficiale finlandese, intenzione russa non provata",
       "per_te": [
@@ -108,14 +102,14 @@
       ],
       "grafica": {
         "tipo": "idea",
-        "fondo": "giallo",
+        "fondo": "nero",
         "gesto": "cattura",
         "chi": "missile",
-        "tono": "sobrio",
-        "numero": "35 minuti",
-        "testo": "nel cielo finlandese",
-        "idea": "I caccia finlandesi prendono il missile.",
-        "descrizione": "Un missile viene fermato in volo"
+        "numero": "30 minuti",
+        "testo": "in spazio aereo finlandese",
+        "idea": "La Finlandia ferma un missile nel proprio cielo.",
+        "descrizione": "Un missile viene fermato in volo",
+        "tono": "sobrio"
       }
     },
     {
@@ -131,8 +125,7 @@
       "conta": "La guerra dei chip entra in una fase in cui ogni mossa ne provoca una uguale.",
       "analisi": "Perché adesso: la legge è passata all'unanimità alla Camera e impone tracciamento contro il contrabbando e controlli anche sull'accesso via cloud, chiudendo le scappatoie usate finora. Il meccanismo è a catena: Washington limita i chip avanzati, Pechino può limitare le terre rare e i magneti che servono a produrli e a costruire auto e turbine. Chi ci perde per primo sono le aziende europee che comprano entrambi. È già successo nel 2025 con licenze e contromisure a ondate. Ora due scenari: firma entro il 1 gennaio e risposta cinese mirata, oppure trattativa dell'ultimo minuto. Il segnale è il testo delle contromisure, se nomina le terre rare.",
       "numeri": [
-        "Camera 331 a 0",
-        "Scadenza per la firma il 1 gennaio 2027"
+        "Legge passata in entrambe le Camere secondo Reuters"
       ],
       "verifica": "Testo Reuters letto via The Business Standard, originale non restituito dalla ricerca",
       "per_te": [
@@ -158,20 +151,18 @@
       ],
       "grafica": {
         "tipo": "idea",
-        "fondo": "nero",
+        "fondo": "giallo",
         "gesto": "blocca",
         "chi": "chip",
-        "con": "martelletto",
-        "nome_chi": "Chip AI",
-        "nome_con": "Legge USA",
-        "idea": "La legge ferma i chip diretti in Cina.",
-        "descrizione": "Un chip si ferma davanti a un martelletto"
+        "con": "documento",
+        "idea": "Una legge in arrivo ferma i chip verso la Cina.",
+        "descrizione": "Un chip si ferma davanti a un documento"
       }
     },
     {
       "filo": "hormuz",
       "nome": "Hormuz",
-      "titolo": "Quattro petroliere colpite a Hormuz, da verificare",
+      "titolo": "Hormuz: rivendicate quattro petroliere",
       "stato": "Da verificare",
       "cambiato": "Nuova rivendicazione iraniana, senza conferme indipendenti.",
       "fatto": [
@@ -179,10 +170,9 @@
         "Non ci sono nomi delle navi né conferme indipendenti, e le negazioni americane riguardano rivendicazioni precedenti."
       ],
       "conta": "Anche una notizia non verificata muove il prezzo del rischio su energia e trasporti.",
-      "analisi": "Perché adesso: la rivendicazione arriva a mercati chiusi, quando le smentite circolano lente e il prezzo del petrolio resta fermo alla chiusura della vigilia, intorno a 90,80 dollari. Il meccanismo è assicurativo prima che fisico: se gli armatori credono alle mine, i premi salgono e le rotte si allungano anche senza un solo affondamento confermato. Chi ci guadagna è chi vende petrolio fuori dal Golfo, chi perde è l'Europa che importa energia. È già successo nelle crisi del Golfo: rivendicazioni opposte per giorni. Ora il segnale che distingue propaganda e fatto è semplice: nomi delle navi, foto, o un rapporto del centro britannico per la sicurezza marittima.",
+      "analisi": "Perché adesso: la rivendicazione arriva a mercati chiusi, quando le smentite circolano lente e il prezzo del petrolio resta fermo alla chiusura della vigilia, intorno a 90,80 dollari. Il meccanismo è assicurativo prima che fisico: se gli armatori credono alle mine, i premi salgono e le rotte si allungano anche senza un solo affondamento confermato. Chi ci guadagna è chi vende petrolio fuori dal Golfo,.",
       "numeri": [
-        "4 petroliere rivendicate il 25 dicembre",
-        "Petrolio Brent intorno a 90,80 dollari alla vigilia"
+        "4 petroliere rivendicate dai Pasdaran"
       ],
       "verifica": "Una sola parte afferma, nessuna conferma indipendente: da verificare",
       "per_te": [
@@ -192,7 +182,7 @@
         "testo": "Nomi delle navi o conferma del centro britannico per la sicurezza marittima.",
         "data": "2026-12-28"
       },
-      "sappiamo": "L'Iran rivendica quattro esplosioni su mine, Washington nega.",
+      "sappiamo": "Una parte afferma l'attacco e non ci sono conferme indipendenti.",
       "non_sappiamo": "Se le esplosioni sono avvenute davvero e quali navi riguardano.",
       "dettagli": [
         "Secondo una ricostruzione, almeno 13 navi sarebbero state colpite tra il 14 e il 20 dicembre.",
@@ -221,7 +211,7 @@
     {
       "filo": "nexi",
       "nome": "Nexi",
-      "titolo": "Nexi: dati di 42 mila transazioni rubati",
+      "titolo": "Nexi: dati di 42 mila transazioni coinvolti",
       "stato": "Aggiornamento",
       "cambiato": "L'azienda ha quantificato l'incidente informatico di dicembre.",
       "fatto": [
@@ -234,7 +224,7 @@
         "Circa 42 mila transazioni coinvolte",
         "Rilevamento il 10 dicembre, quantificazione il 25"
       ],
-      "verifica": "Comunicazione aziendale ripresa da ANSA, autori ignoti",
+      "verifica": "Reuters e ANSA dalla stessa nota aziendale, numeri di Nexi",
       "per_te": [
         "Se hai pagato con carta a dicembre, diffida di messaggi su rimborsi Nexi."
       ],
@@ -261,25 +251,22 @@
         }
       ],
       "grafica": {
-        "tipo": "idea",
+        "tipo": "numero",
         "fondo": "nero",
-        "gesto": "rompe",
-        "chi": "telefono",
         "numero": "42 mila",
         "testo": "transazioni coinvolte",
-        "idea": "Un attacco rompe la difesa dei dati delle carte.",
-        "descrizione": "Un telefono che si rompe"
+        "descrizione": "Il dato delle transazioni"
       }
     },
     {
       "filo": "manovra",
       "nome": "Manovra",
-      "titolo": "Manovra blindata: voto finale il 29 dicembre",
+      "titolo": "Manovra: voto finale atteso il 29 dicembre",
       "stato": "Aggiornamento",
       "cambiato": "Il calendario del Senato è fissato e non lascia margini.",
       "fatto": [
         "La manovra da circa 26 miliardi va in commissione domenica 27, in Aula lunedì 28 e al voto finale martedì 29.",
-        "Lo stesso giorno il governo vara il decreto che proroga al 2027 l'autorizzazione a cedere materiali militari a Kyiv."
+        "Lo stesso giorno è atteso in Consiglio dei ministri il decreto che proroga al 2027 l'autorizzazione a cedere materiali militari a Kyiv, testo non pubblico."
       ],
       "conta": "Un solo emendamento rimanderebbe tutto alla Camera, con rischio esercizio provvisorio.",
       "analisi": "Perché adesso: il calendario pubblicato il 26 dicembre chiude ogni spazio di modifica, perché il testo deve essere legge entro il 31 dicembre e le misure partono il 1 gennaio. Il meccanismo è istituzionale: la fiducia compatta la maggioranza e trasforma il Senato in una ratifica. Chi ci guadagna è il governo, che evita l'esercizio provvisorio; chi perde è il Parlamento, che discute senza poter cambiare. È già successo in molte manovre recenti, ma qui si aggiunge il decreto Ucraina lo stesso giorno, con la Lega che chiede l'impegno a non inviare nuove armi. Ora il segnale è il voto del 29: se passa senza modifiche, il 2027 parte con queste regole fiscali.",
@@ -329,7 +316,7 @@
     }
   ],
   "da_raccontare": [
-    "Un'ora dopo la fine della tregua di Natale, missili russi hanno colpito Kyiv: la pausa non è diventata pace.",
+    "Finita la tregua di Natale, missili russi hanno colpito Kyiv: un morto e 13 feriti secondo le autorità locali.",
     "La Finlandia ha abbattuto un missile russo con esplosivo: un Paese NATO ha sparato davvero nel proprio cielo.",
     "Washington stringe i controlli sui chip e Pechino minaccia contromisure: la guerra tecnologica sale di un gradino."
   ],
@@ -343,7 +330,7 @@
       "fatto": [
         "La Russia chiamerà 286 mila coscritti tra 18 e 30 anni nel 2027, 25 mila in più del 2026."
       ],
-      "conta": "Il Cremlino sostiene i livelli di forza con la leva mentre i contratti rallentano.",
+      "conta": "Il Cremlino alza la leva obbligatoria per il 2027, senza dire quanti andranno in Ucraina.",
       "analisi": "Perché adesso: è la seconda leva più grande in un decennio e arriva mentre il reclutamento a contratto costa di più. Il meccanismo è demografico prima che militare: più coscritti per ruoli di supporto liberano professionisti per il fronte. Mosca dice che i coscritti non combattono in Ucraina. Il segnale da guardare è se i numeri dei contratti 2027 tengono o calano ancora.",
       "numeri": [
         "286 mila coscritti nel 2027",
@@ -363,7 +350,7 @@
           "orientamento": null
         }
       ],
-      "verifica": "Decreto riportato da più testate",
+      "verifica": "Fox cita The Moscow Times, origine del dato non aperta",
       "grafica": {
         "tipo": "idea",
         "fondo": "nero",
@@ -385,7 +372,8 @@
       "stato": "Aggiornamento",
       "cambiato": "Nuovi raid il 26 dicembre.",
       "fatto": [
-        "Due uomini sono stati uccisi a Beit Lahiya e due in un raid sul campo di al-Shati, secondo funzionari sanitari citati da AP."
+        "Due uomini sono stati uccisi a Beit Lahiya e due ad al-Shati secondo sanitari citati da AP, una bambina di 12 anni è ferita.",
+        "L'esercito israeliano dice di avere colpito un militante e due persone che avevano varcato la linea gialla."
       ],
       "conta": "La tregua ferma la guerra totale, non gli attacchi quasi quotidiani.",
       "analisi": "Il meccanismo è quello di una tregua senza disarmo: Israele colpisce chi considera militanti, i civili muoiono comunque. Dall'ottobre 2025 i morti palestinesi durante la tregua superano 1.820 secondo il ministero della Salute di Gaza. Chi perde è la credibilità dell'accordo. Il segnale è se i mediatori impongono regole di ingaggio verificabili.",
@@ -399,11 +387,6 @@
         {
           "nome": "AP",
           "url": "https://isp.netscape.com/pf/story/0001/20261226/d7a6af6987eec5bfa5d93818ef3c0b5a",
-          "orientamento": "Neutrale"
-        },
-        {
-          "nome": "AP",
-          "url": "https://wfmj.producer.immergo.tv/story/370539144/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news",
           "orientamento": "Neutrale"
         },
         {
@@ -425,7 +408,7 @@
     {
       "filo": "yemen",
       "nome": "Yemen",
-      "titolo": "Colpita una nave di carburante in Yemen",
+      "titolo": "Yemen: nave colpita secondo Reuters",
       "stato": "Da verificare",
       "cambiato": "Attacco il 25 dicembre a Ras Isa.",
       "fatto": [
@@ -470,8 +453,8 @@
       "conta": "Una guerra civile di tre anni diventa regionale, verso il Mar Rosso.",
       "analisi": "L'Unione europea ha sanzionato il 24 dicembre sette sudanesi, tra cui il vice comandante RSF. Le agenzie delle Nazioni Unite segnalano oltre 380 mila nuovi sfollati. Il meccanismo è l'allargamento dei santuari: chi perde terreno cerca basi oltre confine e trascina i vicini. La mediazione internazionale è ferma e le sanzioni ONU scadono a febbraio.",
       "numeri": [
-        "Oltre 380 mila nuovi sfollati segnalati il 24 dicembre",
-        "7 sanzionati dall'Unione europea"
+        "Circa 14 milioni di sfollati secondo le stime citate",
+        "Guerra dal 15 aprile 2023"
       ],
       "sappiamo": "Il fronte orientale è attivo e l'Europa sanziona i comandanti.",
       "non_sappiamo": "Quanto l'Etiopia sia coinvolta davvero: accuse incrociate senza prove pubbliche.",
@@ -482,22 +465,14 @@
           "orientamento": "Sinistra"
         }
       ],
-      "verifica": "Al Jazeera aperto, accuse incrociate non verificate, AFP non apribile",
-      "grafica": {
-        "tipo": "numero",
-        "fondo": "nero",
-        "numero": "380 mila",
-        "testo": "nuovi sfollati",
-        "tono": "sobrio",
-        "descrizione": "Il numero degli sfollati"
-      }
+      "verifica": "Al Jazeera aperto, accuse incrociate non verificate, AFP non apribile"
     },
     {
       "filo": "taiwan",
       "nome": "Taiwan",
       "titolo": "Navi cinesi nelle acque di Kinmen",
       "stato": "Da verificare",
-      "cambiato": "Pressione spostata a est di Taiwan e dentro le acque ristrette.",
+      "cambiato": "Ingresso nelle acque ristrette di Kinmen il 24 dicembre",
       "fatto": [
         "Quattro navi della Guardia costiera cinese sono entrate nelle acque ristrette di Kinmen il 24 dicembre, uscendo nel pomeriggio."
       ],
@@ -507,7 +482,7 @@
         "4 navi nelle acque di Kinmen il 24 dicembre",
         "23 sortite aeree in 24 ore secondo Taipei"
       ],
-      "sappiamo": "Ingresso nelle acque ristrette e operazioni a est dell'isola.",
+      "sappiamo": "CNA documenta quattro navi entrate e uscite nel pomeriggio.",
       "non_sappiamo": "Se Pechino renderà gli ingressi una routine settimanale.",
       "fonti": [
         {
@@ -665,23 +640,13 @@
           "orientamento": null
         }
       ],
-      "verifica": "Conferma aziendale e analisi delle transazioni",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "giallo",
-        "gesto": "rompe",
-        "chi": "moneta",
-        "numero": "80 milioni",
-        "testo": "di dollari stimati",
-        "idea": "Un bug rompe la cassaforte aziendale di Coinbase.",
-        "descrizione": "Una moneta che si rompe"
-      }
+      "verifica": "CoinDesk e Cointelegraph dalla stessa conferma aziendale"
     },
     {
       "filo": "rame",
       "nome": "Rame",
       "titolo": "Miniera di rame ferma più a lungo in Cile",
-      "stato": "Aggiornamento",
+      "stato": "Da verificare",
       "cambiato": "Stop allungato a Los Bronces.",
       "fatto": [
         "Anglo American ha allungato di 15 giorni lavorativi lo stop alla miniera cilena di Los Bronces per lavori sugli scarichi contaminati.",
@@ -701,11 +666,6 @@
           "nome": "OE Digital",
           "url": "https://energynews.oedigital.com/mineral-resources/2026/12/24/copper-clocks-best-week-since-october-after-chile-mine-halt-uschina-trade-truce",
           "orientamento": "Neutrale"
-        },
-        {
-          "nome": "OE Digital",
-          "url": "https://energynews.oedigital.com/mineral-resources/2026/12/25/shanghai-copper-posts-weekly-gain-as-chile-mine-halt-tightens-supply",
-          "orientamento": "Neutrale"
         }
       ],
       "verifica": "Comunicazione aziendale e prezzi di mercato",
@@ -723,9 +683,9 @@
     {
       "filo": "supermicro",
       "nome": "Contrabbando",
-      "titolo": "Server deviati in Cina: accusa da 2,5 miliardi",
+      "titolo": "Server deviati in Cina secondo l'accusa",
       "stato": "Da verificare",
-      "cambiato": "Inchiesta giornalistica e processo a Singapore.",
+      "cambiato": "Atto d'accusa aggiuntivo dei procuratori di New York",
       "fatto": [
         "Secondo l'accusa dei procuratori di New York, server con chip Nvidia per circa 2,5 miliardi di dollari sono stati deviati in Cina.",
         "Tre imputati, nessuna azienda imputata: vale la presunzione di innocenza."
@@ -735,7 +695,7 @@
       "numeri": [
         "Circa 2,5 miliardi di dollari dirottati in due anni"
       ],
-      "sappiamo": "Inchiesta giornalistica e procedimento a Singapore.",
+      "sappiamo": "L'accusa parla di circa 2,5 miliardi di dollari di server deviati, tre imputati e nessuna azienda imputata.",
       "non_sappiamo": "Responsabilità dirette delle aziende coinvolte, ancora da provare.",
       "fonti": [
         {
@@ -782,19 +742,7 @@
           "orientamento": null
         }
       ],
-      "verifica": "Dati propri Sesamers aperti, limiti dichiarati dalla fonte",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "nero",
-        "gesto": "quota",
-        "chi": "moneta",
-        "n": 2,
-        "su": 6,
-        "numero": "6",
-        "testo": "round in una settimana",
-        "idea": "Due round su sei prendono quasi tutto il capitale.",
-        "descrizione": "Due monete accese su sei"
-      }
+      "verifica": "Dati propri Sesamers aperti, limiti dichiarati dalla fonte"
     }
   ],
   "approfondimenti": [
@@ -803,7 +751,7 @@
       "nome": "Curiosity",
       "titolo": "Curiosity è il rover più longevo su Marte",
       "fatto": [
-        "Il rover Curiosity ha superato i 5.112 giorni marziani di attività, uno più del precedente record di Opportunity."
+        "Il rover Curiosity ha raggiunto 5.112 giorni marziani di attività, uno più del precedente record di Opportunity."
       ],
       "conta": "Hardware nucleare ben progettato lavora per decenni senza manutenzione.",
       "analisi": "Il record è di durata, non di scoperta, ma la durata è scienza: ogni anno in più aggiunge misure su clima e geologia marziana. Il meccanismo è l'energia nucleare a bordo, che cala lentamente e costringe a scegliere quali strumenti accendere. Per chi progetta missioni, margini e semplicità pagano più delle prestazioni di picco.",
@@ -828,9 +776,10 @@
     {
       "filo": "materia-oscura",
       "nome": "Materia oscura",
-      "titolo": "Un modello AI ridisegna il rivelatore di materia oscura",
+      "titolo": "Materia oscura: design a metà costo, se regge",
       "fatto": [
-        "Ricercatori di Berkeley con Anthropic dicono che un modello AI ha ridisegnato un rivelatore di materia oscura a metà costo, con codice aperto."
+        "Secondo l'autore Safdi su Anthropic, un design con Claude costerebbe circa metà, se i sensori raggiungono le prestazioni previste.",
+        "Il rivelatore completo non è ancora finanziato e il prototipo è atteso a inizio 2027."
       ],
       "conta": "L'intelligenza artificiale entra nella progettazione degli strumenti scientifici, non solo nell'analisi dei dati.",
       "analisi": "Il progetto, chiamato CAL, promette prestazioni simili a costi dimezzati e un prototipo a inizio 2027. Il meccanismo interessante è il passaggio da assistente a co-progettista: il modello esplora geometrie che un umano non proverebbe. I limiti sono seri: stime degli autori, nessuna revisione indipendente, esperimento non ancora finanziato e autore in procinto di diventare consulente Anthropic. Il segnale è se un laboratorio terzo replica il disegno.",
@@ -851,6 +800,6 @@
   ],
   "blindspot": {
     "filo": "hormuz",
-    "testo": "Tra le fonti consultate sulla rivendicazione iraniana non c'è una conferma indipendente: una parte afferma, l'altra nega. Leggila come non verificata."
+    "testo": "Tra le fonti consultate sulla rivendicazione iraniana non c'è una conferma indipendente e le negazioni americane riguardano episodi precedenti. Leggila come non verificata."
   }
 }
