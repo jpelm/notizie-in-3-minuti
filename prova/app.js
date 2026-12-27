@@ -71,9 +71,9 @@ function sync(){
 
 function ui(){
   $('state').textContent=paused?'In pausa':'';
-  $('pause').textContent=paused?'Riprendi':'Pausa';$('pause').hidden=m==='calma'&&!voice;
+  $('pause').dataset.on=paused;$('pause').setAttribute('aria-label',paused?'Riprendi':'Metti in pausa');$('pause').hidden=m==='calma'&&!voice;
   $('voice').textContent=voice?'Voce attiva':'Ascolta';$('voice').setAttribute('aria-pressed',voice);
-  $('three').setAttribute('aria-label',mode==='play'?(paused?'Riprendi':'Metti in pausa'):"Avvia l'edizione");
+  $('three').setAttribute('aria-label',mode==='play'?"Torna all'inizio":"Avvia l'edizione");
   const id=D[i]?.o.filo,on=!!fili[id];
   $('follow').style.visibility=$('more').style.visibility=id?'':'hidden';
   $('follow').hidden=!!id&&!D[i].o.guardare;
@@ -128,12 +128,17 @@ function show(x){
   $('cover').hidden=x!=='cover';$('player').hidden=x!=='play';$('fin').hidden=x!=='end';
   bar({cover:Y,play:P,end:K}[x]);
 }
+/* Il tasto Indietro del browser esce dalla lettura, non dal sito. In Telegram c'e' gia' il suo */
+let dentro=false;
+const entra=()=>{if(!inTg&&!dentro)try{history.pushState(null,'');dentro=true}catch{}};
+const lascia=()=>{if(dentro){dentro=false;history.back()}};
+addEventListener('popstate',()=>{if(!dentro)return;dentro=false;if(sheet){shut();if(mode!=='cover')entra()}else if(mode!=='cover')home()});
 function start(at=0){
-  if(!E)return;D=SETS[m]();i=at;f=0;paused=false;show('play');
+  if(!E)return;entra();D=SETS[m]();i=at;f=0;paused=false;show('play');
   $('line').innerHTML=D.map(x=>`<span style="flex:${x.dur}"><b></b></span>`).join('');fills=[...document.querySelectorAll('#line b')];
   load(1);sync();
 }
-function home(){hush();voice=false;D=[];i=0;paused=false;show('cover');$('three').style.setProperty('--p',0);pick('tre');ui()}
+function home(){hush();voice=false;D=[];i=0;paused=false;show('cover');$('three').style.setProperty('--p',0);pick(m);ui();lascia()}
 function finish(){
   hush();buzz('medium');show('end');ui();$('three').style.setProperty('--p',1);
   $('take').innerHTML=E.da_raccontare.map(x=>`<li>${esc(x)}</li>`).join('');
@@ -155,10 +160,10 @@ function toggle(){if(m==='calma'&&!voice)return;paused=!paused;buzz();ui();sync(
 /* ---------- Pannello: approfondimento, archivio, metodo ---------- */
 let back=null,aperta=null;
 function panel(title,html,send){
-  if(!sheet)back=document.activeElement;sheet=true;sync();$('st').textContent=title;$('body').innerHTML=html;$('send').hidden=!send;
+  if(!sheet)back=document.activeElement;sheet=true;entra();sync();$('st').textContent=title;$('body').innerHTML=html;$('send').hidden=!send;
   $('shade').hidden=false;$('sheet').scrollTop=0;$('close').focus({preventScroll:true});ui();
 }
-function shut(){if(!sheet)return;sheet=false;$('shade').hidden=true;back?.focus?.({preventScroll:true});ui();sync()}
+function shut(){if(!sheet)return;sheet=false;$('shade').hidden=true;back?.focus?.({preventScroll:true});ui();sync();if(mode==='cover')lascia()}
 const blocco=(t,x)=>x&&x.length?`<h3>${t}</h3>`+[].concat(x).map(p=>`<p>${esc(p)}</p>`).join(''):'';
 /* Analisi completa: vale per storie, altre notizie e approfondimenti. I campi assenti non compaiono */
 function analisi(o,intera){
@@ -192,14 +197,14 @@ function share(o){
 }
 
 /* ---------- Comandi ---------- */
-/* Il 3: tocco = avvia o pausa, trascinamento laterale = manopola del tempo */
+/* Il 3: tocco = entra o torna all'inizio, trascinamento laterale = manopola del tempo */
 const T=$('three');let k=null,turned=false;
 T.onpointerdown=e=>{turned=false;if(mode==='cover'){k=e.clientX;T.setPointerCapture(e.pointerId)}};
 T.onpointermove=e=>{if(k!==null)T.style.setProperty('--r',clamp((e.clientX-k)/4,-35,35)+'deg')};
 T.onpointerup=T.onpointercancel=e=>{if(k===null)return;const d=e.clientX-k;k=null;T.style.setProperty('--r','0deg');if(Math.abs(d)>12)turned=true;if(Math.abs(d)>40){buzz();pick(ORD[clamp(ORD.indexOf(m)+Math.sign(d),0,2)])}};
-T.onclick=()=>{if(turned){turned=false;return}if(mode==='play')toggle();else if(E){buzz('medium');start()}else boot()};
+T.onclick=()=>{if(turned){turned=false;return}if(mode==='play'){buzz();home()}else if(E){buzz('medium');start()}else boot()};
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
-$('again').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=scegli;
+$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=scegli;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
 $('more').onclick=open;$('src').onclick=()=>{open();$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
@@ -230,7 +235,7 @@ ln.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)scrub(e)};
 ln.onpointerup=e=>{if(e.pointerType!=='mouse')drop()};ln.onpointerleave=ln.onpointercancel=drop;
 
 addEventListener('keydown',e=>{
-  if(e.key==='Escape')return shut();
+  if(e.key==='Escape')return sheet?shut():mode==='cover'?0:home();
   if(sheet||e.metaKey||e.ctrlKey||e.altKey)return;
   if(e.key===' '&&!/BUTTON|^A$/.test(e.target.tagName)){e.preventDefault();if(mode==='play')toggle();else if(mode==='cover')start()}
   const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
