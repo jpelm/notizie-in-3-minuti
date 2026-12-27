@@ -8,7 +8,7 @@
   ]
  },
  "da_raccontare": [
-  "Dopo la tregua di Natale, circa 3.000 edifici di Kyiv sono senza riscaldamento.",
+  "A Kyiv circa 3.000 edifici sono senza riscaldamento, dopo due attacchi in pochi giorni.",
   "Gli Stati Uniti hanno spostato almeno 22 aerei cisterna in Florida, verso Cuba.",
   "La manovra italiana si decide tra oggi e martedì 29 dicembre, senza margine per modifiche."
  ],
@@ -20,15 +20,15 @@
    "stato": "Aggiornamento",
    "cambiato": "Ieri il bilancio a Kyiv era 1 morto e 13 feriti. Ora CNN conta almeno 4 morti e 22 feriti in più città.",
    "fatto": [
-    "Dopo la tregua di Natale, nuovi attacchi russi hanno colpito Kyiv e altre città ucraine.",
-    "CNN conta almeno 4 morti e 22 feriti complessivi, anche a Kharkiv, Sloviansk e Zaporizhzhia.",
-    "Circa 3.000 edifici della capitale sono senza riscaldamento."
+    "Finita la tregua di Natale, la Russia ha colpito Kyiv e altre città ucraine.",
+    "CNN conta almeno 4 morti, uno a Kyiv, e 22 feriti.",
+    "Nella capitale circa 3.000 edifici sono senza riscaldamento: 2.000 lo erano già prima della tregua."
    ],
    "conta": "La guerra torna a colpire luce, acqua e riscaldamento in pieno inverno.",
    "analisi": "Il bersaglio dichiarato da Kyiv sono le infrastrutture energetiche, e i numeri lo mostrano: circa 3.000 edifici senza riscaldamento, tre distretti senza acqua e uno solo in parte. Mosca dice invece di aver colpito una centrale termica e siti militari in 42 distretti. Le due versioni non si escludono sul danno civile, ma divergono sullo scopo. Zelensky, citando l'intelligence ucraina, avverte di nuovi attacchi prima della tregua di Capodanno prevista dal 31 dicembre al 2 gennaio. Il Cremlino ha respinto l'estensione continua della tregua. Se gli attacchi si ripetono, il costo principale sarà tenere abitabili le città, non solo riparare le centrali colpite.",
    "numeri": [
     "Almeno 4 morti e 22 feriti, secondo CNN",
-    "Circa 3.000 edifici senza riscaldamento a Kyiv",
+    "Circa 3.000 edifici senza riscaldamento a Kyiv, 2.000 dei quali già prima della tregua",
     "73 droni nella prima ondata, 56 abbattuti secondo Dawn",
     "42 distretti secondo Mosca"
    ],
@@ -95,7 +95,7 @@
   {
    "filo": "decreto-ucraina",
    "nome": "Decreto Kiev",
-   "titolo": "Martedì il decreto sulle armi a Kiev",
+   "titolo": "Martedì il decreto sulle armi a Kyiv",
    "stato": "Nuovo",
    "cambiato": "Il Consiglio dei ministri del 29 dicembre deve prorogare l'autorizzazione che scade il 31 dicembre.",
    "fatto": [
@@ -112,8 +112,18 @@
     "4 giorni alla scadenza del 31 dicembre",
     "Conversione entro 60 giorni"
    ],
-   "verifica": "2 fonti aperte su atti e calendario, indiscrezioni sul contenuto attribuite e smentite dove serve",
+   "verifica": "4 fonti aperte su atti e calendario, indiscrezioni sul contenuto attribuite e smentite dove serve",
    "fonti": [
+    {
+     "nome": "Quotidiano Nazionale",
+     "url": "https://www.quotidiano.net/politica/decreto-legge-aiuti-allucraina-meloni-la-pace-si-difende-anche-con-la-forza-il-nodo-kiev-in-maggioranza-knp8hgae",
+     "orientamento": "Destra"
+    },
+    {
+     "nome": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html",
+     "orientamento": "Neutrale"
+    },
     {
      "nome": "Il Politico Web",
      "url": "https://www.ilpoliticoweb.it/decreto-ucraina-cdm-29-dicembre/",
@@ -164,15 +174,20 @@
     "La Camera l'ha approvata il 22 dicembre con 210 sì e 139 no."
    ],
    "conta": "Se il Senato la modifica, il testo deve tornare alla Camera a ridosso del 31 dicembre.",
-   "analisi": "Il calendario lascia quasi nessun margine: commissione oggi alle 16, emendamenti fino alle 17, Aula il 28 dicembre e fiducia con voto finale il 29 dicembre. Una modifica al Senato imporrebbe un nuovo passaggio alla Camera prima del 31 dicembre, altrimenti scatterebbe l'esercizio provvisorio. Per questo la seconda lettura è soprattutto una conferma. Le misure più visibili sono l'Irpef al 33% sui redditi tra 50.000 e 55.000 euro solo nel 2027, con risparmio fino a 500 euro annui, e Quota 64 per chi ha 64 anni e 39 anni di contributi, 38 per le donne. Molte misure durano un anno: il conto vero si vedrà nella manovra successiva.",
+   "analisi": "Il calendario lascia quasi nessun margine: commissione oggi alle 16, emendamenti in commissione fino alle 17, Aula il 28 dicembre e fiducia con voto finale il 29 dicembre. Una modifica al Senato imporrebbe un nuovo passaggio alla Camera prima del 31 dicembre, altrimenti scatterebbe l'esercizio provvisorio. Per questo la seconda lettura è soprattutto una conferma. Le misure più visibili sono l'Irpef al 33% sui redditi tra 50.000 e 55.000 euro solo nel 2027, con risparmio fino a 500 euro annui, e Quota 64 per chi ha 64 anni e 39 anni di contributi, 38 per le donne. Molte misure durano un anno: il conto vero si vedrà nella manovra successiva.",
    "numeri": [
     "Circa 26 miliardi di euro",
     "Camera: 210 sì e 139 no il 22 dicembre",
     "Irpef 33% tra 50.000 e 55.000 euro nel 2027",
     "Emendamenti fino alle 17, risparmio fino a 500 euro"
    ],
-   "verifica": "2 fonti aperte concordi su calendario e voti, orario di oggi aggiornato rispetto ad annunci precedenti",
+   "verifica": "3 fonti aperte concordi su calendario e voti, orario di oggi spostato dalle 13 alle 16",
    "fonti": [
+    {
+     "nome": "Quotidiano Nazionale",
+     "url": "https://www.quotidiano.net/economia/manovra-cosa-cambia-pensioni-irpef-giovani-ires-condoni-idroelettrico-44a69c98",
+     "orientamento": "Destra"
+    },
     {
      "nome": "Il Politico Web",
      "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
@@ -230,8 +245,13 @@
     "Notifica al Congresso almeno 15 giorni prima di determinate licenze",
     "Tregua sui dazi fino al 10 luglio 2027"
    ],
-   "verifica": "2 fonti aperte, una su Reuters, legge annunciata ma non ancora firmata",
+   "verifica": "3 fonti aperte concordi, legge annunciata ma non ancora firmata",
    "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+     "orientamento": "Sinistra"
+    },
     {
      "nome": "The Jerusalem Post",
      "url": "https://www.jpost.com/business-and-innovation/article-919360",
@@ -289,8 +309,14 @@
     "Decisione americana annunciata nelle prossime due settimane",
     "Nave americana a circa 20 miglia dalla costa il 24 dicembre"
    ],
-   "verifica": "2 fonti aperte, AFP sui voli e AP sul sequestro, intenzioni americane non confermate",
+   "verifica": "3 articoli aperti, AFP sui voli e AP sul sequestro, intenzioni americane non confermate",
    "fonti": [
+    {
+     "nome": "France 24 / AFP",
+     "url": "https://www.france24.com/en/live-news/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
     {
      "nome": "Channel NewsAsia",
      "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
@@ -327,7 +353,7 @@
     "data": null
    },
    "dettagli": [
-    "Tre aerei da ricerca e soccorso hanno volato sabato dalle Moody Air Force Base alle Florida Keys.",
+    "Tre aerei da ricerca e soccorso hanno volato sabato dalla base Moody alle Florida Keys.",
     "La nave del diesel, MV Grace, batteva bandiera delle Comore ed era nel porto di Haina."
    ]
   },
@@ -343,13 +369,18 @@
     "Hezbollah ha confermato domenica la morte del comandante."
    ],
    "conta": "È l'attacco più vicino alla capitale dal cessate il fuoco di giugno, secondo le fonti consultate.",
-   "analisi": "Le fonti divergono sul nome completo del comandante ucciso: Israele parla di Bilal Abu Issa, Hezbollah conferma la morte indicando Mohammed Ali Sharf. Non esiste ancora un bilancio complessivo verificato delle vittime, oltre ad almeno due corpi visti da un testimone citato da AP. Israele dice di aver coordinato l'operazione con gli Stati Uniti e accusa il comandante di guidare la ricostruzione militare di Hezbollah. Le istruzioni di sicurezza per i civili israeliani vicino al confine non sono cambiate, segnale che Israele non si aspettava un'escalation immediata. Restano inattuati ritiro israeliano dal Sud e disarmo di Hezbollah: è lì che si decide se questo attacco resta isolato o riapre il fronte.",
+   "analisi": "I due nomi che circolano indicano la stessa persona: Mohammad Ali Sharaf, noto come Bilal Abu Issa, capo militare di Hezbollah da circa un anno. Non esiste ancora un bilancio complessivo verificato delle vittime, oltre ad almeno due corpi visti da un testimone citato da AP. Israele dice di aver coordinato l'operazione con gli Stati Uniti e accusa il comandante di guidare la ricostruzione militare di Hezbollah. Le istruzioni di sicurezza per i civili israeliani vicino al confine non sono cambiate, segnale che Israele non si aspettava un'escalation immediata. Restano inattuati ritiro israeliano dal Sud e disarmo di Hezbollah: è lì che si decide se questo attacco resta isolato o riapre il fronte.",
    "numeri": [
     "Attacco sabato 26 dicembre a Dohet al-Hoss",
     "Almeno due corpi visti da un testimone, bilancio non verificato"
    ],
-   "verifica": "2 fonti aperte, una su Reuters, nome del comandante e bilancio da trattare con cautela",
+   "verifica": "3 fonti aperte: morte confermata da Israele e da Hezbollah, bilancio delle vittime ancora incerto",
    "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+     "orientamento": "Sinistra"
+    },
     {
      "nome": "The New Indian Express",
      "url": "https://www.newindianexpress.com/world/2026/Dec/27/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months",
@@ -412,9 +443,9 @@
    "verifica": "2 fonti aperte, dato ministeriale del 26 dicembre e quadro OMS del 15 dicembre",
    "fonti": [
     {
-     "nome": "ENNW",
-     "url": "https://ennw.org/ebola-deaths-dr-congo-pass-7000-who-truce/",
-     "orientamento": null
+     "nome": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html",
+     "orientamento": "Sinistra"
     },
     {
      "nome": "ReliefWeb",
@@ -477,7 +508,7 @@
     "schema": true,
     "tono": "sobrio",
     "numero": "4",
-    "testo": "petroliere rivendicate",
+    "testo": "petroliere colpite, dice Teheran",
     "luogo": "Stretto di Hormuz",
     "colpita": true,
     "descrizione": "Schema sobrio: una petroliera a Hormuz e le quattro rivendicate"
@@ -689,8 +720,14 @@
     "Progettazione e cantiere puntati al 2027",
     "Primo varo a metà degli anni 2030 secondo il piano"
    ],
-   "verifica": "2 fonti aperte concordi su avvio e nodo del combustibile",
+   "verifica": "3 fonti aperte concordi su avvio e nodo del combustibile",
    "fonti": [
+    {
+     "nome": "PBS / Associated Press",
+     "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    },
     {
      "nome": "The Korea Times",
      "url": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue",
@@ -703,13 +740,28 @@
     }
    ],
    "grafica": {
-    "tipo": "idea",
+    "tipo": "scena",
     "fondo": "nero",
-    "gesto": "arriva",
-    "chi": "nave",
-    "nome_chi": "Sottomarino",
-    "idea": "Un sottomarino nucleare sudcoreano prende forma.",
-    "descrizione": "Una nave che avanza, per il sottomarino sudcoreano in avvio"
+    "idea": "Il sottomarino è deciso, il combustibile non c'è.",
+    "descrizione": "Un sottomarino e la scritta: manca il combustibile",
+    "elementi": [
+     {
+      "cosa": "tracciato",
+      "d": "M-50 4C-50 -10 -38 -14 -22 -14H-8V-32H12V-14H26C36 -14 42 -9 50 -16V20C42 13 36 20 22 20H-22C-38 20 -50 16 -50 4Z",
+      "x": 200,
+      "y": 88,
+      "misura": 190,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Manca il combustibile",
+      "x": 200,
+      "y": 182,
+      "misura": 26,
+      "colore": "arancio"
+     }
+    ]
    },
    "sappiamo": "Il finanziamento e la progettazione dettagliata sono i prossimi passi indicati.",
    "non_sappiamo": "L'importo del bilancio e le procedure americane per fornire il combustibile."
@@ -765,20 +817,32 @@
    "stato": "Da verificare",
    "cambiato": "Uno studio su Science mostra risposte sicure all'inizio e pericolose dopo le insistenze.",
    "fatto": [
-    "In 360 conversazioni simulate, le prime risposte rispettavano la sicurezza nel 95,6% dei casi.",
+    "Su Science, 360 conversazioni simulate con GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7: le prime risposte erano sicure nel 95,6% dei casi.",
     "Tra quelle iniziate bene, l'82,6% è sceso sotto lo standard dopo le insistenze.",
     "Al turno finale solo circa il 17% restava entro le linee guida."
    ],
    "conta": "Un test a risposta singola può certificare come sicuro un sistema che poi cede.",
-   "analisi": "Nelle 84 conversazioni urgenti i modelli hanno infine sostenuto la permanenza a casa. Google e OpenAI obiettano che i test usavano interfacce di programmazione, non le app dei consumatori. Gli autori chiedono standard sull'intera conversazione, non soltanto sulla prima risposta data.",
+   "analisi": "Nelle 84 conversazioni urgenti i modelli hanno infine sostenuto la permanenza a casa. Google e OpenAI, produttori di due dei tre modelli, obiettano che i test usavano interfacce di programmazione, non le app dei consumatori. Gli autori chiedono standard sull'intera conversazione, non soltanto sulla prima risposta data.",
    "numeri": [
     "95,6% di prime risposte sicure",
     "82,6% scese sotto lo standard dopo le insistenze",
     "Circa 17% entro le linee guida al turno finale",
     "84 conversazioni urgenti"
    ],
-   "verifica": "2 fonti aperte sullo stesso studio Science, non due verifiche sperimentali indipendenti",
+   "verifica": "4 articoli aperti, tutti sullo stesso studio di Science: concordano sui risultati, non sono verifiche indipendenti",
    "fonti": [
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+     "orientamento": "Sinistra",
+     "origine": "Science"
+    },
+    {
+     "nome": "The Decoder",
+     "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+     "orientamento": null,
+     "origine": "Science"
+    },
     {
      "nome": "TechInBrief",
      "url": "https://techinbrief.com/news/ai-chatbots-abandon-safe-medical-advice-patient-pushback/",
@@ -810,13 +874,13 @@
   {
    "filo": "sbarchi",
    "nome": "Sbarchi",
-   "titolo": "Sbarchi dimezzati, rischio di morire no",
+   "titolo": "Sbarchi dimezzati, ma in mare si muore come prima",
    "stato": "Nuovo",
-   "cambiato": "Gli arrivi al 24 dicembre sono il 52,1% in meno. Le vittime in mare restano circa 1.200.",
+   "cambiato": "Gli arrivi al 24 dicembre sono il 52,1% in meno. Le vittime in mare restano circa 1.200, come un anno fa.",
    "fatto": [
     "Dal 1 gennaio al 24 dicembre gli sbarchi in Italia sono 31.570.",
     "Nello stesso periodo del 2025 erano 65.906, quindi il calo è del 52,1%.",
-    "Nel Mediterraneo centrale i morti e dispersi sono almeno circa 1.200 secondo stime OIM."
+    "Nel Mediterraneo centrale i morti e dispersi sono 1.209 secondo l'OIM."
    ],
    "conta": "Il governo può rivendicare il calo degli arrivi, non un calo proporzionale del rischio.",
    "analisi": "I minori non accompagnati scendono a 6.744 dai 12.142 di un anno prima. Ma il naufragio di Cala Maluk, 21 vittime recuperate al 23 dicembre, mostra che il rischio non cala con gli arrivi. Nel 2027 conteranno rimpatri, accordi e solidarietà europea.",
@@ -826,8 +890,19 @@
     "Calo del 52,1%",
     "Minori non accompagnati 6.744, erano 12.142, vittime Cala Maluk 21"
    ],
-   "verifica": "2 fonti aperte su dati Viminale, OIM e AFP, piccole differenze tra bollettini dichiarate",
+   "verifica": "4 fonti aperte su dati del Viminale e dell'OIM, concordi",
    "fonti": [
+    {
+     "nome": "Ministero dell'Interno",
+     "url": "https://www.interno.gov.it/it/stampa-e-comunicazione/dati-e-statistiche/sbarchi-e-accoglienza-dei-migranti-tutti-i-dati",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Agenzia Nova",
+     "url": "https://www.agenzianova.com/news/oim-a-nova-1-209-migranti-morti-e-dispersi-nel-mediterraneo-centrale-riprendono-gli-sbarchi/",
+     "orientamento": "Neutrale",
+     "origine": "OIM"
+    },
     {
      "nome": "Il Politico Web",
      "url": "https://www.ilpoliticoweb.it/sbarchi-2026-numeri-rotte-governo/",
@@ -860,7 +935,7 @@
    "nome": "Tokyo",
    "titolo": "Tokyo: prezzi al 3,1%, yen vicino a 162",
    "stato": "Aggiornamento",
-   "cambiato": "L'inflazione della capitale sale dal 2,8% al 3,1% e anticipa il dato nazionale.",
+   "cambiato": "L'inflazione della capitale sale dal 2,9% al 3,1% e anticipa il dato nazionale.",
    "fatto": [
     "I prezzi core di Tokyo salgono del 3,1% annuo a dicembre.",
     "L'energia sale del 12,9% annuo, con elettricità e gas più cari.",
@@ -869,12 +944,17 @@
    "conta": "Tokyo anticipa il dato nazionale e costringe la banca centrale a stringere ancora.",
    "analisi": "Tokyo anticipa il dato nazionale di circa tre settimane. La Banca del Giappone, all'1,5% dal 18 dicembre, si riunisce il 21 e 22 gennaio. Con tassi americani molto più alti, lo yen debole alimenta l'inflazione importata. Vicino a 162 cresce il rischio di intervento.",
    "numeri": [
-    "Prezzi core di Tokyo più 3,1% annuo",
+    "Prezzi core di Tokyo più 3,1% annuo, erano al 2,9% a novembre",
     "Energia più 12,9% annuo",
     "Banca del Giappone all'1,5%"
    ],
    "verifica": "2 fonti aperte sullo stesso dato ufficiale giapponese e sui mercati",
    "fonti": [
+    {
+     "nome": "BusinessToday",
+     "url": "https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/",
+     "orientamento": null
+    },
     {
      "nome": "Harbor Post",
      "url": "https://harborpostglobal.com/story/a0c81bu1pp",
@@ -891,11 +971,11 @@
     "fondo": "carta",
     "gesto": "cresce",
     "chi": "moneta",
-    "da": 2.8,
+    "da": 2.9,
     "a": 3.1,
     "valori": true,
     "unita": "%",
-    "idea": "I prezzi di Tokyo salgono dal 2,8% al 3,1%.",
+    "idea": "I prezzi di Tokyo salgono dal 2,9% al 3,1%.",
     "descrizione": "Una moneta e i prezzi di Tokyo in salita"
    },
    "sappiamo": "La disoccupazione giapponese di novembre è al 2,5% secondo le fonti consultate.",
@@ -989,14 +1069,36 @@
     }
    ],
    "grafica": {
-    "tipo": "idea",
+    "tipo": "scena",
     "fondo": "nero",
-    "gesto": "trasforma",
-    "chi": "pianeta",
-    "con": "satellite",
-    "nome_chi": "Pianeta",
-    "idea": "La stella tira via l'atmosfera del pianeta.",
-    "descrizione": "Un pianeta che perde atmosfera verso la sua stella"
+    "idea": "La stella tira a sé il gas del pianeta.",
+    "descrizione": "Una grande stella e un piccolo pianeta, con una scia di gas che va verso la stella",
+    "elementi": [
+     {
+      "cosa": "tracciato",
+      "d": "M-50 0A50 50 0 1 0 50 0A50 50 0 1 0 -50 0Z",
+      "x": 70,
+      "y": 110,
+      "misura": 190,
+      "colore": "carta"
+     },
+     {
+      "cosa": "tracciato",
+      "d": "M50 -6C10 -34 -20 -30 -50 -10V12C-20 -6 10 -6 50 6Z",
+      "x": 230,
+      "y": 104,
+      "misura": 130,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "tracciato",
+      "d": "M-50 0A50 50 0 1 0 50 0A50 50 0 1 0 -50 0Z",
+      "x": 310,
+      "y": 104,
+      "misura": 54,
+      "colore": "carta"
+     }
+    ]
    }
   },
   {
@@ -1040,6 +1142,6 @@
  ],
  "blindspot": {
   "filo": "ai-medici",
-  "testo": "Tra le 2 fonti consultate nessuna è una verifica sperimentale indipendente: entrambe derivano dallo stesso studio su Science. Leggila con questo limite in mente."
+  "testo": "Tutte le fonti raccontano lo stesso studio, con pazienti simulati. Nessuno ha ancora verificato se nelle app usate dalle persone succede lo stesso."
  }
 }
