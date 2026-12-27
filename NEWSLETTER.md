@@ -25,13 +25,25 @@
 - **Le altre** e gli approfondimenti, una riga ciascuno, con il link alla notizia.
 - **Lo zero:** l'email finisce, e lo dice.
 
-## Prima del primo invio
+## Inviare con Gmail
 
-Nel file ci sono due segnaposto che il servizio di invio deve sostituire:
+Gmail non sostituisce i segnaposto e non gestisce le iscrizioni: lo fai tu al momento dell'invio. Lavora su una copia, senza salvare gli indirizzi nella repo, che è pubblica.
 
-| Segnaposto | Che cos'è |
+| Segnaposto | Con che cosa si sostituisce |
 |---|---|
-| `{{unsubscribe_url}}` | Link per annullare l'iscrizione |
-| `{{sender_address}}` | Nome e indirizzo di chi invia |
+| `{{unsubscribe_url}}` | `mailto:INDIRIZZO-MITTENTE?subject=Disiscrivimi` |
+| `{{sender_address}}` | Nome e contatto di chi invia, come indicati da Jacopo |
 
-Se il servizio usa sigle diverse, si cambiano una volta sola in cima a `newsletter.py`. Non inviare mai un'email in cui i segnaposto sono ancora visibili. Si scrive solo a chi si è iscritto.
+Sostituiscili sia in `index.html` sia in `testo.txt`. Poi:
+
+1. **Formato:** invia `index.html` come corpo HTML e `testo.txt` come alternativa solo testo. Non incollare il codice nel messaggio e non allegare i file.
+2. **Oggetto:** quello di `invio.json`, senza aggiunte.
+3. **Destinatari:** un messaggio separato per ogni iscritto. Mai più indirizzi in A o in Cc: gli iscritti non devono vedersi tra loro.
+4. **Chi riceve:** solo chi ha chiesto di iscriversi. L'elenco sta fuori dalla repo.
+5. **Disiscrizioni:** prima di ogni invio leggi le risposte con oggetto "Disiscrivimi" e togli quegli indirizzi.
+6. **Una volta sola:** se un invio si interrompe, riprendi da chi manca. Nessuno riceve due copie.
+7. **Limiti:** Gmail ha un tetto giornaliero di invii. Se ti avvicini o ricevi un blocco, fermati e avvisa Jacopo.
+
+Se nel messaggio pronto ci sono ancora parentesi graffe doppie, non inviarlo.
+
+Nella conferma a Jacopo scrivi: quanti invii riusciti, quanti falliti, quante disiscrizioni.
