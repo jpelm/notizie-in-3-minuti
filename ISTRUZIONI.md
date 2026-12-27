@@ -63,6 +63,8 @@ La grafica nasce dal testo già verificato, mai prima. Guarda ogni immagine come
 
 Rileggi tutta l'edizione, meglio in una sessione nuova o con un'altra AI che riceve solo il testo e i link. Leggi il file pubblicato parola per parola, non la tua memoria di ciò che hai scritto. Il compito è trovare errori, non confermare: frasi non sostenute dalle fonti, contraddizioni tra una notizia e l'altra, passaggi che non si capiscono.
 
+Poi leggi titoli e testi **ad alta voce**, perché l'app li legge davvero a chi tocca "Ascolta": frasi brevi, un verbo per frase, niente parentesi né sigle non spiegate. Se inciampi tu, inciampa anche la voce.
+
 ### 7. Imparare
 
 Per ogni errore trovato, da te, da Jacopo o da un lettore, chiediti **quale passaggio avrebbe dovuto fermarlo**. Correggi il caso, poi ricontrolla tutta l'edizione cercando altri errori dello stesso tipo. Nella conferma proponi a Jacopo la regola generale che manca, se manca.

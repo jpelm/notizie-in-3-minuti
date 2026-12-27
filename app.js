@@ -47,25 +47,57 @@ const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UN
 let m='tre',D=[],mode='cover',i=0,f=0,paused=false,hold=false,sheet=false,voice=false,words=[],fills=[],last=0;
 const svg=document.querySelector('#pic svg'),running=()=>mode==='play'&&!paused&&!hold&&!sheet;
 
-/* Voce: una frase alla volta, cosi la pausa riprende dall'inizio della frase */
+/* Voce del dispositivo: si sceglie la migliore, si scrive per l'orecchio, si mettono in coda le frasi per non avere buchi */
 const synth=window.speechSynthesis&&window.SpeechSynthesisUtterance?window.speechSynthesis:null;
-let ticket=0,speaking=false,seg=0,dog=0,keep=null;
+let ticket=0,speaking=false,seg=0,dog=0,coda=[],tratto=null,segue=false;
 $('voice').hidden=!synth;
-function hush(){ticket++;speaking=false;clearTimeout(dog);if(synth)synth.cancel()}
-const segEnd=()=>D[i].c[seg+1]?.a??1;
+/* le voci "naturali" prima, quelle compatte o giocattolo per ultime */
+const voto=v=>(/natural|neural|premium|enhanced|ottimizzata|siri/i.test(v.name+v.voiceURI)?8:0)+(/google|online/i.test(v.name)?4:0)+(/^it[-_]it/i.test(v.lang)?2:0)-(/espeak|compact|eloquence|\b(eddy|flo|grandma|grandpa|nonna|nonno|reed|rocko|sandy|shelley)\b/i.test(v.name+v.voiceURI)?6:0);
+const voceIt=()=>synth.getVoices().filter(v=>/^it/i.test(v.lang)).sort((a,b)=>voto(b)-voto(a))[0];
+try{synth?.getVoices();synth?.addEventListener?.('voiceschanged',()=>{})}catch{}
+/* sigle, orari e simboli come li direbbe una persona */
+const DICI=[[/\b\d{1,3}(?:\.\d{3})+(?![\d.]*\d)/g,n=>n.replace(/\./g,'')],[/(\d),(?=\d)/g,'$1 virgola '],[/\bAI\b/g,'intelligenza artificiale'],[/(^|[.:,] |\b(?:gli|degli|agli|dagli|negli|sugli|tra|fra|con|e|contro) )USA\b/gi,'$1Stati Uniti'],[/\bUSA\b/g,'degli Stati Uniti'],[/\bUE\b/g,'Unione europea'],[/\bIRGC\b/g,'i Pasdaran'],[/\bkW\b/g,'kilowatt'],[/\bkm\b/g,'chilometri'],[/\b1°? (?=gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)/g,'primo '],[/\b(\d{1,2}):00\b/g,'$1'],[/\b(\d{1,2}):0(\d)\b/g,'$1 e $2'],[/\b(\d{1,2}):(\d{2})\b/g,'$1 e $2'],[/(\d) ?€/g,'$1 euro'],[/(\d)-(\d)/g,'$1, $2'],[/ \/ /g,', '],[/[«»"“”]/g,'']];
+const dici=t=>DICI.reduce((x,[r,y])=>x.replace(r,y),String(t));
+const frasi=t=>(String(t).match(/[^.!?]+(?:[.!?](?!\s|$)[^.!?]*)*[.!?]*\s*/g)||[t]).filter(x=>x.trim());
+/* al posto delle etichette, domande brevi che cambiano da una storia all'altra */
+const LEGA={'Perché conta':['Perché conta? ','Che cosa significa? ','Perché ci interessa? '],'Per te':['E per te? ','In pratica? '],'Cosa guardare':['Da tenere d\'occhio: ','Il prossimo passaggio: '],'Limiti':['Attenzione, però. ']};
+const lega=l=>LEGA[l]?.[i%LEGA[l].length]||'';
+/* il copione di una storia: [testo, segmento, inizio, fine] con inizio e fine tra 0 e 1 dentro il segmento */
+function copione(da){
+  const s=D[i],o=s.o,R=[],h=new Date().getHours();
+  if(!da){
+    if(!i)R.push([(E.data===oggi?(h<13?'Buongiorno. ':h<18?'Buon pomeriggio. ':'Buonasera. '):'')+'Notizie di '+lunga(E.data).replace(/ \d{4}$/,'')+'.',0,0,0]);
+    const fine=i&&i===D.length-1;
+    R.push([(fine?'E per finire. ':'')+dici(o.titolo).replace(/[.:]?$/,'.').replace(/^([^:]{2,20}): (.)/,(_,a,b)=>a+'. '+b.toUpperCase()),0,0,0]);
+  }
+  let sospesa='';s.c.forEach((c,k)=>{if(k<da)return;const F=frasi(c.t),n=c.t.length;let p=0;
+    F.forEach((x,j)=>{const a=p/n;p+=x.length;let t=dici(x.trim());
+      /* "Per te non cambia nulla" a voce e' tempo perso: si passa alla frase dopo */
+      if(/^Per te non cambia nulla/.test(t)){sospesa=c.l;return}
+      let l=j?'':lega(c.l||sospesa);if(l)sospesa='';if(/: $/.test(l))t=t.replace(/^(Il|Lo|La|L'|I|Gli|Le|Un|Uno|Una|Se|Che|Quando)(?=[ A-ZÈa-z])/,q=>q.toLowerCase());
+      R.push([l+t,k,a,Math.min(1,p/n)])})});
+  if(i===D.length-1)R.push(['È tutto. A presto.',s.c.length-1,1,1]);
+  return R;
+}
+function hush(){ticket++;speaking=false;tratto=null;coda=[];clearTimeout(dog);if(synth)synth.cancel()}
+const segEnd=(k=seg)=>D[i].c[k+1]?.a??1;
 function say(){
-  const my=++ticket,c=D[i].c[seg];speaking=true;
-  const u=keep=new SpeechSynthesisUtterance((c.l?c.l+'. ':'')+c.t);u.lang='it-IT';
-  const v=synth.getVoices().find(v=>/^it/i.test(v.lang));if(v)u.voice=v;
-  u.onstart=()=>{if(my===ticket)clearTimeout(dog)};
-  u.onend=()=>{if(my!==ticket)return;f=segEnd();if(++seg<D[i].c.length)say();else{speaking=false;go(1)}};
+  const my=++ticket,v=voceIt(),R=copione(segue?seg:0);segue=false;speaking=true;
   const fail=()=>{if(my!==ticket)return;voice=false;hush();ui();$('state').textContent='Voce non disponibile qui'};
-  u.onerror=fail;clearTimeout(dog);dog=setTimeout(fail,3500);
-  synth.speak(u);
+  coda=R.map(([t,k,a,b],n)=>{
+    const u=new SpeechSynthesisUtterance(t),A=D[i].c[k].a,L=segEnd(k)-A,da=A+L*a,fino=A+L*b;
+    u.lang=v?.lang||'it-IT';if(v)u.voice=v;u.rate=1;
+    u.onstart=()=>{if(my!==ticket)return;clearTimeout(dog);seg=k;f=da;tratto={fino,car:0}};
+    /* dove il dispositivo lo permette, le parole si accendono insieme alla voce */
+    u.onboundary=e=>{if(my!==ticket||!tratto||!(e.charIndex>=0))return;tratto.car=1;f=da+(fino-da)*Math.min(1,e.charIndex/t.length)};
+    u.onend=()=>{if(my!==ticket)return;f=fino;if(n===R.length-1){speaking=false;tratto=null;go(1)}};
+    u.onerror=fail;return u});
+  clearTimeout(dog);dog=setTimeout(fail,3500);
+  coda.forEach(u=>synth.speak(u));
 }
 function sync(){
   const want=voice&&running();
-  if(want&&!speaking){seg=Math.max(0,D[i].c.findLastIndex(c=>c.a<=f+.0001));f=D[i].c[seg].a;say()}
+  if(want&&!speaking){seg=Math.max(0,D[i].c.findLastIndex(c=>c.a<=f+.0001));segue=f>.002;f=segue?D[i].c[seg].a:0;say()}
   else if(!want&&speaking)hush();
 }
 
@@ -247,7 +279,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&mode==='pl
 function tick(t){
   const dt=Math.min(.1,(t-last)/1000);last=t;
   if(running()){
-    if(voice)f=Math.min(segEnd()-.001,f+dt*14/D[i].len);
+    if(voice){if(tratto&&!tratto.car)f=Math.min(Math.max(f,tratto.fino-.001),f+dt*14/D[i].len)}
     else if(m==='calma')f=Math.min(1,f+dt/9);
     else f+=dt/D[i].dur;
     if(!voice&&m!=='calma'&&f>=1)go(1);else paint();
