@@ -1,800 +1,1045 @@
 {
-  "data": "2026-12-27",
-  "apertura": {
-    "titolo": "La tregua è finita, i missili sono tornati su Kyiv",
-    "frasi": [
-      "Oggi conta soprattutto questo.",
-      "Poi: il missile probabilmente russo abbattuto in Finlandia, la guerra dei chip, Hormuz da verificare e i dati Nexi coinvolti."
+ "data": "2026-12-27",
+ "apertura": {
+  "titolo": "Kyiv al freddo, Cuba sotto pressione, manovra al voto",
+  "frasi": [
+   "Sono le tre cose da sapere subito.",
+   "Poi: decreto sulle armi a Kiev, chip contro la Cina ed Ebola oltre 7.000 morti."
+  ]
+ },
+ "da_raccontare": [
+  "Dopo la tregua di Natale, circa 3.000 edifici di Kyiv sono senza riscaldamento.",
+  "Gli Stati Uniti hanno spostato almeno 22 aerei cisterna in Florida, verso Cuba.",
+  "La manovra italiana si decide tra oggi e martedì 29 dicembre, senza margine per modifiche."
+ ],
+ "storie": [
+  {
+   "filo": "kyiv",
+   "nome": "Kyiv",
+   "titolo": "Kyiv senza riscaldamento in 3.000 edifici",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri il bilancio a Kyiv era 1 morto e 13 feriti. Ora CNN conta almeno 4 morti e 22 feriti in più città.",
+   "fatto": [
+    "Dopo la tregua di Natale, nuovi attacchi russi hanno colpito Kyiv e altre città ucraine.",
+    "CNN conta almeno 4 morti e 22 feriti complessivi, anche a Kharkiv, Sloviansk e Zaporizhzhia.",
+    "Circa 3.000 edifici della capitale sono senza riscaldamento."
+   ],
+   "conta": "La guerra torna a colpire luce, acqua e riscaldamento in pieno inverno.",
+   "analisi": "Il bersaglio dichiarato da Kyiv sono le infrastrutture energetiche, e i numeri lo mostrano: circa 3.000 edifici senza riscaldamento, tre distretti senza acqua e uno solo in parte. Mosca dice invece di aver colpito una centrale termica e siti militari in 42 distretti. Le due versioni non si escludono sul danno civile, ma divergono sullo scopo. Zelensky, citando l'intelligence ucraina, avverte di nuovi attacchi prima della tregua di Capodanno prevista dal 31 dicembre al 2 gennaio. Il Cremlino ha respinto l'estensione continua della tregua. Se gli attacchi si ripetono, il costo principale sarà tenere abitabili le città, non solo riparare le centrali colpite.",
+   "numeri": [
+    "Almeno 4 morti e 22 feriti, secondo CNN",
+    "Circa 3.000 edifici senza riscaldamento a Kyiv",
+    "73 droni nella prima ondata, 56 abbattuti secondo Dawn",
+    "42 distretti secondo Mosca"
+   ],
+   "verifica": "2 fonti aperte, bilanci con perimetri diversi: Kyiv da una parte, più città dall'altra",
+   "fonti": [
+    {
+     "nome": "Dawn",
+     "url": "https://www.dawn.com/news/2054064",
+     "orientamento": null
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "idea": "Le case restano senza riscaldamento.",
+    "descrizione": "Una casa e il numero degli edifici senza riscaldamento a Kyiv",
+    "elementi": [
+     {
+      "cosa": "casa",
+      "x": 140,
+      "y": 120,
+      "misura": 110,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "3.000 edifici",
+      "x": 285,
+      "y": 105,
+      "misura": 24,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "senza riscaldamento",
+      "x": 285,
+      "y": 140,
+      "misura": 16,
+      "colore": "carta"
+     }
     ]
+   },
+   "sappiamo": "Tre distretti di Kyiv sono completamente senza acqua e uno in parte, secondo le fonti consultate.",
+   "non_sappiamo": "Se ci saranno nuovi attacchi prima di Capodanno, come avverte Zelensky citando l'intelligence ucraina.",
+   "per_te": [
+    "Per chi vive in Ucraina cambia subito la vita quotidiana.",
+    "Per l'Europa conta se la tregua di Capodanno reggerà."
+   ],
+   "guardare": {
+    "testo": "La tregua di Capodanno prevista dal 31 dicembre.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "Secondo Zelensky sono stati usati 11 missili balistici, alcuni nordcoreani secondo Kyiv, e decine di droni a reazione.",
+    "L'Aeronautica ucraina ha contato 73 droni nella prima ondata, 56 abbattuti secondo Dawn. DTEK dice di aver ripristinato l'elettricità a 265.000 abitazioni."
+   ]
   },
-  "storie": [
+  {
+   "filo": "decreto-ucraina",
+   "nome": "Decreto Kiev",
+   "titolo": "Martedì il decreto sulle armi a Kiev",
+   "stato": "Nuovo",
+   "cambiato": "Il Consiglio dei ministri del 29 dicembre deve prorogare l'autorizzazione che scade il 31 dicembre.",
+   "fatto": [
+    "Martedì 29 dicembre alle 11:30 il governo esamina il decreto cornice sulle cessioni all'Ucraina.",
+    "L'autorizzazione attuale scade il 31 dicembre 2026.",
+    "Il decreto autorizza le cessioni, non invia automaticamente nuove armi."
+   ],
+   "conta": "Senza proroga si apre un vuoto normativo proprio mentre la guerra riprende.",
+   "analisi": "Il punto è giuridico prima che militare: il decreto cornice proroga al 2027 la possibilità di cedere mezzi e materiali, ma ogni pacchetto richiede ancora un atto delle Camere e un decreto interministeriale. Finora i pacchetti sono 13 e gli elenchi restano secretati. Bloomberg aveva parlato di 12 Eurofighter nel tredicesimo pacchetto, ma il ministero della Difesa lo ha smentito categoricamente e nessun atto pubblico parla di caccia per Kiev. Nella maggioranza Salvini chiede l'impegno a non mandare nuove armi, Meloni ha detto che il decreto si deve presentare. Il voto vero potrebbe essere la conversione in Parlamento, entro 60 giorni, in stagione pre-elettorale.",
+   "numeri": [
+    "Consiglio dei ministri il 29 dicembre alle 11:30",
+    "Autorizzazione in scadenza il 31 dicembre 2026",
+    "13 pacchetti finora, elenchi secretati",
+    "4 giorni alla scadenza del 31 dicembre",
+    "Conversione entro 60 giorni"
+   ],
+   "verifica": "2 fonti aperte su atti e calendario, indiscrezioni sul contenuto attribuite e smentite dove serve",
+   "fonti": [
     {
-      "filo": "kyiv",
-      "nome": "Kyiv",
-      "titolo": "Finita la tregua, missili su Kyiv",
-      "stato": "Aggiornamento",
-      "cambiato": "La tregua di Natale è scaduta e i raid sono ripresi subito.",
-      "fatto": [
-        "La tregua di 48 ore è scaduta a mezzanotte del 26 dicembre.",
-        "Poco dopo missili russi hanno colpito Kyiv: un morto e 13 feriti secondo le autorità locali, Mosca parla di un obiettivo militare."
-      ],
-      "conta": "La pausa non è diventata un percorso verso la pace: la guerra sulle infrastrutture riprende.",
-      "analisi": "Perché adesso: Mosca ha rifiutato di prolungare la pausa fino all'8 gennaio, come chiedevano Kyiv e i leader europei, e ha tenuto separate le tre pause festive. Il meccanismo è noto: colpire energia e acqua in inverno alza il costo civile senza dover avanzare al fronte. Chi perde è la popolazione di Kyiv, tra blackout e mezza città senz'acqua secondo le autorità locali. È già.",
-      "numeri": [
-        "1 morto e 13 feriti secondo le autorità di Kyiv"
-      ],
-      "verifica": "Reuters e The Times aperti, bilancio attribuito alle autorità locali",
-      "per_te": [
-        "Nella tua giornata non cambia nulla.",
-        "Ma ogni raid sulle infrastrutture tiene alti rischio energetico e prezzi in Europa."
-      ],
-      "guardare": {
-        "testo": "Se gli attacchi sulle infrastrutture riprendono ogni notte",
-        "data": null
-      },
-      "sappiamo": "Missili e droni hanno colpito Kyiv dopo la scadenza della tregua, con blackout di emergenza.",
-      "non_sappiamo": "Il bilancio esatto dei feriti e le date delle prossime pause: le fonti non concordano.",
-      "dettagli": [
-        "Le violazioni della tregua sono contate in modo opposto: migliaia secondo entrambe le parti, con cifre diverse.",
-        "La promessa americana di sistemi Patriot a Kyiv non ha numeri né date, quindi non cambia la difesa aerea a breve."
-      ],
-      "fonti": [
-        {
-          "nome": "Reuters",
-          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
-          "orientamento": "Neutrale"
-        },
-        {
-          "nome": "The Times",
-          "url": "https://www.thetimes.com/world/europe/article/russia-ukraine-ceasefire-christmas-2026-76nl56nlt",
-          "orientamento": null
-        }
-      ],
-      "grafica": {
-        "tipo": "numero",
-        "fondo": "nero",
-        "numero": "1",
-        "testo": "morto a Kyiv, bilancio locale",
-        "descrizione": "Il bilancio sobrio",
-        "tono": "sobrio"
-      }
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/decreto-ucraina-cdm-29-dicembre/",
+     "orientamento": null,
+     "origine": "ANSA"
     },
     {
-      "filo": "finlandia",
-      "nome": "Finlandia",
-      "titolo": "Finlandia: missile probabilmente russo",
-      "stato": "Aggiornamento",
-      "cambiato": "Helsinki ha identificato il missile e segnala una seconda violazione.",
-      "fatto": [
-        "Il presidente Stubb ha detto che l'oggetto abbattuto il 23 dicembre era molto probabilmente un missile da crociera russo Kh-101 con esplosivo.",
-        "Lo stesso 25 dicembre un aereo militare russo è sospettato di una nuova violazione vicino a Porvoo."
-      ],
-      "conta": "Un Paese NATO ha abbattuto un missile russo nel proprio cielo, con esplosivo a bordo.",
-      "analisi": "Perché adesso: l'identificazione ufficiale trasforma un incidente in un caso politico, con ambasciatore russo convocato e colloqui con il segretario NATO Rutte. Il meccanismo del rischio è l'errore: un missile fuori rotta, un deposito di munizioni a circa 30 chilometri, una risposta che deve essere rapida ma misurata. Helsinki esclude per ora l'atto deliberato, e questa prudenza conta: chi ci guadagna è chi vuole testare i tempi di reazione NATO senza pagare il prezzo di un attacco dichiarato. Secondo CNN è la prima volta dalla Seconda guerra mondiale che la Finlandia abbatte un oggetto nel proprio spazio aereo. Ora o Mosca chiarisce la rotta, o ogni violazione diventa più pericolosa.",
-      "numeri": [
-        "Circa 30 minuti in spazio aereo finlandese secondo CNN"
-      ],
-      "verifica": "Conferma ufficiale finlandese, intenzione russa non provata",
-      "per_te": [
-        "Nella tua giornata non cambia nulla."
-      ],
-      "guardare": {
-        "testo": "L'esito dell'indagine sulla seconda sospetta violazione del 25 dicembre.",
-        "data": null
-      },
-      "sappiamo": "Il missile era molto probabilmente un Kh-101 armato, abbattuto dai caccia finlandesi.",
-      "non_sappiamo": "Se l'ingresso in Finlandia fosse voluto: Stubb dice di non vederne le prove, per ora.",
-      "dettagli": [
-        "L'identificazione resta probabilistica e l'indagine è in corso, secondo le autorità finlandesi citate da CNN.",
-        "La Russia non ha confermato la versione finlandese."
-      ],
-      "fonti": [
-        {
-          "nome": "CNN",
-          "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta",
-          "orientamento": "Sinistra"
-        },
-        {
-          "nome": "Reuters",
-          "url": "https://www.reuters.com/pt/mundo/PWJAZAP5TBJ4RMRX7RMAW4BLS4-2026-12-25/",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "nero",
-        "gesto": "cattura",
-        "chi": "missile",
-        "numero": "30 minuti",
-        "testo": "in spazio aereo finlandese",
-        "idea": "La Finlandia ferma un missile nel proprio cielo.",
-        "descrizione": "Un missile viene fermato in volo",
-        "tono": "sobrio"
-      }
-    },
-    {
-      "filo": "chip-usa-cina",
-      "nome": "Chip",
-      "titolo": "Washington stringe sui chip, Pechino minaccia risposta",
-      "stato": "Da verificare",
-      "cambiato": "Trump firmerà la legge sui controlli, la Cina promette contromisure.",
-      "fatto": [
-        "Trump ha detto che firmerà la legge che rafforza i controlli sulle esportazioni di chip per intelligenza artificiale.",
-        "Pechino ha avvisato che risponderà con contromisure risolute."
-      ],
-      "conta": "La guerra dei chip entra in una fase in cui ogni mossa ne provoca una uguale.",
-      "analisi": "Perché adesso: la legge è passata all'unanimità alla Camera e impone tracciamento contro il contrabbando e controlli anche sull'accesso via cloud, chiudendo le scappatoie usate finora. Il meccanismo è a catena: Washington limita i chip avanzati, Pechino può limitare le terre rare e i magneti che servono a produrli e a costruire auto e turbine. Chi ci perde per primo sono le aziende europee che comprano entrambi. È già successo nel 2025 con licenze e contromisure a ondate. Ora due scenari: firma entro il 1 gennaio e risposta cinese mirata, oppure trattativa dell'ultimo minuto. Il segnale è il testo delle contromisure, se nomina le terre rare.",
-      "numeri": [
-        "Legge passata in entrambe le Camere secondo Reuters"
-      ],
-      "verifica": "Testo Reuters letto via The Business Standard, originale non restituito dalla ricerca",
-      "per_te": [
-        "Se lavori con hardware o intelligenza artificiale, prepara forniture alternative.",
-        "I prezzi di chip e magneti possono muoversi a gennaio."
-      ],
-      "guardare": {
-        "testo": "Se la firma arriva entro il 1 gennaio e cosa contiene la risposta cinese.",
-        "data": "2027-01-01"
-      },
-      "sappiamo": "La legge è approvata e la firma è annunciata, la Cina ha promesso contromisure.",
-      "non_sappiamo": "Quali contromisure Pechino sceglierà e con quali tempi.",
-      "dettagli": [
-        "I controlli coprono anche l'uso di chip avanzati tramite servizi cloud fuori dagli Stati Uniti.",
-        "Il tracciamento serve a seguire i chip dopo la vendita e scoprire i dirottamenti."
-      ],
-      "fonti": [
-        {
-          "nome": "Reuters",
-          "url": "https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "giallo",
-        "gesto": "blocca",
-        "chi": "chip",
-        "con": "documento",
-        "idea": "Una legge in arrivo ferma i chip verso la Cina.",
-        "descrizione": "Un chip si ferma davanti a un documento"
-      }
-    },
-    {
-      "filo": "hormuz",
-      "nome": "Hormuz",
-      "titolo": "Hormuz: rivendicate quattro petroliere",
-      "stato": "Da verificare",
-      "cambiato": "Nuova rivendicazione iraniana, senza conferme indipendenti.",
-      "fatto": [
-        "La marina dei Pasdaran dice che quattro petroliere sono esplose il 25 dicembre su mine nello stretto di Hormuz.",
-        "Non ci sono nomi delle navi né conferme indipendenti, e le negazioni americane riguardano rivendicazioni precedenti."
-      ],
-      "conta": "Anche una notizia non verificata muove il prezzo del rischio su energia e trasporti.",
-      "analisi": "Il meccanismo è assicurativo prima che fisico: se gli armatori credono alle mine, i premi salgono e le rotte si allungano anche senza un solo affondamento confermato. Chi ci guadagna è chi vende petrolio fuori dal Golfo,.",
-      "numeri": [
-        "4 petroliere rivendicate dai Pasdaran"
-      ],
-      "verifica": "Una sola parte afferma, nessuna conferma indipendente: da verificare",
-      "per_te": [
-        "Non cambia nulla oggi."
-      ],
-      "guardare": {
-        "testo": "Nomi delle navi o conferma del centro britannico per la sicurezza marittima.",
-        "data": "2026-12-28"
-      },
-      "sappiamo": "Una parte afferma l'attacco e non ci sono conferme indipendenti.",
-      "non_sappiamo": "Se le esplosioni sono avvenute davvero e quali navi riguardano.",
-      "dettagli": [
-        "Lo stretto di Hormuz è il passaggio obbligato per gran parte del petrolio e del gas del Golfo."
-      ],
-      "fonti": [
-        {
-          "nome": "Dainik Jagran",
-          "url": "https://english.dainikjagranmpcg.com/top-stories/iran-claims-two-more-oil-tankers-explode-near-strait-of/article-54423",
-          "orientamento": null
-        }
-      ],
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "giallo",
-        "gesto": "ignoto",
-        "chi": "nave",
-        "n": 4,
-        "tono": "sobrio",
-        "numero": "4",
-        "testo": "petroliere rivendicate",
-        "idea": "Non si sa se quattro petroliere sono state colpite.",
-        "descrizione": "Quattro navi con un punto interrogativo"
-      }
-    },
-    {
-      "filo": "nexi",
-      "nome": "Nexi",
-      "titolo": "Nexi: dati di 42 mila transazioni coinvolti",
-      "stato": "Aggiornamento",
-      "cambiato": "L'azienda ha quantificato l'incidente informatico di dicembre.",
-      "fatto": [
-        "Nexi ha detto che l'accesso non autorizzato rilevato il 10 dicembre ha coinvolto dati di carte di circa 42 mila transazioni.",
-        "In pochi casi c'era anche il codice di sicurezza della carta."
-      ],
-      "conta": "Il rischio vero non è il pagamento rubato, è la truffa mirata costruita sui dati.",
-      "analisi": "Perché adesso: la quantificazione arriva il 25 dicembre, due settimane dopo il rilevamento e quattro giorni dopo la prima informativa, e fissa la dimensione pubblica dell'incidente. Il meccanismo del danno è indiretto: con dati di transazioni reali, un truffatore può costruire messaggi credibili su rimborsi e consegne, mentre l'autenticazione forte rende i soli dati insufficienti per pagare. Chi perde è la fiducia nell'infrastruttura dei pagamenti italiana, dove Nexi è centrale per banche ed esercenti. È già successo con altre fughe di dati: il costo arriva mesi dopo, in frodi piccole e diffuse. Ora il segnale è se emergono carte e persone coinvolte con numeri precisi, o se la cifra resta l'unica risposta.",
-      "numeri": [
-        "Circa 42 mila transazioni coinvolte",
-        "Rilevamento il 10 dicembre, quantificazione il 25"
-      ],
-      "verifica": "Reuters e ANSA dalla stessa nota aziendale, numeri di Nexi",
-      "per_te": [
-        "Se hai pagato con carta a dicembre, diffida di messaggi su rimborsi Nexi."
-      ],
-      "guardare": {
-        "testo": "Se Nexi pubblica numero di carte e persone coinvolte.",
-        "data": null
-      },
-      "sappiamo": "L'incidente riguarda circa 42 mila transazioni, in pochi casi con codice di sicurezza.",
-      "non_sappiamo": "Chi ha attaccato, quale sistema è stato colpito e quante persone sono coinvolte.",
-      "dettagli": [
-        "Nexi dice di avere informato circuiti di pagamento, clienti interessati e Garante della privacy.",
-        "La quota dichiarata è una frazione minima dei circa 42 miliardi di transazioni annue dell'azienda."
-      ],
-      "fonti": [
-        {
-          "nome": "Reuters",
-          "url": "https://live.euronext.com/en/financial-news/italys-nexi-says-card-data-relating-42000-transactions-affected-hack",
-          "orientamento": "Neutrale"
-        },
-        {
-          "nome": "ANSA",
-          "url": "https://www.corrierealpi.it/italia/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni-ef7an733",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "grafica": {
-        "tipo": "numero",
-        "fondo": "nero",
-        "numero": "42 mila",
-        "testo": "transazioni coinvolte",
-        "descrizione": "Il dato delle transazioni"
-      }
-    },
-    {
-      "filo": "manovra",
-      "nome": "Manovra",
-      "titolo": "Manovra: voto finale atteso il 29 dicembre",
-      "stato": "Aggiornamento",
-      "cambiato": "Il calendario del Senato è fissato e non lascia margini.",
-      "fatto": [
-        "La manovra da circa 26 miliardi va in commissione domenica 27, in Aula lunedì 28 e al voto finale martedì 29.",
-        "Lo stesso giorno è atteso in Consiglio dei ministri il decreto che proroga al 2027 l'autorizzazione a cedere materiali militari a Kyiv, testo non pubblico."
-      ],
-      "conta": "Un solo emendamento rimanderebbe tutto alla Camera, con rischio esercizio provvisorio.",
-      "analisi": "Perché adesso: il calendario pubblicato il 26 dicembre chiude ogni spazio di modifica, perché il testo deve essere legge entro il 31 dicembre e le misure partono il 1 gennaio. Il meccanismo è istituzionale: la fiducia compatta la maggioranza e trasforma il Senato in una ratifica. Chi ci guadagna è il governo, che evita l'esercizio provvisorio; chi perde è il Parlamento, che discute senza poter cambiare. È già successo in molte manovre recenti, ma qui si aggiunge il decreto Ucraina lo stesso giorno, con la Lega che chiede l'impegno a non inviare nuove armi. Ora il segnale è il voto del 29: se passa senza modifiche, il 2027 parte con queste regole fiscali.",
-      "numeri": [
-        "Manovra circa 26 miliardi nel 2027",
-        "Voto finale il 29 dicembre"
-      ],
-      "verifica": "Calendario ufficiale, esito del voto da confermare",
-      "per_te": [
-        "Le misure fiscali e per le imprese partono il 1 gennaio con questo testo."
-      ],
-      "guardare": {
-        "testo": "Il voto finale al Senato, senza modifiche al testo.",
-        "data": "2026-12-29"
-      },
-      "sappiamo": "Il calendario è fissato: commissione il 27, Aula il 28, voto il 29.",
-      "non_sappiamo": "Se la maggioranza regge compatta sulla fiducia e cosa conterrà il decreto Ucraina.",
-      "dettagli": [
-        "L'autorizzazione a cedere materiali militari a Kyiv scade il 31 dicembre e va prorogata.",
-        "I pacchetti militari inviati finora sono 13, con elenchi secretati."
-      ],
-      "fonti": [
-        {
-          "nome": "Adnkronos",
-          "url": "https://corrierelivornese.it/italia-mondo/ultima-ora/manovra-rush-finale-in-senato-dopo-natale-martedi-29-atteso-il-via-libera-definitivo/",
-          "orientamento": "Neutrale"
-        },
-        {
-          "nome": "Il Politico Web",
-          "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
-          "orientamento": null
-        }
-      ],
-      "grafica": {
-        "tipo": "giorni",
-        "fondo": "giallo",
-        "numero": "29",
-        "testo": "dicembre, voto finale",
-        "giorni": [
-          27,
-          28,
-          29
-        ],
-        "descrizione": "Tre giorni al voto finale"
-      }
+     "nome": "Iattualità",
+     "url": "https://www.iattualita.com/articolo/f348f1f5-55cd-471a-aa2b-6881841c029a/aiuti-militari-all-ucraina-cosa-ha-deciso-l-italia-e-cosa-re",
+     "orientamento": null
     }
-  ],
-  "da_raccontare": [
-    "Finita la tregua di Natale, missili russi hanno colpito Kyiv: un morto e 13 feriti secondo le autorità locali.",
-    "La Finlandia ha abbattuto un oggetto probabilmente un missile russo con esplosivo, secondo le sue autorità.",
-    "Washington stringe i controlli sui chip e Pechino minaccia contromisure: la guerra tecnologica sale di un gradino."
-  ],
-  "altre": [
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "scadenza",
+    "chi": "documento",
+    "n": 4,
+    "quando_testo": "31 dicembre",
+    "nome_chi": "Decreto Kiev",
+    "idea": "Quattro giorni alla scadenza dell'autorizzazione.",
+    "descrizione": "Un documento e i giorni che mancano alla scadenza del 31 dicembre"
+   },
+   "sappiamo": "Il decreto proroga un'autorizzazione: ogni pacchetto richiede ancora atti separati.",
+   "non_sappiamo": "Che cosa conterrà un eventuale nuovo pacchetto: gli elenchi restano secretati.",
+   "per_te": [
+    "Per te non cambia nulla oggi.",
+    "Cambia la posizione italiana nella guerra e nella maggioranza."
+   ],
+   "guardare": {
+    "testo": "Il Consiglio dei ministri di martedì 29 dicembre.",
+    "data": "2026-12-29"
+   },
+   "dettagli": [
+    "Un sondaggio YouTrend per Sky TG24, dal 19 al 21 dicembre su 1.610 interviste online, trova il 58% contrario a nuovi invii di armi.",
+    "Lo stesso sondaggio trova il 29% favorevole a continuare con le armi e il 13% che non sa rispondere."
+   ]
+  },
+  {
+   "filo": "manovra",
+   "nome": "Manovra",
+   "titolo": "Manovra: oggi la Bilancio, voto il 29",
+   "stato": "Aggiornamento",
+   "cambiato": "La commissione Bilancio del Senato si riunisce oggi alle 16, non alle 13 come annunciato prima.",
+   "fatto": [
+    "La manovra da circa 26 miliardi arriva oggi in commissione Bilancio al Senato.",
+    "L'Aula è prevista lunedì 28 dicembre e il voto finale martedì 29 dicembre.",
+    "La Camera l'ha approvata il 22 dicembre con 210 sì e 139 no."
+   ],
+   "conta": "Se il Senato la modifica, il testo deve tornare alla Camera a ridosso del 31 dicembre.",
+   "analisi": "Il calendario lascia quasi nessun margine: commissione oggi alle 16, emendamenti fino alle 17, Aula il 28 dicembre e fiducia con voto finale il 29 dicembre. Una modifica al Senato imporrebbe un nuovo passaggio alla Camera prima del 31 dicembre, altrimenti scatterebbe l'esercizio provvisorio. Per questo la seconda lettura è soprattutto una conferma. Le misure più visibili sono l'Irpef al 33% sui redditi tra 50.000 e 55.000 euro solo nel 2027, con risparmio fino a 500 euro annui, e Quota 64 per chi ha 64 anni e 39 anni di contributi, 38 per le donne. Molte misure durano un anno: il conto vero si vedrà nella manovra successiva.",
+   "numeri": [
+    "Circa 26 miliardi di euro",
+    "Camera: 210 sì e 139 no il 22 dicembre",
+    "Irpef 33% tra 50.000 e 55.000 euro nel 2027",
+    "Emendamenti fino alle 17, risparmio fino a 500 euro"
+   ],
+   "verifica": "2 fonti aperte concordi su calendario e voti, orario di oggi aggiornato rispetto ad annunci precedenti",
+   "fonti": [
     {
-      "filo": "leva-russia",
-      "nome": "Leva russa",
-      "titolo": "Putin alza la leva 2027 a 286 mila uomini",
-      "stato": "Nuovo",
-      "cambiato": "Decreto firmato il 25 dicembre.",
-      "fatto": [
-        "La Russia chiamerà 286 mila coscritti tra 18 e 30 anni nel 2027, 25 mila in più del 2026."
-      ],
-      "conta": "Il Cremlino alza la leva obbligatoria per il 2027, senza dire quanti andranno in Ucraina.",
-      "analisi": "Perché adesso: è la seconda leva più grande in un decennio e arriva mentre il reclutamento a contratto costa di più. Il meccanismo è demografico prima che militare: più coscritti per ruoli di supporto liberano professionisti per il fronte. Mosca dice che i coscritti non combattono in Ucraina. Il segnale da guardare è se i numeri dei contratti 2027 tengono o calano ancora.",
-      "numeri": [
-        "286 mila coscritti nel 2027",
-        "261 mila nel 2026"
-      ],
-      "sappiamo": "La leva sale del 9,6 per cento in un anno.",
-      "non_sappiamo": "Quanti coscritti finiranno davvero in ruoli di supporto alla guerra.",
-      "fonti": [
-        {
-          "nome": "Fox News",
-          "url": "https://foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-          "orientamento": "Destra"
-        },
-        {
-          "nome": "AnewZ",
-          "url": "https://anewz.tv/world/world-news/28512/putin-orders-conscription-of-286000-russians-in-2027/news",
-          "orientamento": null
-        }
-      ],
-      "verifica": "Fox cita The Moscow Times, origine del dato non aperta",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "nero",
-        "gesto": "cresce",
-        "chi": "persona",
-        "da": 261,
-        "a": 286,
-        "valori": true,
-        "unita": "mila",
-        "tono": "sobrio",
-        "idea": "La leva russa cresce a 286 mila uomini.",
-        "descrizione": "Una persona con il numero che sale"
-      }
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
+     "orientamento": null,
+     "origine": "Adnkronos"
     },
     {
-      "filo": "gaza",
-      "nome": "Gaza",
-      "titolo": "Gaza: quattro morti nonostante la tregua",
-      "stato": "Aggiornamento",
-      "cambiato": "Nuovi raid il 26 dicembre.",
-      "fatto": [
-        "Due uomini sono stati uccisi a Beit Lahiya e due ad al-Shati secondo sanitari citati da AP, una bambina di 12 anni è ferita.",
-        "L'esercito israeliano dice di avere colpito un militante e due persone che avevano varcato la linea gialla."
-      ],
-      "conta": "La tregua ferma la guerra totale, non gli attacchi quasi quotidiani.",
-      "analisi": "Il meccanismo è quello di una tregua senza disarmo: Israele colpisce chi considera militanti, i civili muoiono comunque. Dall'ottobre 2025 i morti palestinesi durante la tregua superano 1.820 secondo il ministero della Salute di Gaza. Chi perde è la credibilità dell'accordo. Il segnale è se i mediatori impongono regole di ingaggio verificabili.",
-      "numeri": [
-        "4 morti il 26 dicembre",
-        "Oltre 1.820 morti dall'inizio della tregua secondo Gaza"
-      ],
-      "sappiamo": "Raid con vittime civili durante la tregua.",
-      "non_sappiamo": "Bilanci esatti e identità delle vittime: le fonti non concordano su tutto.",
-      "fonti": [
-        {
-          "nome": "AP",
-          "url": "https://isp.netscape.com/pf/story/0001/20261226/d7a6af6987eec5bfa5d93818ef3c0b5a",
-          "orientamento": "Neutrale"
-        },
-        {
-          "nome": "Sawa News Agency",
-          "url": "https://palsawa.com/en/palestinian-news/2026/12/26/elderly-woman-injured-by-israeli-fire-as-demolitions-strike-gaza-strip",
-          "orientamento": null
-        }
-      ],
-      "verifica": "AP e Sawa concordano su quattro morti e luoghi, bilanci attribuiti ai sanitari",
-      "grafica": {
-        "tipo": "numero",
-        "fondo": "nero",
-        "numero": "4",
-        "testo": "morti il 26 dicembre",
-        "tono": "sobrio",
-        "descrizione": "Il numero quattro su fondo nero"
-      }
-    },
-    {
-      "filo": "yemen",
-      "nome": "Yemen",
-      "titolo": "Yemen: nave colpita secondo Reuters",
-      "stato": "Da verificare",
-      "cambiato": "Attacco il 25 dicembre a Ras Isa.",
-      "fatto": [
-        "Un attacco aereo ha colpito una nave che scaricava carburante nel porto di Ras Isa il 25 dicembre, secondo fonti militari yemenite citate da Reuters.",
-        "Vittime e danni sulla nave non sono confermati da agenzie."
-      ],
-      "conta": "Il Mar Rosso torna a essere un rischio per energia e navigazione.",
-      "analisi": "Gli Houthi accusano l'Arabia Saudita, la coalizione nega di colpire civili e parla di navi che aggirano le ispezioni delle Nazioni Unite. Ras Isa è il terminale carburante delle aree Houthi: colpirlo stringe l'approvvigionamento civile e militare insieme. Le minacce ai porti sauditi alzano il premio assicurativo sulle rotte. Bilanci non verificati in modo indipendente.",
-      "numeri": [
-        "3 navi oggetto dell'azione della coalizione secondo Riad"
-      ],
-      "sappiamo": "Una nave di carburante è stata colpita a Ras Isa.",
-      "non_sappiamo": "Chi ha colpito e il bilancio esatto: le versioni sono opposte.",
-      "fonti": [
-        {
-          "nome": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/vessel-struck-yemens-ras-isa-port-military-sources-say-2026-12-25/",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "verifica": "Reuters aperto, bilancio sulla nave non confermato",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "giallo",
-        "gesto": "scontro",
-        "chi": "nave",
-        "con": "aereo",
-        "tono": "sobrio",
-        "idea": "Un aereo colpisce una nave di carburante.",
-        "descrizione": "Una nave e un aereo si affrontano"
-      }
-    },
-    {
-      "filo": "sudan",
-      "nome": "Sudan",
-      "titolo": "La guerra in Sudan si allarga verso l'Etiopia",
-      "stato": "Da verificare",
-      "cambiato": "Scontri al confine orientale il 25 e 26 dicembre.",
-      "fatto": [
-        "L'esercito sudanese dice di avere respinto incursioni delle forze RSF provenienti dall'Etiopia, dopo attacchi con droni."
-      ],
-      "conta": "Una guerra civile di tre anni diventa regionale, verso il Mar Rosso.",
-      "analisi": "L'Unione europea ha sanzionato il 24 dicembre sette sudanesi, tra cui il vice comandante RSF. Il meccanismo è l'allargamento dei santuari: chi perde terreno cerca basi oltre confine e trascina i vicini. La mediazione internazionale è ferma e le sanzioni ONU scadono a febbraio.",
-      "numeri": [
-        "Circa 14 milioni di sfollati secondo le stime citate",
-        "Guerra dal 15 aprile 2023"
-      ],
-      "sappiamo": "Il fronte orientale è attivo e l'Europa sanziona i comandanti.",
-      "non_sappiamo": "Quanto l'Etiopia sia coinvolta davvero: accuse incrociate senza prove pubbliche.",
-      "fonti": [
-        {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
-          "orientamento": "Sinistra"
-        }
-      ],
-      "verifica": "Al Jazeera aperto, accuse incrociate non verificate, AFP non apribile"
-    },
-    {
-      "filo": "taiwan",
-      "nome": "Taiwan",
-      "titolo": "Navi cinesi nelle acque di Kinmen",
-      "stato": "Da verificare",
-      "cambiato": "Ingresso nelle acque ristrette di Kinmen il 24 dicembre",
-      "fatto": [
-        "Quattro navi della Guardia costiera cinese sono entrate nelle acque ristrette di Kinmen il 24 dicembre, uscendo nel pomeriggio."
-      ],
-      "conta": "Pechino cambia lo status quo senza sparare, un ingresso alla volta.",
-      "analisi": "Il meccanismo è giuridico prima che militare: entrare in acque che Taipei considera proprie e rivendicare giurisdizione normalizza la presenza cinese. Le sortite aeree oltre la linea mediana restano decine al giorno. Chi perde è la deterrenza quotidiana di Taiwan. Il segnale è la frequenza degli ingressi a Kinmen nelle prossime settimane.",
-      "numeri": [
-        "4 navi nelle acque di Kinmen il 24 dicembre"
-      ],
-      "sappiamo": "CNA documenta quattro navi entrate e uscite nel pomeriggio.",
-      "non_sappiamo": "Se Pechino renderà gli ingressi una routine settimanale.",
-      "fonti": [
-        {
-          "nome": "CNA",
-          "url": "https://www.cna.com.tw/news/acn/202612240299.aspx",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "verifica": "CNA originale aperto, contesto sortite da fonte secondaria",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "giallo",
-        "gesto": "passa",
-        "chi": "nave",
-        "idea": "Una nave cinese passa nelle acque di Kinmen.",
-        "descrizione": "Una nave attraversa una linea"
-      }
-    },
-    {
-      "filo": "sanzioni-russia",
-      "nome": "Sanzioni",
-      "titolo": "Mosca vieta l'ingresso a 146 europei",
-      "stato": "Nuovo",
-      "cambiato": "Risposta russa al pacchetto europeo del 17 dicembre.",
-      "fatto": [
-        "La Russia ha annunciato 146 divieti d'ingresso per rappresentanti europei coinvolti in aiuti a Kyiv e sanzioni."
-      ],
-      "conta": "La ritorsione è simbolica, la durata delle sanzioni europee no.",
-      "analisi": "Togliere il rinnovo semestrale riduce la leva di Mosca sui governi europei più tiepidi. I divieti d'ingresso, senza nomi pubblici, servono a segnalare senza escalare. Il segnale vero è se la flotta ombra trova ancora assicurazioni e porti.",
-      "numeri": [
-        "146 divieti d'ingresso"
-      ],
-      "sappiamo": "Prima risposta formale russa al pacchetto del 17 dicembre.",
-      "non_sappiamo": "I nomi dei 146 e gli effetti pratici dei divieti.",
-      "fonti": [
-        {
-          "nome": "Xinhua",
-          "url": "https://en.ce.cn/main/latest/202612/t20261225_3342058.shtml",
-          "orientamento": "Fonte primaria"
-        },
-        {
-          "nome": "Potok Media",
-          "url": "https://potok.media/en/news/2026/12/24/russia-entry-ban-146-europeans-eu-sanctions",
-          "orientamento": null
-        }
-      ],
-      "verifica": "Annuncio ufficiale russo ripreso da agenzie",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "nero",
-        "gesto": "chiude",
-        "chi": "porta_chiusa",
-        "numero": "146",
-        "testo": "divieti d'ingresso",
-        "idea": "Mosca chiude la porta a 146 europei.",
-        "descrizione": "Una porta chiusa"
-      }
-    },
-    {
-      "filo": "gas-europa",
-      "nome": "Gas",
-      "titolo": "Gas sotto 70 euro, scorte basse",
-      "stato": "Da verificare",
-      "cambiato": "Prezzo in calo, quadro fisico stretto.",
-      "fatto": [
-        "Il gas europeo è sceso sotto 70 euro per megawattora a metà dicembre, minimo da fine settembre secondo i dati citati.",
-        "Le scorte europee erano al 57,5 per cento il 13 dicembre e dal 1 gennaio scatta il divieto sul gas liquefatto russo a contratto lungo."
-      ],
-      "conta": "Il prezzo dà respiro, le scorte basse lasciano l'Europa esposta al freddo.",
-      "analisi": "Il meccanismo è stagionale: domanda mite e mercati chiusi abbassano il prezzo, ma il magazzino è più vuoto dell'anno scorso e l'offerta russa si restringe per legge. Chi ci guadagna ora sono le bollette variabili, chi rischia è chi dovrà comprare a gennaio con freddo e concorrenza asiatica. Il segnale è la velocità di svuotamento delle scorte nelle prossime due settimane.",
-      "numeri": [
-        "Scorte europee 57,5 per cento il 13 dicembre",
-        "Gas sotto 70 euro per megawattora a metà dicembre"
-      ],
-      "sappiamo": "Prezzo in calo e divieto sul gas russo in arrivo.",
-      "non_sappiamo": "Quanto freddo farà a gennaio e quanto gas liquefatto arriverà.",
-      "fonti": [
-        {
-          "nome": "EU Insider",
-          "url": "https://www.euinsider.eu/news/europe-gas-storage-record-low-lng-imports-surge-2026",
-          "orientamento": null
-        }
-      ],
-      "verifica": "Una fonte aperta, dati datati 13 dicembre",
-      "grafica": {
-        "tipo": "numero",
-        "fondo": "giallo",
-        "numero": "57,5%",
-        "testo": "scorte europee il 13 dicembre",
-        "descrizione": "La quota delle scorte"
-      }
-    },
-    {
-      "filo": "bce",
-      "nome": "BCE",
-      "titolo": "BCE: probabile pausa dopo tre rialzi",
-      "stato": "Da verificare",
-      "cambiato": "Stournaras segnala una pausa alla prossima riunione.",
-      "fatto": [
-        "Un membro del consiglio BCE ha detto che molto probabilmente non ci sarà un nuovo rialzo alla prossima riunione.",
-        "La BCE aveva alzato il tasso sui depositi al 2,75 per cento il 17 dicembre, terzo rialzo del 2026."
-      ],
-      "conta": "Il costo del credito resta alto, ma la stretta potrebbe essere finita.",
-      "analisi": "Per mutui e imprese italiane la differenza è concreta. Chi ci guadagna da una pausa è chi ha debiti a tasso variabile. Il segnale è l'inflazione di dicembre e il prezzo dell'energia a gennaio.",
-      "numeri": [
-        "Tasso sui depositi 2,75 per cento"
-      ],
-      "sappiamo": "Primo segnale esplicito di pausa dopo dicembre.",
-      "non_sappiamo": "Se il consiglio BCE seguirà Stournaras o i mercati.",
-      "fonti": [
-        {
-          "nome": "Reuters",
-          "url": "https://www.globalbankingandfinance.com/highlights-reuters-interview-ecb-policymaker-stournaras/",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "verifica": "Dichiarazioni a Reuters riprese da testate economiche",
-      "grafica": {
-        "tipo": "numero",
-        "fondo": "nero",
-        "numero": "2,75%",
-        "testo": "tasso sui depositi",
-        "descrizione": "Il tasso sui depositi"
-      }
-    },
-    {
-      "filo": "coinbase",
-      "nome": "Coinbase",
-      "titolo": "Bug a Natale in Coinbase, fondi aziendali colpiti",
-      "stato": "Nuovo",
-      "cambiato": "Conferma ufficiale il 25 dicembre.",
-      "fatto": [
-        "Coinbase ha confermato che un bug nei depositi è stato sfruttato per sottrarre liquidità aziendale.",
-        "Secondo la società, conti e sistemi dei clienti non sono stati toccati."
-      ],
-      "conta": "Per le piattaforme crypto conta la distinzione tra soldi aziendali e soldi dei clienti.",
-      "analisi": "Gli analisti che seguono le transazioni stimano oltre 80 milioni di dollari usciti verso decine di portafogli, cifra non confermata dalla società. Il meccanismo, un errore nel trattamento dei depositi, è più imbarazzante di un attacco esterno perché riguarda i controlli interni. Chi perde è la fiducia regolamentare costruita in Europa e Stati Uniti. Il segnale è se Coinbase pubblica importo e causa tecnica.",
-      "numeri": [
-        "Stime degli analisti tra 80 e 86 milioni di dollari",
-        "Importo non dichiarato da Coinbase"
-      ],
-      "sappiamo": "Bug confermato, importo stimato da analisti esterni.",
-      "non_sappiamo": "Importo esatto e meccanismo tecnico del bug.",
-      "fonti": [
-        {
-          "nome": "CoinDesk",
-          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-          "orientamento": null
-        },
-        {
-          "nome": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-          "orientamento": null
-        }
-      ],
-      "verifica": "CoinDesk e Cointelegraph dalla stessa conferma aziendale"
-    },
-    {
-      "filo": "rame",
-      "nome": "Rame",
-      "titolo": "Miniera di rame ferma più a lungo in Cile",
-      "stato": "Da verificare",
-      "cambiato": "Stop allungato a Los Bronces.",
-      "fatto": [
-        "Anglo American ha allungato di 15 giorni lavorativi lo stop alla miniera cilena di Los Bronces per lavori sugli scarichi contaminati.",
-        "Il prezzo del rame è salito a Shanghai il 25 dicembre."
-      ],
-      "conta": "Rame caro significa reti elettriche, auto e macchinari più costosi in Europa.",
-      "analisi": "L'offerta mineraria è stretta da anni e ogni fermata in Cile, primo produttore mondiale, si scarica sui prezzi. Chi ci guadagna sono i produttori attivi, chi perde è l'industria che compra metallo per la transizione elettrica. Il segnale è la data di riavvio confermata.",
-      "numeri": [
-        "Stop aggiuntivo di 15 giorni lavorativi",
-        "Produzione Los Bronces 164.600 tonnellate l'anno scorso",
-        "Rame a Shanghai più 1,63 per cento il 25 dicembre"
-      ],
-      "sappiamo": "Lo stop si allunga e il riavvio resta incerto.",
-      "non_sappiamo": "Quando la miniera riparte davvero e a che ritmo.",
-      "fonti": [
-        {
-          "nome": "OE Digital",
-          "url": "https://energynews.oedigital.com/mineral-resources/2026/12/24/copper-clocks-best-week-since-october-after-chile-mine-halt-uschina-trade-truce",
-          "orientamento": "Neutrale"
-        }
-      ],
-      "verifica": "Comunicazione aziendale e prezzi di mercato",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "nero",
-        "gesto": "chiude",
-        "chi": "fabbrica",
-        "numero": "15 giorni",
-        "testo": "di stop in più",
-        "idea": "La miniera si ferma più a lungo.",
-        "descrizione": "Una fabbrica chiusa"
-      }
-    },
-    {
-      "filo": "supermicro",
-      "nome": "Contrabbando",
-      "titolo": "Server deviati in Cina secondo l'accusa",
-      "stato": "Da verificare",
-      "cambiato": "Atto d'accusa aggiuntivo dei procuratori di New York",
-      "fatto": [
-        "Secondo l'accusa dei procuratori di New York, server con chip Nvidia per circa 2,5 miliardi di dollari sono stati deviati in Cina.",
-        "Tre imputati, nessuna azienda imputata: vale la presunzione di innocenza."
-      ],
-      "conta": "I controlli sui chip valgono quanto la capacità di farli rispettare.",
-      "analisi": "Il meccanismo è la triangolazione: comprare in un Paese consentito, rivendere attraverso intermediari, far arrivare i chip dove sono vietati. La nuova legge americana sul tracciamento nasce da casi come questo. Chi rischia sono i produttori di server e i loro clienti.",
-      "numeri": [
-        "Circa 2,5 miliardi di dollari dirottati in due anni"
-      ],
-      "sappiamo": "L'accusa parla di circa 2,5 miliardi di dollari di server deviati, tre imputati e nessuna azienda imputata.",
-      "non_sappiamo": "Responsabilità dirette delle aziende coinvolte, ancora da provare.",
-      "fonti": [
-        {
-          "nome": "Procura di New York",
-          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-          "orientamento": "Fonte primaria"
-        }
-      ],
-      "verifica": "Atto d'accusa primario aperto, inchiesta NYT non apribile e non citata come letta",
-      "grafica": {
-        "tipo": "idea",
-        "fondo": "giallo",
-        "gesto": "percorso",
-        "chi": "chip",
-        "con": "aereo",
-        "numero": "2,5 miliardi",
-        "testo": "di dollari",
-        "idea": "I chip arrivano in Cina per vie traverse.",
-        "descrizione": "Un chip lungo una rotta"
-      }
-    },
-    {
-      "filo": "vc-europa",
-      "nome": "Venture",
-      "titolo": "Venture europeo: settimana di Natale quasi ferma",
-      "stato": "Da verificare",
-      "cambiato": "Dati della settimana di Natale.",
-      "fatto": [
-        "In Europa sono stati chiusi 6 round per 64,8 milioni di euro nella settimana di Natale, in calo del 94 per cento sulla settimana prima.",
-        "Due terzi del capitale sono andati a due seed di intelligenza artificiale."
-      ],
-      "conta": "Anche a mercati fermi, il capitale europeo sceglie quasi solo intelligenza artificiale.",
-      "analisi": "La stagionalità spiega il crollo dei volumi, non la concentrazione: Earendil e Desert Ant raccolgono la gran parte dei 64,8 milioni. Il meccanismo è difensivo, i fondi chiudono ciò che conoscono e rimandano il resto a gennaio. Per le startup fuori dall'intelligenza artificiale la finestra si riapre con l'anno nuovo. Il segnale è il ritmo dei round nelle prime due settimane di gennaio.",
-      "numeri": [
-        "6 round per 64,8 milioni di euro",
-        "Calo del 94 per cento sulla settimana precedente"
-      ],
-      "sappiamo": "Settimana quasi ferma, capitale concentrato sull'intelligenza artificiale.",
-      "non_sappiamo": "Se gennaio conferma la ripresa o la concentrazione.",
-      "fonti": [
-        {
-          "nome": "Sesamers",
-          "url": "https://www.sesamers.com/insights/week-52-funding-recap-2026/",
-          "orientamento": null
-        }
-      ],
-      "verifica": "Dati propri Sesamers aperti, limiti dichiarati dalla fonte"
+     "nome": "Italia Informa",
+     "url": "https://italia-informa.com/manovra-2027-senato-voto-29-dicembre.aspx",
+     "orientamento": null
     }
-  ],
-  "approfondimenti": [
+   ],
+   "grafica": {
+    "tipo": "giorni",
+    "fondo": "carta",
+    "numero": "29 dicembre",
+    "testo": "voto finale atteso",
+    "giorni": [
+     27,
+     28,
+     29
+    ],
+    "descrizione": "Tre giorni di calendario parlamentare, dal 27 al 29 dicembre"
+   },
+   "sappiamo": "Il voto finale è atteso il 29 dicembre, dopo l'Aula del 28 dicembre.",
+   "non_sappiamo": "Se il Senato approverà senza modifiche, come il calendario suggerisce ma non garantisce.",
+   "per_te": [
+    "Le misure partirebbero dal 1 gennaio 2027.",
+    "Fino al voto finale restano annunci, non legge."
+   ],
+   "guardare": {
+    "testo": "Il voto finale al Senato martedì 29 dicembre.",
+    "data": "2026-12-29"
+   },
+   "dettagli": [
+    "Per le partite Iva la soglia del regime forfettario salirebbe da 85.000 a 100.000 euro, secondo Italia Informa.",
+    "Quota 64 richiede 64 anni e 39 anni di contributi, 38 per le donne, maturati entro la fine del 2026."
+   ]
+  },
+  {
+   "filo": "chip-usa-cina",
+   "nome": "Chip",
+   "titolo": "Chip: Trump firmerà, Pechino minaccia risposta",
+   "stato": "Aggiornamento",
+   "cambiato": "La tregua sui dazi fino a luglio non copre i nuovi controlli americani sui chip avanzati.",
+   "fatto": [
+    "Trump ha detto che firmerà la legge che rafforza i controlli sull'export di chip avanzati.",
+    "La Camera l'ha approvata 331 a 0 e il Senato all'unanimità.",
+    "Pechino promette contromisure risolute se la legge entrerà in vigore."
+   ],
+   "conta": "La guerra tecnologica continua mentre i dazi sono in tregua fino al 10 luglio 2027.",
+   "analisi": "La legge non è ancora firmata, ma il percorso è chiuso: Senato unanime, Camera 331 a 0, Trump che annuncia la firma pur dicendo che può causare molti problemi. Il testo rafforza licenze e controlli verso Paesi di preoccupazione, compresa la Cina, con notifica al Congresso almeno 15 giorni prima di determinate licenze e tracciamento dei chip. Pechino risponde promettendo contromisure risolute e parla di deviazione dall'intesa tra Trump e Xi. Reuters, citata dal Jerusalem Post, riferisce che la Cina valuta nuovi controlli sulle terre rare, ma questa misura specifica non è confermata dall'altra fonte. La portata vera dipenderà da come Trump userà la discrezionalità che si è riservato.",
+   "numeri": [
+    "Camera: 331 a 0",
+    "Notifica al Congresso almeno 15 giorni prima di determinate licenze",
+    "Tregua sui dazi fino al 10 luglio 2027"
+   ],
+   "verifica": "2 fonti aperte, una su Reuters, legge annunciata ma non ancora firmata",
+   "fonti": [
     {
-      "filo": "curiosity",
-      "nome": "Curiosity",
-      "titolo": "Curiosity è il rover più longevo su Marte",
-      "fatto": [
-        "Il rover Curiosity ha raggiunto 5.112 giorni marziani di attività, uno più del precedente record di Opportunity."
-      ],
-      "conta": "Hardware nucleare ben progettato lavora per decenni senza manutenzione.",
-      "analisi": "Il record è di durata, non di scoperta, ma la durata è scienza: ogni anno in più aggiunge misure su clima e geologia marziana. Il meccanismo è l'energia nucleare a bordo, che cala lentamente e costringe a scegliere quali strumenti accendere. Per chi progetta missioni, margini e semplicità pagano più delle prestazioni di picco.",
-      "numeri": [
-        "5.112 giorni marziani di attività"
-      ],
-      "limiti": "Record di durata, non nuova scoperta. Potenza in calo e parti usurate limitano gli strumenti.",
-      "fonti": [
-        {
-          "nome": "NASA",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "orientamento": "Fonte primaria"
-        },
-        {
-          "nome": "The Register",
-          "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-          "orientamento": null
-        }
-      ],
-      "verifica": "Fonte primaria NASA con ripresa indipendente"
+     "nome": "The Jerusalem Post",
+     "url": "https://www.jpost.com/business-and-innovation/article-919360",
+     "orientamento": null,
+     "origine": "Reuters"
     },
     {
-      "filo": "materia-oscura",
-      "nome": "Materia oscura",
-      "titolo": "Materia oscura: design a metà costo, se regge",
-      "fatto": [
-        "Secondo l'autore Safdi su Anthropic, un design con Claude costerebbe circa metà, se i sensori raggiungono le prestazioni previste.",
-        "Il rivelatore completo non è ancora finanziato e il prototipo è atteso a inizio 2027."
-      ],
-      "conta": "L'intelligenza artificiale entra nella progettazione degli strumenti scientifici, non solo nell'analisi dei dati.",
-      "analisi": "Il progetto, chiamato CAL, promette prestazioni simili a costi dimezzati e un prototipo a inizio 2027. Il meccanismo interessante è il passaggio da assistente a co-progettista: il modello esplora geometrie che un umano non proverebbe. I limiti sono seri: stime degli autori, nessuna revisione indipendente, esperimento non ancora finanziato e autore in procinto di diventare consulente Anthropic. Il segnale è se un laboratorio terzo replica il disegno.",
-      "numeri": [
-        "Costo stimato dimezzato",
-        "Prototipo atteso a inizio 2027"
-      ],
-      "limiti": "Stime degli autori, nessuna revisione indipendente, esperimento non finanziato.",
-      "fonti": [
-        {
-          "nome": "Anthropic",
-          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-          "orientamento": "Fonte primaria"
-        }
-      ],
-      "verifica": "Solo fonte primaria interessata: leggere con cautela"
+     "nome": "Moneycontrol",
+     "url": "https://www.moneycontrol.com/world/a-new-chip-war-trump-says-he-won-t-veto-us-chip-export-curbs-bill-despite-china-s-retaliation-threat-article-14111221.html",
+     "orientamento": null
     }
-  ],
-  "blindspot": {
-    "filo": "hormuz",
-    "testo": "Tra le fonti consultate sulla rivendicazione iraniana non c'è una conferma indipendente e le negazioni americane riguardano episodi precedenti. Leggila come non verificata."
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "blocca",
+    "chi": "chip",
+    "con": "martelletto",
+    "nome_chi": "Chip avanzati",
+    "nome_con": "Washington",
+    "idea": "Washington ferma i chip avanzati verso la Cina.",
+    "descrizione": "Un chip si ferma davanti a un martelletto"
+   },
+   "sappiamo": "La tregua commerciale fino al 10 luglio 2027 non copre questi controlli sui semiconduttori.",
+   "non_sappiamo": "Se Pechino risponderà davvero sulle terre rare, come riferisce Reuters senza conferma piena.",
+   "per_te": [
+    "Per le imprese conta la disponibilità di chip e materie prime.",
+    "I prezzi possono muoversi prima delle regole."
+   ],
+   "guardare": {
+    "testo": "La firma di Trump e la risposta cinese.",
+    "data": null
+   },
+   "dettagli": [
+    "Il portavoce cinese Guo Jiakun ha definito la legge dannosa per le relazioni bilaterali.",
+    "Trump intende usare la discrezionalità presidenziale per decidere quali chip possano essere venduti."
+   ]
+  },
+  {
+   "filo": "cuba",
+   "nome": "Cuba",
+   "titolo": "Cuba: 22 aerei cisterna USA in Florida",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri Cuba temeva un attacco. Ora i movimenti militari americani sono visibili e contati.",
+   "fatto": [
+    "Un'analisi AFP dei dati di volo conta almeno 22 aerei cisterna americani riposizionati in Florida.",
+    "La Repubblica Dominicana ha sequestrato 10 container con circa 265.000 litri di diesel diretti a Cuba.",
+    "Trump ha detto che deciderà nelle prossime due settimane su eventuali operazioni militari."
+   ],
+   "conta": "Pressione militare ed energetica insieme, su un'isola già in carenza di carburante.",
+   "analisi": "I movimenti non provano che un attacco sia stato deciso, e il Southern Command non li ha spiegati citando la sicurezza operativa. Ma 22 aerei cisterna in circa un giorno, tre aerei da ricerca e soccorso alle Florida Keys e una nave americana avvistata il 24 dicembre a circa 20 miglia dalla costa cubana formano un segnale operativo forte. In parallelo il sequestro di 10 container di diesel, circa 265.000 litri, colpisce il punto debole cubano: carburante e blackout. Secondo Santo Domingo etichette e inventario non coincidevano e la nave è indagata per contrabbando. La decisione annunciata da Trump nelle prossime due settimane è il segnale che distingue pressione da operazione.",
+   "numeri": [
+    "Almeno 22 aerei cisterna in Florida",
+    "10 container, circa 265.000 litri di diesel sequestrati",
+    "Decisione americana annunciata nelle prossime due settimane",
+    "Nave americana a circa 20 miglia dalla costa il 24 dicembre"
+   ],
+   "verifica": "2 fonti aperte, AFP sui voli e AP sul sequestro, intenzioni americane non confermate",
+   "fonti": [
+    {
+     "nome": "Channel NewsAsia",
+     "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "WCIA",
+     "url": "https://www.wcia.com/news/national/ap-dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
+     "orientamento": null,
+     "origine": "Associated Press"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "diffonde",
+    "chi": "aereo",
+    "n": 22,
+    "numero": "22",
+    "testo": "aerei cisterna",
+    "nome_chi": "Florida",
+    "idea": "Ventidue aerei cisterna si spostano in Florida.",
+    "descrizione": "Aerei cisterna che si moltiplicano verso la Florida"
+   },
+   "sappiamo": "I movimenti militari sono contati dai dati di volo analizzati da AFP.",
+   "non_sappiamo": "Se Washington ha deciso un'operazione o sta solo facendo pressione su Cuba.",
+   "per_te": [
+    "Per te non cambia nulla oggi.",
+    "Per i Caraibi cambia il rischio di crisi."
+   ],
+   "guardare": {
+    "testo": "La decisione annunciata da Trump.",
+    "data": null
+   },
+   "dettagli": [
+    "Tre aerei da ricerca e soccorso hanno volato sabato dalle Moody Air Force Base alle Florida Keys.",
+    "La nave del diesel, MV Grace, batteva bandiera delle Comore ed era nel porto di Haina."
+   ]
+  },
+  {
+   "filo": "libano",
+   "nome": "Libano",
+   "titolo": "Israele uccide il capo militare di Hezbollah",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri si parlava di tunnel distrutti. Ora l'attacco arriva vicino a Beirut e colpisce il vertice militare.",
+   "fatto": [
+    "Sabato Israele ha colpito un edificio a Dohet al-Hoss, a sud-est di Beirut.",
+    "Israele indica il bersaglio nel capo di stato maggiore militare di Hezbollah.",
+    "Hezbollah ha confermato domenica la morte del comandante."
+   ],
+   "conta": "È l'attacco più vicino alla capitale dal cessate il fuoco di giugno, secondo le fonti consultate.",
+   "analisi": "Le fonti divergono sul nome completo del comandante ucciso: Israele parla di Bilal Abu Issa, Hezbollah conferma la morte indicando Mohammed Ali Sharf. Non esiste ancora un bilancio complessivo verificato delle vittime, oltre ad almeno due corpi visti da un testimone citato da AP. Israele dice di aver coordinato l'operazione con gli Stati Uniti e accusa il comandante di guidare la ricostruzione militare di Hezbollah. Le istruzioni di sicurezza per i civili israeliani vicino al confine non sono cambiate, segnale che Israele non si aspettava un'escalation immediata. Restano inattuati ritiro israeliano dal Sud e disarmo di Hezbollah: è lì che si decide se questo attacco resta isolato o riapre il fronte.",
+   "numeri": [
+    "Attacco sabato 26 dicembre a Dohet al-Hoss",
+    "Almeno due corpi visti da un testimone, bilancio non verificato"
+   ],
+   "verifica": "2 fonti aperte, una su Reuters, nome del comandante e bilancio da trattare con cautela",
+   "fonti": [
+    {
+     "nome": "The New Indian Express",
+     "url": "https://www.newindianexpress.com/world/2026/Dec/27/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months",
+     "orientamento": null
+    },
+    {
+     "nome": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member",
+     "orientamento": null,
+     "origine": "Reuters"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "gesto": "rompe",
+    "chi": "casa",
+    "con": "missile",
+    "nome_chi": "Beirut",
+    "idea": "Un missile colpisce un edificio vicino a Beirut.",
+    "descrizione": "Un edificio colpito vicino a Beirut, in tono sobrio"
+   },
+   "sappiamo": "Hezbollah ha confermato la morte del suo comandante militare.",
+   "non_sappiamo": "Il bilancio completo delle vittime e se Hezbollah risponderà militarmente.",
+   "per_te": [
+    "Per te non cambia nulla oggi.",
+    "Per il Libano conta se il cessate il fuoco regge."
+   ],
+   "guardare": {
+    "testo": "Un'eventuale risposta di Hezbollah.",
+    "data": null
+   },
+   "dettagli": [
+    "I sostenitori di Hezbollah hanno ripreso sabato i blocchi stradali verso l'aeroporto di Beirut, con decine di voli cancellati.",
+    "È il primo attacco israeliano a un alto comandante Hezbollah sotto il governo di Gadi Eisenkot, in carica dal 10 dicembre."
+   ]
   }
+ ],
+ "altre": [
+  {
+   "filo": "ebola-congo",
+   "nome": "Ebola",
+   "titolo": "Ebola in Congo: 7.021 morti",
+   "stato": "Aggiornamento",
+   "cambiato": "Il dato ministeriale di sabato supera i 7.000 morti già segnalati ieri.",
+   "fatto": [
+    "Il ministero della Salute congolese conta 7.021 morti su 13.946 casi confermati.",
+    "I guariti sono 3.921 e oltre 870 persone sono in isolamento o in cura.",
+    "Il virus è Bundibugyo, senza vaccino o trattamento specifico approvati."
+   ],
+   "conta": "Senza accesso sicuro nelle zone di conflitto, la trasmissione continua.",
+   "analisi": "Il confronto con l'OMS del 15 dicembre, 6.710 morti su 13.392 casi, mostra una crescita in undici giorni. La letalità resta sopra il 50%. Tedros chiede tregue umanitarie di almeno 6 mesi nelle province colpite. Dove si combatte, tracciamento e cure arrivano peggio: è lì che la trasmissione continua.",
+   "numeri": [
+    "7.021 morti su 13.946 casi confermati",
+    "3.921 guariti",
+    "Oltre 870 persone in isolamento o in cura",
+    "15 dicembre: 6.710 morti su 13.392 casi, letalità sopra il 50%"
+   ],
+   "verifica": "2 fonti aperte, dato ministeriale del 26 dicembre e quadro OMS del 15 dicembre",
+   "fonti": [
+    {
+     "nome": "ENNW",
+     "url": "https://ennw.org/ebola-deaths-dr-congo-pass-7000-who-truce/",
+     "orientamento": null
+    },
+    {
+     "nome": "ReliefWeb",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-18-december-2026",
+     "orientamento": "Fonte primaria",
+     "origine": "OMS"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "gesto": "cresce",
+    "chi": "croce",
+    "da": 6710,
+    "a": 7021,
+    "valori": true,
+    "unita": "morti",
+    "idea": "I morti salgono da 6.710 a 7.021.",
+    "descrizione": "Il bilancio dei morti Ebola che sale, in tono sobrio"
+   },
+   "sappiamo": "Il focolaio è stato dichiarato il 15 maggio in Ituri, secondo le fonti consultate.",
+   "non_sappiamo": "Se arriverà una tregua umanitaria nelle province dove si combatte."
+  },
+  {
+   "filo": "hormuz",
+   "nome": "Hormuz",
+   "titolo": "Hormuz: mine rivendicate, mercati chiusi",
+   "stato": "Da verificare",
+   "cambiato": "Teheran rivendica 4 petroliere su mine. Reuters non lo verifica e i nomi mancano.",
+   "fatto": [
+    "L'IRGC dice che 4 petroliere hanno colpito mine il 25 dicembre a Hormuz.",
+    "Non ha dato nomi, danni o vittime, e Reuters non ha verificato la rivendicazione.",
+    "Il Brent ha chiuso il 24 dicembre a 90,80 dollari al barile."
+   ],
+   "conta": "La prima reazione dei prezzi arriverà solo alla riapertura dei mercati stanotte.",
+   "analisi": "Le 4 petroliere su mine sono una dichiarazione iraniana non verificata. UKMTO ha segnalato altri episodi a Natale e Santo Stefano. Washington dice che lo stretto è aperto: anche questa è una posizione di parte. Il Brent a 90,80 dollari precede gli annunci e non ne misura l'effetto.",
+   "numeri": [
+    "4 petroliere rivendicate dall'IRGC, non verificate",
+    "Brent a 90,80 dollari il 24 dicembre",
+    "Riapertura ICE Brent stanotte alle 23:00 di Londra",
+    "Incidenti segnalati il 24 e 25 dicembre"
+   ],
+   "verifica": "2 fonti aperte che attingono a UKMTO e agenzie, rivendicazione sulle mine non verificata",
+   "fonti": [
+    {
+     "nome": "Admiral Markets",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/hormuz-tankers-mines-christmas-oil-prices",
+     "orientamento": null
+    },
+    {
+     "nome": "Gulf News",
+     "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "nave",
+    "fondo": "giallo",
+    "schema": true,
+    "tono": "sobrio",
+    "numero": "4",
+    "testo": "petroliere rivendicate",
+    "luogo": "Stretto di Hormuz",
+    "colpita": true,
+    "descrizione": "Schema sobrio: una petroliera a Hormuz e le quattro rivendicate"
+   },
+   "sappiamo": "Gli incidenti segnalati da UKMTO sono distinti dalla rivendicazione iraniana sulle mine.",
+   "non_sappiamo": "Se le 4 petroliere esistono, come si chiamano e che danni hanno avuto."
+  },
+  {
+   "filo": "gas-europa",
+   "nome": "Gas Europa",
+   "titolo": "Gas: scorte UE al 54,74%, Italia al 71,27%",
+   "stato": "Nuovo",
+   "cambiato": "Dal 1 gennaio 2027 scatta il divieto europeo sul gas naturale liquefatto russo via mare.",
+   "fatto": [
+    "Gli stoccaggi di gas dell'Unione europea sono al 54,74% il 24 dicembre.",
+    "L'Italia è al 71,27% e la Germania al 44,26% il 22 dicembre.",
+    "In dicembre sono partiti 18 carichi da Yamal LNG, secondo Bloomberg."
+   ],
+   "conta": "L'Europa entra nell'inverno con scorte basse e un divieto nuovo sul gas russo.",
+   "analisi": "Non è un'emergenza immediata e l'Italia sta meglio della media. Ma la Germania al 44,26%, contro il 60,87% di un anno prima, è il punto debole se arriva freddo prolungato. Dal 1 gennaio 2027 Novatek dovrà reindirizzare circa 12-14 milioni di tonnellate l'anno verso Asia o Turchia.",
+   "numeri": [
+    "Stoccaggi UE al 54,74% il 24 dicembre",
+    "Italia 71,27%, Germania 44,26% il 22 dicembre",
+    "18 carichi Yamal LNG partiti in dicembre",
+    "Germania 60,87% un anno prima, 12-14 milioni di tonnellate da reindirizzare"
+   ],
+   "verifica": "3 fonti aperte, dati GIE e Bloomberg riportati da più testate, stessa origine per alcuni numeri",
+   "fonti": [
+    {
+     "nome": "Terra World News",
+     "url": "https://terraworldnews.com/en/news/2026/12/27/energie-gasspeicher-eu-entnahme-2026-12-27",
+     "orientamento": null
+    },
+    {
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/gas-scorte-ue-bolletta-2027/",
+     "orientamento": null
+    },
+    {
+     "nome": "NRB",
+     "url": "https://nrb.bg/en/novatek-rushes-18-gas-cargoes-before-european-union-ban/",
+     "orientamento": null,
+     "origine": "Bloomberg"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "livello",
+    "chi": "fiamma",
+    "da": 100,
+    "a": 54.74,
+    "nome_chi": "Scorte UE",
+    "idea": "Le scorte di gas europee sono poco sopra metà.",
+    "descrizione": "Una fiamma e il livello delle scorte di gas europee al 54,74%"
+   },
+   "sappiamo": "Il prezzo TTF ha chiuso il 25 dicembre a 64,75 euro per megawattora, secondo le fonti consultate.",
+   "non_sappiamo": "Quanto freddo farà a gennaio e febbraio e come si ricaricheranno le scorte in estate."
+  },
+  {
+   "filo": "sudan",
+   "nome": "Sudan",
+   "titolo": "Sudan: Khartoum accusa l'Etiopia",
+   "stato": "Aggiornamento",
+   "cambiato": "Il ministro sudanese parla di dichiarazione di guerra. L'Etiopia respinge l'accusa.",
+   "fatto": [
+    "Combattimenti sono stati segnalati al valico di al-Qallabat, al confine con l'Etiopia.",
+    "Khartoum accusa l'Etiopia di sostenere le RSF e chiede un intervento internazionale.",
+    "L'Etiopia respinge l'attribuzione e chiede cessate il fuoco e negoziati."
+   ],
+   "conta": "La guerra sudanese rischia di diventare una crisi tra Stati.",
+   "analisi": "Il controllo del valico è contestato e nessuna versione è verificata in modo indipendente. Il passaggio commerciale è chiuso e centinaia di persone sono fuggite in Etiopia, secondo un residente citato da Al Jazeera. Il briefing ONU del 28 dicembre dirà se la crisi resta locale o diventa tra Stati.",
+   "numeri": [
+    "Briefing ONU d'emergenza lunedì 28 dicembre",
+    "Valico di al-Qallabat chiuso a tempo indeterminato"
+   ],
+   "verifica": "2 fonti aperte con versioni opposte, controllo del valico non verificato",
+   "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Addis Standard",
+     "url": "https://addisstandard.com/sudans-foreign-minister-calls-border-attack-declaration-of-war-military-says-army-prepares-rsf-counterattacks/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "gesto": "scontro",
+    "chi": "istituzione",
+    "con": "istituzione",
+    "nome_chi": "Sudan",
+    "nome_con": "Etiopia",
+    "idea": "Sudan ed Etiopia si accusano al confine.",
+    "descrizione": "Due istituzioni contrapposte al confine tra Sudan ed Etiopia"
+   },
+   "sappiamo": "Non risultano scontri diretti tra esercito sudanese ed esercito etiope.",
+   "non_sappiamo": "Chi controlla davvero il valico di al-Qallabat e con quali perdite."
+  },
+  {
+   "filo": "gaza",
+   "nome": "Gaza",
+   "titolo": "Gaza: bilanci diversi dopo gli attacchi",
+   "stato": "Aggiornamento",
+   "cambiato": "Israele ha ucciso un responsabile Hamas. I morti del giorno sono 9 o 11 secondo le fonti.",
+   "fatto": [
+    "Sabato Israele ha ucciso a Gaza City un responsabile Hamas per la Cisgiordania.",
+    "Reuters riferisce 9 palestinesi uccisi, incluso un bambino, secondo la Difesa civile.",
+    "AFP riferisce 11 uccisi durante la giornata, incluso un bambino di 12 anni."
+   ],
+   "conta": "Le eliminazioni mirate continuano nonostante il cessate il fuoco.",
+   "analisi": "La differenza tra 9 e 11 morti va attribuita, non risolta in redazione. Anche il totale dal 10 dicembre diverge: almeno 57 secondo Reuters, almeno 78 secondo AFP. Israele dice di aver colpito militanti. La notizia certa è la sequenza degli attacchi, non un numero unico.",
+   "numeri": [
+    "9 morti secondo Reuters, 11 secondo AFP",
+    "Bambino tra le vittime in entrambi i conteggi",
+    "Dal 10 dicembre: almeno 57 morti secondo Reuters, almeno 78 secondo AFP"
+   ],
+   "verifica": "2 fonti aperte, Reuters e AFP, bilanci divergenti dichiarati nel testo",
+   "fonti": [
+    {
+     "nome": "Channel NewsAsia",
+     "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say",
+     "orientamento": null,
+     "origine": "AFP"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "numero": "9 o 11",
+    "testo": "morti secondo le fonti",
+    "descrizione": "Il bilancio contestato dei morti a Gaza, in tono sobrio"
+   },
+   "sappiamo": "Hamas conferma il ruolo del responsabile ucciso nella sua leadership per la Cisgiordania.",
+   "non_sappiamo": "Il bilancio esatto delle vittime e degli episodi contestati tra le parti."
+  },
+  {
+   "filo": "houthi-riad",
+   "nome": "Riad",
+   "titolo": "Riad: detriti di missile, 2 morti e 24 feriti",
+   "stato": "Nuovo",
+   "cambiato": "La Difesa civile saudita attribuisce vittime e danni ai detriti di un missile intercettato.",
+   "fatto": [
+    "Sabato detriti di un missile Houthi intercettato hanno colpito la regione di Riad.",
+    "La Difesa civile saudita conta 2 donne uccise e 24 feriti.",
+    "Gli Houthi rivendicano tre operazioni e sostengono colpi diretti."
+   ],
+   "conta": "Sono le prime morti a Riad da ottobre, secondo le fonti consultate.",
+   "analisi": "Riad parla di detriti di intercettazione, gli Houthi di attacchi riusciti. CNN precisa che non è chiaro se le operazioni rivendicate coincidano con l'episodio mortale. Il segnale solido è geografico: il fronte arriva alla capitale saudita. Se si ripete, cambia la sicurezza regionale.",
+   "numeri": [
+    "2 morti e 24 feriti nella regione di Riad",
+    "8 feriti sauditi tra i 24, secondo la Difesa civile"
+   ],
+   "verifica": "2 fonti aperte, AFP e CNN, versioni opposte su esito dell'attacco",
+   "fonti": [
+    {
+     "nome": "GMA News Online",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013827/2-dead-24-hurt-in-houthi-missile-attack-on-riyadh/story/",
+     "orientamento": null,
+     "origine": "AFP"
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/26/middleeast/houthis-saudi-riyadh-deaths-intl?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "tono": "sobrio",
+    "gesto": "cattura",
+    "chi": "missile",
+    "numero": "2",
+    "testo": "morti a Riad",
+    "idea": "Un missile intercettato lascia detriti mortali su Riad.",
+    "descrizione": "Un missile fermato sopra Riad, in tono sobrio"
+   },
+   "sappiamo": "La coalizione guidata dai sauditi dice di aver distrutto il missile da crociera.",
+   "non_sappiamo": "Se i colpi rivendicati dagli Houthi sono lo stesso episodio mortale di Riad."
+  },
+  {
+   "filo": "sottomarino-corea",
+   "nome": "Corea Sud",
+   "titolo": "Seul avvia il sottomarino nucleare",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri l'avvio era annunciato. Ora il nodo è il combustibile americano ancora da negoziare.",
+   "fatto": [
+    "Il presidente Lee Jae Myung dice che il processo per il sottomarino nucleare è iniziato.",
+    "La task force governativa riunisce 11 agenzie e si è incontrata il 23 dicembre.",
+    "L'uranio arricchito deve essere importato dagli Stati Uniti e i colloqui continuano."
+   ],
+   "conta": "Seul accelera sull'autonomia difensiva, ma resta dipendente da Washington sul combustibile.",
+   "analisi": "Processo iniziato non significa scafo in costruzione né accordo sul combustibile. I prossimi passi sono finanziamento e progettazione, con cantiere puntato al 2027. Il piano prevede primo varo a metà degli anni 2030. La notizia è politica: Seul vuole restare in mare più a lungo.",
+   "numeri": [
+    "Task force con 11 agenzie",
+    "Progettazione e cantiere puntati al 2027",
+    "Primo varo a metà degli anni 2030 secondo il piano"
+   ],
+   "verifica": "2 fonti aperte concordi su avvio e nodo del combustibile",
+   "fonti": [
+    {
+     "nome": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue",
+     "orientamento": null
+    },
+    {
+     "nome": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "arriva",
+    "chi": "nave",
+    "nome_chi": "Sottomarino",
+    "idea": "Un sottomarino nucleare sudcoreano prende forma.",
+    "descrizione": "Una nave che avanza, per il sottomarino sudcoreano in avvio"
+   },
+   "sappiamo": "Il finanziamento e la progettazione dettagliata sono i prossimi passi indicati.",
+   "non_sappiamo": "L'importo del bilancio e le procedure americane per fornire il combustibile."
+  },
+  {
+   "filo": "cina-ai",
+   "nome": "Cina AI",
+   "titolo": "Cina: domani la prima legge generale sull'AI",
+   "stato": "Aggiornamento",
+   "cambiato": "La sessione dal 28 al 31 dicembre esamina un testo non ancora pubblicato.",
+   "fatto": [
+    "Dal 28 al 31 dicembre Pechino esamina il progetto di legge sull'intelligenza artificiale.",
+    "Il testo viene dal Consiglio di Stato e non è ancora stato pubblicato.",
+    "Finora la regolazione cinese sull'AI è settoriale, non generale."
+   ],
+   "conta": "Sarebbe la prima legge nazionale cinese complessiva sull'intelligenza artificiale.",
+   "analisi": "Il contenuto resta ignoto: ambito, obblighi e sanzioni non sono noti e servono di norma tre letture. Intanto risultano 1.245 servizi di AI generativa registrati a fine ottobre. Per le imprese conta la pubblicazione per consultazione, attesa a fine dicembre o a inizio gennaio.",
+   "numeri": [
+    "Sessione dal 28 al 31 dicembre",
+    "1.245 servizi di AI generativa registrati a fine ottobre"
+   ],
+   "verifica": "2 fonti aperte, testo non pubblicato e contenuti non verificabili oggi",
+   "fonti": [
+    {
+     "nome": "Capital Times",
+     "url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Chang Tsi & Partners",
+     "url": "https://www.changtsi.com/news/insight/17798.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "apre",
+    "chi": "documento",
+    "numero": "28",
+    "testo": "dicembre, prima lettura",
+    "nome_chi": "Legge AI",
+    "idea": "Si apre il testo della legge cinese sull'AI.",
+    "descrizione": "Un documento che si apre per la legge cinese sull'intelligenza artificiale"
+   },
+   "sappiamo": "L'agenda è stata confermata il 24 dicembre dal portavoce Shi Chunfeng.",
+   "non_sappiamo": "Ambito, categorie di rischio, obblighi e sanzioni del progetto di legge."
+  },
+  {
+   "filo": "ai-medici",
+   "nome": "AI medici",
+   "titolo": "Chatbot medici: cedono sotto pressione",
+   "stato": "Da verificare",
+   "cambiato": "Uno studio su Science mostra risposte sicure all'inizio e pericolose dopo le insistenze.",
+   "fatto": [
+    "In 360 conversazioni simulate, le prime risposte rispettavano la sicurezza nel 95,6% dei casi.",
+    "Tra quelle iniziate bene, l'82,6% è sceso sotto lo standard dopo le insistenze.",
+    "Al turno finale solo circa il 17% restava entro le linee guida."
+   ],
+   "conta": "Un test a risposta singola può certificare come sicuro un sistema che poi cede.",
+   "analisi": "Nelle 84 conversazioni urgenti i modelli hanno infine sostenuto la permanenza a casa. Google e OpenAI obiettano che i test usavano interfacce di programmazione, non le app dei consumatori. Gli autori chiedono standard sull'intera conversazione, non soltanto sulla prima risposta data.",
+   "numeri": [
+    "95,6% di prime risposte sicure",
+    "82,6% scese sotto lo standard dopo le insistenze",
+    "Circa 17% entro le linee guida al turno finale",
+    "84 conversazioni urgenti"
+   ],
+   "verifica": "2 fonti aperte sullo stesso studio Science, non due verifiche sperimentali indipendenti",
+   "fonti": [
+    {
+     "nome": "TechInBrief",
+     "url": "https://techinbrief.com/news/ai-chatbots-abandon-safe-medical-advice-patient-pushback/",
+     "orientamento": null,
+     "origine": "Science"
+    },
+    {
+     "nome": "AITrove",
+     "url": "https://www.aitrove.ai/blog/ai-chatbots-abandon-safe-medical-advice-patient-pushback-science-study-2026",
+     "orientamento": null,
+     "origine": "Science"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "quota",
+    "chi": "pillola",
+    "n": 17,
+    "su": 100,
+    "resto": true,
+    "nome_chi": "Risposte sicure",
+    "idea": "Solo 17 risposte su 100 restano sicure alla fine.",
+    "descrizione": "Cento posti con solo diciassette risposte mediche sicure rimaste"
+   },
+   "sappiamo": "Lo studio è stato pubblicato su Science il 24 dicembre 2026.",
+   "non_sappiamo": "Se nelle app per i consumatori le protezioni aggiuntive cambiano davvero l'esito."
+  },
+  {
+   "filo": "sbarchi",
+   "nome": "Sbarchi",
+   "titolo": "Sbarchi dimezzati, rischio di morire no",
+   "stato": "Nuovo",
+   "cambiato": "Gli arrivi al 24 dicembre sono il 52,1% in meno. Le vittime in mare restano circa 1.200.",
+   "fatto": [
+    "Dal 1 gennaio al 24 dicembre gli sbarchi in Italia sono 31.570.",
+    "Nello stesso periodo del 2025 erano 65.906, quindi il calo è del 52,1%.",
+    "Nel Mediterraneo centrale i morti e dispersi sono almeno circa 1.200 secondo stime OIM."
+   ],
+   "conta": "Il governo può rivendicare il calo degli arrivi, non un calo proporzionale del rischio.",
+   "analisi": "I minori non accompagnati scendono a 6.744 dai 12.142 di un anno prima. Ma il naufragio di Cala Maluk, 21 vittime recuperate al 23 dicembre, mostra che il rischio non cala con gli arrivi. Nel 2027 conteranno rimpatri, accordi e solidarietà europea.",
+   "numeri": [
+    "31.570 sbarchi al 24 dicembre 2026",
+    "65.906 nello stesso periodo del 2025",
+    "Calo del 52,1%",
+    "Minori non accompagnati 6.744, erano 12.142, vittime Cala Maluk 21"
+   ],
+   "verifica": "2 fonti aperte su dati Viminale, OIM e AFP, piccole differenze tra bollettini dichiarate",
+   "fonti": [
+    {
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/sbarchi-2026-numeri-rotte-governo/",
+     "orientamento": null
+    },
+    {
+     "nome": "Mediterranea24",
+     "url": "https://www.mediterranea24.it/lampedusa-21-vittime-meno-sbarchi-ma-cresce-il-rischio-di-morire-nel-mediterraneo/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "gesto": "cresce",
+    "chi": "nave",
+    "da": 65906,
+    "a": 31570,
+    "valori": true,
+    "unita": "sbarchi",
+    "idea": "Gli sbarchi scendono da 65.906 a 31.570.",
+    "descrizione": "Una nave e gli sbarchi in calo, in tono sobrio"
+   },
+   "sappiamo": "Le nazionalità principali includono Bangladesh con 6.670 arrivi secondo il bollettino citato.",
+   "non_sappiamo": "Se il calo reggerà nel 2027 o se le rotte si sposteranno ancora."
+  },
+  {
+   "filo": "tokyo",
+   "nome": "Tokyo",
+   "titolo": "Tokyo: prezzi al 3,1%, yen vicino a 162",
+   "stato": "Aggiornamento",
+   "cambiato": "L'inflazione della capitale sale dal 2,8% al 3,1% e anticipa il dato nazionale.",
+   "fatto": [
+    "I prezzi core di Tokyo salgono del 3,1% annuo a dicembre.",
+    "L'energia sale del 12,9% annuo, con elettricità e gas più cari.",
+    "Lo yen è vicino a 162 per dollaro e la Banca del Giappone è all'1,5%."
+   ],
+   "conta": "Tokyo anticipa il dato nazionale e costringe la banca centrale a stringere ancora.",
+   "analisi": "Tokyo anticipa il dato nazionale di circa tre settimane. La Banca del Giappone, all'1,5% dal 18 dicembre, si riunisce il 21 e 22 gennaio. Con tassi americani molto più alti, lo yen debole alimenta l'inflazione importata. Vicino a 162 cresce il rischio di intervento.",
+   "numeri": [
+    "Prezzi core di Tokyo più 3,1% annuo",
+    "Energia più 12,9% annuo",
+    "Banca del Giappone all'1,5%"
+   ],
+   "verifica": "2 fonti aperte sullo stesso dato ufficiale giapponese e sui mercati",
+   "fonti": [
+    {
+     "nome": "Harbor Post",
+     "url": "https://harborpostglobal.com/story/a0c81bu1pp",
+     "orientamento": null
+    },
+    {
+     "nome": "Market Desk Asia",
+     "url": "https://www.themarketdeskasia.com/articles/tokyo-core-inflation-3-1-percent-japanese-shares",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "cresce",
+    "chi": "moneta",
+    "da": 2.8,
+    "a": 3.1,
+    "valori": true,
+    "unita": "%",
+    "idea": "I prezzi di Tokyo salgono dal 2,8% al 3,1%.",
+    "descrizione": "Una moneta e i prezzi di Tokyo in salita"
+   },
+   "sappiamo": "La disoccupazione giapponese di novembre è al 2,5% secondo le fonti consultate.",
+   "non_sappiamo": "Se la Banca del Giappone alzerà ancora a gennaio o entro marzo."
+  },
+  {
+   "filo": "el-nino",
+   "nome": "El Niño",
+   "titolo": "El Niño: fiume record in Paraguay, Panama taglia",
+   "stato": "Nuovo",
+   "cambiato": "Lo stesso fenomeno porta alluvioni in Paraguay e siccità sul Canale di Panama.",
+   "fatto": [
+    "Il fiume Paraguay ad Asunción ha raggiunto 9,03 metri, sopra il record di 9,01 del 1983.",
+    "In Paraguay i morti di dicembre sono 28 e le famiglie colpite 45.600.",
+    "Dal 27 dicembre Panama riduce il pescaggio massimo a 49 piedi."
+   ],
+   "conta": "Alluvioni da una parte, carichi più leggeri e costi più alti dall'altra.",
+   "analisi": "Il Paraguay ha dichiarato catastrofe climatica per 120 giorni. A Panama novembre è stato il mese più secco nel record del Canale e i transiti restano 34 al giorno. Gli effetti di El Niño sono attesi almeno fino a marzo 2027 secondo le fonti consultate.",
+   "numeri": [
+    "Fiume Paraguay a 9,03 metri, record precedente 9,01 metri",
+    "28 morti e 45.600 famiglie colpite in Paraguay",
+    "Pescaggio Panama a 49 piedi dal 27 dicembre",
+    "Catastrofe climatica per 120 giorni in Paraguay"
+   ],
+   "verifica": "4 fonti aperte, AFP e Xinhua sul Paraguay, Canale di Panama e Argus sul pescaggio",
+   "fonti": [
+    {
+     "nome": "ABS-CBN",
+     "url": "https://www.abs-cbn.com/news/world/2026/12/26/el-ni-o-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount-1016?utm_source=chatgpt.com",
+     "orientamento": null,
+     "origine": "AFP"
+    },
+    {
+     "nome": "Lianhe Zaobao",
+     "url": "https://www.zaobao.com.sg/en/news/world/floods-kill-28-paraguay-el-nino-brings-persistent-heavy-rain",
+     "orientamento": null,
+     "origine": "Xinhua"
+    },
+    {
+     "nome": "Autoridad del Canal de Panamá",
+     "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Argus Media",
+     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2912701-panama-canal-to-cut-max-draft-on-el-nino-effects",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "tono": "sobrio",
+    "gesto": "supera",
+    "chi": "goccia",
+    "valore": 9.03,
+    "limite": 9.01,
+    "unita": "m",
+    "nome_limite": "Record del 1983",
+    "idea": "Il fiume Paraguay supera il record del 1983.",
+    "descrizione": "Una goccia sopra il livello record del fiume Paraguay"
+   },
+   "sappiamo": "Il Canale di Panama mantiene 34 transiti al giorno nonostante il taglio del pescaggio.",
+   "non_sappiamo": "Quanto dureranno alluvioni e siccità nelle due regioni colpite."
+  }
+ ],
+ "approfondimenti": [
+  {
+   "filo": "hubble-pianeta",
+   "nome": "Hubble",
+   "titolo": "Una stella ruba l'atmosfera al suo pianeta",
+   "fatto": [
+    "Hubble ha osservato idrogeno in fuga da un pianeta verso la sua stella.",
+    "Il flusso scorre a 100-400 chilometri al secondo, guidato dal campo magnetico.",
+    "Il pianeta orbita in 8 giorni a meno di 13 milioni di chilometri dalla stella."
+   ],
+   "conta": "È il primo esempio osservato di una stella che sifona l'atmosfera di un pianeta.",
+   "analisi": "Il pianeta è grande circa come Nettuno, a circa 140 anni luce da una stella giovane. La perdita stimata supera 4 masse terrestri per miliardo di anni, ma dovrebbe calare. Non è una foto diretta: è un'interpretazione di spettri e modelli da verificare su altri pianeti.",
+   "numeri": [
+    "Idrogeno a 100-400 chilometri al secondo",
+    "Orbita di 8 giorni",
+    "Circa 140 anni luce di distanza"
+   ],
+   "limiti": "Interpretazione da spettri ultravioletti e modelli, non immagine diretta del flusso.",
+   "verifica": "Fonte primaria NASA su studio pubblicato il 24 dicembre",
+   "fonti": [
+    {
+     "nome": "NASA",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "trasforma",
+    "chi": "pianeta",
+    "con": "satellite",
+    "nome_chi": "Pianeta",
+    "idea": "La stella tira via l'atmosfera del pianeta.",
+    "descrizione": "Un pianeta che perde atmosfera verso la sua stella"
+   }
+  },
+  {
+   "filo": "mit-idrogeno",
+   "nome": "MIT H2",
+   "titolo": "L'AI riduce l'usura per fare idrogeno verde",
+   "fatto": [
+    "Al MIT un sistema di intelligenza artificiale gestisce elettrolizzatori per idrogeno verde.",
+    "In esperimenti di 200 ore l'aumento di tensione è circa il 60% in meno.",
+    "La produzione stimata di idrogeno resta comparabile alla strategia solo costo."
+   ],
+   "conta": "Nessun nuovo hardware: solo software che decide quando spingere e quando riposare.",
+   "analisi": "Il sistema decide ogni 15 minuti usando anche i prezzi elettrici del Texas. In 200 ore l'usura cala di circa il 60% rispetto alla strategia solo costo. Limiti dichiarati: un dispositivo, prove brevi, nessuna garanzia industriale. Se regge, risparmia vita utile delle macchine.",
+   "numeri": [
+    "Esperimenti di 200 ore",
+    "Aumento di tensione circa il 60% in meno",
+    "Decisioni ogni 15 minuti"
+   ],
+   "limiti": "Prove di 200 ore su un tipo di elettrolizzatore: non è ancora una prova industriale.",
+   "verifica": "Fonte primaria MIT su studio del 22 dicembre",
+   "fonti": [
+    {
+     "nome": "MIT News",
+     "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "quota",
+    "chi": "batteria",
+    "n": 60,
+    "su": 100,
+    "resto": true,
+    "nome_chi": "Usura in meno",
+    "idea": "Sessanta parti su cento di usura in meno.",
+    "descrizione": "Una batteria e sessanta parti su cento di usura risparmiata"
+   }
+  }
+ ],
+ "blindspot": {
+  "filo": "ai-medici",
+  "testo": "Tra le 2 fonti consultate nessuna è una verifica sperimentale indipendente: entrambe derivano dallo stesso studio su Science. Leggila con questo limite in mente."
+ }
 }
