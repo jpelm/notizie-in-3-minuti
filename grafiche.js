@@ -121,7 +121,7 @@ const SINONIMI={nave:'petroliera|traghetto|barca|porto|mercantile|cargo|marina',
 const SIN=Object.entries(SINONIMI).map(([k,v])=>[k,new RegExp('(^|[^a-zà-ù])('+k.replace('_',' ')+'|'+v+')','i')]);
 const oggettoPer=t=>OGG[t]?t:(SIN.find(([,r])=>r.test(t||''))||[])[0];
 const seme=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}};
-const fmt=(v,u='')=>(Math.abs(v)>=1e4||Number.isInteger(v)?v.toLocaleString('it-IT'):num(v,dec(v)))+u;
+const fmt=(v,u='')=>(Math.abs(v)>=1e4||Number.isInteger(v)?v.toLocaleString('it-IT',{useGrouping:'always'}):num(v,dec(v)))+(/^[a-zà-ú]/i.test(u)?' ':'')+u;
 /* un protagonista: oggetto del catalogo, sinonimo, oppure {d:'tracciato'} disegnato per la notizia */
 const ente=(x,p)=>x&&x.d?{cosa:'tracciato',d:x.d,...p}:oggettoPer(x)?{cosa:oggettoPer(x),...p}:{cosa:'cerchio',...p,misura:(p.misura||80)*.8};
 /* celle piu grandi possibile, ma a parita quasi di misura vincono le righe complete */
