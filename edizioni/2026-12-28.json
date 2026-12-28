@@ -1,0 +1,1215 @@
+{
+ "data": "2026-12-28",
+ "apertura": {
+  "titolo": "Ucraina con missili propri, Serbia agli studenti",
+  "frasi": [
+   "Sono le due cose da sapere subito.",
+   "Poi: Libano, Sudan, Cuba e la manovra al voto domani."
+  ]
+ },
+ "da_raccontare": [
+  "L'Ucraina dice di aver colpito una fabbrica russa con soli missili ucraini, per la prima volta.",
+  "In Serbia il candidato degli studenti ha vinto la presidenza con circa l'85 per cento dei voti, ma ha votato solo un terzo degli elettori.",
+  "La manovra italiana arriva oggi in Aula al Senato e domani va al voto finale, senza modifiche attese."
+ ],
+ "storie": [
+  {
+   "filo": "ucraina-missili",
+   "nome": "Ucraina",
+   "titolo": "Ucraina colpisce in Russia con missili propri",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri Kyiv era senza riscaldamento. Oggi rivendica il primo attacco in Russia con soli missili ucraini.",
+   "fatto": [
+    "Domenica gli attacchi russi hanno ucciso almeno 13 persone in Ucraina.",
+    "Nella notte un attacco russo a Zaporizhzhia ha ucciso altre 3 persone, secondo funzionari regionali.",
+    "Zelensky dice che Kyiv ha colpito una fabbrica russa con soli missili ucraini, per la prima volta."
+   ],
+   "conta": "Kyiv mostra una capacità nuova, mentre gli attacchi russi riprendono.",
+   "analisi": "Il punto nuovo non è solo il bersaglio. È il mezzo dichiarato da Kyiv: missili da crociera e balistici ucraini usati insieme contro una fabbrica di componenti per missili russi. Reuters non ha verificato il video dei lanci. Il governatore russo conferma missili su Karachev, con 3 feriti e danni alle case, ma non parla della fabbrica. Quindi il primato resta una rivendicazione ucraina, sostenuta in parte dal luogo colpito. Intanto i morti di domenica e della notte dicono che la pausa natalizia è finita davvero. La prossima tregua prevista comincia il 31 dicembre. Se regge, sarà un segnale. Se cade, la guerra aerea resta la norma.",
+   "numeri": [
+    "Almeno 13 morti domenica in Ucraina, secondo funzionari locali",
+    "3 morti nella notte a Zaporizhzhia, secondo funzionari regionali",
+    "Oltre 1.750 droni russi in una settimana, secondo Zelensky, tregua di Natale compresa",
+    "3 feriti a Karachev, in Russia, secondo il governatore"
+   ],
+   "verifica": "5 fonti aperte. Il primato è rivendicato da Zelensky e non verificato in modo indipendente",
+   "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "NAMPA",
+     "url": "https://www.nampa.org/text/23099730",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/94061",
+     "orientamento": null
+    },
+    {
+     "nome": "Defence Blog",
+     "url": "https://defence-blog.com/ukraine-says-its-own-ballistic-missiles-hit-plant-in-russia/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "arriva",
+    "chi": "missile",
+    "idea": "Un missile ucraino arriva su una fabbrica russa.",
+    "descrizione": "Un missile arriva verso una fabbrica, in tono sobrio",
+    "con": "fabbrica",
+    "nome_chi": "Missili ucraini",
+    "nome_con": "Fabbrica russa",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il governatore di Bryansk conferma missili su Karachev e danni a edifici civili.",
+   "non_sappiamo": "Se la fabbrica Elektrodetal è stata danneggiata e quanto. Nessuna fonte aperta lo conferma.",
+   "per_te": [
+    "Per l'Europa Kyiv dipende meno dalle armi occidentali per colpire lontano."
+   ],
+   "guardare": {
+    "testo": "La tregua dal 31 dicembre al 2 gennaio.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "Zelensky nomina quattro tipi di missile ucraino. Due sono da crociera e due sono balistici.",
+    "Il bilancio di domenica si scompone così. Quattro morti nel Donetsk, quattro a Kharkiv e uno ciascuno in cinque altre zone.",
+    "Zelensky conta oltre 1.750 droni russi in una settimana. Il conto comprende anche la tregua di Natale di 48 ore."
+   ]
+  },
+  {
+   "filo": "serbia",
+   "nome": "Serbia",
+   "titolo": "Serbia: vince Saicic, vota solo un terzo",
+   "stato": "Nuovo",
+   "cambiato": "Gli studenti hanno vinto il Parlamento a ottobre. Ora vincono anche la presidenza.",
+   "fatto": [
+    "Radomir Saicic ha vinto le presidenziali serbe al primo turno, dati preliminari ufficiali.",
+    "Ha preso l'84,75 per cento dei voti, con il 98,5 per cento dei seggi scrutinati.",
+    "L'affluenza è stata circa il 33,2 per cento, cioè 33 elettori su 100, secondo CRTA."
+   ],
+   "conta": "Gli studenti hanno Parlamento e presidenza, ma due elettori su tre a casa.",
+   "analisi": "Il risultato è netto e insieme fragile. Saicic supera di molto la metà dei voti e non serve il ballottaggio. Però l'affluenza crolla rispetto a ottobre, quando votò circa il 69 per cento alle parlamentari. La differenza si spiega anche con il boicottaggio del partito di Vucic, che non ha presentato un candidato. Restano tre candidati in tutto, il campo più piccolo da quasi 25 anni. Il presidente ha poteri limitati, ma nomina il premier e comanda le forze armate. La prova vera sarà il governo degli studenti, atteso a metà gennaio. Dovrà governare anche per chi non ha votato.",
+   "numeri": [
+    "84,75 per cento a Saicic, dati preliminari ufficiali sul 98,5 per cento dei seggi",
+    "33,2 per cento di affluenza stimata da CRTA, la più bassa per una presidenziale serba dal 1990",
+    "Circa 69 per cento di affluenza alle parlamentari di ottobre",
+    "8,5 per cento a Ivica Dacic e 4,19 per cento a Bogoljub Karic",
+    "3 candidati, campo più piccolo da quasi 25 anni"
+   ],
+   "verifica": "3 fonti aperte. Conteggi diversi per tempi e campioni, tutti con Saicic sopra l'80 per cento",
+   "fonti": [
+    {
+     "nome": "BusinessWorld",
+     "url": "https://bworldonline.com/world/2026/12/28/803463/serbias-saicic-wins-presidential-vote/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "quota",
+    "chi": "persona",
+    "idea": "Solo 33 elettori su 100 vanno a votare.",
+    "descrizione": "Cento persone, con la parte che non ha votato in arancio",
+    "n": 33,
+    "su": 100,
+    "resto": true,
+    "numero": "33,2%",
+    "testo": "affluenza"
+   },
+   "sappiamo": "Non serve il ballottaggio. Saicic è molto sopra la metà dei voti.",
+   "non_sappiamo": "Il risultato finale ufficiale e la data del giuramento.",
+   "per_te": [
+    "Per i Balcani cambia il governo di un Paese candidato all'Unione europea."
+   ],
+   "guardare": {
+    "testo": "Il governo degli studenti, a metà gennaio.",
+    "data": null
+   },
+   "dettagli": [
+    "Saicic ha 65 anni e insegna chimica. Lo sostiene la lista nata dal movimento studentesco.",
+    "La campagna è stata segnata dall'esplosione del 12 dicembre in una fabbrica di munizioni. Sono morte almeno 20 persone.",
+    "I tre conteggi differiscono perché contano seggi e campioni diversi. Il vincitore non cambia in nessuno dei tre."
+   ]
+  },
+  {
+   "filo": "libano",
+   "nome": "Libano",
+   "titolo": "Israele colpisce ancora il Libano, nella Bekaa",
+   "stato": "Aggiornamento",
+   "cambiato": "Sabato Israele ha ucciso il capo militare di Hezbollah. Domenica ha colpito ancora, più a est.",
+   "fatto": [
+    "Israele ha colpito domenica la valle della Bekaa, nel Libano orientale.",
+    "Reuters conta due raid su un edificio a Nabi Chit e 21 raid sulle alture di Shaara.",
+    "Hezbollah ha confermato la morte del suo capo militare, colpito sabato vicino a Beirut."
+   ],
+   "conta": "Il cessate il fuoco regge sulla carta, Israele colpisce la ricostruzione di Hezbollah.",
+   "analisi": "La novità è la geografia. Dopo il colpo vicino a Beirut, Israele torna nella Bekaa e ordina un'evacuazione per la prima volta da settembre. Dice di aver colpito depositi e un sito usato in passato per produrre missili. Il presidente libanese parla di escalation pericolosa e di violazione della sovranità. Per i raid di domenica risultano due feriti della protezione civile. Nessuna fonte aperta riporta morti. Il nodo è politico. Beirut deve disarmare Hezbollah secondo l'intesa di giugno. Hezbollah protesta contro il governo e ha bloccato le strade dell'aeroporto. Israele dice che la ricostruzione militare continua. Ogni raid rende più difficile il disarmo negoziato.",
+   "numeri": [
+    "21 raid sulle alture di Shaara, secondo fonti di sicurezza e testimoni",
+    "Evacuazione di almeno 300 metri intorno all'edificio colpito a Nabi Chit",
+    "Oltre 30 voli cancellati domenica per le proteste all'aeroporto di Beirut"
+   ],
+   "verifica": "5 fonti aperte. Il conto dei raid viene da Reuters, gli obiettivi militari sono la versione israeliana",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Star Advertiser",
+     "url": "https://www.staradvertiser.com/2026/12/27/breaking-news/israel-launches-strikes-on-eastern-lebanon-hezbollah-military-commander-killed/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Pakistan Today",
+     "url": "https://www.pakistantoday.com.pk/2026/12/27/israel-pounds-hezbollah-stronghold-in-lebanon-signals-wider-military-escalation",
+     "orientamento": null
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "gesto": "arriva",
+    "chi": "aereo",
+    "con": "casa",
+    "nome_chi": "Raid israeliani",
+    "nome_con": "Bekaa",
+    "numero": "21",
+    "testo": "raid a Shaara",
+    "idea": "Gli aerei arrivano ancora sulla Bekaa.",
+    "descrizione": "Un aereo arriva verso una casa nella Bekaa, in tono sobrio"
+   },
+   "sappiamo": "Israele dice di voler impedire a Hezbollah di ricostruire la produzione di missili.",
+   "non_sappiamo": "Il bilancio completo dei raid di domenica. Per ora risultano due feriti.",
+   "per_te": [
+    "Per il Mediterraneo orientale sale il rischio di una nuova guerra."
+   ],
+   "guardare": {
+    "testo": "La risposta di Hezbollah e la ripresa delle proteste all'aeroporto.",
+    "data": null
+   },
+   "dettagli": [
+    "Il capo militare ucciso sabato si chiamava Bilal Abu Issa secondo Israele. Hezbollah lo ha annunciato con un altro nome, Mohammad Ali Sharaf, detto Abu Issa.",
+    "Con lui sono morte altre due persone, secondo il ministero della Salute libanese.",
+    "Un funzionario militare israeliano dice che gli Stati Uniti erano informati prima del colpo di sabato."
+   ]
+  },
+  {
+   "filo": "sudan",
+   "nome": "Sudan",
+   "titolo": "Sudan: Etiopia dichiarata Stato aggressore",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri Khartoum accusava l'Etiopia. Domenica l'ha dichiarata Stato aggressore.",
+   "fatto": [
+    "Il Sudan ha dichiarato l'Etiopia Stato aggressore e ha richiamato il suo ambasciatore.",
+    "Khartoum dice che i ribelli hanno attaccato Gallabat partendo dal territorio etiopico.",
+    "L'Etiopia nega e chiede un cessate il fuoco."
+   ],
+   "conta": "Una guerra civile rischia di diventare guerra tra Stati.",
+   "analisi": "Il passaggio è formale e grave. Non è una dichiarazione di guerra, ma porta la crisi al Consiglio di sicurezza delle Nazioni Unite, atteso oggi, e all'Unione africana. Il fatto sul campo resta contestato. L'esercito sudanese dice di aver respinto l'attacco del 25 dicembre. La parte legata ai ribelli dice di aver preso Gallabat. Nessuna versione è verificata in modo indipendente. Intanto la gente fugge. L'Organizzazione internazionale per le migrazioni conta 4.975 persone fuggite da Gallabat solo il 25 dicembre. Il totale più largo supera 6.000 persone al 27 dicembre e comprende le zone intorno a Gallabat. Gedaref era un rifugio e un granaio. Ora è un fronte.",
+   "numeri": [
+    "4.975 persone fuggite da Gallabat il solo 25 dicembre",
+    "Oltre 6.000 sfollati nelle zone di Gallabat al 27 dicembre, totale più largo del primo",
+    "Confine tra Sudan ed Etiopia di quasi 750 chilometri"
+   ],
+   "verifica": "3 fonti aperte. Le prove annunciate da Khartoum non sono state mostrate in pubblico",
+   "fonti": [
+    {
+     "nome": "Addis Standard",
+     "url": "https://addisstandard.com/news-alert-sudan-declares-ethiopia-aggressor-state-urges-un-au-action-over-border-attacks/",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Daily News Egypt",
+     "url": "https://africa.dailynewsegypt.com/sudan-gallabat-displacement/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "idea": "Migliaia di persone lasciano Gallabat.",
+    "descrizione": "Una persona si allontana da una casa, in tono sobrio",
+    "numero": "4.975",
+    "testo": "fuggiti in un giorno",
+    "elementi": [
+     {
+      "cosa": "casa",
+      "x": 300,
+      "y": 130,
+      "misura": 90,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 150,
+      "y": 140,
+      "misura": 70,
+      "colore": "arancio",
+      "da": {
+       "x": 260
+      },
+      "quando": [
+       0,
+       0.4
+      ]
+     }
+    ]
+   },
+   "sappiamo": "Il valico di Gallabat è chiuso a tempo indeterminato, secondo le fonti consultate.",
+   "non_sappiamo": "Chi controlla Gallabat e quali prove ha Khartoum contro l'Etiopia.",
+   "per_te": [
+    "Per il Corno d'Africa si apre un fronte nuovo, con più sfollati."
+   ],
+   "guardare": {
+    "testo": "Il Consiglio di sicurezza si riunisce oggi, su richiesta del Sudan.",
+    "data": "2026-12-28"
+   },
+   "dettagli": [
+    "La guerra in Sudan dura dall'aprile 2023. Da una parte c'è l'esercito, dall'altra le Forze di supporto rapido.",
+    "Gli Stati Uniti dicono che il 25 dicembre ci sono stati attacchi da oltre confine. Non nominano l'Etiopia in quel passaggio.",
+    "L'Etiopia dice che impedirà a chiunque di usare il suo territorio per attaccare il Sudan."
+   ]
+  },
+  {
+   "filo": "cuba",
+   "nome": "Cuba",
+   "titolo": "Cuba, il Congresso frena Trump",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri gli aerei cisterna in Florida. Oggi Trump parla di liberare Cuba e il Congresso lo avverte.",
+   "fatto": [
+    "Trump ha detto domenica che gli Stati Uniti hanno una occasione per liberare Cuba.",
+    "Democratici e alcuni repubblicani avvertono che un attacco senza il Congresso sarebbe illegale.",
+    "I Paesi dei Caraibi offrono una mediazione. Il Messico chiede diplomazia."
+   ],
+   "conta": "La pressione su Cuba sale e a Washington cresce il freno interno.",
+   "analisi": "Trump accusa Cuba di costruire missili e droni. Non annuncia un attacco e dice che deciderà nelle prossime settimane. Il presidente cubano risponde che Cuba difenderà la sua sovranità. Nel mezzo ci sono i segnali militari già noti: una nave vicino alla costa ed esercitazioni nei Caraibi. Il fatto nuovo è politico. Più di una dozzina di democratici e alcuni repubblicani dicono la stessa cosa: serve il Congresso. Dal 3 gennaio i democratici controlleranno il Congresso. Questo rende un attacco più difficile da sostenere in casa. Fuori, i Caraibi chiedono moderazione e offrono di mediare. La partita si gioca tra minaccia, sanzioni e diplomazia. Nessuna fonte aperta annuncia un ordine di attacco.",
+   "numeri": [
+    "15 Paesi nella Comunità dei Caraibi che offre la mediazione",
+    "3 gennaio, il giorno in cui i democratici prendono il controllo del Congresso"
+   ],
+   "verifica": "3 fonti aperte. Le accuse sui missili cubani sono di Trump, senza prove mostrate",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "blocca",
+    "chi": "aereo",
+    "idea": "Il Congresso frena un possibile attacco a Cuba.",
+    "descrizione": "Un aereo fermato da una istituzione",
+    "con": "istituzione",
+    "nome_chi": "Attacco possibile",
+    "nome_con": "Congresso USA"
+   },
+   "sappiamo": "Nessun attacco è stato annunciato. Le posizioni dei parlamentari sono pubbliche.",
+   "non_sappiamo": "Che cosa deciderà Trump e su quali prove. Non ha mostrato quelle sui missili.",
+   "per_te": [
+    "Per le imprese conta il rischio su energia e rotte nei Caraibi."
+   ],
+   "guardare": {
+    "testo": "Il nuovo Congresso dal 3 gennaio e la risposta di Washington alla mediazione.",
+    "data": "2027-01-03"
+   },
+   "dettagli": [
+    "Il repubblicano Rand Paul chiede di non iniziare una nuova guerra. Il democratico Hakeem Jeffries parla di guerra di aggressione.",
+    "La Comunità dei Caraibi non è unita. Guyana e Trinidad e Tobago si sono distinte dalla dichiarazione comune.",
+    "Il Messico ripete il rifiuto della minaccia e dell'uso della forza contro Cuba."
+   ]
+  },
+  {
+   "filo": "manovra",
+   "nome": "Manovra",
+   "titolo": "Manovra in Aula oggi, voto finale domani",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri la commissione ha licenziato il testo senza mandato al relatore. Oggi Aula, domani voto.",
+   "fatto": [
+    "La commissione Bilancio del Senato ha licenziato la manovra domenica sera, senza mandato al relatore.",
+    "Oggi alle 15 il testo arriva in Aula. Domani fiducia e voto finale.",
+    "Le opposizioni hanno presentato 1.252 emendamenti. La maggioranza non chiede modifiche."
+   ],
+   "conta": "Le regole per il 2027 si chiudono senza cambi al Senato.",
+   "analisi": "Il percorso è stretto e già scritto. La Camera ha approvato il testo il 22 dicembre con 210 sì e 139 no. Al Senato ogni modifica rimanderebbe la legge alla Camera, a pochi giorni dal termine del 31 dicembre. Per questo la manovra è detta blindata. Gli emendamenti sono molti, 1.252 in tutto, compresi i 18 unitari delle opposizioni già presentati alla Camera. Ma il voto che conta è la fiducia di domani. Se il Senato approva senza cambi, le misure partono dal 1 gennaio 2027. Restano le domande pratiche: quali misure chiedono una domanda e quali arrivano da sole. Lì si vedrà l'effetto su stipendi, partite Iva e pensioni.",
+   "numeri": [
+    "1.252 emendamenti delle opposizioni, compresi i 18 unitari",
+    "210 sì e 139 no alla Camera il 22 dicembre",
+    "Manovra da circa 26 miliardi di euro",
+    "Tassazione al 5 per cento sugli aumenti da rinnovi contrattuali, secondo la maggioranza"
+   ],
+   "verifica": "2 fonti aperte di agenzia, concordi. AGI è aggiornata a stamattina",
+   "fonti": [
+    {
+     "nome": "Vivere",
+     "url": "https://www.vivere.it/2026/12/27/manovra-arriva-in-senato-per-ok-finale-opposizioni-ripropongono-i-18-emendamenti-unitari/239535/",
+     "orientamento": "Neutrale",
+     "origine": "Adnkronos"
+    },
+    {
+     "nome": "AGI",
+     "url": "https://www.agi.it/politica/news/2026-12-28/legge-bilancio-fiducia-marted--40678225/",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "scadenza",
+    "chi": "documento",
+    "n": 1,
+    "numero": "1",
+    "testo": "giorno al voto finale",
+    "idea": "Un giorno al voto finale della manovra.",
+    "descrizione": "Un documento con il conto alla rovescia del voto"
+   },
+   "sappiamo": "Il calendario è confermato. Aula oggi, fiducia e voto finale domani.",
+   "non_sappiamo": "Se qualche emendamento passerà contro le attese. Le fonti dicono di no.",
+   "per_te": [
+    "Per partite Iva e imprese le misure diventano certe dopo domani."
+   ],
+   "guardare": {
+    "testo": "La fiducia al Senato domani, martedì 29 dicembre.",
+    "data": "2026-12-29"
+   },
+   "dettagli": [
+    "La soglia del regime forfettario sale a 100.000 euro, secondo il senatore Melchiorre di Fratelli d'Italia.",
+    "Le opposizioni chiamano la manovra un fallimento e un bilancio che è il nulla.",
+    "Domani si riunisce anche il Consiglio dei ministri. È atteso il decreto sulle armi a Kyiv."
+   ]
+  }
+ ],
+ "altre": [
+  {
+   "filo": "yemen-taiz",
+   "nome": "Yemen",
+   "titolo": "Taiz: 18 morti al mercato, versioni opposte",
+   "stato": "Aggiornamento",
+   "cambiato": "Il bilancio sale da 11 a 18 morti. La responsabilità resta contestata.",
+   "fatto": [
+    "Gli Houthi dicono che un raid saudita ha ucciso 18 persone in un mercato di Taiz, con 21 feriti.",
+    "Le forze del governo yemenita dicono che sul mercato è caduto un missile degli Houthi.",
+    "La coalizione saudita non ha commentato il raid in modo diretto."
+   ],
+   "conta": "Taiz è assediata e il mercato diventa il centro di due versioni opposte.",
+   "analisi": "Il numero viene da una parte in guerra. La televisione degli Houthi prima ha detto 11 morti, poi 18, con bilancio provvisorio. Il governo riconosciuto non dà un bilancio e accusa gli Houthi di aver lanciato 14 missili balistici su Taiz in 24 ore. Senza una fonte indipendente sul posto, responsabilità e bilancio restano da verificare.",
+   "numeri": [
+    "18 morti e 21 feriti, bilancio provvisorio degli Houthi",
+    "11 morti nel primo bilancio della stessa televisione",
+    "14 missili balistici su Taiz in 24 ore, secondo il governo yemenita"
+   ],
+   "verifica": "2 fonti aperte di agenzia. Bilancio e responsabilità non verificati in modo indipendente",
+   "fonti": [
+    {
+     "nome": "NAMPA",
+     "url": "https://www.nampa.org/text/23099550",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "gesto": "scontro",
+    "chi": "persona",
+    "con": "persona",
+    "nome_chi": "Houthi",
+    "nome_con": "Governo",
+    "numero": "18",
+    "testo": "morti al mercato",
+    "idea": "Due versioni si scontrano sul mercato di Taiz.",
+    "descrizione": "Due persone contrapposte, in tono sobrio"
+   },
+   "sappiamo": "Entrambe le parti dicono che il mercato è stato colpito domenica.",
+   "non_sappiamo": "Chi ha colpito il mercato e il bilancio da una fonte non di parte."
+  },
+  {
+   "filo": "gaza",
+   "nome": "Gaza",
+   "titolo": "Gaza: 4 morti domenica, tra loro una bambina",
+   "stato": "Da verificare",
+   "cambiato": "Nuovi morti nel cessate il fuoco. Israele dice di stare verificando.",
+   "fatto": [
+    "La Difesa civile di Gaza conta 4 morti domenica, tra loro una bambina di 11 anni.",
+    "Due persone sono morte in attacchi con droni nel nord. Una quarta è morta a Khan Younis.",
+    "L'esercito israeliano dice all'agenzia AFP che sta verificando le informazioni."
+   ],
+   "conta": "Il cessate il fuoco di ottobre 2025 convive con morti quasi ogni giorno.",
+   "analisi": "La fonte dei morti è la Difesa civile, che opera sotto l'autorità di Hamas. Va attribuita, non data come verifica indipendente. Il totale più largo aiuta a capire il ritmo. L'agenzia AFP conta almeno 84 palestinesi uccisi da quando il governo di Eisenkot è in carica, dal 10 dicembre, su dati del ministero della Salute di Gaza. Non è chiaro se i 4 di domenica siano già dentro quel totale.",
+   "numeri": [
+    "4 morti domenica secondo la Difesa civile",
+    "Bambina di 11 anni uccisa a est di Deir al-Balah, secondo la Difesa civile",
+    "Almeno 84 morti dal 10 dicembre, conteggio AFP su dati del ministero della Salute di Gaza"
+   ],
+   "verifica": "1 fonte aperta di agenzia, con origine nella Difesa civile. Israele non conferma",
+   "fonti": [
+    {
+     "nome": "The News International",
+     "url": "https://www.thenews.pk/print/1457015-young-girl-among-four-killed-in-israeli-strikes-on-gaza",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "carta",
+    "numero": "4",
+    "testo": "morti domenica a Gaza",
+    "descrizione": "Il numero dei morti di domenica, in tono sobrio",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il giorno prima Israele dice di aver ucciso un alto ufficiale di Hamas a Gaza City.",
+   "non_sappiamo": "L'esito della verifica israeliana sugli episodi di domenica."
+  },
+  {
+   "filo": "iran-nucleare",
+   "nome": "Iran",
+   "titolo": "Iran: uranio non si sposta, lettera USA senza risposta",
+   "stato": "Nuovo",
+   "cambiato": "Teheran chiude sul trasferimento dell'uranio e non risponde alla lettera americana.",
+   "fatto": [
+    "Il capo del nucleare iraniano dice che il lavoro continuerà più forte di prima.",
+    "Dice anche che trasferire l'uranio arricchito all'estero non è sul tavolo.",
+    "Una lettera americana del 5 dicembre chiedeva colloqui diretti. Teheran non ha risposto."
+   ],
+   "conta": "Si chiude la via più semplice per ridurre il rischio nucleare.",
+   "analisi": "La dichiarazione prova che Teheran lo ha detto, non lo stato reale del programma. Tre impianti di arricchimento sono stati distrutti o gravemente danneggiati, secondo funzionari iraniani e l'agenzia atomica internazionale. Resta ignoto quanto uranio arricchito sopravviva. La stima prima degli attacchi di giugno 2025 era 440,9 chili al 60 per cento. La lettera di Vance e Bessent chiedeva contatto diretto entro pochi giorni, senza mediatori.",
+   "numeri": [
+    "440,9 chili di uranio al 60 per cento stimati prima degli attacchi di giugno 2025",
+    "3 impianti di arricchimento distrutti o gravemente danneggiati",
+    "Lettera americana datata 5 dicembre, consegnata intorno al 10 dicembre secondo le ricostruzioni"
+   ],
+   "verifica": "3 fonti aperte. La lettera ha una sola origine, Axios, che ne ha visto una copia",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
+     "orientamento": "Destra",
+     "origine": "Axios"
+    },
+    {
+     "nome": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911778",
+     "orientamento": null,
+     "origine": "Axios"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "blocca",
+    "chi": "documento",
+    "con": "lucchetto",
+    "nome_chi": "Trasferimento",
+    "nome_con": "Teheran",
+    "idea": "Teheran blocca il trasferimento dell'uranio.",
+    "descrizione": "Un documento fermato da un lucchetto"
+   },
+   "sappiamo": "La Russia aveva offerto in passato di rimuovere l'uranio dall'Iran.",
+   "non_sappiamo": "Quanto uranio arricchito resta e dove si trova."
+  },
+  {
+   "filo": "chip-usa-cina",
+   "nome": "Chip",
+   "titolo": "Chip: Trump non firma, la legge passa lo stesso",
+   "stato": "Aggiornamento",
+   "cambiato": "Ieri Trump doveva firmare. Domenica dice che non firmerà, ma lascia passare la legge.",
+   "fatto": [
+    "Trump non firmerà la legge che limita i chip avanzati verso la Cina.",
+    "La legge diventerà valida il 1 gennaio senza la sua firma, secondo l'agenzia AP.",
+    "La Cina ha chiuso due indagini sulle barriere commerciali americane, senza pubblicare gli esiti."
+   ],
+   "conta": "Washington stringe sui chip. Pechino tiene pronta una risposta.",
+   "analisi": "Il Congresso ha approvato la legge all'unanimità. Trump la chiama inutile e pericolosa per il rapporto con la Cina, ma non la blocca con un veto. La legge rende più difficile vendere i chip più avanzati a Cina, Cuba, Iran, Russia e Corea del Nord. Chiede anche sistemi per verificare dove finiscono i chip. Pechino ha promesso contromisure e intanto chiude le sue indagini commerciali senza mostrarle.",
+   "numeri": [
+    "1 gennaio, data in cui la legge diventa valida secondo AP",
+    "2 indagini cinesi chiuse senza esiti pubblicati",
+    "Tregua commerciale estesa fino al 10 luglio"
+   ],
+   "verifica": "4 fonti aperte concordi. La data del 1 gennaio è confermata",
+   "fonti": [
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "WVLT",
+     "url": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "PBS / Associated Press",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "blocca",
+    "chi": "chip",
+    "idea": "La legge ferma i chip più avanzati verso la Cina.",
+    "descrizione": "Un chip fermato da una istituzione",
+    "con": "istituzione",
+    "nome_chi": "Chip avanzati",
+    "nome_con": "Legge USA"
+   },
+   "sappiamo": "Trump dice che la Cina accelererà la sua produzione di chip.",
+   "non_sappiamo": "Quali contromisure sceglierà Pechino e quando le annuncerà."
+  },
+  {
+   "filo": "sk-hynix",
+   "nome": "Memoria AI",
+   "titolo": "SK hynix produce la memoria HBM4E a 8 strati",
+   "stato": "Nuovo",
+   "cambiato": "La produzione parte in anticipo, ma con lo stack più piccolo.",
+   "fatto": [
+    "SK hynix dice di aver iniziato la produzione di massa della memoria HBM4E a 8 strati.",
+    "Ogni stack tiene 32 gigabyte e va oltre 16 gigabit al secondo per piedino, secondo l'azienda.",
+    "Le prime unità servono ai clienti per le prove di qualificazione."
+   ],
+   "conta": "La memoria decide tempi e costi dei sistemi di intelligenza artificiale.",
+   "analisi": "Il fatto nuovo non è il primato assoluto. Samsung aveva già spedito campioni a 12 strati a maggio e SK hynix a giugno. La novità è la produzione dichiarata della versione a 8 strati, scelta perché i clienti la chiedono di più. Produzione non vuol dire consegne in volume. I clienti non sono nominati e le date di consegna non ci sono.",
+   "numeri": [
+    "32 gigabyte per stack a 8 strati",
+    "Oltre 16 gigabit al secondo per piedino, secondo SK hynix",
+    "Efficienza migliore di oltre il 20 per cento rispetto alla generazione prima, secondo l'azienda",
+    "48 gigabyte per la versione a 12 strati campionata a giugno"
+   ],
+   "verifica": "2 fonti aperte. Dati tecnici dell'azienda, senza prove indipendenti",
+   "fonti": [
+    {
+     "nome": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+     "orientamento": null
+    },
+    {
+     "nome": "SiliconPost",
+     "url": "https://siliconpost.tech/articles/sk-hynix-hbm4e-mass-production-8-high/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "quota",
+    "chi": "chip",
+    "idea": "Otto strati su dodici bastano per partire.",
+    "descrizione": "Otto parti accese su dodici",
+    "n": 8,
+    "su": 12,
+    "numero": "32 GB",
+    "testo": "a 8 strati"
+   },
+   "sappiamo": "SK hynix non nomina clienti, volumi o prezzi della nuova memoria.",
+   "non_sappiamo": "Se le prove dei clienti andranno bene e quando partiranno le consegne grandi."
+  },
+  {
+   "filo": "spagna",
+   "nome": "Spagna",
+   "titolo": "Spagna: il re consulta i partiti, Feijóo in attesa",
+   "stato": "Nuovo",
+   "cambiato": "Oggi e domani le consultazioni al palazzo reale. Il programma di governo non è chiuso.",
+   "fatto": [
+    "Il re Felipe VI riceve i partiti oggi e domani per proporre un candidato premier.",
+    "Il Partito popolare ha 132 seggi e Vox ne ha 52. Insieme fanno 184 seggi su 350.",
+    "Vox promette i voti per Feijóo. Non è deciso se entrerà nel governo."
+   ],
+   "conta": "La Spagna ha una maggioranza. Manca ancora la formula di governo.",
+   "analisi": "Il conto si spiega così. Partito popolare e Vox fanno 184 seggi. Con i 2 seggi della lista congiunta con i navarresi si arriva a 186. La maggioranza assoluta è 176. Quindi i voti per l'investitura ci sono già sulla carta. Il problema è il programma. Le parti arrivano dal re senza un patto chiuso e la decisione di Vox sul governo è rimandata a gennaio.",
+   "numeri": [
+    "132 seggi al Partito popolare e 52 a Vox, totale 184 su 350",
+    "186 seggi con i 2 della lista congiunta navarrese",
+    "176 seggi per la maggioranza assoluta"
+   ],
+   "verifica": "3 fonti spagnole concordi. Il totale 186 comprende i 2 seggi navarresi, il 184 no",
+   "fonti": [
+    {
+     "nome": "El Español",
+     "url": "https://www.elespanol.com/espana/politica/20261223/felipe-vi-celebrara-lunes-martes-diciembre-ronda-consultas-partidos-cara-investidura/1003744506034_0.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/23/el-rey-inicia-este-lunes-28-su-ronda-de-consultas-para-preparar-la-investidura-de-feijoo-a-presidente-del-gobierno/",
+     "orientamento": null
+    },
+    {
+     "nome": "Estrella Digital",
+     "url": "https://www.estrelladigital.es/espana/ronda-consultas-rey-orden-partidos-feijoo-ultimo-martes-29-diciembre/20261225123000455657.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "quota",
+    "chi": "istituzione",
+    "idea": "La maggioranza c'è già nei numeri del Parlamento.",
+    "descrizione": "Centottantasei seggi accesi su trecentocinquanta",
+    "n": 186,
+    "su": 350,
+    "numero": "186",
+    "testo": "seggi su 350"
+   },
+   "sappiamo": "Domani il re vede Vox, i socialisti e per ultimo Feijóo.",
+   "non_sappiamo": "Se Vox entrerà nel governo o lo sosterrà da fuori."
+  },
+  {
+   "filo": "camerun",
+   "nome": "Camerun",
+   "titolo": "Camerun: 21 morti nella calca prima del concerto",
+   "stato": "Nuovo",
+   "cambiato": "Il bilancio provvisorio sale a 21 morti. L'inchiesta è aperta.",
+   "fatto": [
+    "Almeno 21 persone sono morte sabato sera nella calca all'ingresso di uno stadio a Yaoundé.",
+    "I feriti sono 31, secondo il bilancio provvisorio del governo.",
+    "Il concerto del rapper Tiakola non si è tenuto."
+   ],
+   "conta": "La sicurezza dei grandi eventi in Camerun torna sotto accusa.",
+   "analisi": "La prima cifra della televisione pubblica era almeno 9 morti. Il 21 è l'aggiornamento di domenica e resta provvisorio. I testimoni parlano di ingressi stretti e controlli uno a uno, con migliaia di persone in attesa. Uno degli addetti dice che erano attese circa 15.000 persone e che ne sono arrivate di più. Nel 2022, allo stadio Olembe, morirono almeno 8 persone durante la Coppa d'Africa.",
+   "numeri": [
+    "21 morti e 31 feriti, bilancio provvisorio del governo",
+    "Circa 15.000 persone attese, secondo un addetto citato dall'agenzia AFP",
+    "Almeno 8 morti a Yaoundé nel 2022 durante la Coppa d'Africa"
+   ],
+   "verifica": "2 fonti aperte. Bilancio provvisorio, cause ancora da stabilire",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/27/africa/deadly-crowd-crush-tiakola-cameroon?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "21",
+    "testo": "morti nella calca a Yaoundé",
+    "descrizione": "Il bilancio provvisorio dei morti, in tono sobrio",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il governo chiede calma e dice che circolano informazioni false.",
+   "non_sappiamo": "Il bilancio finale, le identità delle vittime e le responsabilità."
+  },
+  {
+   "filo": "nigeria",
+   "nome": "Nigeria",
+   "titolo": "Nigeria: terza calca di Natale, totale 52 morti",
+   "stato": "Nuovo",
+   "cambiato": "Terza calca in due giorni. Il totale si scompone per città e per giorno.",
+   "fatto": [
+    "In Nigeria una calca sabato a Ebonyi ha ucciso 12 persone, secondo la polizia.",
+    "Venerdì a Calabar sono morte almeno 19 persone, attirate dalla voce di una distribuzione di cibo.",
+    "Sabato a Bauchi la polizia conta 21 morti a una distribuzione di doni."
+   ],
+   "conta": "Due calche su tre nascono da cibo e doni, in un Paese dove la spesa costa sempre di più.",
+   "analisi": "Il totale di 52 morti conta dal 25 dicembre e comprende tre episodi in tre Stati diversi. Si ottiene sommando 19 a Calabar, 21 a Bauchi e 12 a Ebonyi. A Bauchi il governatore e Amnesty International contano 20 morti, la polizia 21. Due episodi erano legati a cibo e doni. Quello di Ebonyi no: la folla accoglieva un notabile rientrato per le feste.",
+   "numeri": [
+    "52 morti dal 25 dicembre in tre episodi, totale scomposto per città",
+    "12 morti e 20 feriti a Ebonyi secondo la polizia",
+    "Inflazione alimentare al 18 per cento a novembre, dopo il 41 per cento del 2024"
+   ],
+   "verifica": "3 fonti aperte. Bilanci di polizia e autorità, con piccole differenze tra loro",
+   "fonti": [
+    {
+     "nome": "TNX.Africa",
+     "url": "https://www.tnx.africa/amp/africa/article/2001564992/nigeria-stampede-kills-12-in-third-incident-over-holidays",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "Political.org",
+     "url": "https://political.org/2026/12/27/third-christmas-season-stampede-in-nigeria-in-two-days-kills-at-least-12-in-ebonyi-state/",
+     "orientamento": null
+    },
+    {
+     "nome": "BusinessDay",
+     "url": "https://businessday.ng/business-economy/article/ebonyi-stampede-brings-death-toll-from-festive-tragedies-to-50/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "idea": "Tre calche in tre città: 19, 21 e 12 morti.",
+    "descrizione": "Tre figure con i morti di Calabar, Bauchi ed Ebonyi, e il totale in alto",
+    "numero": "52",
+    "testo": "morti in tre calche",
+    "elementi": [
+     {
+      "cosa": "persona",
+      "x": 90,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "19",
+      "x": 90,
+      "y": 182,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Calabar",
+      "x": 90,
+      "y": 202,
+      "misura": 14,
+      "colore": "carta"
+     },
+     {
+      "cosa": "persona",
+      "x": 200,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "21",
+      "x": 200,
+      "y": 182,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Bauchi",
+      "x": 200,
+      "y": 202,
+      "misura": 14,
+      "colore": "carta"
+     },
+     {
+      "cosa": "persona",
+      "x": 310,
+      "y": 128,
+      "misura": 62,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "12",
+      "x": 310,
+      "y": 182,
+      "misura": 20,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Ebonyi",
+      "x": 310,
+      "y": 202,
+      "misura": 14,
+      "colore": "arancio"
+     }
+    ]
+   },
+   "sappiamo": "La presidenza ha ordinato inchieste sui primi due episodi.",
+   "non_sappiamo": "Se le misure sulle distribuzioni cambieranno prima del voto del 16 gennaio."
+  },
+  {
+   "filo": "el-nino",
+   "nome": "El Niño",
+   "titolo": "El Niño: 13 morti per caldo in Bolivia",
+   "stato": "Aggiornamento",
+   "cambiato": "Dopo Paraguay e Panama, il caldo uccide nel sud della Bolivia.",
+   "fatto": [
+    "Il presidente boliviano conta 13 morti in tre giorni per caldo estremo a Tarija.",
+    "Otto persone sono morte a Bermejo e cinque a Villa Montes, secondo i servizi sanitari locali.",
+    "Nella regione di La Paz le piene hanno ucciso 9 persone, secondo lo stesso presidente."
+   ],
+   "conta": "Lo stesso fenomeno uccide per caldo nel sud e per acqua nel nord.",
+   "analisi": "Le cause di morte sono attribuite al caldo dal presidente e dai servizi sanitari. La causa di ogni morte è ancora da verificare. A Tarija le temperature hanno raggiunto 40 gradi nella settimana scorsa. La previsione era tra 36 e 42 gradi dal 21 al 25 dicembre, e una previsione non è una misura. I 13 morti per caldo e i 9 per le piene non si sommano senza dirlo.",
+   "numeri": [
+    "13 morti per caldo in tre giorni a Tarija, 8 a Bermejo e 5 a Villa Montes",
+    "40 gradi raggiunti a Tarija nella settimana scorsa",
+    "9 morti per le piene nella regione di La Paz, conteggio separato",
+    "Previsione tra 36 e 42 gradi dal 21 al 25 dicembre, non una misura"
+   ],
+   "verifica": "2 fonti aperte. Cause attribuite al caldo, non ancora verificate caso per caso",
+   "fonti": [
+    {
+     "nome": "The Business Standard",
+     "url": "https://www.tbsnews.net/world/13-dead-bolivia-el-nino-linked-heat-wave-1643871",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "idea": "Il caldo sale fino a 40 gradi a Tarija.",
+    "descrizione": "Un sole grande sopra una casa, in tono sobrio",
+    "numero": "13",
+    "testo": "morti per caldo",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 290,
+      "y": 80,
+      "misura": 90,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "casa",
+      "x": 150,
+      "y": 150,
+      "misura": 80,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "40 gradi",
+      "x": 290,
+      "y": 165,
+      "misura": 20,
+      "colore": "carta"
+     }
+    ]
+   },
+   "sappiamo": "Circa 2.000 famiglie sono colpite dalle piogge nella regione di La Paz.",
+   "non_sappiamo": "Le cause mediche dei 13 morti e le temperature dei prossimi giorni."
+  },
+  {
+   "filo": "bangladesh",
+   "nome": "Bangladesh",
+   "titolo": "Hasina al confine con il Bangladesh, rischio arresto",
+   "stato": "Nuovo",
+   "cambiato": "Stamattina è arrivata al confine indiano. Il rientro non è confermato.",
+   "fatto": [
+    "Sheikh Hasina è arrivata stamattina al confine tra India e Bangladesh, secondo Reuters e AFP.",
+    "Dice che entrerà oggi, nonostante una condanna a morte in contumacia. Il valico è chiuso sui due lati.",
+    "Il governo di Dhaka dice che sarà arrestata se entra senza estradizione."
+   ],
+   "conta": "Il ritorno di Hasina può riaprire la crisi politica in un Paese di 175 milioni di persone.",
+   "analisi": "Hasina ha 79 anni e ha governato per 15 anni di fila fino al 2024. È fuggita in India dopo la rivolta guidata dagli studenti. Un tribunale l'ha condannata a morte nel novembre 2025 per crimini contro l'umanità. Lei nega e parla di verdetto politico. Le fonti aperte di stamattina la danno al confine, sul lato indiano. Nessuna conferma che abbia attraversato.",
+   "numeri": [
+    "79 anni, età di Sheikh Hasina",
+    "175 milioni di abitanti in Bangladesh",
+    "15 anni di governo di fila fino al 2024"
+   ],
+   "verifica": "4 fonti aperte. Arrivo al confine confermato, attraversamento non confermato stamattina",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence-2026-12-28/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "EIB News",
+     "url": "https://www.eibnews.com/2026/12/hasina-reaches-petrapole-border-in.html",
+     "orientamento": null,
+     "origine": "AFP e PTI"
+    },
+    {
+     "nome": "ASEAN Now",
+     "url": "https://aseannow.com/worldnews/hasina-reaches-the-border-and-vows-to-cross-into-bangladesh-today-r3222",
+     "orientamento": null
+    },
+    {
+     "nome": "World Today Journal",
+     "url": "https://world-today-journal.com/sheikh-hasina-moves-toward-bangladesh-border-defying-arrest-warning/",
+     "orientamento": null,
+     "origine": "Yonhap"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "percorso",
+    "chi": "persona",
+    "idea": "Hasina arriva al confine e si ferma prima di entrare.",
+    "descrizione": "Una persona lungo una strada verso una istituzione",
+    "con": "istituzione",
+    "nome_chi": "Hasina",
+    "nome_con": "Bangladesh"
+   },
+   "sappiamo": "Il suo partito è vietato e chiede che decidano gli elettori sul suo futuro.",
+   "non_sappiamo": "Se attraverserà il confine, se sarà arrestata e che cosa farà l'India."
+  },
+  {
+   "filo": "cyber-asia",
+   "nome": "Cyber Asia",
+   "titolo": "Asia: attacchi ai pagamenti e dati di milioni",
+   "stato": "Nuovo",
+   "cambiato": "Nel fine settimana di festa gli attacchi si allargano in Asia.",
+   "fatto": [
+    "Oltre 50 società di pagamento cinesi sono state colpite da attacchi legati all'intelligenza artificiale, secondo Caixin.",
+    "In Giappone un portale pubblico può aver esposto dati di 300.000 persone.",
+    "A Singapore un accesso non autorizzato ha esposto dati di circa 1,1 milioni di persone."
+   ],
+   "conta": "L'intelligenza artificiale abbassa il costo degli attacchi mentre gli uffici sono vuoti.",
+   "analisi": "I numeri non si sommano. Sono episodi diversi, in Paesi diversi, con dati diversi e stime spesso potenziali. Per la Cina entrambe le fonti aperte dipendono da Caixin, quindi quella parte ha una sola origine. Il meccanismo raccontato è chiaro: entrare nei sistemi aziendali e usare i collegamenti con le banche per pagamenti non autorizzati. A Singapore Maybank ha limitato la banca via web dopo trasferimenti non autorizzati.",
+   "numeri": [
+    "Oltre 50 società di pagamento colpite in Cina, secondo Caixin",
+    "300.000 persone forse esposte sul portale giapponese",
+    "Circa 860.000 viaggiatori forse coinvolti nella dogana sudcoreana",
+    "Circa 1,1 milioni di persone esposte a Singapore",
+    "Circa 1.160 clienti Maybank colpiti a Singapore, 138 con trasferimenti non autorizzati"
+   ],
+   "verifica": "2 fonti aperte. Parte cinese con origine Caixin, Maybank da Reuters",
+   "fonti": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/malaysias-maybank-restricts-web-banking-singapore-after-cyberattack-2026-12-28/",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "diffonde",
+    "chi": "telefono",
+    "idea": "Gli attacchi si allargano dai pagamenti ai dati pubblici.",
+    "descrizione": "Un telefono da cui si allarga l'attacco",
+    "n": 50,
+    "con": "moneta",
+    "numero": "50+",
+    "testo": "società di pagamento"
+   },
+   "sappiamo": "A Singapore cartelle mediche e dati finanziari non sono stati toccati, secondo l'ente sanitario.",
+   "non_sappiamo": "Quali perdite sono reali, quali dati sono stati presi e chi ha attaccato."
+  },
+  {
+   "filo": "smfg-yes-bank",
+   "nome": "Banca India",
+   "titolo": "SMFG verso il controllo di Yes Bank in India",
+   "stato": "Nuovo",
+   "cambiato": "Da socio di minoranza a controllante. I termini non sono confermati.",
+   "fatto": [
+    "Il gruppo giapponese SMFG punta al 51 per cento di Yes Bank, secondo due persone citate da Reuters.",
+    "Oggi detiene il 24,99 per cento. L'offerta aggiungerebbe un altro 26 per cento.",
+    "Il consiglio di Yes Bank si riunisce il 30 dicembre per una raccolta di capitale."
+   ],
+   "conta": "Una grande banca giapponese può prendere il controllo di una banca indiana salvata nel 2020.",
+   "analisi": "Le due ricostruzioni differiscono sul punto di arrivo. Reuters descrive un'offerta che porta al 51 per cento. Nikkei descrive anche capitale nuovo e arriva intorno al 60 per cento. Sono componenti diverse della stessa operazione possibile, non un accordo firmato. Il totale sopra 1,3 trilioni di yen comprende anche la quota già comprata. Non è un assegno nuovo di quella misura. Nessuna delle due banche ha confermato i termini.",
+   "numeri": [
+    "24,99 per cento, quota attuale di SMFG in Yes Bank",
+    "51 per cento, obiettivo secondo Reuters con un altro 26 per cento",
+    "Oltre 1,3 trilioni di yen di investimento totale, quota già comprata compresa, secondo Nikkei",
+    "Circa 60 per cento, punto di arrivo secondo una sintesi dell'articolo di Nikkei"
+   ],
+   "verifica": "2 fonti aperte. Termini da fonti anonime, nessuna conferma delle banche",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/india/japans-smfg-plans-buy-indias-yes-bank-sources-say-2026-12-27/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "MonoScoops",
+     "url": "https://www.monoscoops.com/story/smfg-yes-bank-majority-stake-japan-6dda7691/",
+     "orientamento": null,
+     "origine": "Reuters e Nikkei"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "cresce",
+    "chi": "moneta",
+    "idea": "La quota giapponese sale da un quarto alla maggioranza.",
+    "descrizione": "Una moneta con la quota che sale",
+    "da": 24.99,
+    "a": 51,
+    "valori": true,
+    "unita": "%",
+    "numero": "51%",
+    "testo": "obiettivo riportato"
+   },
+   "sappiamo": "Yes Bank e SMFG non hanno risposto subito alle richieste di commento.",
+   "non_sappiamo": "Prezzo, quota finale e approvazioni della banca centrale indiana."
+  }
+ ],
+ "approfondimenti": [
+  {
+   "filo": "iss-pompa",
+   "nome": "Stazione ISS",
+   "titolo": "Pompa nuova sulla stazione, circuito ancora fermo",
+   "fatto": [
+    "Due astronauti hanno installato domenica la pompa di ricambio sulla stazione spaziale internazionale.",
+    "La passeggiata è durata 6 ore e 9 minuti.",
+    "Il circuito di raffreddamento non funziona ancora. Mancano i collegamenti delle linee fluide."
+   ],
+   "conta": "La ridondanza termica decide esperimenti e sicurezza a bordo.",
+   "analisi": "Prima della passeggiata un circuito era fermo dal 21 dicembre e la stazione andava avanti con l'altro. Dopo la passeggiata la pompa nuova è montata e i motori hanno risposto a un breve test. Ma senza le quattro linee fluide collegate non circola ammoniaca e il raffreddamento non è ripristinato. La terza passeggiata è prevista non prima di martedì 29 dicembre.",
+   "numeri": [
+    "6 ore e 9 minuti di passeggiata spaziale",
+    "288 passeggiate in tutto per la stazione, con questa",
+    "4 linee fluide ancora da collegare"
+   ],
+   "limiti": "Fonte primaria NASA. Causa del guasto e stato degli apparati spenti non detti nella pagina letta.",
+   "verifica": "Fonte primaria NASA, confermata da Spaceflight Now",
+   "fonti": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "unisce",
+    "chi": "satellite",
+    "con": "braccio",
+    "nome_chi": "Stazione",
+    "nome_con": "Pompa nuova",
+    "numero": "4",
+    "testo": "linee ancora da collegare",
+    "idea": "La pompa nuova si unisce alla stazione.",
+    "descrizione": "Un braccio unisce la pompa alla stazione"
+   }
+  },
+  {
+   "filo": "india-rinnovabili",
+   "nome": "India verde",
+   "titolo": "India: capacità rinnovabile a 309,70 gigawatt",
+   "fatto": [
+    "L'India ha raggiunto 309,70 gigawatt di capacità rinnovabile installata a novembre.",
+    "Il dato sale di circa il 22 per cento rispetto a 253,96 gigawatt di un anno prima.",
+    "Il solare aggiunto da gennaio a novembre è 44,73 gigawatt, secondo il ministero."
+   ],
+   "conta": "L'obiettivo del 2030 sulla capacità è già superato. Il test è la rete.",
+   "analisi": "Il ministero dice che la capacità non fossile è 318,48 gigawatt, pari al 55,9 per cento della capacità elettrica totale di 569,35 gigawatt. L'obiettivo del 50 per cento non fossile era per il 2030 ed è stato raggiunto nel 2025, secondo il ministero. Capacità installata non vuol dire elettricità prodotta. Sole e vento producono quando ci sono, e il picco serale chiede rete e accumulo.",
+   "numeri": [
+    "309,70 gigawatt rinnovabili a novembre, contro 253,96 un anno prima",
+    "51,69 gigawatt aggiunti da gennaio a novembre",
+    "318,48 gigawatt non fossili, 55,9 per cento del totale di 569,35 gigawatt",
+    "Obiettivo del 50 per cento non fossile per il 2030, raggiunto nel 2025 secondo il ministero"
+   ],
+   "limiti": "Sono numeri del governo indiano su sé stesso. Nessun controllo indipendente.",
+   "verifica": "Comunicato del ministero indiano del 25 dicembre, ripreso dalla stampa",
+   "fonti": [
+    {
+     "nome": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/news/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/article71855850.ece",
+     "orientamento": null,
+     "origine": "Ministero indiano delle energie rinnovabili"
+    },
+    {
+     "nome": "Governo indiano",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "cresce",
+    "chi": "fulmine",
+    "idea": "La capacità rinnovabile indiana sale in un anno.",
+    "descrizione": "Un fulmine con la capacità che sale",
+    "da": 253.96,
+    "a": 309.7,
+    "valori": true,
+    "unita": "GW"
+   }
+  }
+ ],
+ "blindspot": {
+  "filo": "yemen-taiz",
+  "testo": "Sul mercato di Taiz parlano solo le parti in guerra. Manca una verifica indipendente su chi ha colpito e su quanti sono morti."
+ }
+}
