@@ -118,12 +118,14 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #fin .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px 5vw}
 #fin .cols button{background:var(--yellow);color:var(--ink);padding:0 20px}
 #fin footer{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:26px;font-size:19px;font-weight:700}
+#chiedi{margin:0 0 26px;font-size:17px;font-weight:600}#chiedi form{display:grid;gap:10px;max-width:620px}#chiedi label{font-size:22px;font-weight:900;line-height:1.15;color:var(--yellow)}#chiedi textarea{font:inherit;color:var(--ink);background:var(--paper);border:0;border-radius:0;padding:12px;resize:vertical;width:100%}#chiedi form button{justify-self:start;background:var(--yellow);color:var(--ink);padding:0 20px}#avviso{margin-top:14px;font-size:15px;color:#b9b3a7}#avviso button{padding:0 4px;text-decoration:underline;text-underline-offset:4px;color:var(--paper)}
 #again{background:var(--orange);color:var(--ink);padding:0 20px}
 </style>
 <div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true" aria-labelledby="st"><header><h2 id="st"></h2><button id="close">Chiudi</button></header><div id="body"></div><button id="send">Manda questa storia</button></section></div>
-<section id="fin" hidden><h1>Sei aggiornato.</h1><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><div id="extra"></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="all2">Tutta l'edizione</button><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav></section>
+<section id="fin" hidden><h1>Sei aggiornato.</h1><div id="chiedi" hidden></div><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><div id="extra"></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="all2">Tutta l'edizione</button><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav><p id="avviso" hidden></p></section>
 
 <script src="grafiche.js"></script>
+<script src="segnali.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
