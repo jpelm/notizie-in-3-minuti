@@ -86,10 +86,10 @@ const bias=(o)=>{const c=K,col={Sinistra:'#2f6fe0',Neutrale:'#9b958a',Destra:'#b
   return slide(P,etichetta('Chi lo dice',M,84,c,P)+n.map((x,i)=>{const y=190+i*h,z=Math.min(60,560/largo(x.nome,1,900));return `<rect x="${M}" y="${y+10}" width="16" height="${h-26}" fill="${col[x.orientamento]||'none'}" ${x.orientamento?'':`stroke="${K}" stroke-width="3"`}/>`+riga(x.nome,M+44,y+h/2+16,z,c,900)+riga(nomi[x.orientamento]||'non classificata',W-M,y+h/2+14,34,c,500,'end')}).join('')+v.svg,
     `Fonti: ${n.map(x=>`${x.nome}, ${nomi[x.orientamento]||'non classificata'}`).join('; ')}. ${o.verifica}.`)};
 
-const tutte=e=>[...e.storie,...(e.altre||[]),...(e.approfondimenti||[])];
+const tutte=e=>[...e.storie,...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])];
 const crea=(e,formato='giorno',filo='')=>{
   problemi.length=0;const T=tutte(e),n=T.length;
-  const scelti=filo?filo.split(',').map(f=>{const o=e.storie.concat(formato==='storia'?e.altre:[]).find(x=>x.filo===f);if(!o)throw Error(`"${f}" non è tra le storie del ${e.data}`);return o}):e.storie.slice(0,formato==='storia'?1:3);
+  const scelti=filo?filo.split(',').map(f=>{const o=e.storie.concat(formato==='storia'?[...e.altre,...(e.formula1||[])]:[]).find(x=>x.filo===f);if(!o)throw Error(`"${f}" non è tra le storie del ${e.data}`);return o}):e.storie.slice(0,formato==='storia'?1:3);
   let S,testo;
   if(formato==='storia'){const o=scelti[0],q=sobrio(o)?'#cfc9bb':O;
     S=[figura(e,o,3,true),

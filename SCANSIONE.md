@@ -107,3 +107,27 @@ In tutta l'edizione: almeno **sei aree** diverse, non più di **una notizia su c
 ## 7. Che cosa scrivere nella conferma
 
 Una riga per area e per tema: quante notizie guardate, quale scelta, quale scartata e perché. Un'area vuota va bene, un'area non guardata si dichiara. Così Jacopo vede dove la scansione è debole.
+
+## Formula 1
+
+Tre notizie al giorno, in fondo all'edizione, nel campo `formula1`. Stanno fuori dai 3 minuti e non contano nel totale delle 15-40.
+
+- **Formato:** come `altre`, con `"tema": "Formula 1"`, `sappiamo`, `non_sappiamo` e sempre una grafica.
+- **Che cosa entra:** decisioni ufficiali, regole, contratti, risultati, tecnica. Una sulla Ferrari quando c'è un fatto vero, non per obbligo.
+- **Che cosa resta fuori:** classifiche nostalgiche, battute tra piloti, titoli costruiti su mezza frase.
+- **Fine settimana di gara:** venerdì prove, sabato qualifiche, domenica gara e classifica. Orari sempre in ora italiana.
+- **Voci di mercato:** se una testata autorevole (BBC, Gazzetta, Sky, Autosport, The Race) riporta un fatto preciso, è una notizia e va nel titolo, con il nome di chi lo scrive. Si scrive sempre chi lo dice. Se nessuna fonte ufficiale conferma, `"stato": "Da verificare"`.
+- **Fonti:** almeno 2 indipendenti. `orientamento` è `null`, oppure `Fonte primaria` per FIA, Formula1.com, squadre e piloti.
+
+### X, in prova
+
+X serve a due cose diverse.
+
+1. **Annunci ufficiali.** Un post di FIA, Formula 1, squadre o piloti si può citare come `Fonte primaria`, con il link al singolo post. Controlla nome dell'account, spunta e data. Gli account ammessi sono in `X_UFFICIALI` dentro `prova/controlla.py`: se ne manca uno, segnalalo a Jacopo.
+2. **Spunti.** I post di giornalisti servono a capire che cosa cercare, non a dimostrarlo. In edizione si cita la testata che conferma.
+
+Mai: account di tifosi, parodie, aggregatori, screenshot, numero di like come prova di importanza. Un post ufficiale dimostra che la squadra l'ha detto, non che sia vero: serve sempre anche una testata. Se X non si apre, si va avanti senza. Non si inseriscono password.
+
+### Grafiche
+
+Non si disegnano livree, marchi, volti o tracciati a memoria. Scene disponibili in `prova/`: `muretto` (un posto vuoto), `monta` (due parti che si uniscono), `tetto` (un limite, con `"ipotesi": true` se non è deciso), `podio`, `distacco`, `semaforo` (riservata all'apertura della sezione).

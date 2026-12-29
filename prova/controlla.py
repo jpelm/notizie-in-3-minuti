@@ -9,9 +9,11 @@ OBBL = {'autore': ['elementi', 'idea'], 'idea': ['gesto', 'idea'], 'scena': ['el
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
 OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
 TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
+# account ufficiali di Formula 1 da cui si puo' citare un post (vedi SCANSIONE.md)
+X_UFFICIALI = {x.lower() for x in 'F1 fia ScuderiaFerrari redbullracing MercedesAMGF1 McLarenF1 AstonMartinF1 HaasF1Team LewisHamilton Charles_Leclerc Max33Verstappen LandoNorris GeorgeRussell63'.split()}
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
 GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-SERVE = {'taglia': ['nome_chi', 'nome_con'], 'calendario': ['data', 'nome_chi'], 'strada': ['n', 'chi'], 'gru': ['n'], 'pagina': ['n'], 'orbita': ['n', 'su'], 'wafer': ['n'], 'folla': ['n', 'su'], 'parentesi': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'sciame': ['n'], 'fila': ['n'], 'flusso': ['nome_chi', 'nome_con'], 'tavolo': ['nome_chi', 'nome_con'], 'sommerge': ['livello'], 'mercato': ['valori'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
+SERVE = {'taglia': ['nome_chi', 'nome_con'], 'muretto': ['nome_chi'], 'monta': ['nome_chi', 'nome_con'], 'podio': ['nomi'], 'distacco': ['nome_chi', 'nome_con', 'numero'], 'tetto': ['numero', 'testo'], 'calendario': ['data', 'nome_chi'], 'strada': ['n', 'chi'], 'gru': ['n'], 'pagina': ['n'], 'orbita': ['n', 'su'], 'wafer': ['n'], 'folla': ['n', 'su'], 'parentesi': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'sciame': ['n'], 'fila': ['n'], 'flusso': ['nome_chi', 'nome_con'], 'tavolo': ['nome_chi', 'nome_con'], 'sommerge': ['livello'], 'mercato': ['valori'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
          'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
 PAROLE = dict(zip('uno due tre quattro cinque sei sette otto nove dieci undici dodici'.split(), range(1, 13))) | {'un': 1, 'una': 1, 'cento': 100, 'venti': 20}
 FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
@@ -98,7 +100,7 @@ def idea(g, err, q, testo):
     """La grafica deve dire quello che dice la notizia: ogni numero disegnato deve comparire nel testo."""
     k = g.get('gesto')
     if k not in GESTI: return err(q + f'gesto sconosciuto: {k}')
-    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa', 'sciame', 'flusso', 'sommerge', 'fila', 'tavolo', 'rete', 'mercato', 'calendario', 'gru', 'progetto', 'pagina', 'orbita', 'wafer', 'folla', 'parentesi'): err(q + 'manca "chi"')
+    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa', 'sciame', 'flusso', 'sommerge', 'fila', 'tavolo', 'rete', 'mercato', 'calendario', 'gru', 'progetto', 'pagina', 'orbita', 'wafer', 'folla', 'parentesi', 'semaforo', 'muretto', 'monta', 'tetto', 'podio', 'distacco'): err(q + 'manca "chi"')
     for c in SERVE.get(k, []):
         if g.get(c) is None: err(q + f'il gesto {k} vuole "{c}"')
     for c in ('chi', 'con'):
@@ -118,6 +120,7 @@ def idea(g, err, q, testo):
             d = dt.date.fromisoformat(g['data'])
             if not re.search(rf'(?<!\d){d.day}°? {MESI.split("|")[d.month - 1]}', testo): err(q + f'calendario: {g["data"]} non compare nel testo')
     if k in ('orbita', 'folla', 'wafer') and not 0 < g.get('n', 0) <= (g.get('su') or 100) <= 150: err(q + f'{k}: "n" fino a "su", massimo 150')
+    if k == 'podio' and (len(g.get('nomi') or []) != 3 or not all(str(x).lower() in testo.lower() for x in g['nomi'])): err(q + 'podio: tre "nomi", tutti presenti nel testo')
     if k == 'tavolo' and g.get('presenti', 'chi') not in ('nessuno', 'chi', 'entrambi'): err(q + 'tavolo: "presenti" e\' nessuno, chi o entrambi')
     if k == 'mappa': mappa(g, err, q, testo)
     noti = numeri(testo)
@@ -206,7 +209,7 @@ def controlla(p):
         if len(s.get('nome') or '') > 14: avv(q + 'nome oltre 14 caratteri')
         fonti(s, err, q)
         grafica(s.get('grafica') or {}, err, q, tutto(s))
-    for gruppo, campi in (('altre', ('sappiamo', 'non_sappiamo')), ('approfondimenti', ('limiti',))):
+    for gruppo, campi in (('altre', ('sappiamo', 'non_sappiamo')), ('approfondimenti', ('limiti',)), ('formula1', ('sappiamo', 'non_sappiamo'))):
         for s in e.get(gruppo) or []:
             q = f'{gruppo} ({s.get("filo")}): '
             if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or '') or s['filo'] in visti: err(q + '"filo" assente, non valido o ripetuto')
@@ -219,12 +222,27 @@ def controlla(p):
                 elif parole(*s['fatto']) > 45: avv(q + f'breve di {parole(*s["fatto"])} parole: massimo 45')
             elif not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
             if s.get('grafica'): grafica(s['grafica'], err, q, tutto(s))
-            if gruppo == 'altre' and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
-            if gruppo == 'altre' and not s.get('cambiato'): err(q + 'manca "cambiato"')
+            if gruppo in ('altre', 'formula1') and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
+            if gruppo in ('altre', 'formula1') and not s.get('cambiato'): err(q + 'manca "cambiato"')
             if p.stem > '2026-12-26':
                 if not breve: lunghezze(s, avv, q)
                 testo_intero(s, err, avv, q)
             fonti(s, err, q)
+    pista = e.get('formula1') or []
+    if pista and len(pista) != 3: err(f'"formula1" ha {len(pista)} notizie: ne servono 3')
+    if not pista and p.stem > '2026-12-30': avv('manca "formula1": servono 3 notizie')
+    for s in pista:
+        X = [f for f in s.get('fonti') or [] if re.match(r'https?://(www\.|mobile\.)?(x|twitter)\.com/', f.get('url') or '')]
+        for f in X:
+            a = re.match(r'https://x\.com/(\w+)/status/\d+$', f['url'])
+            if not a: err(f'formula1 ({s.get("filo")}): da X serve il link al singolo post, https://x.com/account/status/numero')
+            elif a[1].lower() not in X_UFFICIALI: err(f'formula1 ({s.get("filo")}): @{a[1]} non e\' tra gli account ufficiali ammessi. Usalo come spunto e cita chi conferma')
+            elif f.get('orientamento') != 'Fonte primaria': err(f'formula1 ({s.get("filo")}): un post ufficiale su X e\' "Fonte primaria"')
+        if X and len(X) == len(s['fonti']): err(f'formula1 ({s.get("filo")}): solo post di X. Serve almeno una testata')
+        ind = {f.get('origine') or f.get('nome') for f in s.get('fonti') or []}
+        if len(ind) < 2: err(f'formula1 ({s.get("filo")}): servono 2 fonti indipendenti')
+        if not s.get('grafica'): err(f'formula1 ({s.get("filo")}): manca la grafica')
+        if any(f.get('orientamento') not in (None, 'Fonte primaria') for f in s.get('fonti') or []): err(f'formula1 ({s.get("filo")}): nello sport niente orientamento politico, solo null o "Fonte primaria"')
     tot = len(st) + len(e.get('altre') or []) + len(e.get('approfondimenti') or [])
     if p.stem > '2026-12-26':
         if tot < 15: err(f'"Ho tempo" ha {tot} notizie: il minimo e\' 15')
@@ -296,7 +314,7 @@ if errori or not ed: sys.exit('Non pubblicare: correggi gli errori.')
 storia = {}
 for p in ed[-30:]:
     e = json.loads(p.read_text('utf-8'))
-    for s in (e.get('storie') or []) + (e.get('altre') or []):
+    for s in (e.get('storie') or []) + (e.get('altre') or []) + (e.get('formula1') or []):
         if s.get('grafica') and s['grafica'].get('tipo') != 'foto': storia.setdefault(s['filo'], []).append({'data': p.stem, 'titolo': s['titolo'], 'grafica': s['grafica']})
 storia = {k: v[-7:] for k, v in storia.items() if len(v) > 1}
 (DIR / 'storia.json').write_text(json.dumps(storia, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')

@@ -88,6 +88,11 @@ const OGG={
  freccia:(c)=>D('M50 0L10-32V-12H-50V12H10V32Z',c),
  croce:(c)=>L('M-34-34L34 34M34-34L-34 34',c,16),
  spunta:(c)=>L('M-38 2L-10 30L40-30',c,16),
+ monoposto:(c,b)=>MONO.dietro(c,b)+MONO.davanti(c,b),
+ mono_davanti:(c,b)=>MONO.davanti(c,b),
+ mono_dietro:(c,b)=>MONO.dietro(c,b),
+ tecnico:(c,b)=>C(0,-26,14,c)+R(-6,-16,12,16,c)+D('M-34 50V18Q-34-5 0-5Q34-5 34 18V50Z',c)+`<path d="M-18.500-24A18.500 19.500 0 0 1 18.500-24" fill="none" stroke="${c}" stroke-width="3.500"/>`+pezzo('M-22-31H-15.500V-18H-22Z',c)+pezzo('M15.500-31H22V-18H15.500Z',c),
+ sgabello:(c,b)=>R(-24,-30,48,30,c)+R(-28,4,56,9,c)+R(-4,13,8,30,c)+R(-20,42,40,8,c),
  cassa:(c,b)=>R(-50,-27,100,54,c)+[-35,-23.500,-12,-.5,11,22.500,34].map(x=>R(x-1,-18,3,36,b)).join(''),
  gasiera:(c,b)=>[-33,-13,7].map(x=>C(x,2,10.500,c)).join('')+R(-46,1,68,3,b)+D('M24-14H36V-22H40V-14H44V6H24Z',c)+R(28,-9,12,4,b)+D('M-50 5H50L40 26H-44Z',c),
  in_piedi:(c)=>C(0,-39,10,c)+D('M-13-26H13Q17-26 17-20V10H10V50H1.500V14H-1.500V50H-10V10H-17V-20Q-17-26-13-26Z',c),
@@ -206,7 +211,7 @@ function bordo(h,u,v,passo){
 /* il fondo inciso, uguale per tutta la lettura: linee che si assottigliano fino a sparire vicino alla luce */
 function fondo(o){
   const d=o.grafica;if(!/^(idea|autore|scena)$/.test(d.tipo))return '';if(d.fondo_cache!=null)return d.fondo_cache;
-  try{draw(o,1)}catch{}const bg=FONDI[d.fondo]||K,L=d.tono==='sobrio'||d.gesto==='mappa'?null:d.luce,col=bg===K?'#2a2823':bg===Y?'#eabf00':'#e3dbc9',segno=d.regia?.segno||(d.gesto==='mappa'?'onde':/^(orbita|rete|wafer)$/.test(d.gesto)?'cerchi':d.tono!=='sobrio'&&/^(calendario|tavolo|progetto|gru|scontro|cattura)$/.test(d.gesto)?'raggi':'righe');
+  try{draw(o,1)}catch{}const bg=FONDI[d.fondo]||K,L=d.tono==='sobrio'||d.gesto==='mappa'?null:d.luce,col=bg===K?'#2a2823':bg===Y?'#eabf00':'#e3dbc9',segno=d.regia?.segno||(d.gesto==='mappa'?'onde':/^(orbita|rete|wafer)$/.test(d.gesto)?'cerchi':d.tono!=='sobrio'&&/^(calendario|tavolo|progetto|gru|scontro|cattura|monta|podio)$/.test(d.gesto)?'raggi':'righe');
   return d.fondo_cache=`<path d="${incisione(L,segno)}" fill="${col}"/>`;
 }
 /* solo il segno, per app, email e caroselli: L e' la luce, y0 e y1 i limiti in altezza */
@@ -282,6 +287,11 @@ const griglia=(n,A)=>{let b={v:0};for(let q=1;q<=n;q++){const r=Math.ceil(n/q),p
 const tondo=(n,max)=>{for(let p=1;;p*=10)for(const k of[1,2,5])if(n/(k*p)<=max)return k*p};
 /* due nomi ai lati, sempre della stessa misura */
 const coppia=(d,y,w,max,z)=>{const L=Math.max(...[d.nome_chi,d.nome_con].map(t=>String(t||'').length),4),s=Math.min(max,w/(L*.6));return[[d.nome_chi,20,'sinistra'],[d.nome_con,380,'destra']].map(([t,x,a])=>({cosa:'testo',testo:t||'',x,y,misura:s,allinea:a,colore:z.c}))};
+/* una monoposto qualunque: nessuna livrea, nessun marchio. Divisa in due, telaio e motore */
+const ruota=(x,c,b)=>C(x,4.500,9.600,b)+C(x,4.500,8.500,c)+C(x,4.500,3.400,b)+C(x,4.500,1.500,c);
+const pezzo=(d,f)=>`<path d="${d}" fill="${f}"/>`;
+const MONO={dietro:(c,b)=>pezzo('M-13-9.500L-17-8.800C-24-6-33-3.500-44-1.500V9.500H-13Z',c)+pezzo('M-52-12.500H-40V-9.800H-42.500L-43.500 3H-47.500L-49-5H-52Z',c)+pezzo('M-30 1.500H-13V2.900H-28Z',b)+ruota(-34,c,b),
+ davanti:(c,b)=>pezzo('M-11-9.800L-6.500-9.800L-3.500-2.600H9.500L12-1.400C24-.6 36 2 50 7V8.800L36 9.500H-11Z',c)+C(2.500,-4.200,3.300,c)+pezzo('M-5.500-8.300H4.500Q9.500-6.500 13-1.600H10.600Q7.500-5.600 3.800-6.400H-5.500Z',c)+pezzo('M-11 1.500H13L17 5H15L12 2.900H-11Z',b)+pezzo('M38 9.500H53V6.500H54.500V13H37Z',c)+ruota(28,c,b)};
 const GESTI={
  mappa(d,A,r,z){return []},
  /* ----- composizioni a tutto campo: occupano la scena da bordo a bordo e mettono da sole numero e nomi ----- */
@@ -328,6 +338,22 @@ const GESTI={
  /* un nome messo tra parentesi da qualcun altro: le parentesi cadono */
  parentesi(d,A,r,z){const t=d.nome_chi||'',s=Math.min(62,300/Math.max(4,t.length)*1.45),w=t.length*s*.29,y=158,p=(v)=>({cosa:'tracciato',d:v<0?'M16-50C-14-24-14 24 16 50L6 50C-32 24-32-24 6-50Z':'M-16-50C14-24 14 24-16 50L-6 50C32 24 32-24-6-50Z',misura:s*1.75,colore:z.a,x:200+v*(w+42),y:y-3,gira:v*21,da:{x:200+v*(w+13),y:y-s*.34,gira:0},quando:[.14,.4],ritmo:'caduta'});
   return [{cosa:'testo',testo:d.nome_con||'',x:200,y:74,misura:Math.min(66,400/Math.max(4,(d.nome_con||'').length)),colore:z.g},{cosa:'rettangolo',x:200,y:508,largo:1400,alto:600,colore:z.c},p(-1),p(1),{cosa:'testo',testo:t,x:200,y,misura:s,colore:z.c}]},
+ /* ----- pista ----- */
+ /* il semaforo della partenza: cinque luci, una alla volta */
+ semaforo(d,A,r,z){const el=[{cosa:'rettangolo',x:200,y:22,largo:1400,alto:12,colore:z.c}];for(let i=0;i<5;i++){const x=48+i*76;el.push({cosa:'rettangolo',x,y:42,largo:9,alto:40,colore:z.c},{cosa:'rettangolo',x,y:118,largo:64,alto:126,colore:z.g},...[88,148].map(y=>({cosa:'cerchio',x,y,misura:50,colore:z.sua})),...[88,148].map(y=>({cosa:'cerchio',x,y,misura:46,colore:z.a,da:{opaco:0},quando:[.05+.07*i,.06+.07*i]})))}return el},
+ /* il muretto dei box visto da dietro: n posti, quello vuoto e' arancio */
+ muretto(d,A,r,z){const n=clamp(d.posti||5,3,7),v=d.vuoto??(n>>1),p=400/n,el=[];for(let i=0;i<n;i++){const x=p*(i+.5);const w=i===v&&d.nome_con?p+4:p-14;el.push({cosa:'rettangolo',x,y:92,largo:w,alto:42,colore:z.c,...(w>p?{opaco:.999}:{})},i===v&&d.nome_con?{cosa:'testo',testo:d.nome_con,x,y:99,misura:Math.min(22,128/d.nome_con.length),colore:z.a,da:{opaco:0},quando:[.3,.4]}:{cosa:'linea',punti:i===v?[[x-p*.3,92],[x+p*.3,92]]:[[x-p*.3,98],[x-p*.12,86],[x+p*.05,100],[x+p*.3,82]],spessore:3,colore:i===v?z.a:z.sua});el.push(i===v?{cosa:'sgabello',x,y:176,misura:92,colore:z.a,da:{y:300},quando:[.08,.3]}:{cosa:'tecnico',x,y:172,misura:88,colore:z.c,piano:.15})}
+  return [{cosa:'rettangolo',x:200,y:58,largo:1400,alto:12,colore:z.c},{cosa:'rettangolo',x:200,y:134,largo:1400,alto:8,colore:z.c},...el,{cosa:'rettangolo',x:200,y:366,largo:1400,alto:300,colore:z.c},{cosa:'testo',testo:d.nome_chi||'',x:20,y:42,misura:30,allinea:'sinistra',colore:z.c}]},
+ /* due meta' della stessa macchina che si uniscono: telaio e motore */
+ monta(d,A,r,z){const M=356,x=198,y=133;
+  return [{cosa:'rettangolo',x:200,y:481,largo:1400,alto:600,colore:z.g},{cosa:'rettangolo',x:200,y:182,largo:1400,alto:4,colore:z.c},{cosa:'mono_davanti',x:x+4,y,misura:M,colore:z.c,da:{x:x+190},quando:[.04,.3]},{cosa:'mono_dietro',x:x-4,y,misura:M,colore:z.a,da:{x:x-190},quando:[.04,.3]},...coppia(d,48,172,24,z)]},
+ /* un limite sopra pile di monete. "ipotesi": la linea e' tratteggiata, perche' la regola non esiste ancora */
+ tetto(d,A,r,z){const y=112,P=[[226,5],[284,8],[346,17]],el=[];P.forEach(([x,n],k)=>{for(let i=0;i<n;i++)el.push({cosa:'rettangolo',x:x+(r()-.5)*5,y:204-i*10.500,largo:48,alto:9.500,colore:z.c,da:{y:-40-i*10,opaco:0},quando:[.02+.012*i+.03*k,.14+.012*i+.03*k],ritmo:'caduta'})});
+  const L={cosa:'linea',punti:[[-400,y],[800,y]],spessore:d.ipotesi?7:14,colore:z.a,da:{opaco:0},quando:[.24,.36]};return [...el,{cosa:'rettangolo',x:200,y:360,largo:1400,alto:300,colore:z.c},d.ipotesi?{...L,passi:'16 11'}:L]},
+ /* il podio: tre nomi, il primo e' arancio */
+ podio(d,A,r,z){const Q=[[200,96,0],[82,130,1],[318,152,2]],nomi=d.nomi||[];return [{cosa:'rettangolo',x:200,y:364,largo:1400,alto:300,colore:z.g},...Q.flatMap(([x,y,i])=>{const c=i?z.c:z.a,k=[.22-.08*i,.38-.08*i],t=String(nomi[i]||'');return[{cosa:'rettangolo',x,y:y+70,largo:114,alto:140,colore:c,da:{y:y+220},quando:k},{cosa:'in_piedi',x,y:y-31,misura:62,colore:c,da:{y:y+120},quando:k},{cosa:'testo',testo:String(i+1),x,y:y+(i===2?30:36),misura:i===2?28:36,colore:i?z.sua:'nero'},{cosa:'testo',testo:t,x,y:y+(i===2?48:58),misura:Math.min(17,150/Math.max(5,t.length)),colore:i?z.sua:'nero'}]})]},
+ /* due macchine sulla stessa strada e lo spazio che le separa */
+ distacco(d,A,r,z){const y=138,n=(t,x)=>({cosa:'testo',testo:t||'',x,y:206,misura:15,colore:z.sua});return [{cosa:'rettangolo',x:200,y:460,largo:1400,alto:600,colore:z.c},{cosa:'monoposto',x:306,y:141,misura:172,colore:z.a,da:{x:80},quando:[.04,.34],ritmo:'lento'},{cosa:'monoposto',x:70,y:141,misura:172,colore:z.c,da:{x:-20},quando:[.04,.34],ritmo:'lento'},{cosa:'linea',punti:[[172,146],[208,146]],spessore:5,colore:z.a,da:{traccia:0},quando:[.24,.36]},n(d.nome_con,74),n(d.nome_chi,318)]},
  /* n segni in volo verso le case: uno per uno fino a 40, poi "un segno = k" */
  sciame(d,A,r,z,et){const k=tondo(d.n,40),n=Math.max(1,Math.round(d.n/k)),el=[],case_=[];let x=-150;while(x<560){const m=34+r()*26;case_.push({cosa:r()<.7?'casa':'fabbrica',x:x+m/2,y:222-m*.42,misura:m,colore:z.c});x+=m*1.04}
   const C=[];for(let i=0,p=0;C.length<n&&p<4000;p++){const u=(p*.618034+r()*.04)%1,w=((p*.7548777+r()*.12)%1),X=196-150*w+u*(210+150*w),Y=14+w*128;if(Y<124&&X<(d.numero?196:0)||X<12)continue;const m=12+w*18;if(C.some(q=>Math.hypot(q[0]-X,q[1]-Y)<(q[2]+m)*(p<2500?.72:.5)))continue;C.push([X,Y,m])}
@@ -393,7 +419,7 @@ const ante=(d,A,z,su)=>{const x=A.x+A.w/2,y=A.y+A.h/2,w=Math.min(A.w*.3,A.h*.62)
 const moto=(d,A,r,z,su)=>{const y=A.y+A.h*.88,s=Math.min(A.h*.7,A.w*.36),S=Math.min(A.h*.95,A.w*.46),v=r()<.5?1:-1,x=A.x+A.w/2,dst=d.con?x-v*A.w*.27:x,out=v>0?A.x-s*1.4:A.x+A.w+s*1.4;return [...(d.con?[ente(d.con,{x:x+v*A.w*.22,y:y-S*.46,misura:S,colore:z.c})]:[]),{cosa:'rettangolo',x:200,y:y+3,largo:1200,alto:5,colore:z.c},ente(d.chi,{x:su?dst:out,y:y-s*.48,misura:s,specchio:su?v<0:v>0,colore:z.a,da:{x:su?out:dst},quando:[.06,.36]})]};
 
 function componi(d,c){
-  const buio=d.bg===K,pieno=/^(taglia|muro|emiciclo|spegne|sciame|flusso|sommerge|fila|tavolo|rete|mercato|calendario|strada|gru|progetto|pagina|orbita|wafer|folla|parentesi)$/.test(d.gesto),nome=Object.keys(FONDI).find(k=>FONDI[k]===d.bg),z={c,a:O,g:pieno?(buio?'#3a3833':d.bg===Y?'#d9b400':'#d5cfc0'):'#8d887c',sua:d.bg,nome,nsua:nome,palazzo:buio?'#2b2924':K,buia:buio?'#3b3831':'#33302a',vuoto:buio?'#2b2924':d.bg===Y?'#e6bf00':'#e4decf',nodo:buio?'#4a473f':d.bg===Y?'#b89800':'#bdb6a5'},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
+  const buio=d.bg===K,pieno=/^(taglia|muro|emiciclo|spegne|sciame|flusso|sommerge|fila|tavolo|rete|mercato|calendario|strada|gru|progetto|pagina|orbita|wafer|folla|parentesi|semaforo|muretto|monta|tetto|podio|distacco)$/.test(d.gesto),nome=Object.keys(FONDI).find(k=>FONDI[k]===d.bg),z={c,a:O,g:pieno?(buio?'#3a3833':d.bg===Y?'#d9b400':'#d5cfc0'):'#8d887c',sua:d.bg,nome,nsua:nome,palazzo:buio?'#2b2924':K,buia:buio?'#3b3831':'#33302a',vuoto:buio?'#2b2924':d.bg===Y?'#e6bf00':'#e4decf',nodo:buio?'#4a473f':d.bg===Y?'#b89800':'#bdb6a5'},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
   /* spazio: il numero si prende la fascia alta oppure il lato sinistro, la scena usa il resto */
   let A={x:20,y:16,w:360,h:188};const N=String(d.numero||''),lw=N.length*Math.min(54,620/(N.length||1))*.6,tw=String(d.testo||'').length*7.4;
   if(N)A=Math.max(lw,tw)<150&&!/quota|percorso|scadenza|cresce|equilibrio|unisce|scontro|passa|trasforma/.test(d.gesto)?{x:196,y:18,w:188,h:184}:{x:20,y:d.testo?98:78,w:360,h:d.testo?108:128};
@@ -414,7 +440,7 @@ const giaQui=el=>el.map(e=>{if(e.colore!==O&&e.colore!=='arancio'||!e.da)return 
   return a.opaco===0||a.misura===0||a.traccia===0||a.accesi===0||a.avanza===0||y-h>214||y+h<4||!L&&(x-m>396||x+m<4)?{...e,da:null}:e});
 /* quando si muove l'arancio: serve alla presa per il dito */
 const tempo=o=>{const d=o.grafica;if(d.tipo!=='idea'||d.tono==='sobrio'||!/^(flusso|strada|orbita|wafer|folla|sommerge|mercato|cresce|livello|quota|emiciclo|apre|chiude|equilibrio|supera)$/.test(d.gesto))return null;draw(o,1);const L=(d.elementi_cache||[]).filter(e=>e.quando&&e.da&&Object.keys(e.da).length);return L.length?[Math.min(...L.map(e=>e.quando[0])),Math.max(...L.map(e=>e.quando[1]))]:null};
-G.idea=(t,d,c,_,f)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t,f)}let k=d.elementi_cache||(d.elementi_cache=incidi(componi(d,c),d));if(f)k=d.filo_cache||(d.filo_cache=giaQui(k));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo|flusso|tavolo|calendario|parentesi)$/.test(d.gesto)?{numero:''}:{})},c)};
+G.idea=(t,d,c,_,f)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t,f)}let k=d.elementi_cache||(d.elementi_cache=incidi(componi(d,c),d));if(f)k=d.filo_cache||(d.filo_cache=giaQui(k));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo|flusso|tavolo|calendario|parentesi|muretto|monta|semaforo)$/.test(d.gesto)?{numero:''}:{})},c)};
 
 /* ---------- Lettura automatica del testo. Nell'app si usa solo se nel testo c'e' una quantita' (gesti con numeri):
    chi fa cosa a chi si puo' fraintendere, quindi gli altri casi sono solo suggerimenti nel foglio di prova ---------- */

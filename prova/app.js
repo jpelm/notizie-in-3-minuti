@@ -30,10 +30,13 @@ const slide=(o,dur,parts)=>{const c=[];let n=0;for(const[l,ss]of parts)ss.forEac
 const parti=(o,tutto)=>[['Cosa è cambiato',tutto?[o.cambiato]:[]],['',o.fatto],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te||[]],['Cosa guardare',[o.guardare?.testo]],['Limiti',[o.limiti]]].map(([l,x])=>[l,x.filter(Boolean)]);
 const story=o=>slide(o,(TOTALE-APERTURA)/S.length,parti(o,m==='calma'));
 
+/* Formula 1: tre notizie in fondo all'edizione, fuori dai 3 minuti. Si aprono anche da sole, dalla copertina */
+const F1='Formula 1',pista=()=>E?.formula1||[];
+const griglia=()=>pista().length?[slide({titolo:F1,tema:F1,grafica:{tipo:'idea',fondo:'nero',gesto:'semaforo',descrizione:'Il semaforo della partenza con cinque luci accese'}},10,pista().map(o=>['',[o.titolo+'.']])),...pista().map(story)]:[];
 /* Orientamento delle fonti: solo conteggi di quelle consultate */
 const VOCI=[['Sinistra','sin','sinistra','sinistra'],['Neutrale','neu','neutrale','neutrali'],['Destra','des','destra','destra'],['Fonte primaria','pri','primaria','primarie']];
 const conta=o=>VOCI.map(([k,c,a,b])=>({c,n:o.fonti.filter(f=>f.orientamento===k).length,a,b})).filter(x=>x.n);
-const biasTesto=o=>{const n=o.fonti.length,x=n-o.fonti.filter(f=>VOCE(f.orientamento)>=0).length;return `${n} ${n>1?'fonti':'fonte'}: ${[...conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`),x?`${x} non classificat${x>1?'e':'a'}`:''].filter(Boolean).join(', ')}`};
+const biasTesto=o=>{const n=o.fonti.length;if(o.tema===F1)return `${n} ${n>1?'fonti':'fonte'}`;const x=n-o.fonti.filter(f=>VOCE(f.orientamento)>=0).length;return `${n} ${n>1?'fonti':'fonte'}: ${[...conta(o).map(x=>`${x.n} ${x.n>1?x.b:x.a}`),x?`${x} non classificat${x>1?'e':'a'}`:''].filter(Boolean).join(', ')}`};
 /* Loghi delle fonti in ordine di orientamento: la striscia sotto ogni logo e' il bias. Se il logo non arriva restano le iniziali */
 const VOCE=k=>VOCI.findIndex(v=>v[0]===k),sigla=n=>{const p=n.replace(/^(The|Il|La)\s/i,'').split(/[\s\/.,]+/).filter(Boolean);return(p.length>1?p[0][0]+p[1][0]:p[0].slice(0,2)).toUpperCase()};
 const logo=f=>{let d='';try{d=new URL(f.url).hostname.replace(/^www\./,'')}catch{}return `<span class="logo ${VOCI[VOCE(f.orientamento)]?.[1]||''}" title="${esc(f.nome)}${f.orientamento?', '+esc(f.orientamento.toLowerCase()):''}"><b>${esc(sigla(f.nome))}</b>${d?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=64" alt="" referrerpolicy="no-referrer">`:''}</span>`};
@@ -43,7 +46,7 @@ document.addEventListener('error',e=>{const x=e.target;if(x.matches?.('.logo img
   /* foto che non arriva: resta il nome in grande */
   if(x.matches?.('#pic image')&&D[i]){const o=D[i].o;o.grafica={tipo:'titolo',fondo:o.grafica.fondo,nome:o.nome,descrizione:o.titolo};svg.dataset.k='';$('credit').textContent='';svg.setAttribute('preserveAspectRatio','xMidYMid meet');paint()}},true);
 const apre=(titolo)=>({titolo,grafica:{tipo:'apertura',fondo:'nero',nomi:S.map(o=>o.nome),descrizione:'I temi di oggi: '+S.map(o=>o.nome).join(', ')}});
-const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>tutte().map(story)};
+const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_raccontare.map(x=>['',[x]]))],tre:()=>[slide(apre(E.apertura.titolo),APERTURA,[['',E.apertura.frasi]]),...S.map(story)],calma:()=>[...tutte().filter(o=>o.tema!==F1).map(story),...griglia()]};
 const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
 
 let m='tre',D=[],mode='cover',i=0,f=0,paused=false,hold=false,sheet=false,voice=false,words=[],fills=[],last=0;
@@ -198,8 +201,8 @@ let dentro=false;
 const entra=()=>{if(!inTg&&!dentro)try{history.pushState(null,'');dentro=true}catch{}};
 const lascia=()=>{if(dentro){dentro=false;history.back()}};
 addEventListener('popstate',()=>{if(!dentro)return;dentro=false;if(sheet){shut();if(mode!=='cover')entra()}else if(mode!=='cover')home()});
-function start(at=0){
-  if(!E)return;entra();D=SETS[m]();i=at;f=0;paused=false;show('play');
+function start(at=0,filo,solo){
+  if(!E)return;entra();if(solo){const n=String(pista().length);$('three').dataset.n=$('three').textContent=n;$('three').dataset.w=n.length}D=solo?griglia():SETS[m]();i=filo?Math.max(0,D.findIndex(x=>x.o.filo===filo)):at;f=0;paused=false;show('play');
   $('line').innerHTML=D.map(x=>`<span style="flex:${x.dur}"><b></b></span>`).join('');fills=[...document.querySelectorAll('#line b')];
   load(1);sync();
 }
@@ -217,7 +220,7 @@ function finish(da=[]){
 /* Il manifesto: i pezzi arancio delle notizie lette. Toccane uno per riaprirla */
 let foglio=null;
 function stampa(L,fin,da){
-  Memoria.ferma();const q=$('manifesto');foglio=null;$('sx').hidden=L.length<3;$('fin').classList.toggle('con',L.length>=3);if(L.length<3)return;
+  Memoria.ferma();const q=$('manifesto');foglio=null;$('sx').hidden=L.length<4;$('fin').classList.toggle('con',L.length>3);if(L.length<4)return;
   foglio=Memoria.manifesto(L);q.innerHTML=foglio.svg;$('data').textContent=lunga(E.data).replace(/ \d{4}$/,'').replace(/^./,c=>c.toUpperCase());
   if(calm)return;const G=[...q.querySelectorAll('g[role]')],ult=G.find(g=>g.dataset.filo===fin);
   G.forEach((g,n)=>{if(g===ult&&da.length)return;const s=sobria(L.find(o=>o.filo===g.dataset.filo));g.animate(s?[{opacity:0},{opacity:1}]:[{opacity:0,transform:'translateY(46px) scale(.7)'},{opacity:1,transform:'none'}],{duration:s?900:520,delay:160+n*Math.min(90,900/G.length),easing:'cubic-bezier(.2,.9,.25,1.08)',fill:'backwards'})});
@@ -268,8 +271,8 @@ function analisi(o,intera){
 function open(){const o=D[i]?.o;if(mode==='play'&&!sheet&&o.filo)analisi(o)}
 /* stesso tema vicino: i temi seguono l'ordine in cui compaiono, quindi la notizia piu' importante resta prima */
 const perTema=L=>{const T=[...new Set(L.map(o=>o.tema))];return[...L].sort((a,b)=>T.indexOf(a.tema)-T.indexOf(b.tema))};
-const tutte=()=>[...S,...perTema([...(E.altre||[]),...(E.approfondimenti||[])])];
-const resto=()=>{const L=tutte().slice(S.length);return L.every(o=>o.tema)?[...new Set(L.map(o=>o.tema))].map(x=>gruppo(x,L.filter(o=>o.tema===x))).join(''):gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti)};
+const tutte=()=>[...S,...perTema([...(E.altre||[]),...(E.approfondimenti||[])]),...pista()];
+const resto=()=>{const L=tutte().slice(S.length);return L.every(o=>o.tema)?[...new Set(L.map(o=>o.tema))].map(x=>gruppo(x,L.filter(o=>o.tema===x))).join(''):gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti)+gruppo(F1,pista())};
 const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
 const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+resto());
@@ -295,7 +298,7 @@ T.onpointermove=e=>{if(k!==null)T.style.setProperty('--r',clamp((e.clientX-k)/4,
 T.onpointerup=T.onpointercancel=e=>{if(k===null)return;const d=e.clientX-k;k=null;T.style.setProperty('--r','0deg');if(Math.abs(d)>12)turned=true;if(Math.abs(d)>40){buzz();pick(ORD[clamp(ORD.indexOf(m)+Math.sign(d),0,2)])}};
 T.onclick=()=>{if(turned){turned=false;return}if(mode==='play'){buzz();home()}else if(E){buzz('medium');start()}else boot()};
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
-$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=$('manifesto').onclick=scegli;$('manifesto').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();scegli(e)}};$('stampa').onclick=mandaManifesto;
+$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('f1').onclick=()=>{buzz('medium');pick('calma');start(0,'',true)};$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=$('manifesto').onclick=scegli;$('manifesto').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();scegli(e)}};$('stampa').onclick=mandaManifesto;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
 $('more').onclick=open;$('src').onclick=()=>{open();if(!D[i]?.o.accordo)$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
@@ -347,7 +350,7 @@ function tick(t){
 }
 
 const integra=e=>{const T=x=>typeof x==='string'&&x,L=x=>Array.isArray(x)&&x.length&&x.every(T),ok=s=>T(s.filo)&&T(s.nome)&&T(s.titolo)&&L(s.fatto)&&Array.isArray(s.fonti);
-  if(!T(e.data)||!T(e.apertura?.titolo)||!L(e.apertura.frasi)||!L(e.da_raccontare)||!e.storie?.length||!e.storie.every(s=>ok(s)&&L(s.per_te)&&T(s.guardare?.testo))||![...(e.altre||[]),...(e.approfondimenti||[])].every(ok))throw Error('campi mancanti');return e};
+  if(!T(e.data)||!T(e.apertura?.titolo)||!L(e.apertura.frasi)||!L(e.da_raccontare)||!e.storie?.length||!e.storie.every(s=>ok(s)&&L(s.per_te)&&T(s.guardare?.testo))||![...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])].every(ok))throw Error('campi mancanti');return e};
 /* Avvio: ultima edizione, oppure quella e la storia indicate dal link (AAAA-MM-GG_filo) */
 async function boot(q,filo){
   $('note').textContent='Carico l\'edizione...';
@@ -359,13 +362,13 @@ async function boot(q,filo){
     if(!e)throw Error('nessuna edizione valida');
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
-    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;
+    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;pista().forEach(o=>o.tema=F1);$('f1').hidden=!pista().length;
     await Promise.race([st,new Promise(r=>setTimeout(r,1200))]);
     /* i confini si scaricano solo se oggi c'e' una mappa, e si preparano mentre il lettore e' sulla copertina */
     if(Grafiche.serveMappa(tutte()))Grafiche.carica().then(()=>{if(mode==='play')paint();tutte().filter(o=>o.grafica?.gesto==='mappa').forEach((o,n)=>setTimeout(()=>Grafiche.draw(o,0),200+n*120))});
     /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
     tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','carta'][n%3],descrizione:o.titolo});home();
-    const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}
+    const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(0,filo)}else if(q==='formula1'&&pista().length){pick('calma');start(0,'',true)}
   }catch(err){console.error(err);E=null;$('note').textContent='Non riesco a caricare l\'edizione. Tocca il 3 per riprovare.'}
 }
 const [q,filo]=(tg?.initDataUnsafe?.start_param||location.hash.slice(1)).split('_');
