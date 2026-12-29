@@ -2224,33 +2224,39 @@
   {
    "filo": "ferrari-team-principal",
    "nome": "Ferrari",
-   "titolo": "Ferrari, il nuovo capo arriverà nel 2027",
-   "stato": "Nuovo",
+   "titolo": "Ferrari ha contattato Horner, scrive la BBC",
+   "stato": "Da verificare",
    "tema": "Formula 1",
-   "cambiato": "La Ferrari vuole decidere prima del Mondiale 2027. Secondo Sky Sport la scelta slitta a dopo le feste.",
+   "cambiato": "Il posto è vuoto dal 14 dicembre, quando si è dimesso Vasseur. Ora la BBC scrive che la Ferrari ha contattato Christian Horner.",
    "fatto": [
-    "La Ferrari resta senza un team principal stabile.",
-    "Frédéric Vasseur si è dimesso il 14 dicembre per motivi personali. Da allora la squadra è affidata ad interim all'amministratore delegato Benedetto Vigna.",
-    "Sky Sport prevede silenzio almeno fino al 3 gennaio."
+    "Secondo la BBC il presidente John Elkann valuta seriamente l'ex capo della Red Bull. Il vicepresidente Piero Ferrari lo sostiene, l'amministratore delegato Benedetto Vigna è contrario.",
+    "La Ferrari dice solo che valuta candidati interni ed esterni."
    ],
-   "conta": "Chi arriva avrà poche settimane per preparare il 2027.",
-   "analisi": "Sui nomi ci sono solo indiscrezioni, spesso in contrasto. Christian Horner, ex Red Bull, è dato in corsa. Massimo Rivola, oggi in Aprilia, potrebbe essersi defilato. Jérôme d'Ambrosio, vice team principal, è l'ipotesi interna. La Ferrari ha detto che valuta candidati interni ed esterni e che deciderà prima dell'inizio del Mondiale.",
+   "conta": "Horner vorrebbe rispondere a Elkann e non a Vigna: è una scelta su chi comanda a Maranello.",
+   "analisi": "Horner ha guidato la Red Bull fino a luglio 2025, quando è stato licenziato. Per la Gazzetta dello Sport anche Jérôme d'Ambrosio, oggi vice team principal, ha le stesse possibilità. Massimo Rivola, dell'Aprilia, potrebbe essersi defilato, scrive Sky Sport. Intanto la squadra è guidata ad interim da Vigna. Non c'è un accordo e Sky prevede silenzio almeno fino al 3 gennaio.",
    "sappiamo": "Vasseur ha lasciato e Vigna guida la squadra ad interim.",
-   "non_sappiamo": "Chi sarà il successore e quando verrà annunciato.",
+   "non_sappiamo": "Se Horner accetterebbe la struttura attuale e quando la Ferrari deciderà.",
    "numeri": [
     "14 dicembre: dimissioni di Vasseur",
-    "4 anni alla guida della Scuderia"
+    "4 anni di Vasseur alla guida della Scuderia"
    ],
-   "verifica": "Dimissioni e interim sono confermati dalla Ferrari, i nomi dei candidati no",
+   "verifica": "Il contatto con Horner è della BBC, letto attraverso News.GP, e la Ferrari non lo conferma. Le dimissioni di Vasseur sono ufficiali",
    "fonti": [
+    {
+     "nome": "News.GP",
+     "url": "https://www.news.gp/en/ferrari-approach-christian-horner-over-team-principal-role-bbc-reports",
+     "orientamento": null,
+     "origine": "BBC Sport"
+    },
+    {
+     "nome": "PlanetF1",
+     "url": "https://www.planetf1.com/news/christian-horner-ferrari-jerome-dambrosio",
+     "orientamento": null,
+     "origine": "La Gazzetta dello Sport"
+    },
     {
      "nome": "Sky Sport",
      "url": "https://sport.sky.it/formula-1/2026/12/29/f1-ferrari-team-principal-news",
-     "orientamento": null
-    },
-    {
-     "nome": "365Scores",
-     "url": "https://www.365scores.com/it/news/formula-1/ferrari-il-nuovo-team-principal-slitta-a-gennaio-vigna-guida-ad-interim/",
      "orientamento": null
     },
     {

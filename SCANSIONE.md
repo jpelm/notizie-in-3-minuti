@@ -116,7 +116,7 @@ Tre notizie al giorno, in fondo all'edizione, nel campo `formula1`. Stanno fuori
 - **Che cosa entra:** decisioni ufficiali, regole, contratti, risultati, tecnica. Una sulla Ferrari quando c'è un fatto vero, non per obbligo.
 - **Che cosa resta fuori:** classifiche nostalgiche, battute tra piloti, titoli costruiti su mezza frase.
 - **Fine settimana di gara:** venerdì prove, sabato qualifiche, domenica gara e classifica. Orari sempre in ora italiana.
-- **Voci di mercato:** si scrive chi lo dice. Se nessuna fonte ufficiale conferma, `"stato": "Da verificare"`.
+- **Voci di mercato:** se una testata autorevole (BBC, Gazzetta, Sky, Autosport, The Race) riporta un fatto preciso, è una notizia e va nel titolo, con il nome di chi lo scrive. Si scrive sempre chi lo dice. Se nessuna fonte ufficiale conferma, `"stato": "Da verificare"`.
 - **Fonti:** almeno 2 indipendenti. `orientamento` è `null`, oppure `Fonte primaria` per FIA, Formula1.com, squadre e piloti.
 
 ### X, in prova
