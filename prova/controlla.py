@@ -4,18 +4,19 @@ Esce con errore se un'edizione non e' valida: in quel caso non pubblicare."""
 import math, datetime as dt, json, pathlib, re, sys
 
 DIR = pathlib.Path(__file__).parent / 'edizioni'
-OBBL = {'idea': ['gesto', 'idea'], 'scena': ['elementi', 'idea'], 'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
+OBBL = {'autore': ['elementi', 'idea'], 'idea': ['gesto', 'idea'], 'scena': ['elementi', 'idea'], 'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
 OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
 TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
 GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-SERVE = {'taglia': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
+SERVE = {'taglia': ['nome_chi', 'nome_con'], 'calendario': ['data', 'nome_chi'], 'strada': ['n', 'chi'], 'gru': ['n'], 'pagina': ['n'], 'orbita': ['n', 'su'], 'wafer': ['n'], 'folla': ['n', 'su'], 'parentesi': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'sciame': ['n'], 'fila': ['n'], 'flusso': ['nome_chi', 'nome_con'], 'tavolo': ['nome_chi', 'nome_con'], 'sommerge': ['livello'], 'mercato': ['valori'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
          'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
 PAROLE = dict(zip('uno due tre quattro cinque sei sette otto nove dieci undici dodici'.split(), range(1, 13))) | {'un': 1, 'una': 1, 'cento': 100, 'venti': 20}
 FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
-TINTE = {'carta', 'nero', 'giallo', 'arancio', 'grigio'}
+TINTE = {'carta', 'nero', 'giallo', 'arancio', 'grigio', 'buio1', 'buio2', 'buio3', 'sabbia1', 'sabbia2'}
+RITMI = {'lento', 'scatto', 'caduta'}
 STATI = {'Nuovo', 'Aggiornamento', 'Da verificare'}
 errori, avvisi = [], []
 parole = lambda *t: sum(len(x.split()) for x in t)
@@ -97,7 +98,7 @@ def idea(g, err, q, testo):
     """La grafica deve dire quello che dice la notizia: ogni numero disegnato deve comparire nel testo."""
     k = g.get('gesto')
     if k not in GESTI: return err(q + f'gesto sconosciuto: {k}')
-    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa'): err(q + 'manca "chi"')
+    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa', 'sciame', 'flusso', 'sommerge', 'fila', 'tavolo', 'rete', 'mercato', 'calendario', 'gru', 'progetto', 'pagina', 'orbita', 'wafer', 'folla', 'parentesi'): err(q + 'manca "chi"')
     for c in SERVE.get(k, []):
         if g.get(c) is None: err(q + f'il gesto {k} vuole "{c}"')
     for c in ('chi', 'con'):
@@ -105,6 +106,19 @@ def idea(g, err, q, testo):
         if isinstance(x, dict):
             if not re.fullmatch(r'[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+', x.get('d') or ''): err(q + f'{c}: "d" non e\' un tracciato valido')
         elif x and x not in OGGETTI: err(q + f'{c}: "{x}" non e\' nel catalogo, disegnalo con {{"d": "..."}}')
+    if k == 'mercato':
+        v = [x.get('v') for x in g.get('valori') or []]
+        if len(v) < 4 or not all(isinstance(x, (int, float)) for x in v): return err(q + 'mercato: servono almeno 4 "valori" di chiusura, {"nome", "v"}')
+        for x in (v[0], v[-1]):
+            if float(x) not in numeri(testo): err(q + f'mercato: il primo e l\'ultimo valore ({x}) devono comparire in "numeri"')
+        if not g['valori'][0].get('nome') or not g['valori'][-1].get('nome'): err(q + 'mercato: scrivi la data nel primo e nell\'ultimo valore')
+    if k == 'calendario':
+        if not data_ok(g.get('data')): err(q + 'calendario: "data" e\' AAAA-MM-GG')
+        else:
+            d = dt.date.fromisoformat(g['data'])
+            if not re.search(rf'(?<!\d){d.day}°? {MESI.split("|")[d.month - 1]}', testo): err(q + f'calendario: {g["data"]} non compare nel testo')
+    if k in ('orbita', 'folla', 'wafer') and not 0 < g.get('n', 0) <= (g.get('su') or 100) <= 150: err(q + f'{k}: "n" fino a "su", massimo 150')
+    if k == 'tavolo' and g.get('presenti', 'chi') not in ('nessuno', 'chi', 'entrambi'): err(q + 'tavolo: "presenti" e\' nessuno, chi o entrambi')
     if k == 'mappa': mappa(g, err, q, testo)
     noti = numeri(testo)
     if k == 'cresce' and g.get('da') and g.get('a') is not None and round(abs(g['a'] / g['da'] - 1) * 100, 1) in noti: noti |= {float(g['da']), float(g['a'])}
@@ -118,7 +132,9 @@ def idea(g, err, q, testo):
 def scena(g, err, q):
     el = g.get('elementi') or []
     if el and not any('arancio' in (x.get('colore'), x.get('interno')) for x in el): err(q + 'nessun elemento arancio: indica che cosa cambia oggi')
-    if len(el) > 24: err(q + f'scena con {len(el)} elementi: massimo 24')
+    autore = g.get('tipo') == 'autore'
+    if len(el) > (90 if autore else 24): err(q + f'scena con {len(el)} elementi: massimo {90 if autore else 24}')
+    if autore and len({round(x.get('piano') or 0, 1) for x in el}) < 3: err(q + 'scena d\'autore: servono almeno 3 "piano" diversi, da 0 (lontano) a 1 (vicino)')
     for n, x in enumerate(el, 1):
         z = q + f'elemento {n} ({x.get("cosa")}): '
         if x.get('cosa') not in OGGETTI | FORME: err(z + 'oggetto sconosciuto: usa il catalogo oppure "tracciato"'); continue
@@ -139,7 +155,12 @@ def grafica(g, err, q, testo=''):
     if g.get('tipo') not in OBBL: err(q + f'grafica sconosciuta: {g.get("tipo")}'); return
     for k in OBBL[g['tipo']] + ['descrizione']:
         if not g.get(k): err(q + f'grafica {g["tipo"]}: manca "{k}"')
-    if g['tipo'] == 'scena': scena(g, err, q)
+    if g['tipo'] in ('scena', 'autore'): scena(g, err, q)
+    if g.get('dal'):
+        if not data_ok(g['dal']): err(q + 'grafica: "dal" e\' una data AAAA-MM-GG')
+        else:
+            d = dt.date.fromisoformat(g['dal'])
+            if not re.search(rf'(?<!\d){d.day}°? {MESI.split("|")[d.month - 1]}', testo): err(q + f'grafica: "dal" {g["dal"]} non compare nel testo della notizia')
     if g['tipo'] == 'idea': idea(g, err, q, testo)
     if g.get('fondo') not in ('nero', 'giallo', 'carta'): err(q + 'fondo: nero, giallo o carta. L\'arancio indica solo cio\' che cambia')
     if g['tipo'] == 'rotta' and not (g.get('numero') or g.get('ora') and g.get('minuti')): err(q + 'rotta: serve "numero", oppure "ora" e "minuti"')
@@ -213,6 +234,7 @@ def controlla(p):
     if p.stem > '2026-12-26':
         tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
         tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte if not s.get('breve')]
+        if tipi.count('autore') > 1: err('una sola scena d\'autore al giorno: se sono due, nessuna spicca')
         if tipi.count(None) > 4: avv(f'{tipi.count(None)} notizie senza grafica: meglio non piu\' di 4')
         dv = sum(s.get('stato') == 'Da verificare' for s in tutte)
         if dv > 5: avv(f'{dv} notizie "Da verificare": cerca altre conferme prima di pubblicare')
@@ -260,7 +282,7 @@ def coerenza(file):
                 if n in noti and noti[n][0] != o: errori.append(f'{p.name}: "{n}" e\' {o} in {s.get("filo")}, ma {noti[n][0]} in {noti[n][1]}')
                 noti.setdefault(n, (o, f'{p.stem}, {s.get("filo")}'))
 
-ed = sorted(p for p in DIR.glob('*.json') if p.name != 'indice.json')
+ed = sorted(p for p in DIR.glob('*.json') if p.name not in ('indice.json', 'storia.json'))
 for p in ed:
     try: controlla(p)
     except Exception as x: errori.append(f'{p.name}: non leggibile ({x})')
@@ -270,4 +292,12 @@ for x in avvisi: print('AVVISO ', x)
 for x in errori: print('ERRORE ', x)
 if errori or not ed: sys.exit('Non pubblicare: correggi gli errori.')
 (DIR / 'indice.json').write_text(json.dumps([p.stem for p in reversed(ed)]) + '\n', 'utf-8')
+# le scene delle notizie che tornano, per l'app: edizioni/storia.json
+storia = {}
+for p in ed[-30:]:
+    e = json.loads(p.read_text('utf-8'))
+    for s in (e.get('storie') or []) + (e.get('altre') or []):
+        if s.get('grafica') and s['grafica'].get('tipo') != 'foto': storia.setdefault(s['filo'], []).append({'data': p.stem, 'titolo': s['titolo'], 'grafica': s['grafica']})
+storia = {k: v[-7:] for k, v in storia.items() if len(v) > 1}
+(DIR / 'storia.json').write_text(json.dumps(storia, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
 print(f'Tutto a posto: {len(ed)} edizioni, ultima {ed[-1].stem}.')

@@ -67,14 +67,997 @@
     }
    ],
    "grafica": {
-    "tipo": "idea",
+    "tipo": "autore",
     "fondo": "nero",
     "tono": "sobrio",
-    "gesto": "taglia",
-    "nome_chi": "Cuba",
-    "nome_con": "Stati Uniti",
-    "idea": "Le relazioni tra Cuba e Stati Uniti si spezzano.",
-    "descrizione": "Una trave tra Cuba e Stati Uniti, rotta al centro"
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 400,
+      "largo": 1400,
+      "alto": 600,
+      "colore": "buio1"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -182.0,
+      "y": 97.5,
+      "largo": 15,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -160.0,
+      "y": 97.5,
+      "largo": 27,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -140.0,
+      "y": 98.5,
+      "largo": 11,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -120.0,
+      "y": 96.0,
+      "largo": 27,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -97.0,
+      "y": 98.5,
+      "largo": 11,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -77.0,
+      "y": 98.5,
+      "largo": 21,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -55.0,
+      "y": 98.5,
+      "largo": 21,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -33.0,
+      "y": 97.5,
+      "largo": 21,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": -14.0,
+      "y": 97.5,
+      "largo": 15,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 8.0,
+      "y": 98.5,
+      "largo": 21,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 36.0,
+      "y": 96.0,
+      "largo": 27,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 58.0,
+      "y": 98.5,
+      "largo": 15,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 86.0,
+      "y": 97.5,
+      "largo": 21,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 106.0,
+      "y": 94.5,
+      "largo": 11,
+      "alto": 11,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 132.0,
+      "y": 96.0,
+      "largo": 33,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 172.0,
+      "y": 89.0,
+      "largo": 27,
+      "alto": 22,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 203.0,
+      "y": 92.5,
+      "largo": 27,
+      "alto": 15,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 225.0,
+      "y": 94.5,
+      "largo": 15,
+      "alto": 11,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 242.0,
+      "y": 97.5,
+      "largo": 11,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 262.0,
+      "y": 86.0,
+      "largo": 27,
+      "alto": 28,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 296.0,
+      "y": 89.0,
+      "largo": 33,
+      "alto": 22,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 333.0,
+      "y": 96.0,
+      "largo": 21,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 350.0,
+      "y": 97.5,
+      "largo": 11,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 370.0,
+      "y": 97.5,
+      "largo": 27,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 395.0,
+      "y": 97.5,
+      "largo": 21,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 426.0,
+      "y": 98.5,
+      "largo": 33,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 452.0,
+      "y": 98.5,
+      "largo": 11,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 469.0,
+      "y": 96.0,
+      "largo": 21,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 486.0,
+      "y": 97.5,
+      "largo": 11,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 503.0,
+      "y": 97.5,
+      "largo": 21,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 520.0,
+      "y": 97.5,
+      "largo": 11,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 537.0,
+      "y": 96.0,
+      "largo": 21,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 557.0,
+      "y": 97.5,
+      "largo": 11,
+      "alto": 5,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 577.0,
+      "y": 98.5,
+      "largo": 21,
+      "alto": 3,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 614.0,
+      "y": 96.0,
+      "largo": 33,
+      "alto": 8,
+      "colore": "buio3",
+      "piano": 0.1
+     },
+     {
+      "cosa": "linea",
+      "relativa": true,
+      "x": 0,
+      "y": 110,
+      "punti": [
+       [
+        -400,
+        0.7692307692307693
+       ],
+       [
+        -360,
+        -0.7692307692307693
+       ],
+       [
+        -320,
+        0.7692307692307693
+       ],
+       [
+        -280,
+        -0.7692307692307693
+       ],
+       [
+        -240,
+        0.7692307692307693
+       ],
+       [
+        -200,
+        -0.7692307692307693
+       ],
+       [
+        -160,
+        0.7692307692307693
+       ],
+       [
+        -120,
+        -0.7692307692307693
+       ],
+       [
+        -80,
+        0.7692307692307693
+       ],
+       [
+        -40,
+        -0.7692307692307693
+       ],
+       [
+        0,
+        0.7692307692307693
+       ],
+       [
+        40,
+        -0.7692307692307693
+       ],
+       [
+        80,
+        0.7692307692307693
+       ],
+       [
+        120,
+        -0.7692307692307693
+       ],
+       [
+        160,
+        0.7692307692307693
+       ],
+       [
+        200,
+        -0.7692307692307693
+       ],
+       [
+        240,
+        0.7692307692307693
+       ],
+       [
+        280,
+        -0.7692307692307693
+       ],
+       [
+        320,
+        0.7692307692307693
+       ],
+       [
+        360,
+        -0.7692307692307693
+       ],
+       [
+        400,
+        0.7692307692307693
+       ],
+       [
+        440,
+        -0.7692307692307693
+       ],
+       [
+        480,
+        0.7692307692307693
+       ],
+       [
+        520,
+        -0.7692307692307693
+       ],
+       [
+        560,
+        0.7692307692307693
+       ],
+       [
+        600,
+        -0.7692307692307693
+       ],
+       [
+        640,
+        0.7692307692307693
+       ],
+       [
+        680,
+        -0.7692307692307693
+       ],
+       [
+        720,
+        0.7692307692307693
+       ],
+       [
+        760,
+        -0.7692307692307693
+       ],
+       [
+        800,
+        0.7692307692307693
+       ]
+      ],
+      "spessore": 2,
+      "colore": "buio2",
+      "onda": 6,
+      "fase": 12.222222222222221,
+      "piano": 0.2
+     },
+     {
+      "cosa": "linea",
+      "relativa": true,
+      "x": 0,
+      "y": 128,
+      "punti": [
+       [
+        -400,
+        1.4615384615384615
+       ],
+       [
+        -360,
+        -1.4615384615384615
+       ],
+       [
+        -320,
+        1.4615384615384615
+       ],
+       [
+        -280,
+        -1.4615384615384615
+       ],
+       [
+        -240,
+        1.4615384615384615
+       ],
+       [
+        -200,
+        -1.4615384615384615
+       ],
+       [
+        -160,
+        1.4615384615384615
+       ],
+       [
+        -120,
+        -1.4615384615384615
+       ],
+       [
+        -80,
+        1.4615384615384615
+       ],
+       [
+        -40,
+        -1.4615384615384615
+       ],
+       [
+        0,
+        1.4615384615384615
+       ],
+       [
+        40,
+        -1.4615384615384615
+       ],
+       [
+        80,
+        1.4615384615384615
+       ],
+       [
+        120,
+        -1.4615384615384615
+       ],
+       [
+        160,
+        1.4615384615384615
+       ],
+       [
+        200,
+        -1.4615384615384615
+       ],
+       [
+        240,
+        1.4615384615384615
+       ],
+       [
+        280,
+        -1.4615384615384615
+       ],
+       [
+        320,
+        1.4615384615384615
+       ],
+       [
+        360,
+        -1.4615384615384615
+       ],
+       [
+        400,
+        1.4615384615384615
+       ],
+       [
+        440,
+        -1.4615384615384615
+       ],
+       [
+        480,
+        1.4615384615384615
+       ],
+       [
+        520,
+        -1.4615384615384615
+       ],
+       [
+        560,
+        1.4615384615384615
+       ],
+       [
+        600,
+        -1.4615384615384615
+       ],
+       [
+        640,
+        1.4615384615384615
+       ],
+       [
+        680,
+        -1.4615384615384615
+       ],
+       [
+        720,
+        1.4615384615384615
+       ],
+       [
+        760,
+        -1.4615384615384615
+       ],
+       [
+        800,
+        1.4615384615384615
+       ]
+      ],
+      "spessore": 2,
+      "colore": "buio2",
+      "onda": 9,
+      "fase": 14.222222222222221,
+      "piano": 0.35
+     },
+     {
+      "cosa": "linea",
+      "relativa": true,
+      "x": 0,
+      "y": 150,
+      "punti": [
+       [
+        -400,
+        2.3076923076923075
+       ],
+       [
+        -360,
+        -2.3076923076923075
+       ],
+       [
+        -320,
+        2.3076923076923075
+       ],
+       [
+        -280,
+        -2.3076923076923075
+       ],
+       [
+        -240,
+        2.3076923076923075
+       ],
+       [
+        -200,
+        -2.3076923076923075
+       ],
+       [
+        -160,
+        2.3076923076923075
+       ],
+       [
+        -120,
+        -2.3076923076923075
+       ],
+       [
+        -80,
+        2.3076923076923075
+       ],
+       [
+        -40,
+        -2.3076923076923075
+       ],
+       [
+        0,
+        2.3076923076923075
+       ],
+       [
+        40,
+        -2.3076923076923075
+       ],
+       [
+        80,
+        2.3076923076923075
+       ],
+       [
+        120,
+        -2.3076923076923075
+       ],
+       [
+        160,
+        2.3076923076923075
+       ],
+       [
+        200,
+        -2.3076923076923075
+       ],
+       [
+        240,
+        2.3076923076923075
+       ],
+       [
+        280,
+        -2.3076923076923075
+       ],
+       [
+        320,
+        2.3076923076923075
+       ],
+       [
+        360,
+        -2.3076923076923075
+       ],
+       [
+        400,
+        2.3076923076923075
+       ],
+       [
+        440,
+        -2.3076923076923075
+       ],
+       [
+        480,
+        2.3076923076923075
+       ],
+       [
+        520,
+        -2.3076923076923075
+       ],
+       [
+        560,
+        2.3076923076923075
+       ],
+       [
+        600,
+        -2.3076923076923075
+       ],
+       [
+        640,
+        2.3076923076923075
+       ],
+       [
+        680,
+        -2.3076923076923075
+       ],
+       [
+        720,
+        2.3076923076923075
+       ],
+       [
+        760,
+        -2.3076923076923075
+       ],
+       [
+        800,
+        2.3076923076923075
+       ]
+      ],
+      "spessore": 2,
+      "colore": "buio2",
+      "onda": 13,
+      "fase": 16.666666666666668,
+      "piano": 0.55
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 236.0,
+      "y": 103.0,
+      "largo": 9.0,
+      "alto": 2.4,
+      "colore": "arancio",
+      "onda": 1.0,
+      "fase": 0.0,
+      "piano": 0.1
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 235.753132163847,
+      "y": 107.0,
+      "largo": 15.2,
+      "alto": 2.8,
+      "colore": "arancio",
+      "onda": 1.3,
+      "fase": 1.7,
+      "piano": 0.16
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 235.91062758316988,
+      "y": 112.6,
+      "largo": 21.4,
+      "alto": 3.2,
+      "colore": "arancio",
+      "onda": 1.6,
+      "fase": 3.4,
+      "piano": 0.22,
+      "opaco": 0,
+      "da": {
+       "opaco": 1
+      },
+      "quando": [
+       0.25,
+       0.39
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 235.1274503037342,
+      "y": 119.0,
+      "largo": 27.6,
+      "alto": 3.7,
+      "colore": "arancio",
+      "onda": 1.9,
+      "fase": 5.1,
+      "piano": 0.28,
+      "opaco": 0,
+      "da": {
+       "opaco": 1
+      },
+      "quando": [
+       0.2,
+       0.33
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 235.62123083111786,
+      "y": 125.9,
+      "largo": 33.8,
+      "alto": 4.1,
+      "colore": "arancio",
+      "onda": 2.2,
+      "fase": 6.8,
+      "piano": 0.34,
+      "opaco": 0,
+      "da": {
+       "opaco": 1
+      },
+      "quando": [
+       0.15,
+       0.27
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 237.84725448962763,
+      "y": 133.3,
+      "largo": 40.0,
+      "alto": 4.5,
+      "colore": "arancio",
+      "onda": 2.5,
+      "fase": 8.5,
+      "piano": 0.4,
+      "opaco": 0,
+      "da": {
+       "opaco": 1
+      },
+      "quando": [
+       0.15,
+       0.27
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 235.1902747001561,
+      "y": 141.0,
+      "largo": 46.2,
+      "alto": 4.9,
+      "colore": "arancio",
+      "onda": 2.8,
+      "fase": 10.2,
+      "piano": 0.46,
+      "opaco": 0,
+      "da": {
+       "opaco": 1
+      },
+      "quando": [
+       0.2,
+       0.33
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 233.25262021150155,
+      "y": 149.1,
+      "largo": 52.4,
+      "alto": 5.3,
+      "colore": "arancio",
+      "onda": 3.1,
+      "fase": 11.9,
+      "piano": 0.52,
+      "opaco": 0,
+      "da": {
+       "opaco": 1
+      },
+      "quando": [
+       0.25,
+       0.39
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 233.0867020347016,
+      "y": 157.5,
+      "largo": 58.6,
+      "alto": 5.8,
+      "colore": "arancio",
+      "onda": 3.4,
+      "fase": 13.6,
+      "piano": 0.58
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 233.62088271550368,
+      "y": 166.1,
+      "largo": 64.8,
+      "alto": 6.2,
+      "colore": "arancio",
+      "onda": 3.7,
+      "fase": 15.299999999999999,
+      "piano": 0.64
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 238.26996539857083,
+      "y": 175.0,
+      "largo": 71.0,
+      "alto": 6.6,
+      "colore": "arancio",
+      "onda": 4.0,
+      "fase": 17.0,
+      "piano": 0.7
+     },
+     {
+      "cosa": "persona",
+      "x": 92,
+      "y": 163,
+      "misura": 62,
+      "colore": "carta",
+      "piano": 0.8
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 338,
+      "y": 128,
+      "largo": 4,
+      "alto": 120,
+      "colore": "carta",
+      "piano": 0.9
+     },
+     {
+      "cosa": "linea",
+      "relativa": true,
+      "x": 338,
+      "y": 70,
+      "punti": [
+       [
+        0,
+        0
+       ],
+       [
+        -6,
+        -7
+       ],
+       [
+        -26,
+        -7
+       ]
+      ],
+      "spessore": 4,
+      "colore": "carta",
+      "piano": 0.9
+     },
+     {
+      "cosa": "cerchio",
+      "x": 312,
+      "y": 65,
+      "misura": 11,
+      "colore": "carta",
+      "piano": 0.9
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 335,
+      "largo": 1400,
+      "alto": 300,
+      "colore": "carta",
+      "piano": 0.9
+     },
+     {
+      "cosa": "testo",
+      "testo": "Stati Uniti",
+      "x": 20,
+      "y": 48,
+      "misura": 26,
+      "allinea": "sinistra",
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Cuba",
+      "x": 20,
+      "y": 211,
+      "misura": 24,
+      "allinea": "sinistra",
+      "colore": "nero"
+     }
+    ],
+    "idea": "La luce che univa le due rive si spezza al centro.",
+    "descrizione": "Di notte, una persona sul lungomare di Cuba guarda le luci degli Stati Uniti. Il riflesso arancio tra le due rive si interrompe a metà"
    },
    "sappiamo": "Il raid è avvenuto e Cuba ha annunciato la rottura delle relazioni.",
    "non_sappiamo": "Se il cantiere serviva davvero a un programma di droni. E se ci sono stati contatti dopo il raid.",
@@ -327,13 +1310,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "giallo",
-    "gesto": "scadenza",
-    "chi": "documento",
-    "idea": "La manovra deve diventare legge entro il 31 dicembre.",
-    "descrizione": "Un documento con i giorni che restano",
+    "gesto": "calendario",
+    "data": "2026-12-31",
     "n": 2,
-    "quando_testo": "31 dicembre",
-    "nome_chi": "Manovra"
+    "nome_chi": "Manovra",
+    "idea": "Mancano due giorni al 31 dicembre.",
+    "descrizione": "Un calendario fermo sul 31 dicembre, con due fogli che si staccano"
    },
    "sappiamo": "Il calendario di oggi prevede fiducia e voto finale, senza modifiche attese.",
    "non_sappiamo": "I numeri finali del voto al Senato e i tempi della pubblicazione in Gazzetta Ufficiale.",
@@ -475,12 +1457,12 @@
     "tipo": "idea",
     "fondo": "carta",
     "gesto": "muro",
-    "chi": "nave",
+    "chi": "gasiera",
     "nome_con": "Europa",
     "numero": "1",
     "testo": "gennaio, lo stop",
     "idea": "La nave del gas russo trova l'Europa chiusa.",
-    "descrizione": "Una nave ferma davanti a un muro con la scritta Europa"
+    "descrizione": "Una nave che trasporta gas ferma davanti a un muro con la scritta Europa"
    },
    "sappiamo": "La data dello stop è nel regolamento europeo e Novak annuncia vendite altrove.",
    "non_sappiamo": "Quanti volumi la Russia ha davvero rivenduto e a quali prezzi.",
@@ -538,28 +1520,13 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "gesto": "mappa",
     "fondo": "giallo",
-    "paesi": [
-     "Iran"
-    ],
-    "vicini": [
-     "Oman",
-     "Emirati Arabi Uniti",
-     "Arabia Saudita"
-    ],
-    "punto": {
-     "nome": "Hormuz",
-     "lon": 56.4,
-     "lat": 26.5
-    },
-    "centro": [
-     55,
-     26.6
-    ],
-    "largo": 1900,
-    "idea": "Il nodo dei colloqui passa da Hormuz.",
-    "descrizione": "Mappa del Golfo con lo stretto di Hormuz in evidenza"
+    "gesto": "tavolo",
+    "nome_chi": "Stati Uniti",
+    "nome_con": "Iran",
+    "presenti": "chi",
+    "idea": "L'Iran non si siede al tavolo.",
+    "descrizione": "Un tavolo con una persona da un lato e una sedia vuota dall'altro"
    },
    "sappiamo": "L'Iran ha confermato l'approccio statunitense e lo ha respinto a queste condizioni.",
    "non_sappiamo": "Chi ha colpito le navi vicino a Hormuz e quali sono le altre tre condizioni iraniane.",
@@ -740,11 +1707,11 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "carta",
-    "gesto": "rompe",
-    "chi": "chip",
-    "idea": "Taiwan si separa dalle parole di Trump sui chip.",
-    "descrizione": "Un chip si stacca da un altro pezzo",
-    "nome_chi": "Taiwan"
+    "gesto": "parentesi",
+    "nome_chi": "Taiwan",
+    "nome_con": "Cina",
+    "idea": "Taiwan esce dalla parentesi in cui Trump l'ha messa.",
+    "descrizione": "La parola Taiwan, con le due parentesi che cadono ai lati, sotto la parola Cina"
    },
    "sappiamo": "Taiwan e Cina hanno risposto in modo opposto alle parole di Trump.",
    "non_sappiamo": "Se Washington chiarirà la sua posizione e se Pechino prenderà contromisure.",
@@ -795,13 +1762,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "giallo",
-    "gesto": "blocca",
-    "chi": "missile",
-    "con": "urna",
-    "nome_chi": "Nuove armi",
-    "nome_con": "Elezioni 2027",
-    "idea": "La Lega vuole fermare le nuove armi fino alle elezioni.",
-    "descrizione": "Un missile fermo davanti a un'urna elettorale"
+    "gesto": "gru",
+    "n": 13,
+    "numero": "13",
+    "testo": "pacchetti già decisi",
+    "idea": "Il prossimo invio resta appeso.",
+    "descrizione": "Tredici casse a terra e una, arancio, appesa a una gru"
    },
    "sappiamo": "Il decreto va in Consiglio dei ministri oggi e la Lega pone una condizione.",
    "non_sappiamo": "Il testo esatto del decreto e se lo stop alle armi sarà scritto o solo politico.",
@@ -892,15 +1858,11 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "manca",
-    "chi": "fabbrica",
-    "idea": "Manca l'offerta italiana per la gigafactory europea.",
-    "descrizione": "Una fabbrica con un posto vuoto",
-    "n": 1,
-    "su": 7,
-    "nome_chi": "Gigafactory",
+    "gesto": "progetto",
     "numero": "7",
-    "testo": "impianti previsti"
+    "testo": "impianti previsti",
+    "idea": "La fabbrica esiste solo sulla carta.",
+    "descrizione": "Una persona guarda il contorno tratteggiato di una grande fabbrica in un campo vuoto"
    },
    "sappiamo": "Reuters riporta la cancellazione del consiglio e il silenzio di TIM e Poste.",
    "non_sappiamo": "Se un altro consorzio italiano presenterà un'offerta entro domani.",
@@ -940,13 +1902,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "giallo",
-    "gesto": "ignoto",
-    "chi": "documento",
-    "idea": "La legge cinese esiste, ma il testo non si vede.",
-    "descrizione": "Un documento con un punto interrogativo",
-    "nome_chi": "Progetto di legge",
+    "gesto": "pagina",
+    "n": 81,
     "numero": "81",
-    "testo": "articoli annunciati"
+    "testo": "articoli inediti",
+    "idea": "La legge è arrivata, ma nessuno può leggerla.",
+    "descrizione": "Un foglio con 81 righe coperte in arancio"
    },
    "sappiamo": "Il progetto è alla prima lettura e conta 81 articoli annunciati.",
    "non_sappiamo": "Definizioni, sanzioni e obblighi per le imprese straniere, senza testo pubblicato.",
@@ -986,13 +1947,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "rompe",
-    "chi": "lucchetto",
-    "idea": "Un intruso rompe il lucchetto delle sandbox Mistral.",
-    "descrizione": "Un lucchetto rotto",
-    "nome_chi": "Sandbox Vibe",
+    "gesto": "rete",
+    "chi": "server",
     "numero": "50",
-    "testo": "giorni prima dell'avviso"
+    "testo": "giorni prima dell'avviso",
+    "idea": "Un intruso passa da un server agli altri.",
+    "descrizione": "Una rete di server, con sei collegati tra loro in arancio"
    },
    "sappiamo": "Mistral conferma l'accesso e chiede ai clienti di cambiare le credenziali.",
    "non_sappiamo": "Quanti clienti sono coinvolti e se codice o segreti sono stati copiati.",
@@ -1034,16 +1994,14 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "quota",
-    "chi": "satellite",
-    "idea": "Sei dei 45 satelliti sono radar, i primi del sistema.",
-    "descrizione": "Sei satelliti accesi su quarantacinque",
+    "fondo": "nero",
+    "gesto": "orbita",
     "n": 6,
     "su": 45,
-    "nome_chi": "Satelliti IRIDE",
     "numero": "6",
-    "testo": "radar su 45 satelliti"
+    "testo": "nuovi, su 45",
+    "idea": "Sei satelliti si aggiungono agli altri 39.",
+    "descrizione": "La Terra con 45 satelliti in orbita, sei in arancio"
    },
    "sappiamo": "Il lancio è riuscito e il totale IRIDE arriva a 45 satelliti.",
    "non_sappiamo": "Quando i sei radar daranno le prime immagini utilizzabili.",
@@ -1151,13 +2109,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "giallo",
-    "gesto": "scadenza",
+    "gesto": "strada",
     "chi": "urna",
     "n": 44,
-    "quando_testo": "11 febbraio",
-    "nome_chi": "Primo voto",
-    "idea": "Il Sud Sudan arriva al primo voto della sua storia.",
-    "descrizione": "Un'urna e una linea fino all'11 febbraio"
+    "numero": "44",
+    "testo": "giorni al primo voto",
+    "idea": "La strada verso il voto è lunga 44 giorni.",
+    "descrizione": "Una strada con 44 tratti che porta a un'urna all'orizzonte"
    },
    "tema": "Mondo"
   }
@@ -1197,17 +2155,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "cresce",
-    "chi": "chip",
-    "idea": "L'uso Nvidia della litografia estrema cresce dal 2023.",
-    "descrizione": "Un chip che cresce",
-    "da": 1,
-    "a": 9,
-    "valori": true,
-    "unita": "%",
-    "nome_chi": "Quota Nvidia",
+    "gesto": "wafer",
+    "n": 9,
+    "forse": 3,
     "numero": "6-9%",
-    "testo": "della capacità mondiale"
+    "testo": "capacità mondiale",
+    "idea": "Su cento tessere, da sei a nove sono per Nvidia.",
+    "descrizione": "Un disco di silicio con cento tessere: sei arancio e tre solo contornate"
    },
    "tema": "Tecnologia"
   },
@@ -1251,15 +2205,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "carta",
-    "gesto": "quota",
-    "chi": "provetta",
-    "idea": "Il test dà un esito chiaro in circa otto casi su dieci.",
-    "descrizione": "Provette piene in gran parte",
+    "gesto": "folla",
     "n": 81,
     "su": 100,
-    "nome_chi": "Esiti chiari",
     "numero": "81%",
-    "testo": "esiti chiari"
+    "testo": "esiti chiari",
+    "idea": "Per 81 persone su cento il test dà una risposta.",
+    "descrizione": "Cento persone, 81 in arancio"
    },
    "tema": "Scienza"
   }
