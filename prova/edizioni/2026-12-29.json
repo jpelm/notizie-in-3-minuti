@@ -69,12 +69,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "chiude",
-    "chi": "porta",
-    "idea": "Cuba chiude la porta agli Stati Uniti.",
-    "descrizione": "Una porta si chiude, in tono sobrio",
-    "nome_chi": "Cuba e USA",
-    "tono": "sobrio"
+    "tono": "sobrio",
+    "gesto": "taglia",
+    "nome_chi": "Cuba",
+    "nome_con": "Stati Uniti",
+    "idea": "Le relazioni tra Cuba e Stati Uniti si spezzano.",
+    "descrizione": "Una trave tra Cuba e Stati Uniti, rotta al centro"
    },
    "sappiamo": "Il raid è avvenuto e Cuba ha annunciato la rottura delle relazioni.",
    "non_sappiamo": "Se il cantiere serviva davvero a un programma di droni. E se ci sono stati contatti dopo il raid.",
@@ -170,17 +170,29 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "arriva",
-    "chi": "missile",
-    "idea": "I missili arrivano sulle città ucraine.",
-    "descrizione": "Un missile arriva verso una casa, in tono sobrio",
-    "con": "casa",
-    "nome_chi": "Missili",
-    "nome_con": "Città",
-    "numero": "8",
-    "testo": "morti lunedì",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "paesi": [
+     "Ucraina"
+    ],
+    "vicini": [
+     "Russia",
+     "Romania",
+     "Polonia"
+    ],
+    "punto": {
+     "nome": "Barvinkove",
+     "lon": 37.02,
+     "lat": 48.9
+    },
+    "centro": [
+     33,
+     48.3
+    ],
+    "largo": 2100,
+    "idea": "Il colpo più grave è a Barvinkove.",
+    "descrizione": "Mappa dell'Ucraina con Barvinkove in evidenza"
    },
    "sappiamo": "I raid di lunedì hanno ucciso almeno 8 persone, secondo le autorità regionali.",
    "non_sappiamo": "Se l'attacco con circa 70 missili avverrà davvero. E se la tregua reggerà.",
@@ -244,16 +256,15 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "quota",
+    "fondo": "giallo",
+    "gesto": "pila",
     "chi": "moneta",
-    "idea": "Dieci rate su dieci sono arrivate in Italia.",
-    "descrizione": "Dieci monete piene su dieci",
     "n": 10,
-    "su": 10,
-    "nome_chi": "Rate PNRR",
+    "nuovi": 1,
     "numero": "28,4",
-    "testo": "miliardi, ultima rata"
+    "testo": "miliardi, ultima rata",
+    "idea": "Arriva l'ultima delle dieci rate.",
+    "descrizione": "Dieci monete in fila, l'ultima arancione"
    },
    "sappiamo": "La Commissione ha pagato l'ultima rata senza trattenute per l'Italia.",
    "non_sappiamo": "Quanto della spesa diventerà opere finite e servizi funzionanti, e in quali tempi.",
@@ -385,15 +396,25 @@
    ],
    "grafica": {
     "tipo": "idea",
+    "gesto": "mappa",
     "fondo": "nero",
-    "gesto": "cattura",
-    "chi": "missile",
-    "idea": "I caccia finlandesi prendono il missile russo.",
-    "descrizione": "Un missile viene fermato, in tono sobrio",
-    "nome_chi": "Missile russo",
-    "numero": "23",
-    "testo": "dicembre, l'abbattimento",
-    "tono": "sobrio"
+    "tono": "sobrio",
+    "confine": [
+     "Finlandia",
+     "Russia"
+    ],
+    "vicini": [
+     "Svezia",
+     "Norvegia",
+     "Estonia"
+    ],
+    "centro": [
+     29,
+     65
+    ],
+    "largo": 2150,
+    "idea": "Il missile ha passato il confine tra Russia e Finlandia.",
+    "descrizione": "Mappa: il confine tra Finlandia e Russia in evidenza"
    },
    "sappiamo": "Putin ha ammesso che il missile era russo e parla di guasto tecnico.",
    "non_sappiamo": "Se il volo in Finlandia è stato davvero un guasto o una scelta deliberata.",
@@ -453,13 +474,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "carta",
-    "gesto": "chiude",
+    "gesto": "muro",
     "chi": "nave",
-    "idea": "La nave del gas russo non entra più in Europa.",
-    "descrizione": "Una nave si ferma davanti a una porta chiusa",
-    "nome_chi": "Gas russo",
+    "nome_con": "Europa",
     "numero": "1",
-    "testo": "gennaio, lo stop"
+    "testo": "gennaio, lo stop",
+    "idea": "La nave del gas russo trova l'Europa chiusa.",
+    "descrizione": "Una nave ferma davanti a un muro con la scritta Europa"
    },
    "sappiamo": "La data dello stop è nel regolamento europeo e Novak annuncia vendite altrove.",
    "non_sappiamo": "Quanti volumi la Russia ha davvero rivenduto e a quali prezzi.",
@@ -517,15 +538,28 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "blocca",
-    "chi": "nave",
-    "idea": "Il blocco navale ferma i colloqui con l'Iran.",
-    "descrizione": "Una nave si ferma, in tono sobrio",
-    "con": "lucchetto",
-    "nome_chi": "Navi a Hormuz",
-    "nome_con": "Blocco navale",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "giallo",
+    "paesi": [
+     "Iran"
+    ],
+    "vicini": [
+     "Oman",
+     "Emirati Arabi Uniti",
+     "Arabia Saudita"
+    ],
+    "punto": {
+     "nome": "Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    },
+    "centro": [
+     55,
+     26.6
+    ],
+    "largo": 1900,
+    "idea": "Il nodo dei colloqui passa da Hormuz.",
+    "descrizione": "Mappa del Golfo con lo stretto di Hormuz in evidenza"
    },
    "sappiamo": "L'Iran ha confermato l'approccio statunitense e lo ha respinto a queste condizioni.",
    "non_sappiamo": "Chi ha colpito le navi vicino a Hormuz e quali sono le altre tre condizioni iraniane.",
@@ -575,17 +609,29 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "scontro",
-    "chi": "persona",
-    "idea": "Sudan ed Etiopia si accusano al confine.",
-    "descrizione": "Due persone contrapposte, in tono sobrio",
-    "con": "persona",
-    "nome_chi": "Sudan",
-    "nome_con": "Etiopia",
-    "numero": "4.975",
-    "testo": "fuggiti da Gallabat",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "confine": [
+     "Sudan",
+     "Etiopia"
+    ],
+    "vicini": [
+     "Eritrea",
+     "Sud Sudan"
+    ],
+    "punto": {
+     "nome": "Gallabat",
+     "lon": 36.15,
+     "lat": 12.96
+    },
+    "centro": [
+     35.5,
+     12.8
+    ],
+    "largo": 2600,
+    "idea": "Gli scontri sono sul confine, a Gallabat.",
+    "descrizione": "Mappa del confine tra Sudan ed Etiopia, con Gallabat in evidenza"
    },
    "sappiamo": "Gli scontri a Gallabat hanno fatto migliaia di sfollati in pochi giorni.",
    "non_sappiamo": "Chi controlla il valico e che cosa ha deciso il Consiglio di sicurezza.",
@@ -636,17 +682,25 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "blocca",
-    "chi": "persona",
-    "idea": "Hasina viene fermata al confine con il Bangladesh.",
-    "descrizione": "Una persona si ferma davanti a una porta chiusa, in tono sobrio",
-    "con": "porta_chiusa",
-    "nome_chi": "Hasina",
-    "nome_con": "Confine",
-    "numero": "15",
-    "testo": "morti negli scontri",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "giallo",
+    "tono": "sobrio",
+    "confine": [
+     "Bangladesh",
+     "India"
+    ],
+    "punto": {
+     "nome": "Benapole",
+     "lon": 88.9,
+     "lat": 23.04
+    },
+    "centro": [
+     89.6,
+     23.9
+    ],
+    "largo": 1250,
+    "idea": "Hasina si ferma al valico di Benapole.",
+    "descrizione": "Mappa del confine tra Bangladesh e India, con Benapole in evidenza"
    },
    "sappiamo": "Hasina è stata respinta al valico e gli scontri hanno fatto almeno 15 morti.",
    "non_sappiamo": "Il bilancio ufficiale completo per distretto e la posizione del governo indiano.",
@@ -794,14 +848,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "carta",
-    "gesto": "quota",
-    "chi": "istituzione",
-    "idea": "La maggioranza c'è già nei numeri del Parlamento.",
-    "descrizione": "Centottantasei seggi accesi su trecentocinquanta",
+    "gesto": "emiciclo",
     "n": 186,
     "su": 350,
     "numero": "186",
-    "testo": "seggi su 350"
+    "testo": "seggi su 350",
+    "idea": "I seggi superano la metà del Parlamento.",
+    "descrizione": "Un emiciclo con 186 seggi accesi su 350, oltre la linea di metà"
    },
    "tema": "Europa"
   },
@@ -1052,15 +1105,11 @@
     "tipo": "idea",
     "fondo": "nero",
     "tono": "sobrio",
-    "gesto": "arriva",
-    "chi": "fulmine",
-    "con": "casa",
-    "nome_chi": "Tempesta",
-    "nome_con": "Costa est",
-    "idea": "La tempesta arriva sulle case della costa est.",
-    "descrizione": "Un fulmine arriva verso una casa, in tono sobrio",
+    "gesto": "spegne",
     "numero": "750",
-    "testo": "mila utenze al buio"
+    "testo": "mila utenze al buio",
+    "idea": "Le case restano senza luce.",
+    "descrizione": "Palazzi di notte con quasi tutte le finestre spente"
    },
    "tema": "Mondo"
   },

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Controlla le edizioni e ricostruisce edizioni/indice.json. Uso: python3 controlla.py
 Esce con errore se un'edizione non e' valida: in quel caso non pubblicare."""
-import datetime as dt, json, pathlib, re, sys
+import math, datetime as dt, json, pathlib, re, sys
 
 DIR = pathlib.Path(__file__).parent / 'edizioni'
 OBBL = {'idea': ['gesto', 'idea'], 'scena': ['elementi', 'idea'], 'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
@@ -11,7 +11,7 @@ OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text(
 TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
 GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-SERVE = {'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
+SERVE = {'taglia': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
          'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
 PAROLE = dict(zip('uno due tre quattro cinque sei sette otto nove dieci undici dodici'.split(), range(1, 13))) | {'un': 1, 'una': 1, 'cento': 100, 'venti': 20}
 FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
@@ -66,11 +66,38 @@ def numeri(t):
     v = {float(x.replace('.', '').replace(',', '.')) for x in re.findall(r'\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?', t)}
     return v | {float(PAROLE[w]) for w in re.findall(r'[a-zà-ù]+', t.lower()) if w in PAROLE}
 
+def mappa(g, err, q, testo):
+    """Nomi dei Paesi come in mondo.json, e il punto deve cadere davvero nei Paesi accesi (con 60 km di tolleranza per valichi e stretti)."""
+    f = DIR.parent / 'mondo.json'
+    if not f.exists(): return err(q + 'manca mondo.json')
+    M = json.loads(f.read_text('utf-8')); accesi = (g.get('paesi') or []) + (g.get('confine') or [])
+    if not accesi: return err(q + 'mappa: servono "paesi" oppure "confine"')
+    if g.get('confine') and len(g['confine']) != 2: err(q + 'mappa: "confine" vuole due Paesi')
+    ignoti = [n for n in accesi + (g.get('vicini') or []) if n not in M['paesi']]
+    if ignoti: return err(q + f'mappa: Paesi non trovati: {", ".join(ignoti)}. Usa i nomi di mondo.json')
+    p = g.get('punto')
+    if not p: return
+    if not p.get('nome') or not all(isinstance(p.get(k), (int, float)) for k in ('lon', 'lat')): return err(q + 'mappa: "punto" vuole nome, lon e lat')
+    if p['nome'].split()[-1].split("'")[-1].lower() not in testo.lower(): err(q + f'mappa: "{p["nome"]}" non compare nel testo della notizia')
+    def lato(i):
+        a, x, y, r = M['archi'][i if i >= 0 else ~i], 0, 0, []
+        for k in range(0, len(a), 2): x += a[k]; y += a[k+1]; r.append((x / M['q'], y / M['q']))
+        return r if i >= 0 else r[::-1]
+    cs = math.cos(math.radians(p['lat'])); dentro = False; vicino = 1e9
+    for n in accesi:
+        for R in M['paesi'][n]:
+            r = [z for i in R for z in lato(i)]
+            for (a, b), (c, e) in zip(r, r[1:]):
+                if (b > p['lat']) != (e > p['lat']) and p['lon'] < (c-a)*(p['lat']-b)/(e-b)+a: dentro = not dentro
+                u, v, w, z = (a-p['lon'])*cs, b-p['lat'], (c-a)*cs, e-b
+                k = max(0, min(1, -(u*w+v*z)/((w*w+z*z) or 1))); vicino = min(vicino, math.hypot(u+k*w, v+k*z)*111.32)
+    if not dentro and vicino > 60: err(q + f'mappa: "{p["nome"]}" cade a {vicino:.0f} km da {", ".join(accesi)}: ricontrolla lon e lat')
+
 def idea(g, err, q, testo):
     """La grafica deve dire quello che dice la notizia: ogni numero disegnato deve comparire nel testo."""
     k = g.get('gesto')
     if k not in GESTI: return err(q + f'gesto sconosciuto: {k}')
-    if not g.get('chi') and k != 'quota': err(q + 'manca "chi"')
+    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa'): err(q + 'manca "chi"')
     for c in SERVE.get(k, []):
         if g.get(c) is None: err(q + f'il gesto {k} vuole "{c}"')
     for c in ('chi', 'con'):
@@ -78,6 +105,7 @@ def idea(g, err, q, testo):
         if isinstance(x, dict):
             if not re.fullmatch(r'[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+', x.get('d') or ''): err(q + f'{c}: "d" non e\' un tracciato valido')
         elif x and x not in OGGETTI: err(q + f'{c}: "{x}" non e\' nel catalogo, disegnalo con {{"d": "..."}}')
+    if k == 'mappa': mappa(g, err, q, testo)
     noti = numeri(testo)
     if k == 'cresce' and g.get('da') and g.get('a') is not None and round(abs(g['a'] / g['da'] - 1) * 100, 1) in noti: noti |= {float(g['da']), float(g['a'])}
     if '%' in testo or 'per cento' in testo: noti |= {100.0, 0.0}
@@ -189,7 +217,7 @@ def controlla(p):
         dv = sum(s.get('stato') == 'Da verificare' for s in tutte)
         if dv > 5: avv(f'{dv} notizie "Da verificare": cerca altre conferme prima di pubblicare')
         ges = [(s.get('grafica') or {}).get('gesto') for s in tutte]
-        coppie = [(g['gesto'], str(g.get('chi'))) for s in tutte if (g := s.get('grafica') or {}).get('gesto')]
+        coppie = [(g['gesto'], str(g.get('chi'))) for s in tutte if (g := s.get('grafica') or {}).get('gesto') and g['gesto'] != 'mappa']
         for x in set(coppie):
             if coppie.count(x) > 1: avv(f'stessa grafica ({x[0]} + {x[1][:20]}) in {coppie.count(x)} notizie: distinguile')
         senza = [s.get('filo') for s in tutte if s.get('fonti') and all(f.get('orientamento') is None for f in s['fonti'])]
@@ -197,7 +225,7 @@ def controlla(p):
         for s in st:
             if s.get('filo') in senza: avv(f'storia ({s["filo"]}): nessuna fonte riconosciuta, aggiungi un\'agenzia, una testata nota o la fonte primaria')
         for x in set(ges) - {None}:
-            if ges.count(x) > 3: avv(f'gesto "{x}" usato {ges.count(x)} volte: varia')
+            if ges.count(x) > (6 if x == 'mappa' else 3): avv(f'gesto "{x}" usato {ges.count(x)} volte: varia')
         for x in set(tipi) - {None, 'scena', 'idea'}:
             if tipi.count(x) > 2: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
     if p.stem > '2026-12-29':
