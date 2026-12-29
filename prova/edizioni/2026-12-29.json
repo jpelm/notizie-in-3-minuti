@@ -538,28 +538,13 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "gesto": "mappa",
     "fondo": "giallo",
-    "paesi": [
-     "Iran"
-    ],
-    "vicini": [
-     "Oman",
-     "Emirati Arabi Uniti",
-     "Arabia Saudita"
-    ],
-    "punto": {
-     "nome": "Hormuz",
-     "lon": 56.4,
-     "lat": 26.5
-    },
-    "centro": [
-     55,
-     26.6
-    ],
-    "largo": 1900,
-    "idea": "Il nodo dei colloqui passa da Hormuz.",
-    "descrizione": "Mappa del Golfo con lo stretto di Hormuz in evidenza"
+    "gesto": "tavolo",
+    "nome_chi": "Stati Uniti",
+    "nome_con": "Iran",
+    "presenti": "chi",
+    "idea": "L'Iran non si siede al tavolo.",
+    "descrizione": "Un tavolo con una persona da un lato e una sedia vuota dall'altro"
    },
    "sappiamo": "L'Iran ha confermato l'approccio statunitense e lo ha respinto a queste condizioni.",
    "non_sappiamo": "Chi ha colpito le navi vicino a Hormuz e quali sono le altre tre condizioni iraniane.",
@@ -986,13 +971,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "rompe",
-    "chi": "lucchetto",
-    "idea": "Un intruso rompe il lucchetto delle sandbox Mistral.",
-    "descrizione": "Un lucchetto rotto",
-    "nome_chi": "Sandbox Vibe",
+    "gesto": "rete",
+    "chi": "server",
     "numero": "50",
-    "testo": "giorni prima dell'avviso"
+    "testo": "giorni prima dell'avviso",
+    "idea": "Un intruso passa da un server agli altri.",
+    "descrizione": "Una rete di server, con sei collegati tra loro in arancio"
    },
    "sappiamo": "Mistral conferma l'accesso e chiede ai clienti di cambiare le credenziali.",
    "non_sappiamo": "Quanti clienti sono coinvolti e se codice o segreti sono stati copiati.",
