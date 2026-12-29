@@ -239,8 +239,9 @@ const caricaMappe=()=>attesa??=fetch('mondo.json').then(r=>{if(!r.ok)throw Error
 const srotola=r=>{let g=0;return r.map((q,i)=>{if(i){const s=q[0]-r[i-1][0];if(s>180)g-=360;else if(s<-180)g+=360}return g?[q[0]+g,q[1]]:q})};
 const serveMappa=L=>L.some(o=>/^(mappa|ritratto)$/.test(o.grafica?.gesto));
 /* ritratti incisi: un file per persona in ritratti/, sempre con autore e licenza della foto. Il disegno sta nella pagina una volta sola */
-const RITRATTI={};
-const ritratto=async n=>{if(RITRATTI[n]||!/^[a-z0-9-]+$/.test(n))return;try{const r=await fetch(`ritratti/${n}.json`);if(!r.ok)throw 0;const j=await r.json(),s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.style.cssText='position:absolute;width:0;height:0;overflow:hidden';s.innerHTML=`<defs><g id="rit-${n}"><path d="${j.sagoma}" fill="${P}"/><path d="${j.inciso}" fill="${K}" fill-rule="evenodd"/></g></defs>`;document.documentElement.append(s);RITRATTI[n]=j}catch{}};
+const RITRATTI={},CHIESTI={};
+/* una sola richiesta per persona; finita=true anche se il file manca, e allora resta la sagoma generica */
+const ritratto=n=>CHIESTI[n]??=(async()=>{if(!/^[a-z0-9-]+$/.test(n))return;try{const r=await fetch(`ritratti/${n}.json`);if(!r.ok)throw 0;const j=await r.json(),s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.style.cssText='position:absolute;width:0;height:0;overflow:hidden';s.innerHTML=`<defs><g id="rit-${n}"><path d="${j.sagoma}" fill="${P}"/><path d="${j.inciso}" fill="${K}" fill-rule="evenodd"/></g></defs>`;document.documentElement.append(s);RITRATTI[n]=j}catch{}})().then(()=>{CHIESTI[n].finita=true});
 const carica=L=>Promise.all([!L||L.some(o=>o.grafica?.gesto==='mappa')?caricaMappe():0,...(L||[]).filter(o=>o.grafica?.gesto==='ritratto').map(o=>ritratto(o.grafica.persona))]);
 const nelPoligono=(S,x,y)=>{let n=false;for(const r of S)for(let i=1;i<r.length;i++){const[a,b]=r[i-1],[c,e]=r[i];if((b>y)!==(e>y)&&x<(c-a)*(y-b)/(e-b)+a)n=!n}return n};
 function mappa(d,c,buio){
@@ -448,7 +449,10 @@ const giaQui=el=>el.map(e=>{if(e.colore!==O&&e.colore!=='arancio'||!e.da)return 
   return a.opaco===0||a.misura===0||a.traccia===0||a.accesi===0||a.avanza===0||y-h>214||y+h<4||!L&&(x-m>396||x+m<4)?{...e,da:null}:e});
 /* quando si muove l'arancio: serve alla presa per il dito */
 const tempo=o=>{const d=o.grafica;if(d.tipo!=='idea'||d.tono==='sobrio'||!/^(flusso|strada|orbita|wafer|folla|sommerge|mercato|cresce|livello|quota|emiciclo|apre|chiude|equilibrio|supera)$/.test(d.gesto))return null;draw(o,1);const L=(d.elementi_cache||[]).filter(e=>e.quando&&e.da&&Object.keys(e.da).length);return L.length?[Math.min(...L.map(e=>e.quando[0])),Math.max(...L.map(e=>e.quando[1]))]:null};
-G.idea=(t,d,c,_,f)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t,f)}let k=d.elementi_cache||(d.elementi_cache=incidi(componi(d,c),d));if(f)k=d.filo_cache||(d.filo_cache=giaQui(k));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo|flusso|tavolo|calendario|parentesi|muretto|monta|semaforo)$/.test(d.gesto)?{numero:''}:{})},c)};
+G.idea=(t,d,c,_,f)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t,f)}
+  /* come per le mappe: niente scena finche' il volto non e' arrivato, altrimenti la sagoma generica resterebbe in memoria */
+  if(d.gesto==='ritratto'&&!CHIESTI[d.persona]?.finita){ritratto(d.persona);return ''}
+  let k=d.elementi_cache||(d.elementi_cache=incidi(componi(d,c),d));if(f)k=d.filo_cache||(d.filo_cache=giaQui(k));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo|flusso|tavolo|calendario|parentesi|muretto|monta|semaforo)$/.test(d.gesto)?{numero:''}:{})},c)};
 
 /* ---------- Lettura automatica del testo. Nell'app si usa solo se nel testo c'e' una quantita' (gesti con numeri):
    chi fa cosa a chi si puo' fraintendere, quindi gli altri casi sono solo suggerimenti nel foglio di prova ---------- */
