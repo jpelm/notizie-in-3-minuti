@@ -2271,8 +2271,9 @@
     "gesto": "muretto",
     "nome_chi": "Ferrari",
     "dal": "2026-12-14",
-    "idea": "Al muretto manca il capo.",
-    "descrizione": "Un muretto dei box visto da dietro, con il posto centrale vuoto"
+    "idea": "Il posto è vuoto e si fa il nome di Horner.",
+    "descrizione": "Un muretto dei box visto da dietro: il posto centrale è vuoto e sullo schermo si legge «Horner?»",
+    "nome_con": "Horner?"
    }
   },
   {
