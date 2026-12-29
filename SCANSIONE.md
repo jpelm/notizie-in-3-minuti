@@ -1,0 +1,109 @@
+# La scansione: dove si guarda, che cosa si sceglie
+
+**Si guarda largo, si sceglie stretto.** Ogni mattina si passano tutte le aree qui sotto. Nell'edizione entra solo ciò che serve per capire la giornata.
+
+## 1. Il filtro del mattino
+
+L'edizione si legge alle 8, ma deve reggere fino a cena. Per ogni notizia: **"Se la leggo alle 20, è ancora giusta e mi serve?"** Se no, resta fuori o si racconta la sua parte stabile.
+
+Ogni notizia porta il campo `mattina`:
+
+| Valore | Che cos'è | Esempio |
+|---|---|---|
+| `oggi` | Deve ancora succedere, con l'ora italiana | Alle 12:30 il Senato vota la fiducia |
+| `deciso` | È chiuso e non cambia più | Un pagamento arrivato, una legge approvata, uno studio pubblicato |
+| `notte` | È successo dopo le 21, mentre l'Italia dormiva | Una decisione a Washington, un annuncio a Tokyo |
+| `spiega` | Fa capire perché una cosa cambia, anche se il fatto è di ieri | Come funziona la tregua di Capodanno |
+| `eccezione` | Si muove ancora, ma è troppo grande per lasciarla fuori | Un raid che rompe le relazioni tra due Paesi |
+
+**Nelle 6 storie:** due `oggi`, due `deciso`, una `notte`, una `spiega`. È un punto di partenza: se un tipo manca non si riempie a forza. Al massimo una `eccezione`.
+
+**Restano fuori:** bilanci che salgono di ora in ora, prezzi in movimento, dichiarazioni di risposta ad altre dichiarazioni, indiscrezioni attese in giornata.
+
+## 2. Guerre e crisi
+
+Si controllano **ogni mattina**, anche quando poi non entrano: Ucraina e Russia, Israele, Gaza e Libano, Iran e Golfo, Yemen e Mar Rosso, Sudan, Taiwan e Mar Cinese, Caraibi. L'elenco si aggiorna quando un conflitto nasce o finisce.
+
+Si racconta **che cosa è cambiato nel conflitto**, non il bollettino: territorio, tregue, trattative, armi, civili, energia, rotte. Il numero dei morti si mette nei `numeri` con fonte e ora, e nel titolo solo se è definitivo o se è la notizia. I morti non si tolgono mai dal racconto per renderlo più ordinato.
+
+Per ogni guerra servono **almeno due versioni**, e una fonte che non sia una delle parti: ONU, Security Council Report, ReliefWeb, Institute for the Study of War per le mappe, ACLED per gli eventi.
+
+## 3. Le aree
+
+L'ordine segue il sole: si parte da dove la giornata è già avanti. Gli orari sono italiani, d'inverno.
+
+| Area | Alle 6:00 in Italia sono le | Da dove cominciare | Che cosa cercare |
+|---|---|---|---|
+| Giappone | 14:00 | Nikkei Asia, NHK World, Kyodo, Japan Times | Industria, chip, Banca del Giappone, difesa |
+| Cina | 13:00 | Caixin Global, South China Morning Post, Xinhua (Stato) | Regole, AI, export, immobiliare, Taiwan |
+| Paesi del Golfo | 8:00 o 9:00 | The National, Arab News, Al Jazeera, AGBI | Energia, fondi sovrani, mediazioni, rotte |
+| Russia | 8:00 a Mosca | Meduza, The Moscow Times, Interfax, TASS (Stato) | Guerra, sanzioni, energia, potere interno |
+| Israele | 7:00 | Times of Israel, Haaretz, The Jerusalem Post | Guerra, governo, tecnologia |
+| Europa geografica | da 5:00 a 8:00 | Reuters, Euronews, Politico Europe, Kyiv Independent, Balkan Insight, la testata nazionale del Paese | UE, Regno Unito, Svizzera, Norvegia, Ucraina, Balcani, Turchia, Caucaso |
+| Italia | 6:00 | ANSA, AGI, Adnkronos, Sky TG24, Gazzetta Ufficiale | Agenda del giorno, Parlamento, impresa |
+| Stati Uniti | mezzanotte a New York | Associated Press, Reuters, NPR, Fox News, Axios | Casa Bianca, Congresso, tribunali, tecnologia |
+| Canada | mezzanotte a Toronto | CBC, The Globe and Mail, The Canadian Press | Commercio con gli USA, energia, minerali |
+
+**Il resto del mondo non sparisce:** ogni mattina un passaggio veloce su India, Africa, America Latina e Sud-est asiatico, da agenzie internazionali.
+
+**Media di Stato o vicini a un governo** (Xinhua, TASS, Al Jazeera per il Qatar, The National per Abu Dhabi, Arab News per l'Arabia Saudita): valgono per sapere **che cosa dice quel governo**. Sui suoi interessi non bastano mai da soli, e nel testo si scrive "secondo".
+
+## 4. I temi
+
+| Tema | Da dove cominciare | Che cosa cercare |
+|---|---|---|
+| Venture capital | Sifted, Crunchbase News, PitchBook News, TechCrunch, EU-Startups | Dove si spostano i soldi, non ogni singolo round |
+| Private equity | Private Equity International, PE Hub, BeBeez per l'Italia | Acquisizioni, uscite, debito, raccolta dei fondi |
+| Tecnologia | MIT Technology Review, IEEE Spectrum, Ars Technica, BleepingComputer, blog ufficiali | Cosa si può fare oggi che ieri non si poteva |
+| Scienza | Nature, Science, The Lancet, NEJM, JAMA, arXiv, bioRxiv | Un risultato, quanto è solido, cosa non dimostra |
+| Mercati | Banca centrale europea, Federal Reserve, Banca del Giappone, Borsa Italiana, Reuters, Il Sole 24 Ore | Un movimento e il meccanismo che lo spiega |
+
+**Un round o un'acquisizione** entra se dice qualcosa sul settore. L'importo arriva da chi vende la notizia: si scrive chi lo dichiara, e se la valutazione non è pubblica lo si dice.
+
+**Uno studio** si legge nell'originale, almeno riassunto, metodo e limiti. Si scrive quante persone o quanti casi, chi ha pagato, se è stato rivisto da altri. Un preprint (arXiv, bioRxiv) si chiama così: "non ancora rivisto da altri scienziati". Un test sui topi non è una cura.
+
+**Se un articolo è a pagamento** e non lo puoi leggere, non lo citi: cerca il documento originale o un'altra testata. Il titolo da solo non è una fonte.
+
+## 5. L'approfondimento sui mercati
+
+Uno al giorno, dal martedì al sabato, quando c'è un movimento da spiegare. La domenica, il lunedì e dopo un giorno di Borse chiuse si salta, o si guarda alla settimana che arriva.
+
+La mattina è l'ora giusta: Wall Street ha chiuso alle 22:00 italiane e Tokyo chiude alle 7:30 (alle 8:30 con l'ora legale). **Si usano solo prezzi di chiusura**, con data e mercato. Mai prezzi in corso.
+
+Risponde a tre domande: **che cosa si è mosso, perché secondo le fonti, che effetto può avere su mutui, imprese, risparmi o prezzi.** Un tema solo: tassi, valute, energia, un settore, un'asta di titoli.
+
+- Il motivo di un movimento è quasi sempre un'interpretazione: "secondo gli analisti di", con il nome.
+- Mai consigli, mai previsioni nostre, mai "conviene", "è il momento", "occasione".
+- In `limiti` si scrive sempre: "Non è un consiglio di investimento."
+
+## 6. Come si compone l'edizione
+
+| Lettura | Che cosa contiene | Quante |
+|---|---|---|
+| **3 minuti** | Solo le notizie con più impatto e le fonti più solide | 6 `storie` |
+| **Ho tempo** | Tutto quello che merita | Da 15 a 40 in totale |
+
+**Per entrare nei 3 minuti** una notizia supera due prove:
+
+1. **Impatto:** cambia qualcosa per molte persone, per l'Italia o l'Europa, oppure per un intero settore. Curiosa non basta.
+2. **Fonti:** almeno **3 indipendenti**, oppure 2 se una è la fonte primaria. Articoli con la stessa `origine` contano come uno. Se non ci arriva va in `altre`, per quanto sia bella.
+
+**Ogni notizia ha un `tema`**, uno solo, scelto per quello che conta di più al lettore: `Italia`, `Europa`, `Mondo`, `Conflitti`, `Economia`, `Investimenti` (venture capital e private equity), `Tecnologia`, `Scienza`. L'app mette vicine le notizie dello stesso tema.
+
+**Nelle 6 storie servono almeno quattro temi diversi, e al massimo due storie per tema.** Così i 3 minuti danno il quadro della giornata e non solo la notizia più rumorosa.
+
+**"Ho tempo" si compone così:**
+
+- circa 11 `altre` complete, con analisi e grafica;
+- 3 `approfondimenti`: scienza, tecnologia o capitali, mercati. Senza mercati sono 2;
+- fino a 20 **brevi**, dentro `altre`, dopo quelle complete.
+
+**Una breve** ha `"breve": true` e solo questi campi: `filo`, `nome`, `titolo`, `stato`, `tema`, `mattina`, `cambiato`, `fatto` (una o due frasi, massimo 45 parole), `conta` (una frase), `fonti`. Niente analisi né grafica. Le regole sulle fonti non cambiano: con una sola è `Da verificare`.
+
+**40 è il tetto, non l'obiettivo.** Si parte da circa 25 e si sale quando due edizioni di fila passano la revisione con poche correzioni. Se manca il tempo si tagliano prima le brevi, mai le verifiche.
+
+In tutta l'edizione: almeno **sei aree** diverse, non più di **una notizia su cinque** su guerre, almeno **tre** su venture capital, private equity o tecnologia. Se la giornata chiede altro, si cambia e si spiega nella conferma.
+
+## 7. Che cosa scrivere nella conferma
+
+Una riga per area e per tema: quante notizie guardate, quale scelta, quale scartata e perché. Un'area vuota va bene, un'area non guardata si dichiara. Così Jacopo vede dove la scansione è debole.
