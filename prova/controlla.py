@@ -8,6 +8,8 @@ OBBL = {'idea': ['gesto', 'idea'], 'scena': ['elementi', 'idea'], 'numero': ['nu
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
 OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
+TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
+MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
 GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
 SERVE = {'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
          'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
@@ -160,23 +162,29 @@ def controlla(p):
             q = f'{gruppo} ({s.get("filo")}): '
             if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or '') or s['filo'] in visti: err(q + '"filo" assente, non valido o ripetuto')
             visti.add(s.get('filo'))
-            for k in ('nome', 'titolo', 'conta', 'analisi', 'verifica') + campi:
+            breve = gruppo == 'altre' and s.get('breve') is True
+            for k in ('nome', 'titolo', 'conta') if breve else ('nome', 'titolo', 'conta', 'analisi', 'verifica') + campi:
                 if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
-            if not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
+            if breve:
+                if not frasi(s.get('fatto')): err(q + 'serve un elenco di frasi in "fatto"')
+                elif parole(*s['fatto']) > 45: avv(q + f'breve di {parole(*s["fatto"])} parole: massimo 45')
+            elif not frasi(s.get('fatto')) or not frasi(s.get('numeri')): err(q + 'servono elenchi di frasi in "fatto" e "numeri"')
             if s.get('grafica'): grafica(s['grafica'], err, q, tutto(s))
             if gruppo == 'altre' and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
             if gruppo == 'altre' and not s.get('cambiato'): err(q + 'manca "cambiato"')
-            if p.stem > '2026-12-26': lunghezze(s, avv, q); testo_intero(s, err, avv, q)
+            if p.stem > '2026-12-26':
+                if not breve: lunghezze(s, avv, q)
+                testo_intero(s, err, avv, q)
             fonti(s, err, q)
     tot = len(st) + len(e.get('altre') or []) + len(e.get('approfondimenti') or [])
     if p.stem > '2026-12-26':
-        if tot < 15: err(f'"Ho tempo" ha {tot} notizie: ne servono 20, minimo 15')
-        elif tot != 20: avv(f'"Ho tempo" ha {tot} notizie: l\'obiettivo e\' 20')
-    if not 1 <= len(e.get('approfondimenti') or []) <= 2: err('servono 1 o 2 approfondimenti')
+        if tot < 15: err(f'"Ho tempo" ha {tot} notizie: il minimo e\' 15')
+        elif tot > 40: err(f'"Ho tempo" ha {tot} notizie: il massimo e\' 40')
+    if not 1 <= len(e.get('approfondimenti') or []) <= 3: err('servono da 1 a 3 approfondimenti')
     if not e.get('blindspot'): avv('manca il blindspot: va bene solo se nessuna copertura e\' sbilanciata')
     if p.stem > '2026-12-26':
         tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
-        tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte]
+        tipi = [(s.get('grafica') or {}).get('tipo') for s in tutte if not s.get('breve')]
         if tipi.count(None) > 4: avv(f'{tipi.count(None)} notizie senza grafica: meglio non piu\' di 4')
         dv = sum(s.get('stato') == 'Da verificare' for s in tutte)
         if dv > 5: avv(f'{dv} notizie "Da verificare": cerca altre conferme prima di pubblicare')
@@ -192,6 +200,24 @@ def controlla(p):
             if ges.count(x) > 3: avv(f'gesto "{x}" usato {ges.count(x)} volte: varia')
         for x in set(tipi) - {None, 'scena', 'idea'}:
             if tipi.count(x) > 2: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
+    if p.stem > '2026-12-29':
+        tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
+        senza_tema = [str(s.get('filo')) for s in tutte if s.get('tema') not in TEMI]
+        if senza_tema: err(f'"tema" assente o non valido in {len(senza_tema)} notizie ({", ".join(senza_tema[:4])}): {", ".join(TEMI)}')
+        for x in TEMI:
+            if sum(s.get('tema') == x for s in st) > 2: avv(f'piu\' di due storie con tema {x}: varia i 3 minuti')
+        if st and len({s.get('tema') for s in st}) < 4: avv('meno di quattro temi nelle storie: varia i 3 minuti')
+        vuote = [str(s.get('filo')) for s in tutte if not s.get('mattina')]
+        if vuote: avv(f'manca "mattina" in {len(vuote)} notizie ({", ".join(vuote[:4])}): vedi SCANSIONE.md')
+        for s in tutte:
+            if s.get('mattina') and s['mattina'] not in MATTINA: err(f'{s.get("filo")}: "mattina" ammette solo {", ".join(MATTINA)}')
+            if re.search(r'limite tecnico|in ricerca|da ricontrollare|va ricontrollat|bloccat[aeio] da', s.get('verifica') or '', re.I): err(f'{s.get("filo")}: "verifica" contiene una nota di lavoro, ma la legge il lettore')
+        for s in st:
+            ind = {f.get('origine') or f.get('nome') for f in s.get('fonti') or []}
+            prim = any(f.get('orientamento') == 'Fonte primaria' for f in s.get('fonti') or [])
+            if len(ind) < (2 if prim else 3): err(f'storia ({s.get("filo")}): {len(ind)} fonti indipendenti. Nei 3 minuti ne servono 3, o 2 con una primaria: aggiungine o spostala in "altre"')
+        if sum(s.get('mattina') == 'eccezione' for s in st) > 1: avv('piu\' di una "eccezione" nelle storie: le altre invecchiano prima di sera')
+        if st and not any(s.get('mattina') == 'oggi' for s in st): avv('nessuna storia dice che cosa succede oggi: controlla l\'agenda')
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 

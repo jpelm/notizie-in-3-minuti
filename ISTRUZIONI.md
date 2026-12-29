@@ -1,20 +1,19 @@
 # Istruzioni per chi scrive l'edizione
 
-Ogni mattina **si crea un solo file di contenuti**. Si modificano soltanto i file dentro `edizioni/`. Le immagini per Instagram stanno in `caroselli/` e si creano solo con `carosello.py`: le regole sono in `CAROSELLI.md`. L'email quotidiana sta in `newsletter/` e si crea solo con `newsletter.py`: le regole sono in `NEWSLETTER.md`. Tutto il resto (`index.html`, `app.js`, `grafiche.js`, `grafiche.html`, `controlla.py`, queste istruzioni) non si tocca e non si rigenera: se qualcosa non va, segnalalo a Jacopo.
+Ogni mattina **si crea un solo file di contenuti**, in `prova/edizioni/`. Dove guardare e che cosa scegliere sta in `SCANSIONE.md`: si legge prima di cominciare. Le immagini per Instagram stanno in `caroselli/` e si creano solo con `carosello.py`: le regole sono in `CAROSELLI.md`. L'email quotidiana sta in `newsletter/` e si crea solo con `newsletter.py`: le regole sono in `NEWSLETTER.md`. Tutto il resto (`index.html`, `app.js`, `grafiche.js`, `grafiche.html`, `controlla.py`, queste istruzioni) non si tocca e non si rigenera: se qualcosa non va, segnalalo a Jacopo.
 
-## Ogni giorno, entro le 8:00
+## Ogni giorno, entro le 7:30
 
-1. Aggiorna la tua copia della repo e rileggi queste istruzioni: possono essere cambiate. Leggi l'ultima edizione in `edizioni/`, per dare continuità alle storie.
-2. Segui **Il metodo**, qui sotto, e crea `edizioni/AAAA-MM-GG.json`. Usa come modello `edizioni/2026-12-26.json`.
-3. Esegui `python3 controlla.py`: verifica il file e aggiorna `edizioni/indice.json`.
-   Se non puoi eseguirlo, aggiungi a mano la nuova data in cima a `indice.json`.
-4. **Con un `ERRORE` non si pubblica.** Correggi e ripeti. Gli `AVVISO` si leggono uno per uno: si correggono, oppure si spiega il motivo nella conferma.
-5. Pubblica su `main` i due file: la nuova edizione e `indice.json`.
-6. Dopo qualche minuto apri il sito e controlla che la copertina mostri la data di oggi. Poi manda la conferma in chat.
+1. Aggiorna la tua copia della repo e rileggi `ISTRUZIONI.md` e `SCANSIONE.md`: possono essere cambiati. Leggi l'ultima edizione in `edizioni/`, per dare continuità alle storie.
+2. Segui **Il metodo**, qui sotto, e crea `prova/edizioni/AAAA-MM-GG.json`. Usa come modello l'ultima edizione in `edizioni/`, che è già rivista.
+3. Esegui `python3 prova/controlla.py`: verifica il file e aggiorna `prova/edizioni/indice.json`.
+4. **Con un `ERRORE` non si consegna.** Correggi e ripeti. Gli `AVVISO` si leggono uno per uno: si correggono, oppure si spiega il motivo nella conferma.
+5. Pubblica su `main` solo i due file dentro `prova/edizioni/` e manda la conferma a Jacopo. **Non copiare nulla in `edizioni/`:** l'edizione va in linea dopo la revisione e il suo ok.
+6. Quando Jacopo conferma che è in linea, crea email e carosello da `edizioni/`, manda le anteprime e aspetta il suo ok.
 
-**Se non riesci a finire in tempo,** pubblica meno notizie ma verificate, senza scendere sotto 15. Se non arrivi a 15 non pubblicare: resta online l'edizione di ieri, con la sua data. Avvisa Jacopo.
+**Se non riesci a finire in tempo,** consegna meno notizie ma verificate, senza scendere sotto 15. Se non arrivi a 15 non consegnare: resta online l'edizione di ieri, con la sua data. Avvisa Jacopo.
 
-**Se scopri un errore dopo la pubblicazione,** correggilo subito nello stesso file, ripeti il controllo e segnalalo a Jacopo.
+**Se scopri un errore dopo la pubblicazione,** segnalalo subito a Jacopo con la fonte e la correzione proposta.
 
 Le edizioni vecchie non si cancellano: formano l'archivio.
 
@@ -24,7 +23,7 @@ Vale per ogni notizia, di qualunque tema. `controlla.py` vede se il file è ben 
 
 ### 1. Scegliere
 
-Raccogli circa il doppio delle notizie che servono, da temi e aree diverse. Tieni quelle che superano tre domande: cambia qualcosa per chi legge o per il mondo in cui vive? C'è un fatto nuovo rispetto a ieri? Si può verificare oggi?
+Fai la scansione di tutte le aree e i temi di `SCANSIONE.md` e raccogli circa il doppio delle notizie che servono. Passa ognuna dal **filtro del mattino**: se alle 20 non è ancora giusta e utile, resta fuori o si racconta la sua parte stabile. Poi tieni quelle che superano tre domande: cambia qualcosa per chi legge o per il mondo in cui vive? C'è un fatto nuovo rispetto a ieri? Si può verificare oggi?
 
 ### 2. Leggere
 
@@ -77,9 +76,9 @@ Si riduce il numero delle notizie, mai i passaggi. Se tutta l'edizione è pronta
 
 - **30 secondi:** le 3 frasi di `da_raccontare`.
 - **3 minuti:** l'apertura e le 6 `storie`.
-- **Ho tempo:** 20 notizie, cioè 6 `storie`, 12 `altre` e 2 `approfondimenti`, senza timer. Se la giornata non ne offre 20 che meritano, meglio fermarsi prima: il minimo è 15.
+- **Ho tempo:** da 15 a 40 notizie, senza timer: 6 `storie`, circa 11 `altre` complete, 3 `approfondimenti` e fino a 20 brevi. Come si compone sta in `SCANSIONE.md`. Il tetto non è un obiettivo: se la giornata ne offre 18 che meritano, sono 18.
 
-Nelle 20 varia temi e aree del mondo. Una notizia minore ma verificata vale più di una grande con una sola fonte debole.
+Varia temi e aree del mondo. Una notizia minore ma verificata vale più di una grande con una sola fonte debole.
 
 ## Per chi si scrive
 
@@ -92,10 +91,10 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `data` | Uguale al nome del file |
 | `apertura.titolo` | La cosa più importante di oggi, in una frase |
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
-| `storie` | 6 storie (ammesse da 5 a 7), dalla più importante |
+| `storie` | 6 storie (ammesse da 5 a 7), dalla più importante. Solo impatto alto e almeno 3 fonti indipendenti, o 2 se una è primaria |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
-| `altre` | **Obbligatorio.** Di solito 12 altre notizie, in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
-| `approfondimenti` | **Obbligatorio.** 1 o 2, da fonte primaria: come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
+| `altre` | **Obbligatorio.** Circa 11 altre notizie complete, poi le brevi (`"breve": true`), in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
+| `approfondimenti` | **Obbligatorio.** Da 1 a 3, da fonte primaria: scienza, tecnologia o capitali, mercati. Come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
 | `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 
 **La lettura veloce è breve, l'analisi no.** Il lavoro di ricerca, confronto e bias va tutto conservato: compare nell'approfondimento e in "Tutta l'edizione".
@@ -108,12 +107,14 @@ Per ogni storia:
 | `nome` | Etichetta breve, massimo 14 caratteri |
 | `titolo` | Massimo 62 caratteri. Se la storia continua, dice cosa è cambiato |
 | `stato` | `Nuovo`, `Aggiornamento` o `Da verificare` |
+| `tema` | `Italia`, `Europa`, `Mondo`, `Conflitti`, `Economia`, `Investimenti`, `Tecnologia` o `Scienza`. Uno solo, per tutte le notizie |
+| `mattina` | Perché regge fino a sera: `oggi`, `deciso`, `notte`, `spiega` o `eccezione`. Vale per tutte le notizie, vedi `SCANSIONE.md`. Non compare nell'app |
 | `cambiato` | Cosa è cambiato rispetto a prima |
 | `fatto` | Elenco di frasi: cosa è successo |
 | `conta` | Perché conta, in una frase. Compare nella lettura veloce |
 | `analisi` | Perché conta, per esteso: conseguenze, attori, scenari. Solo nell'approfondimento |
 | `numeri` | Elenco dei dati chiave |
-| `verifica` | Quanto sono solide e indipendenti le fonti. Senza punto finale |
+| `verifica` | Quanto sono solide e indipendenti le fonti. La legge il lettore: niente note di lavoro. Senza punto finale |
 | `per_te` | Conseguenza concreta. Se non cambia nulla, scrivilo. Niente consigli di investimento |
 | `guardare.testo` | Un solo segnale da tenere d'occhio, comprensibile anche fuori dalla storia |
 | `guardare.data` | Data del segnale (`AAAA-MM-GG`), oppure `null` se non esiste |
