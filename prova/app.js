@@ -305,6 +305,8 @@ async function boot(q,filo){
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
     S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;
+    /* i confini si scaricano solo se oggi c'e' una mappa, e si preparano mentre il lettore e' sulla copertina */
+    if(Grafiche.serveMappa(tutte()))Grafiche.carica().then(()=>{if(mode==='play')paint();tutte().filter(o=>o.grafica?.gesto==='mappa').forEach((o,n)=>setTimeout(()=>Grafiche.draw(o,0),200+n*120))});
     /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
     tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','carta'][n%3],descrizione:o.titolo});home();
     const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}

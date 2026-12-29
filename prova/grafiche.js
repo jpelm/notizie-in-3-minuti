@@ -115,6 +115,47 @@ function elemento(e,t,d,c){
 }
 G.scena=(t,d,c)=>(d.elementi||[]).map(e=>elemento(e,t,d,c)).join('')+(d.numero?big(d.numero,c)+sub(d.testo,c):'');
 
+/* ---------- Mappe: confini veri da mondo.json, caricato solo se una notizia ne ha bisogno ----------
+   grafica: {gesto:'mappa', paesi:[accesi], punto:{nome,lon,lat}, confine:[A,B], percorso:[[lon,lat],...], vicini:[solo nome], centro:[lon,lat], largo: chilometri} */
+let mondo=null,attesa=null;
+const carica=()=>attesa??=fetch('mondo.json').then(r=>{if(!r.ok)throw Error('mappa assente');return r.json()}).then(m=>{
+  const A=m.archi.map(a=>{let x=0,y=0,r=[];for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];r.push([x/m.q,y/m.q])}return r}),lato=i=>i<0?[...A[~i]].reverse():A[i];
+  mondo={lato,paesi:m.paesi,anelli:Object.fromEntries(Object.entries(m.paesi).map(([n,L])=>[n,L.map(R=>srotola(R.flatMap((i,k)=>k?lato(i).slice(1):lato(i))))]))}}).catch(e=>{attesa=null;console.error(e)});
+/* chi attraversa il meridiano 180 (Russia, Figi) resta un pezzo solo */
+const srotola=r=>{let g=0;return r.map((q,i)=>{if(i){const s=q[0]-r[i-1][0];if(s>180)g-=360;else if(s<-180)g+=360}return g?[q[0]+g,q[1]]:q})};
+const serveMappa=L=>L.some(o=>o.grafica?.gesto==='mappa');
+const nelPoligono=(S,x,y)=>{let n=false;for(const r of S)for(let i=1;i<r.length;i++){const[a,b]=r[i-1],[c,e]=r[i];if((b>y)!==(e>y)&&x<(c-a)*(y-b)/(e-b)+a)n=!n}return n};
+function mappa(d,c,buio){
+  const giallo=d.bg===Y,terra=buio?'#3a3833':giallo?'#dcb600':'#d8d2c4',acceso=c,mare=d.bg,p=d.punto,tutti=[...(p?[[p.lon,p.lat]]:[]),...(d.percorso||[])];
+  const cen=d.centro||(tutti.length?[tutti.reduce((s,q)=>s+q[0],0)/tutti.length,tutti.reduce((s,q)=>s+q[1],0)/tutti.length]:(()=>{const r=mondo.anelli[(d.paesi||d.confine)[0]][0],X=r.map(q=>q[0]),V=r.map(q=>q[1]);return[(Math.min(...X)+Math.max(...X))/2,(Math.min(...V)+Math.max(...V))/2]})());
+  const k=400*111.32/(d.largo||1500),cs=Math.cos(cen[1]*Math.PI/180),px=([a,b],g=0)=>[200+(a+g-cen[0])*cs*k,110-(b-cen[1])*k],giro=([a])=>a-cen[0]>180?-360:a-cen[0]<-180?360:0;
+  /* solo quello che si vede, e senza punti piu' vicini di mezzo pixel */
+  const S={},zona=(x,y)=>(x<-260?1:x>660?2:0)+(y<-320?3:y>540?6:0),filo=(r,g)=>{const q=[];let X=1e9,Z=1e9,f=0,fuori=0;r.forEach((a,i)=>{const[x,y]=px(a,g),h=zona(x,y);if(h&&h===f){if(fuori++)q[q.length-1]=[x,y];else q.push([x,y]);X=x;Z=y;return}if(h!==f||Math.abs(x-X)+Math.abs(y-Z)>1.3||i===r.length-1){q.push([x,y]);X=x;Z=y;f=h;fuori=0}});return q},path=(q,z='Z')=>'M'+q.map(a=>a[0].toFixed(1)+' '+a[1].toFixed(1)).join('L')+z;
+  for(const n in mondo.anelli)for(const r of mondo.anelli[n])for(const g of[-360,0,360]){const q=filo(r,g);let a=1e9,b=-1e9,e=1e9,f=-1e9;for(const[x,y]of q){a=Math.min(a,x);b=Math.max(b,x);e=Math.min(e,y);f=Math.max(f,y)}if(b>-260&&a<660&&f>-320&&e<540)(S[n]??=[]).push(q)}
+  const su=new Set([...(d.paesi||[]),...(d.confine||[]).slice(0,1)]),disegna=(n,f)=>`<path d="${S[n].map(q=>path(q)).join('')}" fill="${f}" stroke="${mare}" stroke-width="1.6" stroke-linejoin="round" fill-rule="evenodd"/>`;
+  let base='',luce='',scritte='';for(const n in S)if(su.has(n))luce+=disegna(n,acceso);else base+=disegna(n,terra);
+  /* scritte: scatole che non si toccano. Il nome sta dentro il Paese, piu' grande che puo'; se non entra va in mare, accanto */
+  const P0=p&&px([p.lon,p.lat],giro([p.lon])),pieni=[],urta=B=>pieni.some(Q=>B[0]<Q[2]&&B[2]>Q[0]&&B[1]<Q[3]&&B[3]>Q[1]),scatola=(x,y,w,z)=>[x-w/2-5,y-z*.6,x+w/2+5,y+z*.6];
+  if(P0){const w=String(p.nome).length*10+20,dx=d.verso==='sinistra'||P0[0]+w+26>394?-1:1;pieni.push([P0[0]-20,P0[1]-20,P0[0]+20,P0[1]+20],dx>0?[P0[0],P0[1]-19,P0[0]+w+26,P0[1]+19]:[P0[0]-w-26,P0[1]-19,P0[0],P0[1]+19]);p.dx=dx;p.w=w}
+  if(d.numero)pieni.push([-9,-9,Math.max(String(d.numero).length*33,String(d.testo||'').length*8)+40,104]);
+  /* per cercare il posto ai nomi bastano i contorni in vista, alleggeriti */
+  const V={},I={};for(const n in S){V[n]=S[n].filter(q=>{let a=1e9,b=-1e9,e=1e9,f=-1e9;for(const[x,y]of q){a=Math.min(a,x);b=Math.max(b,x);e=Math.min(e,y);f=Math.max(f,y)}return b>0&&a<400&&f>0&&e<220}).map(q=>q.filter((z,i)=>i%3===0||i===q.length-1));I[n]=V[n].flat().filter(([x,y])=>x>-20&&x<420&&y>-20&&y<240)}
+  const occupa=(x,y)=>Object.values(V).some(L=>nelPoligono(L,x,y));
+  for(const n of new Set([...(d.paesi||[]),...(d.confine||[]),...(d.vicini||[])])){if(!V[n]?.length)continue;const si=su.has(n);let v=null;
+    for(const z of si?[30,26,22,19,16,14,13]:[19,17,15,13]){const w=n.length*z*.57;let best=-1;
+      for(let x=14+w/2;x<=386-w/2;x+=9)for(let y=16;y<=206;y+=8){const L=w/2+(z>16?4:0),H=z*.5+(z>16?2:-1);if(![-1,1,-.8,-.6,-.4,-.2,0,.2,.4,.6,.8].every(k=>nelPoligono(V[n],x+k*L,y-H)&&nelPoligono(V[n],x+k*L,y+H)))continue;if(urta(scatola(x,y,w,z)))continue;let m=Math.min(x-w/2,400-x-w/2,y,220-y,46);for(const[a,b]of I[n]){const h=Math.hypot(Math.max(0,Math.abs(a-x)-w/2),Math.max(0,Math.abs(b-y)-z*.4));if(h<m)m=h}if(m>best){best=m;v=[x,y,z,w,si?mare:null]}}
+      if(v)break}
+    if(!v){const z=si?19:14,w=n.length*z*.57;let best=1e9;for(let x=12+w/2;x<=388-w/2;x+=9)for(let y=16;y<=206;y+=9){if(urta(scatola(x,y,w,z))||[-.5,0,.5].some(k=>occupa(x+k*w,y-z*.4)||occupa(x+k*w,y+z*.4)))continue;let m=1e9;for(const[a,b]of I[n])m=Math.min(m,Math.hypot(Math.max(0,Math.abs(a-x)-w/2),b-y));if(m<best&&m<(si?44:30)){best=m;v=[x,y,z,w,si?c:null]}}}
+    if(!v)continue;pieni.push(scatola(v[0],v[1],v[3],v[2]));scritte+=txt(v[0],v[1]+v[2]*.35,n,v[4]||(buio?'#b9b3a7':'#4a4639'),'middle',v[2],si?900:700)}
+  let conf='';if(d.confine){const[a,b]=d.confine.map(n=>new Set(mondo.paesi[n].flat().map(i=>i<0?~i:i)));for(const i of a)if(b.has(i)){const r=mondo.lato(i);for(const g of[-360,0,360]){const q=filo(r,g);if(q.some(([x,y])=>x>-260&&x<660&&y>-320&&y<540))conf+=path(q,'')}}}
+  const via=(d.percorso||[]).map(q=>px(q,giro(q)));
+  return t=>{const a=liscio(clamp(t/.24)),b=liscio(clamp((t-.14)/.24)),e=d.tono==='sobrio'?b:peso(clamp((t-.24)/.2)),O0=P0||via.at(-1)||[200,110],z=1+.3*(1-a);
+    return `<g transform="translate(${O0[0]} ${O0[1]}) scale(${z}) translate(${-O0[0]} ${-O0[1]})">${base}<g opacity="${.25+.75*a}">${luce}</g>${conf?`<path d="${conf}" fill="none" stroke="${O}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" opacity="${b}"/>`:''}</g><g opacity="${b}">${scritte}</g>`
+     +(via.length>1?`<path d="${path(via,'')}" pathLength="1" stroke-dasharray="${b} 1" fill="none" stroke="${O}" stroke-width="6" stroke-linejoin="round"/>`:'')
+     +(P0&&e>.02?`<g transform="translate(${P0[0]} ${P0[1]}) scale(${Math.max(0,e)})"><circle r="15" fill="none" stroke="${O}" stroke-width="4"/><circle r="6" fill="${O}"/><rect x="${p.dx>0?22:-22-p.w}" y="-14" width="${p.w}" height="28" fill="${O}"/>${txt(p.dx>0?31:-31,6,p.nome,K,p.dx>0?'start':'end',17,900)}</g>`:'')
+     +(d.numero?`<rect x="-400" y="-400" width="${400+Math.max(String(d.numero).length*33,String(d.testo||'').length*8)+36}" height="500" fill="${mare}"/>`+big(d.numero,c)+sub(d.testo,c):'')};
+}
+
 /* ---------- Motore: dal significato alla scena ----------
    L'edizione dice CHE COSA SUCCEDE (gesto), A CHI (chi, con) e con QUALI NUMERI.
    Ogni gesto compone una scena: spazio, scala, quantita, direzione e tempi derivano dai dati.
@@ -130,6 +171,7 @@ const ente=(x,p)=>x&&x.d?{cosa:'tracciato',d:x.d,...p}:oggettoPer(x)?{cosa:ogget
 const griglia=(n,A)=>{let b={v:0};for(let q=1;q<=n;q++){const r=Math.ceil(n/q),p=Math.min(A.w/q,A.h/r),v=p*(n%q?1:1.22);if(v>b.v+.01)b={p,q,r,v}}return b};
 /* A spazio libero, z tinte (c forte, a accento, g tenue), r caso ripetibile, et etichetta sotto un punto */
 const GESTI={
+ mappa(d,A,r,z){return []},
  /* ----- composizioni a tutto campo: occupano la scena da bordo a bordo e mettono da sole numero e nomi ----- */
  taglia(d,A,r,z){const y=132,n=(t,x,a)=>({cosa:'testo',testo:t,x,y:96,misura:Math.min(40,300/Math.max(5,t.length)),allinea:a,colore:z.c}),q=[.16,.3];
   return [{cosa:'linea',punti:[[-400,y],[148,y]],spessore:20,colore:z.c},{cosa:'linea',punti:[[252,y],[800,y]],spessore:20,colore:z.c},{cosa:'linea',punti:[[148,y],[252,y]],spessore:20,colore:z.c,opaco:0,da:{opaco:1},quando:[.12,.18]},
@@ -188,7 +230,7 @@ function componi(d,c){
   if(d.tono==='sobrio')el=el.filter(e=>e.cosa!=='lampo').map(e=>({...e,colore:e.colore===z.a?c:e.colore,poi:null,sobrio:true,da:{opaco:0},quando:[.02,.3]}));
   return el.filter(e=>e.cosa!=='testo'||e.testo);
 }
-G.idea=(t,d,c)=>{const k=d.elementi_cache||(d.elementi_cache=componi(d,c));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo)$/.test(d.gesto)?{numero:''}:{})},c)};
+G.idea=(t,d,c)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t)}const k=d.elementi_cache||(d.elementi_cache=componi(d,c));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo)$/.test(d.gesto)?{numero:''}:{})},c)};
 
 /* ---------- Lettura automatica del testo. Nell'app si usa solo se nel testo c'e' una quantita' (gesti con numeri):
    chi fa cosa a chi si puo' fraintendere, quindi gli altri casi sono solo suggerimenti nel foglio di prova ---------- */
@@ -206,5 +248,5 @@ function leggi(o,suggerisci){
 
 const draw=(o,t)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=O;
   try{return (G[d.tipo]||G.numero)(t,Object.assign(d,{bg,seme:o.filo||o.titolo}),c,a)+(d.schema?txt(20,d.tipo==='nave'?208:208,'Schema',bg===Y&&d.tipo!=='nave'?'#5b4c00':bg===P&&d.tipo!=='nave'?'#6f6a5e':'#a9a497','start',13):'')}catch(e){console.error('Grafica non valida',d,e);return G.titolo(1,{nome:o.nome||o.titolo||''},c)}};
-return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi};
+return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi,carica,serveMappa};
 })();

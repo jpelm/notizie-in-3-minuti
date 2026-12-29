@@ -170,17 +170,29 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "arriva",
-    "chi": "missile",
-    "idea": "I missili arrivano sulle città ucraine.",
-    "descrizione": "Un missile arriva verso una casa, in tono sobrio",
-    "con": "casa",
-    "nome_chi": "Missili",
-    "nome_con": "Città",
-    "numero": "8",
-    "testo": "morti lunedì",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "paesi": [
+     "Ucraina"
+    ],
+    "vicini": [
+     "Russia",
+     "Romania",
+     "Polonia"
+    ],
+    "punto": {
+     "nome": "Barvinkove",
+     "lon": 37.02,
+     "lat": 48.9
+    },
+    "centro": [
+     33,
+     48.3
+    ],
+    "largo": 2100,
+    "idea": "Il colpo più grave è a Barvinkove.",
+    "descrizione": "Mappa dell'Ucraina con Barvinkove in evidenza"
    },
    "sappiamo": "I raid di lunedì hanno ucciso almeno 8 persone, secondo le autorità regionali.",
    "non_sappiamo": "Se l'attacco con circa 70 missili avverrà davvero. E se la tregua reggerà.",
@@ -384,15 +396,25 @@
    ],
    "grafica": {
     "tipo": "idea",
+    "gesto": "mappa",
     "fondo": "nero",
-    "gesto": "cattura",
-    "chi": "missile",
-    "idea": "I caccia finlandesi prendono il missile russo.",
-    "descrizione": "Un missile viene fermato, in tono sobrio",
-    "nome_chi": "Missile russo",
-    "numero": "23",
-    "testo": "dicembre, l'abbattimento",
-    "tono": "sobrio"
+    "tono": "sobrio",
+    "confine": [
+     "Finlandia",
+     "Russia"
+    ],
+    "vicini": [
+     "Svezia",
+     "Norvegia",
+     "Estonia"
+    ],
+    "centro": [
+     29,
+     65
+    ],
+    "largo": 2150,
+    "idea": "Il missile ha passato il confine tra Russia e Finlandia.",
+    "descrizione": "Mappa: il confine tra Finlandia e Russia in evidenza"
    },
    "sappiamo": "Putin ha ammesso che il missile era russo e parla di guasto tecnico.",
    "non_sappiamo": "Se il volo in Finlandia è stato davvero un guasto o una scelta deliberata.",
@@ -516,15 +538,28 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "blocca",
-    "chi": "nave",
-    "idea": "Il blocco navale ferma i colloqui con l'Iran.",
-    "descrizione": "Una nave si ferma, in tono sobrio",
-    "con": "lucchetto",
-    "nome_chi": "Navi a Hormuz",
-    "nome_con": "Blocco navale",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "giallo",
+    "paesi": [
+     "Iran"
+    ],
+    "vicini": [
+     "Oman",
+     "Emirati Arabi Uniti",
+     "Arabia Saudita"
+    ],
+    "punto": {
+     "nome": "Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    },
+    "centro": [
+     55,
+     26.6
+    ],
+    "largo": 1900,
+    "idea": "Il nodo dei colloqui passa da Hormuz.",
+    "descrizione": "Mappa del Golfo con lo stretto di Hormuz in evidenza"
    },
    "sappiamo": "L'Iran ha confermato l'approccio statunitense e lo ha respinto a queste condizioni.",
    "non_sappiamo": "Chi ha colpito le navi vicino a Hormuz e quali sono le altre tre condizioni iraniane.",
@@ -574,17 +609,29 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "scontro",
-    "chi": "persona",
-    "idea": "Sudan ed Etiopia si accusano al confine.",
-    "descrizione": "Due persone contrapposte, in tono sobrio",
-    "con": "persona",
-    "nome_chi": "Sudan",
-    "nome_con": "Etiopia",
-    "numero": "4.975",
-    "testo": "fuggiti da Gallabat",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "confine": [
+     "Sudan",
+     "Etiopia"
+    ],
+    "vicini": [
+     "Eritrea",
+     "Sud Sudan"
+    ],
+    "punto": {
+     "nome": "Gallabat",
+     "lon": 36.15,
+     "lat": 12.96
+    },
+    "centro": [
+     35.5,
+     12.8
+    ],
+    "largo": 2600,
+    "idea": "Gli scontri sono sul confine, a Gallabat.",
+    "descrizione": "Mappa del confine tra Sudan ed Etiopia, con Gallabat in evidenza"
    },
    "sappiamo": "Gli scontri a Gallabat hanno fatto migliaia di sfollati in pochi giorni.",
    "non_sappiamo": "Chi controlla il valico e che cosa ha deciso il Consiglio di sicurezza.",
@@ -635,17 +682,25 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "blocca",
-    "chi": "persona",
-    "idea": "Hasina viene fermata al confine con il Bangladesh.",
-    "descrizione": "Una persona si ferma davanti a una porta chiusa, in tono sobrio",
-    "con": "porta_chiusa",
-    "nome_chi": "Hasina",
-    "nome_con": "Confine",
-    "numero": "15",
-    "testo": "morti negli scontri",
-    "tono": "sobrio"
+    "gesto": "mappa",
+    "fondo": "giallo",
+    "tono": "sobrio",
+    "confine": [
+     "Bangladesh",
+     "India"
+    ],
+    "punto": {
+     "nome": "Benapole",
+     "lon": 88.9,
+     "lat": 23.04
+    },
+    "centro": [
+     89.6,
+     23.9
+    ],
+    "largo": 1250,
+    "idea": "Hasina si ferma al valico di Benapole.",
+    "descrizione": "Mappa del confine tra Bangladesh e India, con Benapole in evidenza"
    },
    "sappiamo": "Hasina è stata respinta al valico e gli scontri hanno fatto almeno 15 morti.",
    "non_sappiamo": "Il bilancio ufficiale completo per distretto e la posizione del governo indiano.",
