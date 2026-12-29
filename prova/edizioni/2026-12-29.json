@@ -121,7 +121,8 @@
      }
     ],
     "manca": "Una verifica indipendente su che cosa c'era nel cantiere."
-   }
+   },
+   "tema": "Conflitti"
   },
   {
    "filo": "ucraina-missili",
@@ -193,7 +194,8 @@
    "dettagli": [
     "A Zaporizhzhia le Nazioni Unite contano almeno 117 civili morti dal primo giugno al 30 novembre. Sono più del triplo dello stesso periodo dell'anno prima.",
     "Lo stato maggiore ucraino conta 7.383 violazioni russe nella tregua dal 23 al 25 dicembre. È un conteggio ucraino, non verificato in modo indipendente."
-   ]
+   ],
+   "tema": "Conflitti"
   },
   {
    "filo": "pnrr",
@@ -265,7 +267,8 @@
    "dettagli": [
     "Romania e Slovacchia hanno ricevuto pagamenti lo stesso giorno, ma con trattenute. Hanno due mesi per presentare osservazioni.",
     "Il governo elenca 1.300 Case di Comunità e 350 Ospedali di Comunità. Sono risultati dichiarati dal governo."
-   ]
+   ],
+   "tema": "Italia"
   },
   {
    "filo": "manovra",
@@ -333,7 +336,8 @@
    "dettagli": [
     "Quota 64 vale solo per il 2027. Servono 39 anni di contributi per gli uomini e 38 per le donne, secondo le fonti aperte.",
     "Gli emendamenti sono 1.252 nel conteggio dettagliato. La cifra di 1.200 era la stima arrotondata della vigilia."
-   ]
+   ],
+   "tema": "Italia"
   },
   {
    "filo": "finlandia-russia",
@@ -403,7 +407,8 @@
    "dettagli": [
     "Il missile volava vicino a un deposito di munizioni nella Finlandia centrale, secondo Reuters.",
     "Putin ha negato che un drone russo sia entrato in Polonia, secondo Associated Press."
-   ]
+   ],
+   "tema": "Europa"
   },
   {
    "filo": "gnl-russo",
@@ -468,7 +473,8 @@
    "dettagli": [
     "La Slovacchia riceve gas russo dal gasdotto TurkStream, secondo Reuters. Lo stop di gennaio riguarda le navi.",
     "Novak parla di accordi già fatti con altri Paesi. Reuters non riporta volumi o contratti firmati."
-   ]
+   ],
+   "tema": "Europa"
   }
  ],
  "altre": [
@@ -522,7 +528,8 @@
     "tono": "sobrio"
    },
    "sappiamo": "L'Iran ha confermato l'approccio statunitense e lo ha respinto a queste condizioni.",
-   "non_sappiamo": "Chi ha colpito le navi vicino a Hormuz e quali sono le altre tre condizioni iraniane."
+   "non_sappiamo": "Chi ha colpito le navi vicino a Hormuz e quali sono le altre tre condizioni iraniane.",
+   "tema": "Conflitti"
   },
   {
    "filo": "sudan",
@@ -581,7 +588,8 @@
     "tono": "sobrio"
    },
    "sappiamo": "Gli scontri a Gallabat hanno fatto migliaia di sfollati in pochi giorni.",
-   "non_sappiamo": "Chi controlla il valico e che cosa ha deciso il Consiglio di sicurezza."
+   "non_sappiamo": "Chi controlla il valico e che cosa ha deciso il Consiglio di sicurezza.",
+   "tema": "Conflitti"
   },
   {
    "filo": "bangladesh",
@@ -641,7 +649,8 @@
     "tono": "sobrio"
    },
    "sappiamo": "Hasina è stata respinta al valico e gli scontri hanno fatto almeno 15 morti.",
-   "non_sappiamo": "Il bilancio ufficiale completo per distretto e la posizione del governo indiano."
+   "non_sappiamo": "Il bilancio ufficiale completo per distretto e la posizione del governo indiano.",
+   "tema": "Mondo"
   },
   {
    "filo": "chip-usa-cina",
@@ -684,7 +693,8 @@
     "nome_chi": "Taiwan"
    },
    "sappiamo": "Taiwan e Cina hanno risposto in modo opposto alle parole di Trump.",
-   "non_sappiamo": "Se Washington chiarirà la sua posizione e se Pechino prenderà contromisure."
+   "non_sappiamo": "Se Washington chiarirà la sua posizione e se Pechino prenderà contromisure.",
+   "tema": "Mondo"
   },
   {
    "filo": "decreto-ucraina",
@@ -740,7 +750,8 @@
     "descrizione": "Un missile fermo davanti a un'urna elettorale"
    },
    "sappiamo": "Il decreto va in Consiglio dei ministri oggi e la Lega pone una condizione.",
-   "non_sappiamo": "Il testo esatto del decreto e se lo stop alle armi sarà scritto o solo politico."
+   "non_sappiamo": "Il testo esatto del decreto e se lo stop alle armi sarà scritto o solo politico.",
+   "tema": "Italia"
   },
   {
    "filo": "spagna",
@@ -791,7 +802,8 @@
     "su": 350,
     "numero": "186",
     "testo": "seggi su 350"
-   }
+   },
+   "tema": "Europa"
   },
   {
    "filo": "tim-gigafactory",
@@ -838,7 +850,8 @@
     "testo": "impianti previsti"
    },
    "sappiamo": "Reuters riporta la cancellazione del consiglio e il silenzio di TIM e Poste.",
-   "non_sappiamo": "Se un altro consorzio italiano presenterà un'offerta entro domani."
+   "non_sappiamo": "Se un altro consorzio italiano presenterà un'offerta entro domani.",
+   "tema": "Investimenti"
   },
   {
    "filo": "cina-legge-ia",
@@ -883,7 +896,8 @@
     "testo": "articoli annunciati"
    },
    "sappiamo": "Il progetto è alla prima lettura e conta 81 articoli annunciati.",
-   "non_sappiamo": "Definizioni, sanzioni e obblighi per le imprese straniere, senza testo pubblicato."
+   "non_sappiamo": "Definizioni, sanzioni e obblighi per le imprese straniere, senza testo pubblicato.",
+   "tema": "Tecnologia"
   },
   {
    "filo": "mistral",
@@ -928,7 +942,8 @@
     "testo": "giorni prima dell'avviso"
    },
    "sappiamo": "Mistral conferma l'accesso e chiede ai clienti di cambiare le credenziali.",
-   "non_sappiamo": "Quanti clienti sono coinvolti e se codice o segreti sono stati copiati."
+   "non_sappiamo": "Quanti clienti sono coinvolti e se codice o segreti sono stati copiati.",
+   "tema": "Tecnologia"
   },
   {
    "filo": "iride",
@@ -978,7 +993,8 @@
     "testo": "radar su 45 satelliti"
    },
    "sappiamo": "Il lancio è riuscito e il totale IRIDE arriva a 45 satelliti.",
-   "non_sappiamo": "Quando i sei radar daranno le prime immagini utilizzabili."
+   "non_sappiamo": "Quando i sei radar daranno le prime immagini utilizzabili.",
+   "tema": "Scienza"
   },
   {
    "filo": "tempesta-usa",
@@ -1045,7 +1061,8 @@
     "descrizione": "Un fulmine arriva verso una casa, in tono sobrio",
     "numero": "750",
     "testo": "mila utenze al buio"
-   }
+   },
+   "tema": "Mondo"
   },
   {
    "filo": "sud-sudan",
@@ -1092,7 +1109,8 @@
     "nome_chi": "Primo voto",
     "idea": "Il Sud Sudan arriva al primo voto della sua storia.",
     "descrizione": "Un'urna e una linea fino all'11 febbraio"
-   }
+   },
+   "tema": "Mondo"
   }
  ],
  "approfondimenti": [
@@ -1141,7 +1159,8 @@
     "nome_chi": "Quota Nvidia",
     "numero": "6-9%",
     "testo": "della capacità mondiale"
-   }
+   },
+   "tema": "Tecnologia"
   },
   {
    "filo": "alzheimer-test",
@@ -1192,7 +1211,8 @@
     "nome_chi": "Esiti chiari",
     "numero": "81%",
     "testo": "esiti chiari"
-   }
+   },
+   "tema": "Scienza"
   }
  ],
  "blindspot": {
