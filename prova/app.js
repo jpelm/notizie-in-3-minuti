@@ -122,7 +122,7 @@ function pick(x){
 function load(dir,da){
   const s=D[i],o=s.o;hush();cancelAnimationFrame(molla);mano=null;tempi=null;presa.hidden=true;
   $('pic').style.background=FONDI[o.grafica.fondo]||K;svg.setAttribute('aria-label',o.grafica.descrizione||'');
-  svg.setAttribute('preserveAspectRatio',o.grafica.tipo==='foto'?'xMidYMid slice':'xMidYMid meet');
+  svg.setAttribute('preserveAspectRatio',o.grafica.tipo==='foto'?'xMidYMid slice':o.grafica.tipo==='autore'?'xMidYMax meet':'xMidYMid meet');
   $('credit').textContent=o.grafica.credito||'';
   document.querySelector('#txt h2').textContent=o.titolo;
   let h='';s.c.forEach((c,k)=>{if(c.first)h+=(k?'</p>':'')+(c.l==='Per te'?'<p class="te">':'<p>')+(c.l?`<b>${c.l}</b> `:'');h+=c.t.split(' ').map(w=>`<i>${esc(w)}</i>`).join(' ')+' '});
