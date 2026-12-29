@@ -69,12 +69,12 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "chiude",
-    "chi": "porta",
-    "idea": "Cuba chiude la porta agli Stati Uniti.",
-    "descrizione": "Una porta si chiude, in tono sobrio",
-    "nome_chi": "Cuba e USA",
-    "tono": "sobrio"
+    "tono": "sobrio",
+    "gesto": "taglia",
+    "nome_chi": "Cuba",
+    "nome_con": "Stati Uniti",
+    "idea": "Le relazioni tra Cuba e Stati Uniti si spezzano.",
+    "descrizione": "Una trave tra Cuba e Stati Uniti, rotta al centro"
    },
    "sappiamo": "Il raid è avvenuto e Cuba ha annunciato la rottura delle relazioni.",
    "non_sappiamo": "Se il cantiere serviva davvero a un programma di droni. E se ci sono stati contatti dopo il raid.",
@@ -244,16 +244,15 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "quota",
+    "fondo": "giallo",
+    "gesto": "pila",
     "chi": "moneta",
-    "idea": "Dieci rate su dieci sono arrivate in Italia.",
-    "descrizione": "Dieci monete piene su dieci",
     "n": 10,
-    "su": 10,
-    "nome_chi": "Rate PNRR",
+    "nuovi": 1,
     "numero": "28,4",
-    "testo": "miliardi, ultima rata"
+    "testo": "miliardi, ultima rata",
+    "idea": "Arriva l'ultima delle dieci rate.",
+    "descrizione": "Dieci monete in fila, l'ultima arancione"
    },
    "sappiamo": "La Commissione ha pagato l'ultima rata senza trattenute per l'Italia.",
    "non_sappiamo": "Quanto della spesa diventerà opere finite e servizi funzionanti, e in quali tempi.",
@@ -453,13 +452,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "carta",
-    "gesto": "chiude",
+    "gesto": "muro",
     "chi": "nave",
-    "idea": "La nave del gas russo non entra più in Europa.",
-    "descrizione": "Una nave si ferma davanti a una porta chiusa",
-    "nome_chi": "Gas russo",
+    "nome_con": "Europa",
     "numero": "1",
-    "testo": "gennaio, lo stop"
+    "testo": "gennaio, lo stop",
+    "idea": "La nave del gas russo trova l'Europa chiusa.",
+    "descrizione": "Una nave ferma davanti a un muro con la scritta Europa"
    },
    "sappiamo": "La data dello stop è nel regolamento europeo e Novak annuncia vendite altrove.",
    "non_sappiamo": "Quanti volumi la Russia ha davvero rivenduto e a quali prezzi.",
@@ -794,14 +793,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "carta",
-    "gesto": "quota",
-    "chi": "istituzione",
-    "idea": "La maggioranza c'è già nei numeri del Parlamento.",
-    "descrizione": "Centottantasei seggi accesi su trecentocinquanta",
+    "gesto": "emiciclo",
     "n": 186,
     "su": 350,
     "numero": "186",
-    "testo": "seggi su 350"
+    "testo": "seggi su 350",
+    "idea": "I seggi superano la metà del Parlamento.",
+    "descrizione": "Un emiciclo con 186 seggi accesi su 350, oltre la linea di metà"
    },
    "tema": "Europa"
   },
@@ -1052,15 +1050,11 @@
     "tipo": "idea",
     "fondo": "nero",
     "tono": "sobrio",
-    "gesto": "arriva",
-    "chi": "fulmine",
-    "con": "casa",
-    "nome_chi": "Tempesta",
-    "nome_con": "Costa est",
-    "idea": "La tempesta arriva sulle case della costa est.",
-    "descrizione": "Un fulmine arriva verso una casa, in tono sobrio",
+    "gesto": "spegne",
     "numero": "750",
-    "testo": "mila utenze al buio"
+    "testo": "mila utenze al buio",
+    "idea": "Le case restano senza luce.",
+    "descrizione": "Palazzi di notte con quasi tutte le finestre spente"
    },
    "tema": "Mondo"
   },

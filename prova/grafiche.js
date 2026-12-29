@@ -98,6 +98,8 @@ function elemento(e,t,d,c){
   if(e.cosa==='testo')return `<text x="${v.x}" y="${v.y}" opacity="${v.opaco}" fill="${col}" text-anchor="${{sinistra:'start',centro:'middle',destra:'end'}[e.allinea]||'middle'}" style="font-size:${v.misura}px;font-weight:${v.misura>22?900:700}">${esc(e.testo)}</text>`;
   if(e.cosa==='lampo')return v.misura>1?`<g transform="translate(${v.x} ${v.y}) scale(${v.misura/76})">${burst(0,0,1,col)}</g>`:'';
   if(e.cosa==='linea')return `<path ${e.relativa?`transform="translate(${v.x} ${v.y})"`:''} d="M${(e.punti||[]).map(p=>p.map(Number).join(' ')).join('L')}" pathLength="1" ${v.traccia<1?`stroke-dasharray="${Math.max(0,v.traccia)} 1"`:e.tratteggio?'stroke-dasharray=".012 .02"':''} opacity="${v.opaco}" fill="none" stroke="${col}" stroke-width="${+e.spessore||6}" stroke-linejoin="round"/>`;
+  /* tanti segni uguali che si accendono o si spengono in ordine: [x, y, lato] */
+  if(e.cosa==='punti'){const n=Math.round(v.accesi),sp=TINTE[e.spenti]||e.spenti;return `<g opacity="${v.opaco}">${e.segni.map(([x,y,m],i)=>{const f=i<n?col:sp;return e.quadri?`<rect x="${x-m*.36}" y="${y-m/2}" width="${m*.72}" height="${m}" fill="${f}"/>`:`<circle cx="${x}" cy="${y}" r="${m/2}" fill="${f}"/>`}).join('')}</g>`}
   if(e.cosa==='griglia'){const r=e.righe||1,q=e.colonne||10,p=e.passo||18,n=Math.round(v.accesi),W=e.oggetto?.d?`<path d="${e.oggetto.d}" fill="${col}"/>`:OGG[e.oggetto]?OGG[e.oggetto](col,b):'';
     for(let i=0;i<(e.totale||r*q);i++){const X=(i%q-(q-1)/2)*p,Z=((i/q|0)-(r-1)/2)*p,z=p*.78;h+=W?`<g opacity="${i<n?1:.22}" transform="translate(${X} ${Z}) scale(${z/100})">${W}</g>`:`<rect x="${X-z/2}" y="${Z-z/2}" width="${z}" height="${z}" fill="${i<n?col:e.resto&&n>=Math.round(e.accesi)?e.resto:'none'}" stroke="${i>=n&&e.resto&&n>=Math.round(e.accesi)?e.resto:col}" stroke-width="2"/>`}
     return `<g transform="translate(${v.x} ${v.y})" opacity="${v.opaco}">${h}</g>`}
@@ -128,6 +130,18 @@ const ente=(x,p)=>x&&x.d?{cosa:'tracciato',d:x.d,...p}:oggettoPer(x)?{cosa:ogget
 const griglia=(n,A)=>{let b={v:0};for(let q=1;q<=n;q++){const r=Math.ceil(n/q),p=Math.min(A.w/q,A.h/r),v=p*(n%q?1:1.22);if(v>b.v+.01)b={p,q,r,v}}return b};
 /* A spazio libero, z tinte (c forte, a accento, g tenue), r caso ripetibile, et etichetta sotto un punto */
 const GESTI={
+ /* ----- composizioni a tutto campo: occupano la scena da bordo a bordo e mettono da sole numero e nomi ----- */
+ taglia(d,A,r,z){const y=132,n=(t,x,a)=>({cosa:'testo',testo:t,x,y:96,misura:Math.min(40,300/Math.max(5,t.length)),allinea:a,colore:z.c}),q=[.16,.3];
+  return [{cosa:'linea',punti:[[-400,y],[148,y]],spessore:20,colore:z.c},{cosa:'linea',punti:[[252,y],[800,y]],spessore:20,colore:z.c},{cosa:'linea',punti:[[148,y],[252,y]],spessore:20,colore:z.c,opaco:0,da:{opaco:1},quando:[.12,.18]},
+   ...[1,-1].map(v=>({cosa:'linea',relativa:true,x:v>0?146:254,y:y,punti:[[0,2],[v*36,30]],spessore:20,colore:z.a,opaco:1,da:{opaco:0},quando:q})),n(d.nome_chi||'',20,'sinistra'),n(d.nome_con||'',380,'destra')]},
+ muro(d,A,r,z){const x0=222,m=170;return [ente(d.chi,{x:x0-m*.52,y:128,misura:m,colore:z.a,da:{x:-m},quando:[.04,.3]}),{cosa:'rettangolo',x:x0+300,y:110,largo:600,alto:900,colore:z.c},
+   {cosa:'testo',testo:d.nome_con||'',x:x0+20,y:52,misura:Math.min(30,230/Math.max(5,(d.nome_con||'').length)),allinea:'sinistra',colore:z.nsua},{cosa:'testo',testo:String(d.numero||''),x:x0+18,y:142,misura:Math.min(92,250/Math.max(1,String(d.numero||'').length)),allinea:'sinistra',colore:z.nsua},{cosa:'testo',testo:d.testo||'',x:x0+20,y:168,misura:16,allinea:'sinistra',colore:z.nsua}]},
+ emiciclo(d,A,r,z){const R1=186,R0=86,cx=200,cy=208,su=d.su,F=Math.max(3,Math.round(Math.sqrt(su)/2.1)),ra=[...Array(F)].map((_,i)=>R0+(R1-R0)*i/(F-1)),T=ra.reduce((a,b)=>a+b),segni=[];let resta=su;
+  ra.forEach((q,i)=>{const n=i===F-1?resta:Math.round(su*q/T);resta-=n;for(let j=0;j<n;j++){const a=Math.PI*(1-j/(n-1));segni.push([cx+q*Math.cos(a),cy-q*Math.sin(a),(R1-R0)/(F-1)*.74,a])}});segni.sort((a,b)=>b[3]-a[3]||b[2]-a[2]);
+  return [{cosa:'punti',segni,accesi:d.n,colore:z.a,spenti:z.g,da:{accesi:0},quando:[.04,.4]},{cosa:'linea',punti:[[cx,cy-R0+14],[cx,cy-R1-14]],spessore:4,colore:z.c},{cosa:'testo',testo:String(d.numero??d.n),x:cx,y:cy-16,misura:52,colore:z.c},{cosa:'testo',testo:d.testo||'',x:cx,y:cy+5,misura:14,colore:z.c}]},
+ spegne(d,A,r,z){const el=[],segni=[];let x=-160;while(x<560){const w=44+r()*34|0,h=(64+r()*78)*(x<150&&x>-40?.62:1)|0,q=Math.max(2,w/17|0),f=h/19|0;el.push({cosa:'rettangolo',x:x+w/2,y:220-h/2+150,largo:w-3,alto:h+300,colore:z.palazzo});for(let i=0;i<q;i++)for(let j=0;j<f;j++)segni.push([x+w*(i+.5)/q,220-h+13+j*19,11,r()]);x+=w}
+  segni.sort((a,b)=>a[3]-b[3]);return [...el,{cosa:'punti',quadri:true,segni,accesi:Math.round(segni.length*(d.resta??.08)),colore:'giallo',spenti:z.buia,da:{accesi:segni.length},quando:[.1,.42]}]},
+ pila(d,A,r,z){const n=clamp(d.n,2,14),k=d.nuovi||1,m=104,x0=62,p=(338-x0)/(n-1),y=158;return [...Array(n)].flatMap((_,i)=>{const e={x:x0+p*i,y,da:i<n-k?{}:{y:-90},quando:[.08,.32]};return [{cosa:'cerchio',misura:m+9,colore:z.nome,...e},ente(d.chi,{misura:m,colore:i<n-k?z.c:z.a,...e})]})},
  quota(d,A,r,z){const g=griglia(d.su,A),og=d.su<=40&&d.chi&&(d.chi.d?d.chi:oggettoPer(d.chi));return [{cosa:'griglia',x:A.x+A.w/2,y:A.y+A.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:d.su,accesi:d.n,oggetto:og||undefined,colore:d.resto?z.c:z.a,resto:d.resto?z.a:undefined,da:{accesi:d.perde?d.su:0},quando:[.04,.36]}]},
  cresce(d,A,r,z,et){const k=d.a/d.da,su=k>=1,m=su?k:1/k;
   if(m>12){const n=Math.min(120,Math.round(m)),w=A.w*.2,B={x:A.x+w+18,y:A.y,w:A.w-w-18,h:A.h},g=griglia(n,B),one=Math.min(w,g.p),uno={cosa:'rettangolo',x:A.x+w/2,y:A.y+A.h/2,largo:one*.78,alto:one*.78,colore:z.c},tanti={cosa:'griglia',x:B.x+B.w/2,y:B.y+B.h/2,colonne:g.q,righe:g.r,passo:g.p,totale:n,accesi:su?n:0,colore:z.a,da:{accesi:su?0:n},quando:[.08,.4]};return [uno,tanti]}
@@ -160,10 +174,11 @@ const ante=(d,A,z,su)=>{const x=A.x+A.w/2,y=A.y+A.h/2,w=Math.min(A.w*.3,A.h*.62)
 const moto=(d,A,r,z,su)=>{const y=A.y+A.h*.88,s=Math.min(A.h*.7,A.w*.36),S=Math.min(A.h*.95,A.w*.46),v=r()<.5?1:-1,x=A.x+A.w/2,dst=d.con?x-v*A.w*.27:x,out=v>0?A.x-s*1.4:A.x+A.w+s*1.4;return [...(d.con?[ente(d.con,{x:x+v*A.w*.22,y:y-S*.46,misura:S,colore:z.c})]:[]),{cosa:'rettangolo',x:200,y:y+3,largo:1200,alto:5,colore:z.c},ente(d.chi,{x:su?dst:out,y:y-s*.48,misura:s,specchio:su?v<0:v>0,colore:z.a,da:{x:su?out:dst},quando:[.06,.36]})]};
 
 function componi(d,c){
-  const buio=d.bg===K,z={c,a:O,g:'#8d887c',sua:d.bg},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
+  const buio=d.bg===K,pieno=/^(taglia|muro|emiciclo|spegne)$/.test(d.gesto),nome=Object.keys(FONDI).find(k=>FONDI[k]===d.bg),z={c,a:O,g:pieno?(buio?'#3a3833':d.bg===Y?'#d9b400':'#d5cfc0'):'#8d887c',sua:d.bg,nome,nsua:nome,palazzo:buio?'#2b2924':K,buia:buio?'#3b3831':'#33302a'},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
   /* spazio: il numero si prende la fascia alta oppure il lato sinistro, la scena usa il resto */
   let A={x:20,y:16,w:360,h:188};const N=String(d.numero||''),lw=N.length*Math.min(54,620/(N.length||1))*.6,tw=String(d.testo||'').length*7.4;
   if(N)A=Math.max(lw,tw)<150&&!/quota|percorso|scadenza|cresce|equilibrio|unisce|scontro|passa|trasforma/.test(d.gesto)?{x:196,y:18,w:188,h:184}:{x:20,y:d.testo?98:78,w:360,h:d.testo?108:128};
+  if(pieno)return GESTI[d.gesto](d,A,r,z);
   const nomi=d.nome_chi||d.nome_con;if(nomi||d.valori)A.h-=20;
   const et=(t,x,y)=>({cosa:'testo',testo:t,x:clamp(x,14+t.length*3.9,386-t.length*3.9),y:Math.min(y,214),misura:15,colore:c});
   let el=GESTI[d.gesto](d,A,r,z,et);
@@ -173,7 +188,7 @@ function componi(d,c){
   if(d.tono==='sobrio')el=el.filter(e=>e.cosa!=='lampo').map(e=>({...e,colore:e.colore===z.a?c:e.colore,poi:null,sobrio:true,da:{opaco:0},quando:[.02,.3]}));
   return el.filter(e=>e.cosa!=='testo'||e.testo);
 }
-G.idea=(t,d,c)=>{const k=d.elementi_cache||(d.elementi_cache=componi(d,c));return G.scena(t,{...d,elementi:k},c)};
+G.idea=(t,d,c)=>{const k=d.elementi_cache||(d.elementi_cache=componi(d,c));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo)$/.test(d.gesto)?{numero:''}:{})},c)};
 
 /* ---------- Lettura automatica del testo. Nell'app si usa solo se nel testo c'e' una quantita' (gesti con numeri):
    chi fa cosa a chi si puo' fraintendere, quindi gli altri casi sono solo suggerimenti nel foglio di prova ---------- */

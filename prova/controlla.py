@@ -11,7 +11,7 @@ OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text(
 TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
 GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-SERVE = {'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
+SERVE = {'taglia': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
          'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
 PAROLE = dict(zip('uno due tre quattro cinque sei sette otto nove dieci undici dodici'.split(), range(1, 13))) | {'un': 1, 'una': 1, 'cento': 100, 'venti': 20}
 FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
@@ -70,7 +70,7 @@ def idea(g, err, q, testo):
     """La grafica deve dire quello che dice la notizia: ogni numero disegnato deve comparire nel testo."""
     k = g.get('gesto')
     if k not in GESTI: return err(q + f'gesto sconosciuto: {k}')
-    if not g.get('chi') and k != 'quota': err(q + 'manca "chi"')
+    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne'): err(q + 'manca "chi"')
     for c in SERVE.get(k, []):
         if g.get(c) is None: err(q + f'il gesto {k} vuole "{c}"')
     for c in ('chi', 'con'):
