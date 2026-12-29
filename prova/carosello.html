@@ -13,7 +13,7 @@ pre{white-space:pre-wrap;font:inherit;background:#f5f1e8;padding:16px;max-width:
 try{const data=q.get('data')||(await(await fetch('edizioni/indice.json',{cache:'no-store'})).json())[0];
 const e=await(await fetch(`edizioni/${data}.json`,{cache:'no-store'})).json();
 await Promise.all([500,600,700,900].map(w=>document.fonts.load(`${w} 40px "Inter Tight"`))).catch(()=>{});
-const tutte=[...e.storie,...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])];if(Grafiche.serveMappa(tutte))await Grafiche.carica();
+const tutte=[...e.storie,...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])];if(Grafiche.serveMappa(tutte))await Grafiche.carica(tutte);
 if(q.get('formato')==='manifesto'){$('s').innerHTML=Carosello.manifesto(e,tutte);document.body.className='una alta';window.pronto={problemi:[],alt:['Il manifesto di oggi: '+tutte.map(o=>o.titolo).join('. ')]};return}
 const r=Carosello.crea(e,q.get('formato')||'giorno',q.get('filo')||''),k=+q.get('slide');
 $('s').innerHTML=k?r.slide[k-1].svg:r.slide.map(x=>x.svg).join('');if(k)document.body.className='una';

@@ -43,7 +43,7 @@ const figura=(e,o,n,testa)=>{
   const x={...o,grafica:{...g}},dis=Grafiche.fondo(x)+Grafiche.draw(x,1);
   return slide(f,`<g transform="translate(0 ${ALTO}) scale(${U})">${dis}</g>`
     +`<path d="${Grafiche.lama([[-20,TAGLIO],[W+20,TAGLIO],[W+20,H+20],[-20,H+20]],4,n||5,110)}" fill="${f}"/>`
-    +(testa?testata(e,c,f):'')+(n?cifra(n,'dx',q,f):'')+t.svg,`${o.titolo}. ${g.descrizione||''}`)};
+    +(g.credito?riga(g.credito,W-24,TAGLIO-18,22,f===K?K:P,700,'end').replace('<text','<text stroke="'+(f===K?P:K)+'" stroke-width="6" paint-order="stroke"'):'')+(testa?testata(e,c,f):'')+(n?cifra(n,'dx',q,f):'')+t.svg,`${o.titolo}. ${g.descrizione||''}`)};
 
 const fonti=(o,x,y,l,c)=>{let X=x,s='',n=0;const col={Sinistra:'#2f6fe0',Neutrale:'#9b958a',Destra:'#b3122a','Fonte primaria':c};
   for(const f of o.fonti){const w=largo(f.nome,30,700);if(X+w>x+l-(n<o.fonti.length-1?92:0))break;s+=riga(f.nome,X,y,30,c)+(f.orientamento?`<rect x="${X}" y="${y+12}" width="${w}" height="7" fill="${col[f.orientamento]}"/>`:'');X+=w+30;n++}
