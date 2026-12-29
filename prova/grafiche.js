@@ -207,13 +207,20 @@ function bordo(h,u,v,passo){
 function fondo(o){
   const d=o.grafica;if(!/^(idea|autore|scena)$/.test(d.tipo))return '';if(d.fondo_cache!=null)return d.fondo_cache;
   try{draw(o,1)}catch{}const bg=FONDI[d.fondo]||K,L=d.tono==='sobrio'||d.gesto==='mappa'?null:d.luce,col=bg===K?'#2a2823':bg===Y?'#eabf00':'#e3dbc9',segno=d.regia?.segno||(d.gesto==='mappa'?'onde':/^(orbita|rete|wafer)$/.test(d.gesto)?'cerchi':d.tono!=='sobrio'&&/^(calendario|tavolo|progetto|gru|scontro|cattura)$/.test(d.gesto)?'raggi':'righe');
+  return d.fondo_cache=`<path d="${incisione(L,segno)}" fill="${col}"/>`;
+}
+/* solo il segno, per app, email e caroselli: L e' la luce, y0 e y1 i limiti in altezza */
+function incisione(L,segno='righe',y0=-150,y1=380){
   const peso=(x,y,k)=>{const r=L?Math.hypot(x-L[0],(y-L[1])*1.150):300;return Math.max(0,(L?clamp((r-62)/210):.5)*3.100+caso1(k,9)*.35)};let D='',k=0;
   const striscia=P=>{let a='',b='',on=false;const chiudi=()=>{if(on)D+='M'+a+b+'Z';a=b='';on=false};P.forEach(([x,y,nx,ny])=>{const w=peso(x,y,++k)/2;if(w<.18){if(on){a+='L'+n1(x)+' '+n1(y);chiudi()}return}a+=(on?'L':'')+n1(x+nx*w)+' '+n1(y+ny*w);b='L'+n1(x-nx*w)+' '+n1(y-ny*w)+b;on=true});chiudi()};
   if(segno==='raggi'&&L)for(let i=0;i<72;i++){const a=(i+caso1(i,2)*.22)/72*6.28319,c=Math.cos(a),s=Math.sin(a),q=[];for(let r=58+caso1(i,4)*18;r<760;r+=64)q.push([L[0]+c*r,L[1]+s*r,-s,c]);striscia(q)}
   else if(segno==='cerchi'&&L)for(let r=58;r<560;r+=9){const n=Math.max(24,r/9|0),q=[];for(let i=0;i<=n;i++){const a=i/n*6.28319+r,R1=r+caso1(i%n,r)*.5;q.push([L[0]+Math.cos(a)*R1,L[1]+Math.sin(a)*R1,Math.cos(a),Math.sin(a)])}striscia(q)}
-  else for(let y=-150;y<380;y+=segno==='onde'?9:8){const f=caso1(y,6)*3,q=[];for(let x=-400;x<=800;x+=segno==='onde'?20:34)q.push([x+caso1(++k,1)*5,y+(segno==='onde'?Math.sin(x*.05+f)*1.600:caso1(k,2)*.55),0,1]);striscia(q)}
-  return d.fondo_cache=`<path d="${D}" fill="${col}"/>`;
+  else for(let y=y0;y<y1;y+=segno==='onde'?9:8){const f=caso1(y,6)*3,q=[];for(let x=-400;x<=800;x+=segno==='onde'?20:34)q.push([x+caso1(++k,1)*5,y+(segno==='onde'?Math.sin(x*.05+f)*1.600:caso1(k,2)*.55),0,1]);striscia(q)}
+  return D;
 }
+const SOLCO={[K]:'#2a2823',[Y]:'#eabf00',[P]:'#e3dbc9'};
+/* la grana della stampa per le immagini ferme: sempre la stessa, a parita' di misura */
+const grana=(w,h,n=w*h/700|0,s=1)=>{const D=['',''];for(let i=0;i<n;i++){const x=(caso1(i,1)+1)/2*w,y=(caso1(i,2)+1)/2*h,r=(.5+(caso1(i,3)+1)*.7)*s;D[i%3?0:1]+=`M${n1(x)} ${n1(y)}h${n1(r)}v${n1(r)}h-${n1(r)}z`}return `<path d="${D[0]}" fill="${P}" opacity=".34"/><path d="${D[1]}" fill="${K}" opacity=".3"/>`};
 G.scena=(t,d,c)=>(d.elementi||[]).map((e,i,L)=>elemento(e,t,d,c)+(e.suolo&&d.luce?L.filter(x=>x.ombra).map(x=>elemento(x,t,d,c,{v:(x.x-d.luce[0]<0?-1:1),c:d.bg===K?'#191815':d.bg===Y?'#a88b00':'#aba393'})).join(''):'')).join('')+(d.numero?big(d.numero,c)+sub(d.testo,c):'');
 
 /* ---------- Mappe: confini veri da mondo.json, caricato solo se una notizia ne ha bisogno ----------
@@ -428,7 +435,7 @@ const draw=(o,t,f)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=O;
 
 /* ---------- L'arancio di ogni notizia: si stacca dalla scena e diventa manifesto e filo ---------- */
 const NS='http://www.w3.org/2000/svg';
-let banco=null;const prova=()=>{if(!banco){banco=document.createElementNS(NS,'svg');banco.setAttribute('viewBox','0 0 400 220');banco.style.cssText='position:fixed;left:0;top:0;width:400px;height:220px;visibility:hidden;pointer-events:none;overflow:visible;font:700 15px "Inter Tight",Inter,Arial,sans-serif';document.body.append(banco)}return banco};
+let banco=null;const prova=()=>{if(!banco?.isConnected){banco=document.createElementNS(NS,'svg');banco.setAttribute('viewBox','0 0 400 220');banco.style.cssText='position:fixed;left:0;top:0;width:400px;height:220px;visibility:hidden;pointer-events:none;overflow:visible;font:700 15px "Inter Tight",Inter,Arial,sans-serif';document.body.append(banco)}return banco};
 const foglie=r=>[...r.querySelectorAll('path,rect,circle,text')].filter(x=>!x.closest('clipPath')),tinta=x=>{const f=x.getAttribute('fill'),s=x.getAttribute('stroke');return f===O||s===O},visto=x=>{for(let g=x;g&&g.tagName!=='svg';g=g.parentNode)if(g.getAttribute('opacity')!=null&&+g.getAttribute('opacity')<.05)return false;return true};
 /* riquadro in unita' della scena, spessore compreso, tagliato a quello che si vede */
 const riquadro=(x,s)=>{const b=x.getBBox(),M=s.getScreenCTM().inverse().multiply(x.getScreenCTM()),w=x.getAttribute('stroke')===O?(+x.getAttribute('stroke-width')||0)/2:0,P=[[b.x-w,b.y-w],[b.x+b.width+w,b.y-w],[b.x-w,b.y+b.height+w],[b.x+b.width+w,b.y+b.height+w]].map(([u,v])=>[M.a*u+M.c*v+M.e,M.b*u+M.d*v+M.f]);
@@ -442,6 +449,8 @@ function arancio(o,sotto=K){
   for(const x of [...tieni])for(const y of x.parentNode.children)if(!tieni.has(y)&&/^(path|rect|circle|text)$/.test(y.tagName)&&x.parentNode!==s&&(y.tagName==='text'||y.getAttribute('fill')===bg||y.getAttribute('stroke')===bg&&y.getAttribute('fill')==='none'))tieni.add(y);
   /* il punto interrogativo sul suo cerchio */
   for(const x of [...tieni]){const n=x.closest('svg>g')?.nextElementSibling;if(x.matches('circle,[data-t=c]')&&n?.tagName==='text'&&n.textContent==='?')tieni.add(n)}
+  /* in guerra e nei lutti nessuna cifra: potrebbe essere un numero di vittime */
+  if(o.grafica.tono==='sobrio')for(const x of [...tieni])if(x.tagName==='text'&&/\d/.test(x.textContent))tieni.delete(x);
   foglie(s).forEach(x=>{if(!tieni.has(x))x.remove()});
   for(const x of foglie(s)){if(tinta(x)){const q=riquadro(x,s);if(q[2]>q[0]&&q[3]>q[1])B=B?[Math.min(B[0],q[0]),Math.min(B[1],q[1]),Math.max(B[2],q[2]),Math.max(B[3],q[3])]:q}else{if(x.getAttribute('fill')===bg)x.setAttribute('fill',sotto);if(x.getAttribute('stroke')===bg)x.setAttribute('stroke',sotto)}}
   /* senza arancio (lutti, buio) resta il dato; una scadenza porta la sua data */
@@ -454,5 +463,5 @@ function arancio(o,sotto=K){
   [...s.querySelectorAll('g')].reverse().forEach(g=>{if(!g.children.length)g.remove()});
   const h=s.innerHTML;s.innerHTML='';return{h,x:B[0],y:B[1],w:B[2]-B[0],a:B[3]-B[1]};
 }
-return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi,carica,serveMappa,arancio,foglie,tinta,visto,tempo,fondo};
+return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi,carica,serveMappa,arancio,foglie,tinta,visto,tempo,fondo,incisione,grana,lama,SOLCO};
 })();

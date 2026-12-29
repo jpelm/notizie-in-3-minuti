@@ -45,18 +45,18 @@ function filo(da,a,fine,ms=640){
 
 /* ---------- Manifesto: i pezzi arancio delle notizie lette riempiono un foglio. Stessi pezzi, stesso foglio ---------- */
 const caso=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}};
-function componi(L,W,H,gap){
+function componi(L,W,H,gap,min=1.1){
   const p=L.map(o=>({o,z:Grafiche.arancio(o)})).filter(q=>q.z).map(q=>({...q,r:Math.min(4.2,Math.max(.42,q.z.w/q.z.a))})),r=caso(L.map(o=>o.filo).join());if(!p.length)return[];
   /* molte prove: vince la disposizione che riempie il foglio con righe diverse ma non troppo */
   let best=null;for(let t=0;t<1400;t++){const q=[...p];for(let i=q.length-1;i>0;i--){const j=r()*(i+1)|0;[q[i],q[j]]=[q[j],q[i]]}
-    const righe=[];let riga=[],m=1.1+r()*3.6;for(const x of q){riga.push(x);if(riga.reduce((s,y)=>s+y.r,0)>=m){righe.push(riga);riga=[];m=1.1+r()*3.6}}if(riga.length)righe.push(riga);
+    const righe=[];let riga=[],m=min+r()*3.6;for(const x of q){riga.push(x);if(riga.reduce((s,y)=>s+y.r,0)>=m){righe.push(riga);riga=[];m=min+r()*3.6}}if(riga.length)righe.push(riga);
     const h=righe.map(R=>(W-gap*(R.length-1))/R.reduce((s,y)=>s+y.r,0)),T=h.reduce((s,x)=>s+x,0)+gap*(h.length-1),sc=Math.abs(T-H)/H+(T>H?.4*(T-H)/H:0)+Math.max(0,Math.max(...h)/Math.min(...h)-3.4)*.3+(righe.some(R=>R.length===1&&R[0].r<1)?.25:0)+righe.filter(R=>R.some(y=>y.z.w/y.z.a<.42||y.z.w/y.z.a>4.2)).length*.02;
     if(!best||sc<best.sc)best={sc,righe,h,T}}
   const k=Math.min(1,H/best.T),out=[];let y=Math.max(0,(H-best.T*k)/2);best.righe.forEach((R,i)=>{const h=best.h[i]*k;let x=(W-W*k)/2;R.forEach(q=>{const w=q.r*h;out.push({o:q.o,z:q.z,x,y,w,h});x+=w+gap*k});y+=h+gap*k});return out;
 }
 const W=360,H=430,G=13;
-function manifesto(L){
-  const P=componi(L,W,H,G);
+function manifesto(L,W=360,H=430,G=13){
+  const P=componi(L,W,H,G,W/H<.7?.7:1.1);
   return{pezzi:P,svg:`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Il manifesto di oggi">${P.map(q=>`<g role="button" tabindex="0" data-filo="${esc(q.o.filo)}" aria-label="${esc(q.o.titolo)}"><rect x="${q.x}" y="${q.y}" width="${q.w}" height="${q.h}" fill="transparent"/><svg x="${q.x}" y="${q.y}" width="${q.w}" height="${q.h}" viewBox="${q.z.x} ${q.z.y} ${q.z.w} ${q.z.a}">${q.z.h}</svg></g>`).join('')}</svg>`};
 }
 /* immagine da mandare: 1080 x 1350, con data e nome */
