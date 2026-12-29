@@ -88,7 +88,40 @@
    "dettagli": [
     "L'ordine finale di Trump è arrivato all'una e venticinque di notte, ora della costa est. Le bombe hanno colpito trentadue minuti dopo, secondo Reuters.",
     "Trump parla di oltre 300 droni arrivati da Russia e Iran. Il dato viene da un rapporto di maggio e non è confermato in modo indipendente."
-   ]
+   ],
+   "accordo": {
+    "linea": "D'accordo sul raid, divisi sul perché.",
+    "certo": "Il raid sul cantiere navale dell'Avana e la rottura delle relazioni.",
+    "conteso": [
+     {
+      "tema": "A che cosa serviva il cantiere",
+      "versioni": [
+       {
+        "chi": "Stati Uniti",
+        "dice": "A un programma di droni e armi."
+       },
+       {
+        "chi": "Cuba",
+        "dice": "Nega di avere armi offensive."
+       }
+      ]
+     },
+     {
+      "tema": "Se le due parti si sono parlate",
+      "versioni": [
+       {
+        "chi": "Trump",
+        "dice": "Rubio ha parlato con funzionari cubani dopo il raid."
+       },
+       {
+        "chi": "Cuba",
+        "dice": "Nessun contatto, né prima né dopo."
+       }
+      ]
+     }
+    ],
+    "manca": "Una verifica indipendente su che cosa c'era nel cantiere."
+   }
   },
   {
    "filo": "ucraina-missili",

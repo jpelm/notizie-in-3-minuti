@@ -126,7 +126,7 @@ function load(dir){
   $('credit').textContent=o.grafica.credito||'';
   document.querySelector('#txt h2').textContent=o.titolo;
   let h='';s.c.forEach((c,k)=>{if(c.first)h+=(k?'</p>':'')+(c.l==='Per te'?'<p class="te">':'<p>')+(c.l?`<b>${c.l}</b> `:'');h+=c.t.split(' ').map(w=>`<i>${esc(w)}</i>`).join(' ')+' '});
-  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?loghi(o)+`<span>${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
+  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?(o.accordo?`<span class="linea">${esc(o.accordo.linea)}</span>`:loghi(o)+`<span>${esc(biasTesto(o))}</span>`):'';$('txt').scrollTop=0;
   words=[...$('words').querySelectorAll('i')];let n=0;words.forEach(w=>{w.at=n/s.len;n+=w.textContent.length+1});
   if(fili[o.filo]&&o.guardare){fili[o.filo]=segui(o);save()}
   const x=$('txt');x.style.setProperty('--d',dir);x.classList.remove('in');void x.offsetWidth;x.classList.add('in');
@@ -197,12 +197,14 @@ function panel(title,html,send){
 }
 function shut(){if(!sheet)return;sheet=false;$('shade').hidden=true;back?.focus?.({preventScroll:true});ui();sync();if(mode==='cover')lascia()}
 const blocco=(t,x)=>x&&x.length?`<h3>${t}</h3>`+[].concat(x).map(p=>`<p>${esc(p)}</p>`).join(''):'';
+/* Certo, conteso, manca: al posto dell'orientamento, su che cosa le fonti concordano e su che cosa no. Campo facoltativo "accordo" */
+const accordo=a=>`<div class="acc"><p class="certo"><b>Certo</b>${esc(a.certo)}</p>${(a.conteso||[]).map(c=>`<div class="conteso"><p><b>Conteso</b>${esc(c.tema)}</p><dl>${c.versioni.map(v=>`<div><dt>${esc(v.chi)}</dt><dd>${esc(v.dice)}</dd></div>`).join('')}</dl></div>`).join('')}${a.manca?`<p class="manca"><b>Manca</b>${esc(a.manca)}</p>`:''}</div>`;
 /* Analisi completa: vale per storie, altre notizie e approfondimenti. I campi assenti non compaiono */
 function analisi(o,intera){
-  aperta=o;buzz();const B=E.blindspot?.filo===o.filo?E.blindspot.testo:'';
-  panel(o.titolo,(o.stato?`<p class="tag">${esc(o.stato)}</p>`:'')+(intera?blocco('Cosa è successo',o.fatto):'')+blocco('Cosa è cambiato',o.cambiato)
+  aperta=o;buzz();const B=E.blindspot?.filo===o.filo&&!o.accordo?E.blindspot.testo:'';
+  panel(o.titolo,(o.stato?`<p class="tag">${esc(o.stato)}</p>`:'')+(intera?blocco('Cosa è successo',o.fatto):'')+(o.accordo?accordo(o.accordo):'')+blocco('Cosa è cambiato',o.cambiato)
    +blocco('Perché conta',[o.conta,o.analisi].filter(Boolean))
-   +(o.sappiamo?`<div class="know"><p><b>Sappiamo</b>${esc(o.sappiamo)}</p><p><b>Non sappiamo</b>${esc(o.non_sappiamo)}</p></div>`:'')
+   +(o.sappiamo&&!o.accordo?`<div class="know"><p><b>Sappiamo</b>${esc(o.sappiamo)}</p><p><b>Non sappiamo</b>${esc(o.non_sappiamo)}</p></div>`:'')
    +blocco('Limiti',o.limiti)
    +(o.numeri?.length?`<h3>I numeri</h3><ul class="num">${o.numeri.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
    +blocco('Il contesto',o.dettagli)
@@ -238,7 +240,7 @@ T.onclick=()=>{if(turned){turned=false;return}if(mode==='play'){buzz();home()}el
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
 $('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=scegli;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
-$('more').onclick=open;$('src').onclick=()=>{open();$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
+$('more').onclick=open;$('src').onclick=()=>{open();if(!D[i]?.o.accordo)$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
   if(a&&inTg){e.preventDefault();tg.openLink(a.href)}
   if(q){shut();boot(q)}else scegli(e)};
