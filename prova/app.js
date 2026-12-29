@@ -11,7 +11,9 @@ const buzz=(k='light')=>{try{tg?.HapticFeedback?.impactOccurred(k)}catch{}};
 try{tg?.ready();tg?.expand();if(inTg&&tg.isVersionAtLeast('7.7'))tg.disableVerticalSwipes()}catch{}
 const bar=c=>{try{if(inTg&&tg.isVersionAtLeast('6.9')){tg.setHeaderColor(c);tg.setBackgroundColor(c)}}catch{}};
 
-const {P,K,Y,FONDI,draw}=Grafiche; // grafiche.js
+const {P,K,Y,FONDI,draw,fondo}=Grafiche; // grafiche.js
+/* la grana della stampa: un foglio di puntini fatto una volta sola */
+try{const c=document.createElement('canvas');c.width=c.height=220;const k=c.getContext('2d');for(let i=0;i<620;i++){k.globalAlpha=.1+Math.random()*.34;k.fillStyle=i%3?P:K;const r=.35+Math.random()*.75;k.fillRect(Math.random()*220,Math.random()*220,r,r)}document.documentElement.style.setProperty('--grana',`url(${c.toDataURL()})`)}catch{}
 
 /* ---------- Edizione ---------- */
 let E=null,S=[],INDICE=[];
@@ -45,7 +47,7 @@ const SETS={breve:()=>[slide(apre('Le tre cose da sapere oggi'),30,E.da_racconta
 const cifra=()=>({breve:'30',tre:'3',calma:E?String(tutte().length):'20'}[m]),UNIT={breve:'secondi',tre:'minuti',calma:'storie'},ORD=['breve','tre','calma'];
 
 let m='tre',D=[],mode='cover',i=0,f=0,paused=false,hold=false,sheet=false,voice=false,words=[],fills=[],last=0;
-const svg=document.querySelector('#pic svg'),running=()=>mode==='play'&&!paused&&!hold&&!sheet;
+const svg=document.getElementById('scena'),sotto=document.getElementById('fondo'),running=()=>mode==='play'&&!paused&&!hold&&!sheet;
 
 /* Voce del dispositivo: si sceglie la migliore, si scrive per l'orecchio, si mettono in coda le frasi per non avere buchi */
 const synth=window.speechSynthesis&&window.SpeechSynthesisUtterance?window.speechSynthesis:null;
@@ -177,6 +179,7 @@ presa.onpointerup=presa.onpointercancel=e=>{e.stopPropagation();if(mano===null)r
 presa.onclick=e=>e.stopPropagation();
 function paint(){
   const s=D[i],free=m==='calma'&&!voice,foto=s.o.grafica.tipo==='foto';
+  const su=ieri||s.o;if(sotto.o!==su){sotto.o=su;sotto.innerHTML=foto?'':fondo(su);sotto.setAttribute('preserveAspectRatio',svg.getAttribute('preserveAspectRatio'))}
   if(!foto||!svg.dataset.k){const t=calm?1:f;if(ieri)svg.innerHTML=draw(ieri,1);else if(mano!==null)svg.innerHTML=draw(s.o,tempi[0]+(tempi[1]-tempi[0])*mano);else svg.innerHTML=draw(s.o,t,arriva);svg.dataset.k=1;
     /* la presa compare quando la scena ha finito di raccontarsi */
     if(!ieri&&mano===null&&presa.hidden&&tempi===null&&t>.46&&mode==='play'){tempi=[];preparaPresa();svg.innerHTML=draw(s.o,t,arriva)}}
@@ -249,7 +252,7 @@ const blocco=(t,x)=>x&&x.length?`<h3>${t}</h3>`+[].concat(x).map(p=>`<p>${esc(p)
 /* Certo, conteso, manca: al posto dell'orientamento, su che cosa le fonti concordano e su che cosa no. Campo facoltativo "accordo" */
 const accordo=a=>`<div class="acc"><p class="certo"><b>Certo</b>${esc(a.certo)}</p>${(a.conteso||[]).map(c=>`<div class="conteso"><p><b>Conteso</b>${esc(c.tema)}</p><dl>${c.versioni.map(v=>`<div><dt>${esc(v.chi)}</dt><dd>${esc(v.dice)}</dd></div>`).join('')}</dl></div>`).join('')}${a.manca?`<p class="manca"><b>Manca</b>${esc(a.manca)}</p>`:''}</div>`;
 /* La stessa notizia nelle edizioni passate, scena per scena */
-const prima=o=>{const L=passate(o);return L.length?`<h3>Com'era prima</h3><div class="prima">${L.slice(-6).reverse().map(x=>`<figure><svg viewBox="0 0 400 220" aria-hidden="true" style="background:${FONDI[x.grafica.fondo]||K}">${draw({...x,nome:o.nome},1)}</svg><figcaption><b>${esc(quando(x.data))}</b>${esc(x.titolo)}</figcaption></figure>`).join('')}</div>`:''};
+const prima=o=>{const L=passate(o);return L.length?`<h3>Com'era prima</h3><div class="prima">${L.slice(-6).reverse().map(x=>`<figure><svg viewBox="0 0 400 220" aria-hidden="true" style="background:${FONDI[x.grafica.fondo]||K}">${fondo(x)+draw({...x,nome:o.nome},1)}</svg><figcaption><b>${esc(quando(x.data))}</b>${esc(x.titolo)}</figcaption></figure>`).join('')}</div>`:''};
 /* Analisi completa: vale per storie, altre notizie e approfondimenti. I campi assenti non compaiono */
 function analisi(o,intera){
   aperta=o;buzz();const B=E.blindspot?.filo===o.filo&&!o.accordo?E.blindspot.testo:'';

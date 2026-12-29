@@ -14,7 +14,7 @@ function poligono(x){
   /* un tracciato puo' avere piu' anelli: si tiene il piu' grande */
   let anelli=[[]],q=null;for(let i=0;i<=n;i++){const p=su(punti[i]);if(q&&Math.hypot(p[0]-q[0],p[1]-q[1])>T/n*Math.hypot(M.a,M.b)*1.6)anelli.push([]);anelli.at(-1).push(p);q=p}
   const P=anelli.sort((a,b)=>{const m=A=>{const X=A.map(z=>z[0]),Y=A.map(z=>z[1]);return Math.max(...X)-Math.min(...X)+Math.max(...Y)-Math.min(...Y)};return m(b)-m(a)})[0];if(P.length<3&&x.getAttribute('stroke')!==O)return null;
-  if(x.getAttribute('fill')===O||/^(rect|circle)$/.test(x.tagName))return ricampiona(P);
+  if(x.getAttribute('fill')===O||/^(rect|circle)$/.test(x.tagName)||x.dataset.t==='c'||/Z$/.test(x.getAttribute('d')||''))return ricampiona(P);
   /* una linea diventa una striscia larga quanto il suo spessore */
   const w=(+x.getAttribute('stroke-width')||4)*Math.hypot(M.a,M.b)/2,a=[],b=[];P.forEach((p,i)=>{const u=P[Math.max(0,i-1)],v=P[Math.min(P.length-1,i+1)],l=Math.hypot(v[0]-u[0],v[1]-u[1])||1,nx=-(v[1]-u[1])/l*w,ny=(v[0]-u[0])/l*w;a.push([p[0]+nx,p[1]+ny]);b.unshift([p[0]-nx,p[1]-ny])});return ricampiona([...a,...b]);
 }

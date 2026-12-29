@@ -35,7 +35,13 @@ const G={
  confronto(t,d,c){const m=Math.max(...d.voci.map(v=>v.v)),h=Math.min(56,180/d.voci.length);return d.voci.map((v,i)=>{const k=clamp(t/.3-i*.15),y=20+i*h;return `<rect x="20" y="${y+20}" width="${Math.max(2,270*v.v/m*k)}" height="${h-28}" fill="${c}"/>${txt(20,y+13,v.nome,c)}${txt(28+270*v.v/m*k,y+h-13,num(v.v,dec(v.v))+d.unita,c,'start',19,900)}`}).join('')}
 };
 /* ---------- Oggetti: ognuno sta in un riquadro 100x100 centrato su 0,0. c colore, b colore di fondo ---------- */
-const R=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`,C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,D=(d,f)=>`<path d="${d}" fill="${f}"/>`,L=(d,c,w=8)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
+/* ---------- La mano: niente e' perfettamente dritto. Il tremolio dipende solo dalla forma, quindi non balla mentre si muove ---------- */
+const caso1=(i,k)=>{const s=Math.sin(i*127.1+k*311.7)*43758.5453;return(s-Math.floor(s))*2-1},n1=v=>+v.toFixed(1);
+/* un poligono ritagliato a mano: angoli leggermente fuori, lati spezzati in piu' colpi di lama */
+const lama=(P,amp,k=1,passo=30,chiuso=true)=>{const Q=[];let c=0;P.forEach((p,i)=>{if(!chiuso&&i===P.length-1){Q.push(p);return}const q=P[(i+1)%P.length],l=Math.hypot(q[0]-p[0],q[1]-p[1])||1,n=Math.min(40,Math.max(1,Math.round(l/passo))),nx=-(q[1]-p[1])/l,ny=(q[0]-p[0])/l;for(let j=0;j<n;j++){const u=(j+(j?caso1(++c,k)*.28:0))/n,a=caso1(++c,k+7)*amp;Q.push([p[0]+(q[0]-p[0])*u+nx*a,p[1]+(q[1]-p[1])*u+ny*a])}});return 'M'+Q.map(q=>n1(q[0])+' '+n1(q[1])).join('L')+(chiuso?'Z':'')};
+const tondo1=(x,y,r,k=1)=>{const n=r>60?40:18,P=[...Array(n)].map((_,i)=>{const a=i/n*6.28319,q=r*(1+caso1(i,k)*Math.min(.018,.9/r));return[x+Math.cos(a)*q,y+Math.sin(a)*q]});return 'M'+P.map((p,i)=>{const q=P[(i+1)%n];return(i?'':n1((P[n-1][0]+p[0])/2)+' '+n1((P[n-1][1]+p[1])/2))+'Q'+n1(p[0])+' '+n1(p[1])+' '+n1((p[0]+q[0])/2)+' '+n1((p[1]+q[1])/2)}).join('')+'Z'};
+const memo=new Map(),dritto=d=>{let r=memo.get(d);if(r)return r;r=d;if(/^M[MLHVZ0-9 .\-]+$/.test(d))r=d.split(/(?=M)/).map((s,k)=>{const T=s.match(/[MLHVZ]|-?\d*\.?\d+/g),P=[];let c='M',x=0,y=0;for(let i=0;i<T.length;){if(/[A-Z]/.test(T[i])){c=T[i++];continue}if(c==='H')x=+T[i++];else if(c==='V')y=+T[i++];else{x=+T[i++];y=+T[i++]}P.push([x,y])}return P.length>2?lama(P,.8,k+P.length+P[1][0],34):s}).join('');memo.set(d,r);return r};
+const R=(x,y,w,h,f)=>Math.min(w,h)>9?`<path d="${lama([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],.8,x+w+h,30)}" fill="${f}"/>`:`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`,C=(x,y,r,f)=>`<path data-t="c" d="${tondo1(x,y,r,x+y+r)}" fill="${f}"/>`,D=(d,f)=>`<path d="${dritto(d)}" fill="${f}"/>`,L=(d,c,w=8)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
 const OGG={
  persona:(c)=>C(0,-28,19,c)+D('M-34 50V24a34 30 0 0 1 68 0V50Z',c),
  casa:(c,b)=>D('M-50 2L0-46L50 2H38V46H-38V2Z',c)+R(-10,14,20,32,b),
@@ -127,7 +133,7 @@ const RITMI={lento:u=>.5-.5*Math.cos(Math.PI*u),scatto:u=>{const n=3,i=Math.min(
 let uid=0;
 /* altezza reale della sagoma: cosi' "18%" riempie il 18% dell'oggetto, anche se e' basso e largo */
 const alte={},altezza=h=>alte[h]??=(()=>{try{const x=document.createElementNS('http://www.w3.org/2000/svg','svg');x.style.cssText='position:absolute;visibility:hidden';x.innerHTML=`<g>${h}</g>`;document.body.append(x);const b=x.firstChild.getBBox();x.remove();return b.height?[b.y,b.y+b.height]:[-50,50]}catch{return[-50,50]}})();
-function elemento(e,t,d,c){
+function elemento(e,t,d,c,ombra){
   const v={...BASE,...e},[q0,q1]=e.quando||[0,.35],u0=clamp((t-q0)/(q1-q0||.01)),k=liscio(u0),kp=peso(u0);
   const kr=RITMI[e.ritmo]?.(u0);
   for(const n in e.da||{})if(n in BASE)v[n]=e.da[n]+(v[n]-e.da[n])*(kr??(/^(x|y|gira|misura)$/.test(n)&&!e.sobrio?kp:k));v.misura=Math.max(0,v.misura);
@@ -148,16 +154,67 @@ function elemento(e,t,d,c){
     for(let i=0;i<(e.totale||r*q);i++){const X=(i%q-(q-1)/2)*p,Z=((i/q|0)-(r-1)/2)*p,z=p*.78;h+=W?`<g opacity="${i<n?1:.22}" transform="translate(${X} ${Z}) scale(${z/100})">${W}</g>`:`<rect x="${X-z/2}" y="${Z-z/2}" width="${z}" height="${z}" fill="${i<n?col:e.resto&&n>=Math.round(e.accesi)?e.resto:'none'}" stroke="${i>=n&&e.resto&&n>=Math.round(e.accesi)?e.resto:col}" stroke-width="2"/>`}
     return `<g transform="translate(${v.x} ${v.y})" opacity="${v.opaco}">${h}</g>`}
   const f=e.vuoto?`fill="none" stroke="${col}" stroke-width="${(+e.spessore||5)}"`:`fill="${col}"`;
-  if(e.cosa==='cerchio')h=`<circle r="${v.misura/2}" ${f}/>`;
+  const s0=e.largo||0,s1=e.alto||0;
+  if(e.cosa==='cerchio')h=v.misura>16?`<path data-t="c" transform="scale(${v.misura/(e.misura||80)||0})" d="${e.taglio??=tondo1(0,0,(e.misura||80)/2,e.x+e.y)}" ${f}/>`:`<circle r="${v.misura/2}" ${f}/>`;
+  else if(e.cosa==='rettangolo'&&Math.min(s0,s1)>9)h=`<path transform="scale(${v.largo/s0} ${v.alto/s1})" d="${e.taglio??=lama([[-s0/2,-s1/2],[s0/2,-s1/2],[s0/2,s1/2],[-s0/2,s1/2]],Math.min(1.300,Math.min(s0,s1)*.028),(e.x||0)+s0+s1,Math.max(16,Math.min(44,Math.min(s0,s1)*.8)))}" ${f}/>`;
   else if(e.cosa==='rettangolo')h=`<rect x="${-v.largo/2}" y="${-v.alto/2}" width="${v.largo}" height="${v.alto}" ${f}/>`;
-  else if(e.cosa==='tracciato')h=/^[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+$/.test(e.d||'')?`<path transform="scale(${s})" d="${e.d}" ${f}/>`:'';
+  else if(e.cosa==='tracciato')h=/^[MLHVCSQTAZmlhvcsqtaz0-9 ,.\-]+$/.test(e.d||'')?`<path transform="scale(${s})" d="${dritto(e.d)}" ${f}/>`:'';
   else if(OGG[e.cosa])h=`<g transform="scale(${s*(e.specchio?-1:1)} ${s})">${OGG[e.cosa](col,b)}</g>`;
   /* mezza sagoma o riempimento: ritaglio in unita dell'oggetto */
   if(e.meta||e.livello!=null){const id='r'+(++uid),q=v.misura/2*1.1,k=e.meta?`M0 ${-q}L${q*.16} ${-q*.5}L${-q*.12} ${-q*.1}L${q*.14} ${q*.35}L0 ${q}${e.meta==='sx'?`H${-q}V${-q}Z`:`H${q}V${-q}Z`}`:(()=>{const[y0,y1]=altezza(e.cosa==='tracciato'?`<path d="${e.d}"/>`:OGG[e.cosa]?.('#000','#fff')||'');return `M${-q} ${q}H${q}V${(y1-(y1-y0)*v.livello)*s}H${-q}Z`})();
     h=`<clipPath id="${id}"><path d="${k}"/></clipPath><g clip-path="url(#${id})">${h}</g>`}
-  return `<g transform="translate(${v.x} ${v.y}) rotate(${v.gira})" opacity="${v.opaco}">${h}</g>`;
+  const posa=(x,y,q)=>`<g transform="translate(${x} ${y}) rotate(${v.gira})" opacity="${v.opaco}">${q}</g>`;
+  /* ombra: la sagoma si sdraia sul suolo, dalla parte opposta alla luce */
+  if(ombra)return `<g transform="translate(${v.x} ${e.ombra}) matrix(1 0 ${-ombra.v*1.05} -.36 0 0) translate(0 ${v.y-e.ombra})" opacity="${v.opaco}">${h.replaceAll(`"${col}"`,`"${ombra.c}"`).replaceAll(`"${b}"`,`"${ombra.c}"`)}</g>`;
+  /* i tagli della luce, e l'arancio stampato un poco fuori registro */
+  const tagli=e.tagli?`<path transform="scale(${/^(cerchio|rettangolo)$/.test(e.cosa)?1:s})" d="${e.tagli}" fill="${e.sgorbia}"/>`:'';
+  return (e.registro?posa(v.x-2.300,v.y-1.700,h.replaceAll(`"${O}"`,`"${e.registro}"`).replaceAll(/r(\d+)(?=["\)])/g,'q$1')):'')+posa(v.x,v.y,h+tagli);
 }
-G.scena=(t,d,c)=>(d.elementi||[]).map(e=>elemento(e,t,d,c)).join('')+(d.numero?big(d.numero,c)+sub(d.testo,c):'');
+/* ---------- La luce: l'arancio e' la sorgente. Da li' il motore incide fondo, soggetti e ombre ---------- */
+function luce(d,el){
+  if(d.regia?.luce)return d.regia.luce;let L=null,A=0;
+  for(const e of el){if(e.colore!==O&&e.colore!=='arancio'||e.cosa==='testo')continue;const P=e.punti||e.segni,c=P?.length?[P.reduce((s,p)=>s+p[0],0)/P.length+(e.relativa?e.x||0:0),P.reduce((s,p)=>s+p[1],0)/P.length+(e.relativa?e.y||0:0)]:[e.x??200,e.y??110],a=P?900:(e.largo||e.misura||40)*(e.alto||e.misura||40);if(a>A&&c[0]>-60&&c[0]<460){A=a;L=c}}
+  return L;
+}
+/* i colpi di sgorbia: cunei sottili che seguono la luce. Su un corpo scuro entrano dal lato illuminato, su uno chiaro dal lato in ombra */
+function incidi(el,d){
+  const L=d.luce=luce(d,el),buio=d.bg===K,sobrio=d.tono==='sobrio';if(!L)return el;
+  const reg=d.bg===P?Y:P,cuneo=(x,y,u,v,l,w)=>`M${n1(x-v*w)} ${n1(y+u*w)}L${n1(x+u*l)} ${n1(y+v*l)}L${n1(x+v*w)} ${n1(y-u*w)}Z`;
+  return el.map((e,i)=>{
+    const ar=e.colore===O||e.colore==='arancio',M=Math.max(e.largo||e.misura||0,e.alto||0),ogg=OGG[e.cosa]||e.cosa==='tracciato';
+    if(ar&&!sobrio&&!e.vuoto&&M>=46&&e.cosa!=='server'&&(ogg||e.cosa==='rettangolo'||e.cosa==='cerchio')&&!e.livello&&!e.meta)return{...e,registro:reg};
+    if(sobrio||e.vuoto||e.gira||e.meta||e.livello!=null||e.opaco<1||e.x==null)return e;
+    const col=TINTE[e.colore]||e.colore,scuro=col===K,chiaro=col===P;if(!scuro&&!chiaro||col===d.bg)return e;
+    const verso=scuro?1:-1;let t='',k=i*17;
+    if(e.cosa==='rettangolo'){const w=e.largo||80,h=e.alto||80;if(Math.min(w,h)<26)return e;
+      /* bordi illuminati (o in ombra) */
+      for(const[nx,ny]of[[-1,0],[1,0],[0,-1],[0,1]]){const lung=nx?h:w,cx=e.x+nx*w/2,cy=e.y+ny*h/2;if(((L[0]-cx)*nx+(L[1]-cy)*ny)*verso<=4)continue;
+        for(let q=-lung/2+3;q<lung/2-3;q+=5.500+caso1(++k,3)*1.300){const x=nx?nx*w/2:q,y=ny?ny*h/2:q,X=e.x+x,Z=e.y+y;if(X<-380||X>780||Z<-160||Z>390)continue;const a=X-L[0],b=Z-L[1],r=Math.hypot(a,b)||1,u=a/r*verso,v=b/r*verso;if(-(u*nx+v*ny)<.12)continue;const f=clamp(1.250-r/420,.25,1);t+=cuneo(x+nx*.6,y+ny*.6,u,v,Math.min(Math.min(w,h)*.5,(nx?6+(caso1(++k,5)+1)*9:9+(caso1(++k,5)+1)*13)*f),1.500*f+.4)}}}
+    else if(ogg&&(e.misura||80)>=52&&!/^(server|drone)$/.test(e.cosa)){const a=e.x-L[0],b=e.y-L[1],r=Math.hypot(a,b)||1,u=a/r*verso,v=b/r*verso,q=e.specchio?-1:1,s=(e.misura||80)/100;
+      const H=OGG[e.cosa]?OGG[e.cosa]('#000','#000'):`<path d="${e.d}"/>`;for(const[x,y]of bordo(H,u*q,v,6/s))t+=cuneo(x*q-u*.5,y-v*.5,u,v,(scuro?7+(caso1(++k,5)+1)*7:3+(caso1(++k,5)+1)*3)/Math.max(.7,s),(scuro?1.400:1)/s)}
+    else return e;
+    return t?{...e,tagli:t,sgorbia:e.dietro||d.bg}:e});
+}
+/* punti del contorno colpiti dalla luce, trovati a raggi paralleli dentro la sagoma vera */
+const contorni=new Map();
+function bordo(h,u,v,passo){
+  const key=h+'|'+Math.round(Math.atan2(v,u)*6)+'|'+Math.round(passo);let r=contorni.get(key);if(r)return r;r=[];
+  try{const s=prova(),g=document.createElementNS(NS,'g');g.innerHTML=h.replace(/<\/?g[^>]*>/g,'');s.append(g);const F=[...g.querySelectorAll('path,rect,circle')],p=s.createSVGPoint(),dentro=(x,y)=>F.some(f=>{let X=x,Z=y;const m=f.transform?.baseVal?.consolidate?.()?.matrix;p.x=x;p.y=y;const q=m?p.matrixTransform(m.inverse()):p;return f.isPointInFill(q)});
+    for(let t=-68;t<=68;t+=passo){for(let l=-72;l<72;l+=2.500){const x=u*l-v*t,y=v*l+u*t;if(dentro(x,y)){if(dentro(x+u*7,y+v*7))r.push([x,y]);break}}}g.remove()}catch{}
+  contorni.set(key,r);return r;
+}
+/* il fondo inciso, uguale per tutta la lettura: linee che si assottigliano fino a sparire vicino alla luce */
+function fondo(o){
+  const d=o.grafica;if(!/^(idea|autore|scena)$/.test(d.tipo))return '';if(d.fondo_cache!=null)return d.fondo_cache;
+  try{draw(o,1)}catch{}const bg=FONDI[d.fondo]||K,L=d.tono==='sobrio'||d.gesto==='mappa'?null:d.luce,col=bg===K?'#2a2823':bg===Y?'#eabf00':'#e3dbc9',segno=d.regia?.segno||(d.gesto==='mappa'?'onde':/^(orbita|rete|wafer)$/.test(d.gesto)?'cerchi':d.tono!=='sobrio'&&/^(calendario|tavolo|progetto|gru|scontro|cattura)$/.test(d.gesto)?'raggi':'righe');
+  const peso=(x,y,k)=>{const r=L?Math.hypot(x-L[0],(y-L[1])*1.150):300;return Math.max(0,(L?clamp((r-62)/210):.5)*3.100+caso1(k,9)*.35)};let D='',k=0;
+  const striscia=P=>{let a='',b='',on=false;const chiudi=()=>{if(on)D+='M'+a+b+'Z';a=b='';on=false};P.forEach(([x,y,nx,ny])=>{const w=peso(x,y,++k)/2;if(w<.18){if(on){a+='L'+n1(x)+' '+n1(y);chiudi()}return}a+=(on?'L':'')+n1(x+nx*w)+' '+n1(y+ny*w);b='L'+n1(x-nx*w)+' '+n1(y-ny*w)+b;on=true});chiudi()};
+  if(segno==='raggi'&&L)for(let i=0;i<72;i++){const a=(i+caso1(i,2)*.22)/72*6.28319,c=Math.cos(a),s=Math.sin(a),q=[];for(let r=58+caso1(i,4)*18;r<760;r+=64)q.push([L[0]+c*r,L[1]+s*r,-s,c]);striscia(q)}
+  else if(segno==='cerchi'&&L)for(let r=58;r<560;r+=9){const n=Math.max(24,r/9|0),q=[];for(let i=0;i<=n;i++){const a=i/n*6.28319+r,R1=r+caso1(i%n,r)*.5;q.push([L[0]+Math.cos(a)*R1,L[1]+Math.sin(a)*R1,Math.cos(a),Math.sin(a)])}striscia(q)}
+  else for(let y=-150;y<380;y+=segno==='onde'?9:8){const f=caso1(y,6)*3,q=[];for(let x=-400;x<=800;x+=segno==='onde'?20:34)q.push([x+caso1(++k,1)*5,y+(segno==='onde'?Math.sin(x*.05+f)*1.600:caso1(k,2)*.55),0,1]);striscia(q)}
+  return d.fondo_cache=`<path d="${D}" fill="${col}"/>`;
+}
+G.scena=(t,d,c)=>(d.elementi||[]).map((e,i,L)=>elemento(e,t,d,c)+(e.suolo&&d.luce?L.filter(x=>x.ombra).map(x=>elemento(x,t,d,c,{v:(x.x-d.luce[0]<0?-1:1),c:d.bg===K?'#191815':d.bg===Y?'#a88b00':'#aba393'})).join(''):'')).join('')+(d.numero?big(d.numero,c)+sub(d.testo,c):'');
 
 /* ---------- Mappe: confini veri da mondo.json, caricato solo se una notizia ne ha bisogno ----------
    grafica: {gesto:'mappa', paesi:[accesi], punto:{nome,lon,lat}, confine:[A,B], percorso:[[lon,lat],...], vicini:[solo nome], centro:[lon,lat], largo: chilometri} */
@@ -225,7 +282,7 @@ const GESTI={
   return [{cosa:'linea',punti:[[-400,y],[148,y]],spessore:20,colore:z.c},{cosa:'linea',punti:[[252,y],[800,y]],spessore:20,colore:z.c},{cosa:'linea',punti:[[148,y],[252,y]],spessore:20,colore:z.c,opaco:0,da:{opaco:1},quando:[.12,.18]},
    ...[1,-1].map(v=>({cosa:'linea',relativa:true,x:v>0?146:254,y:y,punti:[[0,2],[v*36,30]],spessore:20,colore:z.a,opaco:1,da:{opaco:0},quando:q})),...coppia(d,96,170,38,z)]},
  muro(d,A,r,z){const x0=222,mare=/^(nave|gasiera|barca)$/.test(d.chi),m=mare?250:170,Y=mare?134:128,acqua=[...Array(41)].map((_,i)=>[-400+i*20,Math.sin(i*1.05)*2.600]);return [ente(d.chi,{x:x0-m*.51,y:Y,misura:m,colore:z.a,da:{x:-m},quando:[.04,.3]}),...(mare?[{cosa:'rettangolo',x:200,y:486,largo:1400,alto:600,colore:z.g},...[[187,.2],[199,.5],[213,.9]].map(([y,p])=>({cosa:'linea',relativa:true,x:0,y,punti:acqua,spessore:2.500,colore:z.sua,onda:8*p+4,fase:y,piano:p}))]:[]),{cosa:'rettangolo',x:x0+300,y:110,largo:600,alto:900,colore:z.c},
-   {cosa:'testo',testo:d.nome_con||'',x:x0+20,y:52,misura:Math.min(30,230/Math.max(5,(d.nome_con||'').length)),allinea:'sinistra',colore:z.nsua},{cosa:'testo',testo:String(d.numero||''),x:x0+18,y:142,misura:Math.min(92,250/Math.max(1,String(d.numero||'').length)),allinea:'sinistra',colore:z.nsua},{cosa:'testo',testo:d.testo||'',x:x0+20,y:168,misura:16,allinea:'sinistra',colore:z.nsua}]},
+   {cosa:'testo',testo:d.nome_con||'',x:x0+34,y:52,misura:Math.min(29,216/Math.max(5,(d.nome_con||'').length)),allinea:'sinistra',colore:z.nsua},{cosa:'testo',testo:String(d.numero||''),x:x0+32,y:142,misura:Math.min(92,226/Math.max(1,String(d.numero||'').length)),allinea:'sinistra',colore:z.nsua},{cosa:'testo',testo:d.testo||'',x:x0+34,y:168,misura:Math.min(16,250/Math.max(1,String(d.testo||'').length)),allinea:'sinistra',colore:z.nsua}]},
  /* ----- luoghi: un soggetto grande, un fatto solo ----- */
  /* il blocco del calendario: la data che conta e' arancio, i giorni che mancano sono fogli che si staccano */
  calendario(d,A,r,z){const D0=new Date(d.data+'T12:00'),g=i=>{const x=new Date(D0);x.setDate(x.getDate()-i);return String(x.getDate())},n=clamp(d.n||0,0,5),X=286,W=204,el=[];
@@ -244,7 +301,7 @@ const GESTI={
    {cosa:'linea',relativa:true,x:X,y:32,punti:[[0,0],[0,Y-66]],spessore:3,colore:z.c,...S},{cosa:'linea',relativa:true,x:X,y:Y-34,punti:[[-42,16],[0,0],[42,16]],spessore:3,colore:z.c,...S},{cosa:'cassa',x:X,y:Y+10,misura:104,colore:z.a,...S},{cosa:'rettangolo',x:200,y:354,largo:1400,alto:300,colore:z.c}]},
  /* esiste solo sulla carta: il contorno tratteggiato di un edificio in un campo vuoto, e qualcuno che guarda */
  progetto(d,A,r,z){const y=178,T=[[198,y],[198,104]];for(let x=198;x<720;x+=62)T.push([x,64],[x+62,104]);T.push([760,y]);const L=(p,s=5)=>({cosa:'linea',punti:p,spessore:s,passi:'11 8',colore:z.a,da:{opaco:0},quando:[.04,.3],ritmo:'lento'});
-  return [{cosa:'rettangolo',x:200,y:y+300,largo:1400,alto:600,colore:z.g},L(T),...[0,1,2,3].map(i=>L([[226+i*78,y],[226+i*78,134],[268+i*78,134],[268+i*78,y]],3)),{cosa:'in_piedi',x:98,y:y-31,misura:66,colore:z.c},{cosa:'area',punti:[[92,y],[104,y],[74,y+34],[50,y+34]],colore:z.palazzo===K?z.c:'nero',opaco:.45}]},
+  return [{cosa:'rettangolo',x:200,y:y+300,largo:1400,alto:600,colore:z.g,suolo:true},L(T),...[0,1,2,3].map(i=>L([[226+i*78,y],[226+i*78,134],[268+i*78,134],[268+i*78,y]],3)),{cosa:'in_piedi',x:98,y:y-31,misura:66,colore:z.c,ombra:y+1}]},
  /* un testo che nessuno puo' ancora leggere: ogni riga coperta e' un articolo */
  pagina(d,A,r,z){const n=clamp(d.n,4,120),C=n>40?3:2,R=Math.ceil(n/C),a=-4*Math.PI/180,X=294,Y=118,W=200,H=232,p=Math.min(16,166/R),g=(W-44)/C,su=(x,y)=>[X+x*Math.cos(a)-y*Math.sin(a),Y+x*Math.sin(a)+y*Math.cos(a)],el=[];
   for(let i=0;i<n;i++){const q=i/R|0,j=i%R,w=(g-9)*(j===R-1?.55:.82+r()*.18),[x,y]=su(-W/2+22+q*g+w/2,-H/2+42+j*p);el.push({cosa:'rettangolo',x,y,largo:w,alto:p*.62,gira:-4,colore:z.a,da:{opaco:0},quando:[.06+.3*i/n,.1+.3*i/n]})}
@@ -281,8 +338,8 @@ const GESTI={
  fila(d,A,r,z){const k=d.per||tondo(d.n,13),n=clamp(Math.round(d.n/k),2,14),el=[];for(let i=0;i<n;i++){const u=i/(n-1||1),m=40+u*u*46,x=296-(u*.62+u*u*.38)*300,S={x,y:196-m*.5+u*13,specchio:true,da:{x:x+70,opaco:0},quando:[.04+.012*i,.26+.01*i],ritmo:'lento',passo:1+u*2.4,fase:i*1.9,piano:.15+u*.85};el.push({cosa:'sfollato',...S,misura:m*1.1,colore:z.nome},{cosa:'sfollato',...S,misura:m,colore:z.c})}
   return [{cosa:'rettangolo',x:200,y:361,largo:1400,alto:320,colore:z.g},{cosa:d.chi||'casa_crepata',x:350,y:158,misura:84,colore:z.a},...el,...(k>1?[{cosa:'testo',testo:'una figura = '+fmt(k)+' persone',x:20,y:106,misura:13,allinea:'sinistra',colore:z.c}]:[])]},
  /* una trattativa vista di lato: chi c'e' e la sedia vuota. "presenti": 'nessuno', 'chi', 'entrambi' */
- tavolo(d,A,r,z){const y=136,q=d.presenti||'chi',sedia=(x,v,k)=>({cosa:'tracciato',d:v>0?'M-30-50H-18V2H22V50H10V14H-18V50H-30Z':'M30-50H18V2H-22V50H-10V14H18V50H30Z',x,y:y+22,misura:104,colore:k}),S=sedia(78,1,q==='nessuno'?z.a:z.c),T=sedia(322,-1,q==='entrambi'?z.c:z.a),uomo=(x)=>({cosa:'seduto',x,y:y+17,misura:114,specchio:x>200,colore:z.c,da:{x:x<200?-60:460},quando:[.04,.24]});
-  return [{cosa:'rettangolo',x:200,y:y+18,largo:168,alto:14,colore:z.c},{cosa:'rettangolo',x:200,y:y+46,largo:14,alto:46,colore:z.c},{cosa:'rettangolo',x:200,y:y+74,largo:74,alto:10,colore:z.c},{cosa:'rettangolo',x:200,y:y+228,largo:1400,alto:300,colore:z.c},S,T,...(q!=='nessuno'?[uomo(86)]:[]),...(q==='entrambi'?[uomo(314)]:[]),...coppia(d,42,165,30,z)]},
+ tavolo(d,A,r,z){const y=120,q=d.presenti||'chi',sedia=(x,v,k)=>({cosa:'tracciato',d:v>0?'M-30-50H-18V2H22V50H10V14H-18V50H-30Z':'M30-50H18V2H-22V50H-10V14H18V50H30Z',x,y:y+22,misura:104,colore:k,ombra:k===z.a?0:y+76}),S=sedia(78,1,q==='nessuno'?z.a:z.c),T=sedia(322,-1,q==='entrambi'?z.c:z.a),uomo=(x)=>({cosa:'seduto',x,y:y+17,misura:114,ombra:y+76,specchio:x>200,colore:z.c,da:{x:x<200?-60:460},quando:[.04,.24]});
+  const tav=[[18,168,14],[46,14,46],[74,74,10]].map(([v,w,h])=>({cosa:'rettangolo',x:200,y:y+v,largo:w,alto:h,colore:z.c}));return [{cosa:'rettangolo',x:200,y:y+228,largo:1400,alto:300,colore:z.g,suolo:true},{cosa:'rettangolo',x:200,y:y+79,largo:1400,alto:3,colore:z.c},S,T,...(q!=='nessuno'?[uomo(86)]:[]),...(q==='entrambi'?[uomo(314)]:[]),...tav,...coppia(d,42,165,30,z)]},
  /* nodi collegati: n colpiti su un totale, il guasto parte da uno */
  rete(d,A,r,z){const el=[],N=[],q=11,R=7;for(let i=0;i<q;i++)for(let j=0;j<R;j++)N.push([-70+i*54+(j%2)*27+(r()-.5)*16,-46+j*50+(r()-.5)*14]);const libero=([x,y])=>!(d.numero&&x<190&&y<108),V=N.filter(libero),o=V.reduce((a,b)=>Math.hypot(b[0]-270,b[1]-120)<Math.hypot(a[0]-270,a[1]-120)?b:a),L=[...V].sort((a,b)=>Math.hypot(a[0]-o[0],a[1]-o[1])-Math.hypot(b[0]-o[0],b[1]-o[1])),k=clamp(d.n||6,1,16),giu=new Set(L.slice(0,k));
   V.forEach((a,i)=>V.slice(i+1).forEach(b=>{if(Math.hypot(a[0]-b[0],a[1]-b[1])<66){const x=giu.has(a)&&giu.has(b);el.push({cosa:'linea',punti:[a,b],spessore:x?6:3,colore:x?z.a:z.nodo,...(x?{da:{opaco:0},quando:[.22,.34]}:{})})}}));
@@ -344,13 +401,13 @@ function componi(d,c){
   return el.filter(e=>e.cosa!=='testo'||e.testo);
 }
 /* scena d'autore: elementi su piani diversi, la camera scorre per tutta la lettura */
-G.autore=(t,d,c)=>G.scena(t,d,c);
+G.autore=(t,d,c)=>G.scena(t,{...d,elementi:d.incisi??=incidi(d.elementi||[],d)},c);
 /* con il filo l'arancio e' gia' arrivato: chi entrerebbe da fuori o dal nulla sta gia' al suo posto, chi si trasforma lo fa davanti agli occhi */
 const giaQui=el=>el.map(e=>{if(e.colore!==O&&e.colore!=='arancio'||!e.da)return e;const a=e.da,m=(e.largo||e.misura||0)/2,x=a.x??e.x??200,y=a.y??e.y??110,h=(e.alto||e.misura||0)/2,L=e.cosa==='linea';
   return a.opaco===0||a.misura===0||a.traccia===0||a.accesi===0||a.avanza===0||y-h>214||y+h<4||!L&&(x-m>396||x+m<4)?{...e,da:null}:e});
 /* quando si muove l'arancio: serve alla presa per il dito */
 const tempo=o=>{const d=o.grafica;if(d.tipo!=='idea'||d.tono==='sobrio'||!/^(flusso|strada|orbita|wafer|folla|sommerge|mercato|cresce|livello|quota|emiciclo|apre|chiude|equilibrio|supera)$/.test(d.gesto))return null;draw(o,1);const L=(d.elementi_cache||[]).filter(e=>e.quando&&e.da&&Object.keys(e.da).length);return L.length?[Math.min(...L.map(e=>e.quando[0])),Math.max(...L.map(e=>e.quando[1]))]:null};
-G.idea=(t,d,c,_,f)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t,f)}let k=d.elementi_cache||(d.elementi_cache=componi(d,c));if(f)k=d.filo_cache||(d.filo_cache=giaQui(k));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo|flusso|tavolo|calendario|parentesi)$/.test(d.gesto)?{numero:''}:{})},c)};
+G.idea=(t,d,c,_,f)=>{if(d.gesto==='mappa'){if(!mondo){carica();return ''}return (d.mappa_cache??=mappa(d,c,d.bg===K))(t,f)}let k=d.elementi_cache||(d.elementi_cache=incidi(componi(d,c),d));if(f)k=d.filo_cache||(d.filo_cache=giaQui(k));return G.scena(t,{...d,elementi:k,...(/^(taglia|muro|emiciclo|flusso|tavolo|calendario|parentesi)$/.test(d.gesto)?{numero:''}:{})},c)};
 
 /* ---------- Lettura automatica del testo. Nell'app si usa solo se nel testo c'e' una quantita' (gesti con numeri):
    chi fa cosa a chi si puo' fraintendere, quindi gli altri casi sono solo suggerimenti nel foglio di prova ---------- */
@@ -371,7 +428,7 @@ const draw=(o,t,f)=>{const d=o.grafica,bg=FONDI[d.fondo]||K,c=bg===K?P:K,a=O;
 
 /* ---------- L'arancio di ogni notizia: si stacca dalla scena e diventa manifesto e filo ---------- */
 const NS='http://www.w3.org/2000/svg';
-let banco=null;const prova=()=>{if(!banco){banco=document.createElementNS(NS,'svg');banco.setAttribute('viewBox','0 0 400 220');banco.style.cssText='position:absolute;left:0;top:0;width:400px;height:220px;visibility:hidden;pointer-events:none;overflow:visible;font:700 15px "Inter Tight",Inter,Arial,sans-serif';document.body.append(banco)}return banco};
+let banco=null;const prova=()=>{if(!banco){banco=document.createElementNS(NS,'svg');banco.setAttribute('viewBox','0 0 400 220');banco.style.cssText='position:fixed;left:0;top:0;width:400px;height:220px;visibility:hidden;pointer-events:none;overflow:visible;font:700 15px "Inter Tight",Inter,Arial,sans-serif';document.body.append(banco)}return banco};
 const foglie=r=>[...r.querySelectorAll('path,rect,circle,text')].filter(x=>!x.closest('clipPath')),tinta=x=>{const f=x.getAttribute('fill'),s=x.getAttribute('stroke');return f===O||s===O},visto=x=>{for(let g=x;g&&g.tagName!=='svg';g=g.parentNode)if(g.getAttribute('opacity')!=null&&+g.getAttribute('opacity')<.05)return false;return true};
 /* riquadro in unita' della scena, spessore compreso, tagliato a quello che si vede */
 const riquadro=(x,s)=>{const b=x.getBBox(),M=s.getScreenCTM().inverse().multiply(x.getScreenCTM()),w=x.getAttribute('stroke')===O?(+x.getAttribute('stroke-width')||0)/2:0,P=[[b.x-w,b.y-w],[b.x+b.width+w,b.y-w],[b.x-w,b.y+b.height+w],[b.x+b.width+w,b.y+b.height+w]].map(([u,v])=>[M.a*u+M.c*v+M.e,M.b*u+M.d*v+M.f]);
@@ -384,7 +441,7 @@ function arancio(o,sotto=K){
   const tieni=new Set(foglie(s).filter(x=>tinta(x)&&visto(x)));
   for(const x of [...tieni])for(const y of x.parentNode.children)if(!tieni.has(y)&&/^(path|rect|circle|text)$/.test(y.tagName)&&x.parentNode!==s&&(y.tagName==='text'||y.getAttribute('fill')===bg||y.getAttribute('stroke')===bg&&y.getAttribute('fill')==='none'))tieni.add(y);
   /* il punto interrogativo sul suo cerchio */
-  for(const x of [...tieni]){const n=x.closest('svg>g')?.nextElementSibling;if(x.tagName==='circle'&&n?.tagName==='text'&&n.textContent==='?')tieni.add(n)}
+  for(const x of [...tieni]){const n=x.closest('svg>g')?.nextElementSibling;if(x.matches('circle,[data-t=c]')&&n?.tagName==='text'&&n.textContent==='?')tieni.add(n)}
   foglie(s).forEach(x=>{if(!tieni.has(x))x.remove()});
   for(const x of foglie(s)){if(tinta(x)){const q=riquadro(x,s);if(q[2]>q[0]&&q[3]>q[1])B=B?[Math.min(B[0],q[0]),Math.min(B[1],q[1]),Math.max(B[2],q[2]),Math.max(B[3],q[3])]:q}else{if(x.getAttribute('fill')===bg)x.setAttribute('fill',sotto);if(x.getAttribute('stroke')===bg)x.setAttribute('stroke',sotto)}}
   /* senza arancio (lutti, buio) resta il dato; una scadenza porta la sua data */
@@ -397,5 +454,5 @@ function arancio(o,sotto=K){
   [...s.querySelectorAll('g')].reverse().forEach(g=>{if(!g.children.length)g.remove()});
   const h=s.innerHTML;s.innerHTML='';return{h,x:B[0],y:B[1],w:B[2]-B[0],a:B[3]-B[1]};
 }
-return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi,carica,serveMappa,arancio,foglie,tinta,visto,tempo};
+return {P,K,Y,O,FONDI,OGG,GESTI,draw,leggi,carica,serveMappa,arancio,foglie,tinta,visto,tempo,fondo};
 })();
