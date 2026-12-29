@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Controlla le edizioni e ricostruisce edizioni/indice.json. Uso: python3 controlla.py
 Esce con errore se un'edizione non e' valida: in quel caso non pubblicare."""
-import math, datetime as dt, json, pathlib, re, sys
+import math, datetime as dt, hashlib, json, pathlib, re, sys
 
 DIR = pathlib.Path(__file__).parent / 'edizioni'
 OBBL = {'autore': ['elementi', 'idea'], 'idea': ['gesto', 'idea'], 'scena': ['elementi', 'idea'], 'numero': ['numero'], 'foto': ['url', 'credito'], 'rotta': ['confine', 'esito'], 'svolta': ['prima', 'dopo', 'evento'],
@@ -326,4 +326,11 @@ for p in ed[-30:]:
         if s.get('grafica') and s['grafica'].get('tipo') != 'foto': storia.setdefault(s['filo'], []).append({'data': p.stem, 'titolo': s['titolo'], 'grafica': s['grafica']})
 storia = {k: v[-7:] for k, v in storia.items() if len(v) > 1}
 (DIR / 'storia.json').write_text(json.dumps(storia, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
+# sigla di versione: se il motore cambia, il browser lo riscarica invece di usare quello vecchio in memoria
+for pagina in ('index.html', 'carosello.html'):
+    f = DIR.parent / pagina
+    if not f.exists(): continue
+    h = f.read_text('utf-8')
+    n = re.sub(r'<script src="(\w+\.js)(?:\?v=\w*)?">', lambda m: f'<script src="{m[1]}?v={hashlib.sha1((DIR.parent / m[1]).read_bytes()).hexdigest()[:8]}">', h)
+    if n != h: f.write_text(n, 'utf-8')
 print(f'Tutto a posto: {len(ed)} edizioni, ultima {ed[-1].stem}.')
