@@ -16,23 +16,23 @@
   {
    "filo": "cuba",
    "nome": "Cuba",
-   "titolo": "Cuba rompe con gli Stati Uniti dopo il raid",
+   "titolo": "Cuba rompe con gli Stati Uniti",
    "stato": "Aggiornamento",
    "cambiato": "Ieri il Congresso frenava Trump. Nella notte gli Stati Uniti hanno colpito l'Avana e Cuba ha rotto le relazioni.",
    "fatto": [
-    "Quattro caccia statunitensi hanno colpito un cantiere navale militare all'Avana, nella notte tra domenica e lunedì.",
+    "Quattro caccia statunitensi hanno colpito un cantiere navale all'Avana, nella notte tra domenica e lunedì.",
     "Secondo il presidente cubano Díaz-Canel, una persona è rimasta ferita.",
-    "Cuba ha rotto le relazioni diplomatiche e chiede una riunione urgente del Consiglio di sicurezza."
+    "Cuba ha rotto le relazioni e chiede una riunione urgente del Consiglio di sicurezza."
    ],
    "conta": "È la rottura più grave dal ritorno delle relazioni, nel 2015.",
-   "analisi": "Washington dice che il bersaglio serviva a un programma di droni e armi senza pilota. Cuba nega di avere armi offensive. Le prove pubbliche sono poche. Reuters ha verificato che le immagini diffuse da Trump mostrano il cantiere di Casablanca, ma non il programma dichiarato. Trump minaccia altri attacchi se la guida cubana non si arrende. Cuba non ha risposto con le armi. Sulle trattative le versioni si scontrano. Trump dice che Marco Rubio ha parlato con funzionari cubani dopo il raid. Il ministro cubano Bruno Rodríguez nega contatti prima, durante e dopo. Oggi il Consiglio di sicurezza si riunisce alle 16 in Italia. Il segnale da seguire è se Washington fissa una scadenza ai diplomatici o colpisce ancora.",
+   "analisi": "Washington dice che il bersaglio serviva a un programma di droni e armi senza pilota. Cuba nega di avere armi offensive. Le prove pubbliche sono poche. Reuters ha verificato che le immagini diffuse da Trump mostrano il cantiere di Casablanca, ma non il programma dichiarato. Trump minaccia altri attacchi se la guida cubana non si arrende. Cuba ha ordinato ai diplomatici statunitensi di partire. Sulle trattative le versioni si scontrano. Trump dice che Marco Rubio ha parlato con funzionari cubani dopo il raid. Il ministro cubano Bruno Rodríguez nega contatti prima, durante e dopo. Oggi il Consiglio di sicurezza si riunisce alle 16 in Italia. Il segnale da seguire è se Washington colpisce ancora.",
    "numeri": [
     "4 caccia statunitensi nel raid, secondo il generale Dan Caine",
     "1 ferito, secondo il presidente cubano Díaz-Canel",
     "Relazioni diplomatiche riprese nel luglio 2015",
     "Consiglio di sicurezza oggi alle 16, ora italiana"
    ],
-   "verifica": "4 fonti aperte. Raid e rottura confermati. Programma di droni e contatti non verificati in modo indipendente",
+   "verifica": "6 fonti aperte. Raid e rottura confermati. Programma di droni e contatti non verificati in modo indipendente",
    "fonti": [
     {
      "nome": "Reuters",
@@ -51,8 +51,18 @@
      "orientamento": "Neutrale"
     },
     {
-     "nome": "Wired",
-     "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Fox News",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+     "orientamento": "Destra"
+    },
+    {
+     "nome": "Security Council Report",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
      "orientamento": null
     }
    ],
@@ -63,7 +73,7 @@
     "chi": "porta",
     "idea": "Cuba chiude la porta agli Stati Uniti.",
     "descrizione": "Una porta si chiude, in tono sobrio",
-    "nome_chi": "Cuba",
+    "nome_chi": "Cuba e USA",
     "tono": "sobrio"
    },
    "sappiamo": "Il raid è avvenuto e Cuba ha annunciato la rottura delle relazioni.",
@@ -77,30 +87,30 @@
    },
    "dettagli": [
     "L'ordine finale di Trump è arrivato all'una e venticinque di notte, ora della costa est. Le bombe hanno colpito trentadue minuti dopo, secondo Reuters.",
-    "Cuba ha anche sospeso i voli di rimpatrio dei migranti, secondo Wired.",
     "Trump parla di oltre 300 droni arrivati da Russia e Iran. Il dato viene da un rapporto di maggio e non è confermato in modo indipendente."
    ]
   },
   {
    "filo": "ucraina-missili",
    "nome": "Ucraina",
-   "titolo": "Ucraina: almeno 8 morti lunedì, allarme missili",
+   "titolo": "Ucraina: almeno 8 morti lunedì",
    "stato": "Aggiornamento",
    "cambiato": "Ieri Kyiv rivendicava i suoi missili. Lunedì i raid russi hanno ucciso almeno 8 persone.",
    "fatto": [
     "Lunedì i raid russi hanno ucciso almeno 8 persone in Ucraina, secondo autorità regionali.",
-    "Tre persone sono morte in una casa a Zaporizhzhia. Quattro sono morte a Barvinkove, nella regione di Kharkiv.",
-    "Kyiv è rimasta senza elettricità in parte della città e dei dintorni."
+    "Tre persone sono morte in una casa a Zaporizhzhia. Quattro sono morte a Barvinkove, nella regione di Kharkiv, una a Zhytomyr.",
+    "Parte di Kyiv è rimasta senza elettricità."
    ],
-   "conta": "La guerra aerea continua mentre si avvicina la prossima tregua prevista.",
-   "analisi": "Il bilancio è salito durante la giornata. Al mattino l'agenzia Associated Press contava 4 morti. Nel pomeriggio le autorità regionali ne contavano almeno 8, con la finestra di lunedì intero. Zelensky dice che l'intelligence ucraina vede un nuovo attacco massiccio in preparazione questa settimana. Il capo dell'intelligence parla di circa 70 missili contro energia, acqua e trasporti. È una versione ucraina, non verificata. Anche in Russia ci sono feriti da droni ucraini, secondo funzionari locali. Sulle date della tregua le fonti non coincidono. Associated Press indica una pausa dal 31 dicembre al 2 gennaio. Un sito ucraino cita il ministero russo e indica dal 30 dicembre al primo gennaio. Finché manca una conferma comune, la data resta incerta.",
+   "conta": "La guerra aerea continua alla vigilia della prossima tregua.",
+   "analisi": "Il bilancio è salito durante la giornata. Al mattino l'agenzia Associated Press contava 4 morti. Nel pomeriggio le autorità regionali ne contavano almeno 8, con la finestra di lunedì intero. Zelensky dice che l'intelligence ucraina vede un nuovo attacco massiccio in preparazione questa settimana. Il capo dell'intelligence parla di circa 70 missili contro energia, acqua e trasporti. È una versione ucraina, non verificata. Anche in Russia ci sono feriti da droni ucraini, secondo funzionari locali. La prossima tregua va dal 31 dicembre al 2 gennaio, ora di Mosca. In Italia comincia domani sera alle 22:01 e finisce la sera del primo gennaio.",
    "numeri": [
     "Almeno 8 morti lunedì in Ucraina, secondo autorità regionali",
     "Circa 70 missili in preparazione, secondo l'intelligence ucraina",
     "198 droni ucraini abbattuti nella notte, secondo il ministero russo",
-    "Almeno 117 civili morti a Zaporizhzhia dal primo giugno al 30 novembre, secondo le Nazioni Unite"
+    "Almeno 117 civili morti a Zaporizhzhia dal primo giugno al 30 novembre, secondo le Nazioni Unite",
+    "Tregua da domani sera alle 22:01, ora italiana"
    ],
-   "verifica": "3 fonti aperte. Morti da autorità regionali. Allarme missili solo da fonte ucraina",
+   "verifica": "4 fonti aperte. Morti da autorità regionali. Allarme missili solo da fonte ucraina",
    "fonti": [
     {
      "nome": "WPTF",
@@ -109,13 +119,18 @@
      "origine": "AP"
     },
     {
-     "nome": "News Unc",
-     "url": "https://www.newsunc.com/world/russian-strikes-kill-at-least-8-in-ukraine-between-holiday-truces/",
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
      "orientamento": null
     },
     {
-     "nome": "Komersant Ukrainian",
-     "url": "https://komersant.ua/en/rf-gotuie-novij-masovanij-udar-po-kritichnij-infrastrukturi-ukraini-zelenskij/",
+     "nome": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/28/kremlin-claims-christmas-truce-took-place-though-ukraine-counted-7383-russian-violations-in-48-hours-next-pause-starts-30-december/",
      "orientamento": null
     }
    ],
@@ -127,20 +142,20 @@
     "idea": "I missili arrivano sulle città ucraine.",
     "descrizione": "Un missile arriva verso una casa, in tono sobrio",
     "con": "casa",
-    "nome_chi": "Missili russi",
-    "nome_con": "Città ucraine",
+    "nome_chi": "Missili",
+    "nome_con": "Città",
     "numero": "8",
     "testo": "morti lunedì",
     "tono": "sobrio"
    },
    "sappiamo": "I raid di lunedì hanno ucciso almeno 8 persone, secondo le autorità regionali.",
-   "non_sappiamo": "Se l'attacco con circa 70 missili avverrà davvero. E in quali giorni varrà la tregua.",
+   "non_sappiamo": "Se l'attacco con circa 70 missili avverrà davvero. E se la tregua reggerà.",
    "per_te": [
     "Per l'Europa ogni nuovo attacco alla rete ucraina pesa su aiuti, energia e accoglienza."
    ],
    "guardare": {
-    "testo": "La tregua prevista tra fine dicembre e inizio gennaio.",
-    "data": "2026-12-31"
+    "testo": "La tregua di Capodanno, da domani sera alle 22:01 ora italiana.",
+    "data": "2026-12-30"
    },
    "dettagli": [
     "A Zaporizhzhia le Nazioni Unite contano almeno 117 civili morti dal primo giugno al 30 novembre. Sono più del triplo dello stesso periodo dell'anno prima.",
@@ -166,9 +181,10 @@
     "122,6 miliardi sono prestiti da rimborsare con interessi",
     "Oltre 133 miliardi di spesa sostenuta a settembre, secondo il governo",
     "71,8 miliardi di sovvenzioni nel totale incassato",
-    "113,5 miliardi spesi a fine febbraio, secondo la Corte dei conti"
+    "113,5 miliardi spesi a fine febbraio, secondo la Corte dei conti",
+    "10 rate pagate su 10"
    ],
-   "verifica": "2 fonti aperte. Pagamento dalla Commissione. Spesa e risultati attribuiti al governo",
+   "verifica": "4 fonti aperte. Pagamento confermato dalla Commissione. Spesa e risultati attribuiti al governo",
    "fonti": [
     {
      "nome": "Teleborsa",
@@ -176,8 +192,18 @@
      "orientamento": "Neutrale"
     },
     {
-     "nome": "ilpoliticoweb",
+     "nome": "Il Politico Web",
      "url": "https://www.ilpoliticoweb.it/pnrr-ultima-rata-pagata-28-miliardi-cantieri-debito/",
+     "orientamento": null
+    },
+    {
+     "nome": "Eunews",
+     "url": "https://www.eunews.it/2026/12/28/pnrr-ue-ripresa-resilienza-italia/",
+     "orientamento": null
+    },
+    {
+     "nome": "Il Messaggero",
+     "url": "https://www.ilmessaggero.it/speciali/quieuropa/all_italia_l_ultima_rata_del_pnnr_fitto_un_percorso_importante_per_il_paese-9975158.html",
      "orientamento": null
     }
    ],
@@ -188,8 +214,8 @@
     "chi": "moneta",
     "idea": "Dieci rate su dieci sono arrivate in Italia.",
     "descrizione": "Dieci monete piene su dieci",
-    "n": 100,
-    "su": 100,
+    "n": 10,
+    "su": 10,
     "nome_chi": "Rate PNRR",
     "numero": "28,4",
     "testo": "miliardi, ultima rata"
@@ -228,17 +254,26 @@
     "Aliquota Irpef del 33 per cento solo nel 2027, tra 50.000 e 55.000 euro",
     "2 giorni al 31 dicembre"
    ],
-   "verifica": "2 fonti aperte che riprendono agenzie. Calendario coerente. Esito non ancora avvenuto",
+   "verifica": "4 fonti aperte, concordi sul calendario. Esito non ancora avvenuto",
    "fonti": [
-    {
-     "nome": "ANSA",
-     "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
-     "orientamento": "Neutrale",
-     "origine": "ANSA"
-    },
     {
      "nome": "Tecnica della Scuola",
      "url": "https://www.tecnicadellascuola.it/manovra-2027-presentati-1200-emendamenti-il-28-dicembre-sbarca-in-senato-voto-finale-a-stretto-giro-ecco-quando",
+     "orientamento": null
+    },
+    {
+     "nome": "Sky TG24",
+     "url": "https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "AGI",
+     "url": "https://www.agi.it/politica/news/2026-12-29/manovra-governo-fiducia-senato--40707793/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
      "orientamento": null
     }
    ],
@@ -286,7 +321,7 @@
     "Missile abbattuto mercoledì 23 dicembre",
     "Aereo russo nello spazio finlandese per tre minuti, secondo Putin"
    ],
-   "verifica": "2 agenzie aperte, Associated Press e Reuters. Ammissione riportata da entrambe",
+   "verifica": "4 fonti aperte. Ammissione riferita dalla presidenza finlandese e confermata da Putin",
    "fonti": [
     {
      "nome": "Military.com",
@@ -299,6 +334,16 @@
      "url": "https://logistics.maritimeprofessional.com/north-asia/2026/12/28/putin-told-stubb-russian-missile-entered-finland-after-technical-fault",
      "orientamento": "Neutrale",
      "origine": "Reuters"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+     "orientamento": null
+    },
+    {
+     "nome": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/28/putin-admits-russian-missile-strayed-into-finland-/",
+     "orientamento": null
     }
    ],
    "grafica": {
@@ -309,8 +354,8 @@
     "idea": "I caccia finlandesi prendono il missile russo.",
     "descrizione": "Un missile viene fermato, in tono sobrio",
     "nome_chi": "Missile russo",
-    "numero": "1.340",
-    "testo": "chilometri di confine",
+    "numero": "23",
+    "testo": "dicembre, l'abbattimento",
     "tono": "sobrio"
    },
    "sappiamo": "Putin ha ammesso che il missile era russo e parla di guasto tecnico.",
@@ -348,7 +393,7 @@
     "Oltre 40 per cento di quota russa prima del 2022, secondo Reuters",
     "Perdita stimata da 25 a 30 miliardi di metri cubi l'anno, secondo Novak"
    ],
-   "verifica": "2 fonti Reuters aperte e scheda del Parlamento europeo in ricerca. Volumi ridiretti non verificati",
+   "verifica": "2 articoli Reuters e la scheda del Parlamento europeo. Volumi ridiretti non verificati",
    "fonti": [
     {
      "nome": "Euronext",
@@ -412,7 +457,7 @@
     "Messaggio statunitense datato 5 dicembre",
     "6 attacchi a navi in tre giorni a Hormuz e acque vicine, secondo il centro marittimo britannico"
    ],
-   "verifica": "Reuters e Associated Press aperte tramite altri siti. Forma del messaggio contestata",
+   "verifica": "3 fonti aperte. Condizioni iraniane confermate, autori degli attacchi alle navi ignoti",
    "fonti": [
     {
      "nome": "gCaptain",
@@ -421,8 +466,13 @@
      "origine": "Reuters"
     },
     {
-     "nome": "EIB News",
-     "url": "https://www.eibnews.com/2026/12/iran-rejects-us-direct-talks-unless.html",
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/202612285828",
+     "orientamento": null
+    },
+    {
+     "nome": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919633",
      "orientamento": null
     }
    ],
@@ -453,13 +503,13 @@
     "Non risulta un testo pubblico dell'esito nelle fonti aperte."
    ],
    "conta": "Due Paesi già in crisi rischiano una guerra di confine aperta.",
-   "analisi": "Il Sudan dice che le Forze di supporto rapido hanno attaccato Gallabat da territorio etiope. L'Etiopia nega di sostenere quelle forze e accusa droni sudanesi sul suo suolo. Secondo l'Organizzazione internazionale per le migrazioni, 4.975 persone sono fuggite da Gallabat solo venerdì 25 dicembre. Altre 5.750 risultano sfollate nella zona di Basunda dal 5 dicembre. Le fonti non chiariscono se i due conteggi si sovrappongono. Per questo non si sommano.",
+   "analisi": "Il Sudan dice che le Forze di supporto rapido hanno attaccato Gallabat da territorio etiope. L'Etiopia nega di sostenere quelle forze e accusa droni sudanesi sul suo suolo. Secondo l'Organizzazione internazionale per le migrazioni, 4.975 persone sono fuggite da Gallabat solo venerdì 25 dicembre. Altre 5.750 risultano sfollate nella zona di Basunda dal 5 dicembre. I due conteggi potrebbero sovrapporsi, quindi non si sommano. Dopo la riunione la Francia ha detto che gli attacchi sono partiti dall'Etiopia.",
    "numeri": [
     "4.975 persone fuggite da Gallabat venerdì 25 dicembre, secondo le Nazioni Unite",
     "5.750 sfollati nella zona di Basunda dal 5 dicembre",
     "Scontri a Gallabat da venerdì 25 dicembre"
    ],
-   "verifica": "3 fonti aperte. Versioni opposte su responsabilità e controllo del valico",
+   "verifica": "4 fonti aperte. Versioni opposte su responsabilità e controllo del valico",
    "fonti": [
     {
      "nome": "Capital FM",
@@ -468,13 +518,18 @@
      "origine": "BBC"
     },
     {
-     "nome": "Sudan Times",
-     "url": "https://thesudantimes.com/sudan/guterres-sudan-ethiopia-border-attacks/",
+     "nome": "Tamil Guardian",
+     "url": "https://www.tamilguardian.com/content/sudan-recalls-ambassador-and-declares-ethiopia-aggressor-state",
      "orientamento": null
     },
     {
-     "nome": "Tamil Guardian",
-     "url": "https://www.tamilguardian.com/content/sudan-recalls-ambassador-and-declares-ethiopia-aggressor-state",
+     "nome": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322883",
+     "orientamento": null
+    },
+    {
+     "nome": "Addis Standard",
+     "url": "https://addisstandard.com/news-alert-france-says-rsf-attacks-in-eastern-sudan-were-launched-from-ethiopia-following-closed-door-un-security-council-meeting/",
      "orientamento": null
     }
    ],
@@ -502,20 +557,19 @@
    "stato": "Aggiornamento",
    "cambiato": "Ieri Hasina era attesa al confine. Lunedì è stata respinta e gli scontri sono diventati mortali.",
    "fatto": [
-    "Lunedì Sheikh Hasina è arrivata al confine dall'India ed è stata riaccompagnata indietro dalle forze indiane.",
-    "Tra domenica notte e lunedì almeno 15 persone sono morte in scontri in sette distretti, secondo un conteggio locale.",
+    "Lunedì Sheikh Hasina è arrivata al confine dall'India, ma dice che il Bangladesh le ha negato l'ingresso.",
+    "Tra domenica notte e lunedì almeno 15 persone sono morte in scontri in sei distretti, secondo un conteggio locale.",
     "Oggi comincia uno sciopero generale di 48 ore chiesto dal suo partito."
    ],
    "conta": "Il ritorno dell'ex premier esiliata riapre la crisi politica del Bangladesh.",
-   "analisi": "I bilanci crescono con la finestra di tempo. Reuters contava almeno 7 morti vicino a Gopalganj nel primo bilancio di lunedì. Un conteggio successivo arriva ad almeno 15 morti tra domenica notte e lunedì, in sette distretti. Hasina, 79 anni, era fuggita nell'agosto 2024. In Bangladesh è stata condannata a morte in contumacia nel novembre 2025. Dhaka chiede l'estradizione formale e dice che sarà arrestata se rientra.",
+   "analisi": "I bilanci crescono con la finestra di tempo. Reuters contava almeno 7 morti vicino a Gopalganj nel primo bilancio di lunedì. Un conteggio successivo arriva ad almeno 15 morti tra domenica notte e lunedì, in sei distretti. Hasina, 79 anni, era fuggita nell'agosto 2024. In Bangladesh è stata condannata a morte in contumacia nel novembre 2025. Le guardie bangladesi dicono che non ha chiesto di entrare e non aveva documenti validi. Dhaka chiede l'estradizione formale e dice che sarà arrestata se rientra.",
    "numeri": [
-    "Almeno 15 morti tra domenica notte e lunedì, in sette distretti",
-    "7 morti al ponte di Kalna",
+    "Almeno 15 morti tra domenica notte e lunedì, in sei distretti",
+    "8 morti vicino al ponte di Kalna, secondo il Dhaka Tribune",
     "Oltre 1.500 agenti al valico di Benapole, secondo Reuters",
-    "27 treni cancellati fino a fine mese",
     "Hasina ha 79 anni"
    ],
-   "verifica": "3 fonti aperte. Bilanci con finestre diverse, non sommati",
+   "verifica": "4 fonti aperte. Bilanci con finestre diverse, non sommati",
    "fonti": [
     {
      "nome": "Sowetan",
@@ -524,13 +578,18 @@
      "origine": "Reuters"
     },
     {
-     "nome": "DOSSIER",
-     "url": "https://dossier.themuslim.company/article/hasina-turned-back-at-benapole-as-clashes-kill-at-least-12/",
+     "nome": "Dhaka Tribune",
+     "url": "https://www.dhakatribune.com/bangladesh/politics/428917/bloodshed-on-roads-to-benapole",
      "orientamento": null
     },
     {
-     "nome": "Daily Voice of Asia",
-     "url": "https://www.dailyvoa.com/countryside/kalna-bridge-clash-toll-rises-to-at-least-seven-in-gopalganj",
+     "nome": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/bangladesh/news/hasinas-return-bid-ends-zero-line-4372261",
+     "orientamento": null
+    },
+    {
+     "nome": "Dawn",
+     "url": "https://dawn.com/news/2054519/bangladesh-blocks-hasinas-return-as-violence-erupts",
      "orientamento": null
     }
    ],
@@ -568,7 +627,7 @@
     "Politica statunitense di una sola Cina dal 1979",
     "Legge sui chip passata all'unanimità al Congresso"
    ],
-   "verifica": "Reuters aperta tramite altro sito e una seconda fonte derivata. Data esatta della legge incerta",
+   "verifica": "2 fonti aperte, concordi su parole di Trump e risposta di Taiwan",
    "fonti": [
     {
      "nome": "TBS News",
@@ -577,8 +636,8 @@
      "origine": "Reuters"
     },
     {
-     "nome": "Primetimer",
-     "url": "https://www.primetimer.com/news/taiwan-pushes-back-rejects-trump-s-reported-claim-that-it-is-part-of-china",
+     "nome": "Outlook India",
+     "url": "https://outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls",
      "orientamento": null
     }
    ],
@@ -612,7 +671,7 @@
     "Consiglio dei ministri oggi alle 11 e 30",
     "Autorizzazione attuale in scadenza il 31 dicembre"
    ],
-   "verifica": "Reuters e due fonti italiane aperte. Accordo sullo stop non confermato nel testo",
+   "verifica": "4 fonti aperte. Accordo sullo stop raccontato dalla stampa, non scritto in un testo pubblico",
    "fonti": [
     {
      "nome": "WTBX",
@@ -621,30 +680,31 @@
      "origine": "Reuters"
     },
     {
-     "nome": "Radio Leon",
-     "url": "https://www.radioleon.it/ucraina-decreto-il-29-dicembre-a-palazzo-chigi-la-lega-chiede-lo-stop-a-nuove-armi-fino-al-voto/",
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
      "orientamento": null
     },
     {
-     "nome": "ilpoliticoweb",
-     "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
-     "orientamento": null
+     "nome": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Quotidiano Nazionale",
+     "url": "https://www.quotidiano.net/politica/decreto-ucraina-intesa-fdi-lega-avvicina-le-elezioni-jw70ew6x",
+     "orientamento": "Destra"
     }
    ],
    "grafica": {
     "tipo": "idea",
     "fondo": "giallo",
-    "gesto": "equilibrio",
-    "chi": "bilancia",
-    "idea": "Aiuti civili e armi si pesano nel decreto Ucraina.",
-    "descrizione": "Una bilancia tra due pesi",
-    "a": 13,
-    "b": 1,
-    "con": "scudo",
-    "nome_chi": "Pacchetti finora",
-    "nome_con": "Nuovo decreto",
-    "numero": "13",
-    "testo": "pacchetti dal 2022"
+    "gesto": "blocca",
+    "chi": "missile",
+    "con": "urna",
+    "nome_chi": "Nuove armi",
+    "nome_con": "Elezioni 2027",
+    "idea": "La Lega vuole fermare le nuove armi fino alle elezioni.",
+    "descrizione": "Un missile fermo davanti a un'urna elettorale"
    },
    "sappiamo": "Il decreto va in Consiglio dei ministri oggi e la Lega pone una condizione.",
    "non_sappiamo": "Il testo esatto del decreto e se lo stop alle armi sarà scritto o solo politico."
@@ -667,7 +727,7 @@
     "184 seggi insieme, 186 con i 2 alleati navarri",
     "176 seggi per la maggioranza assoluta su 350"
    ],
-   "verifica": "Fonti spagnole e Xinhua in ricerca. Aperture dirette bloccate da limite tecnico",
+   "verifica": "3 fonti spagnole. Il totale 186 comprende i 2 seggi navarresi, il 184 no",
    "fonti": [
     {
      "nome": "Demócrata",
@@ -675,13 +735,30 @@
      "orientamento": null
     },
     {
-     "nome": "Madrid Gazette",
-     "url": "https://madridgazette.com/spain/king-opens-two-days-of-talks-as-feijoo-has-votes-to-win-investiture/",
+     "nome": "El Español",
+     "url": "https://www.elespanol.com/espana/politica/20261223/felipe-vi-celebrara-lunes-martes-diciembre-ronda-consultas-partidos-cara-investidura/1003744506034_0.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/23/el-rey-inicia-este-lunes-28-su-ronda-de-consultas-para-preparar-la-investidura-de-feijoo-a-presidente-del-gobierno/",
      "orientamento": null
     }
    ],
    "sappiamo": "I numeri per la maggioranza ci sono, con i due alleati navarri.",
-   "non_sappiamo": "Se Popolari e Vox chiuderanno un accordo di programma e chi entrerà nel governo."
+   "non_sappiamo": "Se Popolari e Vox chiuderanno un accordo di programma e chi entrerà nel governo.",
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "quota",
+    "chi": "istituzione",
+    "idea": "La maggioranza c'è già nei numeri del Parlamento.",
+    "descrizione": "Centottantasei seggi accesi su trecentocinquanta",
+    "n": 186,
+    "su": 350,
+    "numero": "186",
+    "testo": "seggi su 350"
+   }
   },
   {
    "filo": "tim-gigafactory",
@@ -734,7 +811,7 @@
    "filo": "cina-legge-ia",
    "nome": "Cina e IA",
    "titolo": "Cina: prima lettura della legge sull'intelligenza artificiale",
-   "stato": "Da verificare",
+   "stato": "Nuovo",
    "cambiato": "La Cina aveva regole separate per algoritmi e contenuti. Lunedì è arrivato il progetto di legge generale.",
    "fatto": [
     "Lunedì il progetto di legge cinese sull'intelligenza artificiale è arrivato alla prima lettura.",
@@ -748,21 +825,16 @@
     "13 progetti di legge nella sessione dal 28 al 31 dicembre",
     "Prima lettura lunedì, nessuna adozione"
    ],
-   "verifica": "Fonti derivate da Xinhua e un osservatore indipendente sull'iter. Testo non pubblicato",
+   "verifica": "2 fonti aperte che riprendono l'agenzia statale Xinhua. Testo non pubblicato",
    "fonti": [
-    {
-     "nome": "Kurums",
-     "url": "https://kurums.com/china-draft-ai-law-81-articles-first-reading-npc-standing-committee-general-counsel-compliance-officers/",
-     "orientamento": null
-    },
-    {
-     "nome": "Sanctity AI",
-     "url": "https://www.sanctity.ai/signal/china-ai-law-first-reading-e180",
-     "orientamento": null
-    },
     {
      "nome": "NPC Observer",
      "url": "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
      "orientamento": null
     }
    ],
@@ -773,7 +845,6 @@
     "chi": "documento",
     "idea": "La legge cinese esiste, ma il testo non si vede.",
     "descrizione": "Un documento con un punto interrogativo",
-    "n": 81,
     "nome_chi": "Progetto di legge",
     "numero": "81",
     "testo": "articoli annunciati"
@@ -785,7 +856,7 @@
    "filo": "mistral",
    "nome": "Mistral",
    "titolo": "Mistral: intruso nelle sandbox, clienti avvisati tardi",
-   "stato": "Da verificare",
+   "stato": "Nuovo",
    "cambiato": "L'accesso è avvenuto a novembre. I clienti lo hanno saputo solo dal 24 dicembre.",
    "fatto": [
     "Mistral conferma che un terzo non identificato è entrato in alcune sandbox del servizio Vibe.",
@@ -799,16 +870,16 @@
     "Clienti avvisati dal 24 dicembre, 50 giorni dopo il 4 novembre",
     "Conferma pubblica il 27 dicembre"
    ],
-   "verifica": "Fatti da dichiarazioni Mistral tramite due fonti derivate. Pagine originali non aperte per limite tecnico",
+   "verifica": "2 testate di sicurezza informatica, concordi. I dettagli vengono dalla stessa Mistral",
    "fonti": [
     {
-     "nome": "Security News Feed",
-     "url": "https://securitynewsfeed.com/posts/mistral-ai-vibe-sandboxes-unauthorised-access-november-github-code-secrets/",
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
      "orientamento": null
     },
     {
-     "nome": "Kairo",
-     "url": "https://kairo.security/blog/2026-12-28-mistral-ai-discloses-vibe-sandbox-breach-asks-users-to-rotate",
+     "nome": "SecurityWeek",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
      "orientamento": null
     }
    ],
@@ -847,7 +918,7 @@
     "Prima 39 satelliti: 15 di un tipo e 24 di un altro",
     "Oltre 70 aziende italiane nel programma"
    ],
-   "verifica": "Fonte primaria europea e una testata spaziale aperte. Segnali dei satelliti non nella fonte primaria",
+   "verifica": "Fonte primaria europea e una testata spaziale",
    "fonti": [
     {
      "nome": "ESA",
@@ -865,13 +936,13 @@
     "fondo": "carta",
     "gesto": "quota",
     "chi": "satellite",
-    "idea": "Sei satelliti radar si aggiungono ai 39 già in orbita.",
-    "descrizione": "Satelliti pieni fino a quarantacinque",
-    "n": 45,
-    "su": 50,
+    "idea": "Sei dei 45 satelliti sono radar, i primi del sistema.",
+    "descrizione": "Sei satelliti accesi su quarantacinque",
+    "n": 6,
+    "su": 45,
     "nome_chi": "Satelliti IRIDE",
-    "numero": "45",
-    "testo": "satelliti in orbita"
+    "numero": "6",
+    "testo": "radar su 45 satelliti"
    },
    "sappiamo": "Il lancio è riuscito e il totale IRIDE arriva a 45 satelliti.",
    "non_sappiamo": "Quando i sei radar daranno le prime immagini utilizzabili."
@@ -888,7 +959,7 @@
     "In parti della Virginia e del West Virginia sono caduti da 46 a 51 centimetri di neve."
    ],
    "conta": "Neve, vento e ghiaccio fermano viaggi e rete elettrica sulla costa est.",
-   "analisi": "Due morti sono in Virginia e uno a Nanuet, nello Stato di New York, con un passeggero ferito. La polizia della Virginia conta 393 incidenti tra domenica sera e lunedì pomeriggio. Le raffiche hanno raggiunto circa 113 chilometri orari vicino a Boston e Long Island, secondo il servizio meteo nazionale. Sulla Sierra Nevada sono previsti da 1,8 a 3,7 metri di neve entro venerdì.",
+   "analisi": "Due morti sono in Virginia e uno a Nanuet, nello Stato di New York, con un passeggero ferito. L'agenzia UPI conta 4 morti. La polizia della Virginia conta 393 incidenti tra domenica sera e lunedì pomeriggio. Le raffiche hanno raggiunto circa 113 chilometri orari vicino a Boston e Long Island, secondo il servizio meteo nazionale. Sulla Sierra Nevada sono previsti da 1,8 a 3,7 metri di neve entro venerdì.",
    "numeri": [
     "Almeno 3 morti lunedì, secondo Associated Press",
     "Quasi 750 mila utenze senza elettricità nella notte",
@@ -897,7 +968,7 @@
     "Raffiche fino a circa 113 chilometri orari",
     "Da 1,8 a 3,7 metri di neve previsti sulla Sierra Nevada"
    ],
-   "verifica": "Associated Press e USA Today aperte. Utenze da conteggio in aggiornamento",
+   "verifica": "5 fonti aperte. Tre morti confermati dalle autorità, il conteggio può salire",
    "fonti": [
     {
      "nome": "Apprise",
@@ -914,10 +985,34 @@
      "nome": "News Leader",
      "url": "https://www.newsleader.com/story/weather/2026/12/28/virginia-winter-storm-causes-393-crashes-2-fatalities-statewide/93401613007/",
      "orientamento": null
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/28/bomb-cyclone-noreaster-storm-flood-watch/6641798476919",
+     "orientamento": "Neutrale"
     }
    ],
    "sappiamo": "Almeno 3 morti e centinaia di migliaia di utenze senza elettricità.",
-   "non_sappiamo": "Il bilancio finale di morti e danni, mentre la tempesta si sposta."
+   "non_sappiamo": "Il bilancio finale di morti e danni, mentre la tempesta si sposta.",
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "gesto": "arriva",
+    "chi": "fulmine",
+    "con": "casa",
+    "nome_chi": "Tempesta",
+    "nome_con": "Costa est",
+    "idea": "La tempesta arriva sulle case della costa est.",
+    "descrizione": "Un fulmine arriva verso una casa, in tono sobrio",
+    "numero": "750",
+    "testo": "mila utenze al buio"
+   }
   },
   {
    "filo": "sud-sudan",
@@ -936,7 +1031,8 @@
     "9 candidati ammessi in via provvisoria su 18 domande",
     "Voto l'11 febbraio 2027, lista finale il 18 gennaio",
     "Circa 465 mila sfollati quest'anno, secondo le Nazioni Unite",
-    "Prime elezioni nazionali dal 2011"
+    "Prime elezioni nazionali dal 2011",
+    "44 giorni al voto"
    ],
    "verifica": "Reuters aperta e una seconda fonte locale. Nomi dei candidati da verificare",
    "fonti": [
@@ -952,7 +1048,18 @@
     }
    ],
    "sappiamo": "La campagna è partita e il voto è fissato per l'11 febbraio.",
-   "non_sappiamo": "La lista finale dei candidati e se il voto sarà libero e sicuro."
+   "non_sappiamo": "La lista finale dei candidati e se il voto sarà libero e sicuro.",
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "scadenza",
+    "chi": "urna",
+    "n": 44,
+    "quando_testo": "11 febbraio",
+    "nome_chi": "Primo voto",
+    "idea": "Il Sud Sudan arriva al primo voto della sua storia.",
+    "descrizione": "Un'urna e una linea fino all'11 febbraio"
+   }
   }
  ],
  "approfondimenti": [
@@ -1022,7 +1129,7 @@
     "Circa 81 per cento di esiti chiari, circa 19 per cento intermedi"
    ],
    "limiti": "Studio su persone sintomatiche, maggioranza bianca. Due autori cofondatori dell'azienda del test.",
-   "verifica": "Comunicato dell'università degli autori aperto. Articolo scientifico non aperto per blocco tecnico",
+   "verifica": "Articolo scientifico, comunicato dell'università e comunicato dell'azienda del test",
    "fonti": [
     {
      "nome": "MedicalXpress",
@@ -1033,6 +1140,11 @@
      "nome": "JAMA Neurology",
      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2858438",
      "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "BioSpace",
+     "url": "https://www.biospace.com/press-releases/international-study-published-in-jama-neurology-demonstrates-consistent-performance-of-c2n-diagnostics-precivityad2-blood-test-across-primary-and-specialty-care",
+     "orientamento": null
     }
    ],
    "grafica": {
