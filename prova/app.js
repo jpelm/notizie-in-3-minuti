@@ -365,7 +365,7 @@ async function boot(q,filo){
     S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;pista().forEach(o=>o.tema=F1);$('f1').hidden=!pista().length;
     await Promise.race([st,new Promise(r=>setTimeout(r,1200))]);
     /* i confini si scaricano solo se oggi c'e' una mappa, e si preparano mentre il lettore e' sulla copertina */
-    if(Grafiche.serveMappa(tutte()))Grafiche.carica().then(()=>{if(mode==='play')paint();tutte().filter(o=>o.grafica?.gesto==='mappa').forEach((o,n)=>setTimeout(()=>Grafiche.draw(o,0),200+n*120))});
+    if(Grafiche.serveMappa(tutte()))Grafiche.carica(tutte()).then(()=>{if(mode==='play')paint();tutte().filter(o=>o.grafica?.gesto==='mappa').forEach((o,n)=>setTimeout(()=>Grafiche.draw(o,0),200+n*120))});
     /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
     tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','carta'][n%3],descrizione:o.titolo});home();
     const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(0,filo)}else if(q==='formula1'&&pista().length){pick('calma');start(0,'',true)}

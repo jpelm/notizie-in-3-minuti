@@ -40,13 +40,17 @@ def fonti(o):
         r.append(f'<a href="{e_(f["url"])}" style="color:{K};text-decoration:none;{"border-bottom:3px solid " + c + ";" if c else ""}">{e_(f["nome"])}</a>')
     return par('&nbsp;&nbsp; '.join(r), 13, K, 600, '18px 0 0', 1.9)
 
+def firma(o, bg=P, c=G):
+    f = (o.get('grafica') or {}).get('credito')
+    return riga(par(e_(f), 12, c, 500), bg, '8px 32px 6px') if f else ''
+
 def storia(o, n, base, link):
     grave = (o.get('grafica') or {}).get('tono') == 'sobrio'
     ver = f' <span style="{F};font-size:13px;font-weight:700;color:{G}">Da verificare</span>' if o.get('stato') == 'Da verificare' else ''
     t = f'<a href="{link}" style="color:{K};text-decoration:none">{e_(o["titolo"])}</a>'
     alt = e_((o.get('grafica') or {}).get('descrizione') or o['titolo'])
     bg = {'giallo': Y, 'carta': P}.get((o.get('grafica') or {}).get('fondo'), K); ink = P if bg == K else K
-    s = f'<tr><td style="padding:0;background-color:{bg}" bgcolor="{bg}"><a href="{link}" style="text-decoration:none"><img src="{base}{o["filo"]}.jpg" width="600" alt="{alt}" style="display:block;width:100%;max-width:600px;height:auto;border:0;{F};font-size:15px;color:{ink}"></a></td></tr>\n'
+    s = f'<tr><td style="padding:0;background-color:{bg}" bgcolor="{bg}"><a href="{link}" style="text-decoration:none"><img src="{base}{o["filo"]}.jpg" width="600" alt="{alt}" style="display:block;width:100%;max-width:600px;height:auto;border:0;{F};font-size:15px;color:{ink}"></a></td></tr>\n' + firma(o)
     s += riga('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>'
         f'<td width="62" valign="top" style="width:62px;{F};font-size:72px;line-height:62px;font-weight:900;letter-spacing:-3px;color:{"#b5afa3" if grave else O}">{n}</td>'
         f'<td valign="top"><h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{K}">{t}</h2>{ver}</td></tr></table>'
@@ -70,7 +74,7 @@ def crea(e):
     corpo += riga(f'<h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{K}">Per chi ha tempo</h2>', P, '34px 32px 20px') + righe(ap) + riga('&nbsp;', P, '0 32px 12px')
     if f1:
         corpo += riga(f'<h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{P}">Formula 1</h2>', K, '34px 32px 20px')
-        corpo += f'<tr><td style="padding:0;background-color:{K}" bgcolor="{K}"><a href="{lk(f1[0]["filo"])}" style="text-decoration:none"><img src="{base}{f1[0]["filo"]}.jpg" width="600" alt="{e_(f1[0]["grafica"].get("descrizione"))}" style="display:block;width:100%;max-width:600px;height:auto;border:0;{F};font-size:15px;color:{P}"></a></td></tr>\n' + righe(f1, True) + riga('&nbsp;', K, '0 32px 12px')
+        corpo += f'<tr><td style="padding:0;background-color:{K}" bgcolor="{K}"><a href="{lk(f1[0]["filo"])}" style="text-decoration:none"><img src="{base}{f1[0]["filo"]}.jpg" width="600" alt="{e_(f1[0]["grafica"].get("descrizione"))}" style="display:block;width:100%;max-width:600px;height:auto;border:0;{F};font-size:15px;color:{P}"></a></td></tr>\n' + firma(f1[0], K, '#b5afa3') + righe(f1, True) + riga('&nbsp;', K, '0 32px 12px')
     corpo += riga(f'<p style="margin:0;{F};font-size:210px;line-height:190px;font-weight:900;letter-spacing:-8px;color:{O}">0</p><p style="margin:14px 0 0;{F};font-size:36px;line-height:1.1;font-weight:900;letter-spacing:-1px;color:{K}">Hai finito.</p>'
         + par(f'Le analisi, i numeri e le fonti di tutte le {tot} notizie sono nell\'edizione completa.', m='10px 0 24px')
         + f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{K}" style="background-color:{K}"><a href="{lk()}" style="display:inline-block;padding:15px 24px;{F};font-size:17px;font-weight:800;color:{P};text-decoration:none">Apri l\'edizione</a></td></tr></table>'
@@ -109,7 +113,7 @@ def main():
     with sync_playwright() as p:
         b = p.chromium.launch(); g = b.new_page(viewport={'width': 600, 'height': 330}, device_scale_factor=2)
         g.goto(f'http://127.0.0.1:{srv.server_port}/carosello.html'); g.wait_for_function('window.pronto')
-        g.evaluate('e=>{const L=[...e.storie,...e.altre,...e.approfondimenti,...(e.formula1||[])];return Grafiche.serveMappa(L)?Grafiche.carica():0}', e)
+        g.evaluate('e=>{const L=[...e.storie,...e.altre,...e.approfondimenti,...(e.formula1||[])];return Grafiche.serveMappa(L)?Grafiche.carica(L):0}', e)
         TELA = '''(w,h,vb,c)=>{document.body.innerHTML=`<svg id="tela" xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" style="position:fixed;left:0;top:0;width:${w}px;height:${h}px;font:700 15px 'Inter Tight','Inter Display',Inter,Arial">${c}</svg>`}'''
         for o in e['storie'] + (e.get('formula1') or [])[:1]:
             g.evaluate('''o=>{const G=o.grafica||{tipo:'titolo',fondo:'nero',nome:o.nome},x={...o,grafica:G},s=Grafiche.fondo(x)+Grafiche.draw(x,1);(''' + TELA + ''')(600,330,'0 0 400 220',`<rect width="400" height="220" fill="${Grafiche.FONDI[G.fondo]||'#111'}"/>${s}${Grafiche.grana(400,220,420,.62)}`)}''', o)

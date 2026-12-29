@@ -2268,12 +2268,13 @@
    "grafica": {
     "tipo": "idea",
     "fondo": "giallo",
-    "gesto": "muretto",
+    "gesto": "ritratto",
+    "persona": "christian-horner",
     "nome_chi": "Ferrari",
-    "dal": "2026-12-14",
-    "idea": "Il posto è vuoto e si fa il nome di Horner.",
-    "descrizione": "Un muretto dei box visto da dietro: il posto centrale è vuoto e sullo schermo si legge «Horner?»",
-    "nome_con": "Horner?"
+    "testo": "vuoto dal 14 dicembre",
+    "credito": "Foto di Brian Minkoff, CC BY-SA 4.0, elaborata",
+    "idea": "Horner guarda il posto vuoto della Ferrari.",
+    "descrizione": "Christian Horner, inciso in nero, guarda una sedia arancio vuota"
    }
   },
   {

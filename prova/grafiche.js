@@ -151,6 +151,7 @@ function elemento(e,t,d,c,ombra){
   if(e.cosa==='testo')return `<text x="${v.x}" y="${v.y}" opacity="${v.opaco}" fill="${col}" text-anchor="${{sinistra:'start',centro:'middle',destra:'end'}[e.allinea]||'middle'}" style="font-size:${v.misura}px;font-weight:${v.misura>22?900:700}">${esc(e.testo)}</text>`;
   if(e.cosa==='lampo')return v.misura>1?`<g transform="translate(${v.x} ${v.y}) scale(${v.misura/76})">${burst(0,0,1,col)}</g>`:'';
   if(e.cosa==='linea')return `<path ${e.relativa?`transform="translate(${v.x} ${v.y})"`:''} d="M${(e.punti||[]).map(p=>p.map(Number).join(' ')).join('L')}" ${e.passi?`stroke-dasharray="${e.passi}"`:'pathLength="1"'} ${e.passi?'':v.traccia<1?`stroke-dasharray="${Math.max(0,v.traccia)} 1"`:e.tratteggio?'stroke-dasharray=".012 .02"':''} opacity="${v.opaco}" fill="none" stroke="${col}" stroke-width="${+e.spessore||6}" stroke-linejoin="round"/>`;
+  if(e.cosa==='inciso')return `<g transform="translate(${v.x} ${v.y}) scale(${e.misura})" opacity="${v.opaco}"><use href="#rit-${e.persona}"/></g>`;
   if(e.cosa==='area')return `<path d="M${e.punti.map(p=>p.map(q=>+q.toFixed(2)).join(' ')).join('L')}Z" opacity="${v.opaco}" fill="${col}"/>`;
   if(e.cosa==='terreno')return `<path d="M${e.punti.map(p=>p.join(' ')).join('L')}V900H-400Z" fill="${col}"/>`;
   /* tanti segni uguali che si accendono o si spengono in ordine: [x, y, lato] */
@@ -211,7 +212,7 @@ function bordo(h,u,v,passo){
 /* il fondo inciso, uguale per tutta la lettura: linee che si assottigliano fino a sparire vicino alla luce */
 function fondo(o){
   const d=o.grafica;if(!/^(idea|autore|scena)$/.test(d.tipo))return '';if(d.fondo_cache!=null)return d.fondo_cache;
-  try{draw(o,1)}catch{}const bg=FONDI[d.fondo]||K,L=d.tono==='sobrio'||d.gesto==='mappa'?null:d.luce,col=bg===K?'#2a2823':bg===Y?'#eabf00':'#e3dbc9',segno=d.regia?.segno||(d.gesto==='mappa'?'onde':/^(orbita|rete|wafer)$/.test(d.gesto)?'cerchi':d.tono!=='sobrio'&&/^(calendario|tavolo|progetto|gru|scontro|cattura|monta|podio)$/.test(d.gesto)?'raggi':'righe');
+  try{draw(o,1)}catch{}const bg=FONDI[d.fondo]||K,L=d.tono==='sobrio'||d.gesto==='mappa'?null:d.luce,col=bg===K?'#2a2823':bg===Y?'#eabf00':'#e3dbc9',segno=d.regia?.segno||(d.gesto==='mappa'?'onde':/^(orbita|rete|wafer)$/.test(d.gesto)?'cerchi':d.tono!=='sobrio'&&/^(calendario|tavolo|progetto|gru|scontro|cattura|monta|podio|ritratto)$/.test(d.gesto)?'raggi':'righe');
   return d.fondo_cache=`<path d="${incisione(L,segno)}" fill="${col}"/>`;
 }
 /* solo il segno, per app, email e caroselli: L e' la luce, y0 e y1 i limiti in altezza */
@@ -231,12 +232,16 @@ G.scena=(t,d,c)=>(d.elementi||[]).map((e,i,L)=>elemento(e,t,d,c)+(e.suolo&&d.luc
 /* ---------- Mappe: confini veri da mondo.json, caricato solo se una notizia ne ha bisogno ----------
    grafica: {gesto:'mappa', paesi:[accesi], punto:{nome,lon,lat}, confine:[A,B], percorso:[[lon,lat],...], vicini:[solo nome], centro:[lon,lat], largo: chilometri} */
 let mondo=null,attesa=null;
-const carica=()=>attesa??=fetch('mondo.json').then(r=>{if(!r.ok)throw Error('mappa assente');return r.json()}).then(m=>{
+const caricaMappe=()=>attesa??=fetch('mondo.json').then(r=>{if(!r.ok)throw Error('mappa assente');return r.json()}).then(m=>{
   const A=m.archi.map(a=>{let x=0,y=0,r=[];for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];r.push([x/m.q,y/m.q])}return r}),lato=i=>i<0?[...A[~i]].reverse():A[i];
   mondo={lato,paesi:m.paesi,anelli:Object.fromEntries(Object.entries(m.paesi).map(([n,L])=>[n,L.map(R=>srotola(R.flatMap((i,k)=>k?lato(i).slice(1):lato(i))))]))}}).catch(e=>{attesa=null;console.error(e)});
 /* chi attraversa il meridiano 180 (Russia, Figi) resta un pezzo solo */
 const srotola=r=>{let g=0;return r.map((q,i)=>{if(i){const s=q[0]-r[i-1][0];if(s>180)g-=360;else if(s<-180)g+=360}return g?[q[0]+g,q[1]]:q})};
-const serveMappa=L=>L.some(o=>o.grafica?.gesto==='mappa');
+const serveMappa=L=>L.some(o=>/^(mappa|ritratto)$/.test(o.grafica?.gesto));
+/* ritratti incisi: un file per persona in ritratti/, sempre con autore e licenza della foto. Il disegno sta nella pagina una volta sola */
+const RITRATTI={};
+const ritratto=async n=>{if(RITRATTI[n]||!/^[a-z0-9-]+$/.test(n))return;try{const r=await fetch(`ritratti/${n}.json`);if(!r.ok)throw 0;const j=await r.json(),s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.style.cssText='position:absolute;width:0;height:0;overflow:hidden';s.innerHTML=`<defs><g id="rit-${n}"><path d="${j.sagoma}" fill="${P}"/><path d="${j.inciso}" fill="${K}" fill-rule="evenodd"/></g></defs>`;document.documentElement.append(s);RITRATTI[n]=j}catch{}};
+const carica=L=>Promise.all([!L||L.some(o=>o.grafica?.gesto==='mappa')?caricaMappe():0,...(L||[]).filter(o=>o.grafica?.gesto==='ritratto').map(o=>ritratto(o.grafica.persona))]);
 const nelPoligono=(S,x,y)=>{let n=false;for(const r of S)for(let i=1;i<r.length;i++){const[a,b]=r[i-1],[c,e]=r[i];if((b>y)!==(e>y)&&x<(c-a)*(y-b)/(e-b)+a)n=!n}return n};
 function mappa(d,c,buio){
   const giallo=d.bg===Y,terra=buio?'#3a3833':giallo?'#dcb600':'#d8d2c4',acceso=c,mare=d.bg,p=d.punto,tutti=[...(p?[[p.lon,p.lat]]:[]),...(d.percorso||[])];
@@ -344,6 +349,9 @@ const GESTI={
  /* il muretto dei box visto da dietro: n posti, quello vuoto e' arancio */
  muretto(d,A,r,z){const n=clamp(d.posti||5,3,7),v=d.vuoto??(n>>1),p=400/n,el=[];for(let i=0;i<n;i++){const x=p*(i+.5);const w=i===v&&d.nome_con?p+4:p-14;el.push({cosa:'rettangolo',x,y:92,largo:w,alto:42,colore:z.c,...(w>p?{opaco:.999}:{})},i===v&&d.nome_con?{cosa:'testo',testo:d.nome_con,x,y:99,misura:Math.min(22,128/d.nome_con.length),colore:z.a,da:{opaco:0},quando:[.3,.4]}:{cosa:'linea',punti:i===v?[[x-p*.3,92],[x+p*.3,92]]:[[x-p*.3,98],[x-p*.12,86],[x+p*.05,100],[x+p*.3,82]],spessore:3,colore:i===v?z.a:z.sua});el.push(i===v?{cosa:'sgabello',x,y:176,misura:92,colore:z.a,da:{y:300},quando:[.08,.3]}:{cosa:'tecnico',x,y:172,misura:88,colore:z.c,piano:.15})}
   return [{cosa:'rettangolo',x:200,y:58,largo:1400,alto:12,colore:z.c},{cosa:'rettangolo',x:200,y:134,largo:1400,alto:8,colore:z.c},...el,{cosa:'rettangolo',x:200,y:366,largo:1400,alto:300,colore:z.c},{cosa:'testo',testo:d.nome_chi||'',x:20,y:42,misura:30,allinea:'sinistra',colore:z.c}]},
+ /* una persona vera, incisa da una foto con licenza, che guarda l'oggetto arancio. Senza file resta una sagoma */
+ ritratto(d,A,r,z){const j=RITRATTI[d.persona],n=(t,y,m)=>({cosa:'testo',testo:t||'',x:20,y,misura:m,allinea:'sinistra',colore:z.c});
+  return [{cosa:'rettangolo',x:200,y:340,largo:1400,alto:300,colore:z.c},{cosa:d.con||'sgabello',x:84,y:140,misura:102,colore:z.a,da:{x:-80},quando:[.06,.3]},j?{cosa:'inciso',persona:d.persona,x:136,y:-4,misura:.248,da:{x:176,opaco:0},quando:[.02,.24]}:{cosa:'persona',x:280,y:120,misura:190,colore:z.c},n(d.nome_chi,46,Math.min(31,200/Math.max(6,(d.nome_chi||'').length)*1.15)),n(d.testo,66,Math.min(14,240/Math.max(1,(d.testo||'').length)))]},
  /* due meta' della stessa macchina che si uniscono: telaio e motore */
  monta(d,A,r,z){const M=356,x=198,y=133;
   return [{cosa:'rettangolo',x:200,y:481,largo:1400,alto:600,colore:z.g},{cosa:'rettangolo',x:200,y:182,largo:1400,alto:4,colore:z.c},{cosa:'mono_davanti',x:x+4,y,misura:M,colore:z.c,da:{x:x+190},quando:[.04,.3]},{cosa:'mono_dietro',x:x-4,y,misura:M,colore:z.a,da:{x:x-190},quando:[.04,.3]},...coppia(d,48,172,24,z)]},
@@ -419,7 +427,7 @@ const ante=(d,A,z,su)=>{const x=A.x+A.w/2,y=A.y+A.h/2,w=Math.min(A.w*.3,A.h*.62)
 const moto=(d,A,r,z,su)=>{const y=A.y+A.h*.88,s=Math.min(A.h*.7,A.w*.36),S=Math.min(A.h*.95,A.w*.46),v=r()<.5?1:-1,x=A.x+A.w/2,dst=d.con?x-v*A.w*.27:x,out=v>0?A.x-s*1.4:A.x+A.w+s*1.4;return [...(d.con?[ente(d.con,{x:x+v*A.w*.22,y:y-S*.46,misura:S,colore:z.c})]:[]),{cosa:'rettangolo',x:200,y:y+3,largo:1200,alto:5,colore:z.c},ente(d.chi,{x:su?dst:out,y:y-s*.48,misura:s,specchio:su?v<0:v>0,colore:z.a,da:{x:su?out:dst},quando:[.06,.36]})]};
 
 function componi(d,c){
-  const buio=d.bg===K,pieno=/^(taglia|muro|emiciclo|spegne|sciame|flusso|sommerge|fila|tavolo|rete|mercato|calendario|strada|gru|progetto|pagina|orbita|wafer|folla|parentesi|semaforo|muretto|monta|tetto|podio|distacco)$/.test(d.gesto),nome=Object.keys(FONDI).find(k=>FONDI[k]===d.bg),z={c,a:O,g:pieno?(buio?'#3a3833':d.bg===Y?'#d9b400':'#d5cfc0'):'#8d887c',sua:d.bg,nome,nsua:nome,palazzo:buio?'#2b2924':K,buia:buio?'#3b3831':'#33302a',vuoto:buio?'#2b2924':d.bg===Y?'#e6bf00':'#e4decf',nodo:buio?'#4a473f':d.bg===Y?'#b89800':'#bdb6a5'},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
+  const buio=d.bg===K,pieno=/^(taglia|muro|emiciclo|spegne|sciame|flusso|sommerge|fila|tavolo|rete|mercato|calendario|strada|gru|progetto|pagina|orbita|wafer|folla|parentesi|semaforo|muretto|monta|tetto|podio|distacco|ritratto)$/.test(d.gesto),nome=Object.keys(FONDI).find(k=>FONDI[k]===d.bg),z={c,a:O,g:pieno?(buio?'#3a3833':d.bg===Y?'#d9b400':'#d5cfc0'):'#8d887c',sua:d.bg,nome,nsua:nome,palazzo:buio?'#2b2924':K,buia:buio?'#3b3831':'#33302a',vuoto:buio?'#2b2924':d.bg===Y?'#e6bf00':'#e4decf',nodo:buio?'#4a473f':d.bg===Y?'#b89800':'#bdb6a5'},r=seme((d.seme||'')+d.gesto+JSON.stringify([d.chi,d.con,d.n]));
   /* spazio: il numero si prende la fascia alta oppure il lato sinistro, la scena usa il resto */
   let A={x:20,y:16,w:360,h:188};const N=String(d.numero||''),lw=N.length*Math.min(54,620/(N.length||1))*.6,tw=String(d.testo||'').length*7.4;
   if(N)A=Math.max(lw,tw)<150&&!/quota|percorso|scadenza|cresce|equilibrio|unisce|scontro|passa|trasforma/.test(d.gesto)?{x:196,y:18,w:188,h:184}:{x:20,y:d.testo?98:78,w:360,h:d.testo?108:128};

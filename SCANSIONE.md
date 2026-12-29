@@ -131,3 +131,5 @@ Mai: account di tifosi, parodie, aggregatori, screenshot, numero di like come pr
 ### Grafiche
 
 Non si disegnano livree, marchi, volti o tracciati a memoria. Scene disponibili in `prova/`: `muretto` (un posto vuoto), `monta` (due parti che si uniscono), `tetto` (un limite, con `"ipotesi": true` se non è deciso), `podio`, `distacco`, `semaforo` (riservata all'apertura della sezione).
+
+I ritratti incisi (`ritratto`) li prepara Claude, da foto con licenza libera. Puoi usare solo quelli già presenti in `prova/ritratti/`, copiando il `credito` così com'è.
