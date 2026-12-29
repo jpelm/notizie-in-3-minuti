@@ -39,13 +39,14 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #cover h1 span{position:absolute;left:var(--g);top:calc(max(3.5dvh,18px) + var(--st))}
 #cover h1 span+span{left:auto;top:auto;right:var(--g);bottom:calc(158px + var(--sb))}
 #cover div{position:absolute;left:var(--g);right:var(--g);bottom:calc(16px + var(--sb))}
-#cover footer{display:flex;gap:16px;align-items:center;margin-top:8px;min-height:44px}#cover p{flex:1;font-size:15px;line-height:1.35}#all{pointer-events:auto;padding:0;text-decoration:underline;text-underline-offset:4px;flex:none}
+#cover footer{display:flex;gap:16px;align-items:center;margin-top:8px;min-height:44px}#cover p{flex:1;font-size:15px;line-height:1.35}#f1{position:absolute;right:var(--g);top:calc(18px + var(--st));background:var(--ink);color:var(--paper);pointer-events:auto;font-weight:800}#f1[hidden]{display:none}#all{pointer-events:auto;padding:0;text-decoration:underline;text-underline-offset:4px;flex:none}
 #modes{pointer-events:auto;display:flex;border:3px solid var(--ink)}
 #modes button{flex:1;padding:0 4px;min-height:50px}#modes button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
 </style>
 <button id="three" data-n="3" aria-label="Avvia l'edizione">3</button>
 <section id="cover">
   <h1><span>Notizie in</span> <span id="unit">minuti</span></h1>
+  <button id="f1" hidden>Formula 1</button>
   <div><section id="modes" aria-label="Quanto tempo hai?"><button data-m="breve">30 secondi</button><button data-m="tre">3 minuti</button><button data-m="calma">Ho tempo</button></section>
   <footer><p id="note"></p><button id="all">Tutta l'edizione</button></footer></div>
 </section>

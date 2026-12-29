@@ -2219,5 +2219,156 @@
  "blindspot": {
   "filo": "cuba",
   "testo": "Sul programma di droni a Cuba parlano solo Washington e L'Avana. Manca una verifica indipendente su che cosa c'era nel cantiere colpito."
- }
+ },
+ "formula1": [
+  {
+   "filo": "ferrari-team-principal",
+   "nome": "Ferrari",
+   "titolo": "Ferrari, il nuovo capo arriverà nel 2027",
+   "stato": "Nuovo",
+   "tema": "Formula 1",
+   "cambiato": "La Ferrari vuole decidere prima del Mondiale 2027. Secondo Sky Sport la scelta slitta a dopo le feste.",
+   "fatto": [
+    "La Ferrari resta senza un team principal stabile.",
+    "Frédéric Vasseur si è dimesso il 14 dicembre per motivi personali. Da allora la squadra è affidata ad interim all'amministratore delegato Benedetto Vigna.",
+    "Sky Sport prevede silenzio almeno fino al 3 gennaio."
+   ],
+   "conta": "Chi arriva avrà poche settimane per preparare il 2027.",
+   "analisi": "Sui nomi ci sono solo indiscrezioni, spesso in contrasto. Christian Horner, ex Red Bull, è dato in corsa. Massimo Rivola, oggi in Aprilia, potrebbe essersi defilato. Jérôme d'Ambrosio, vice team principal, è l'ipotesi interna. La Ferrari ha detto che valuta candidati interni ed esterni e che deciderà prima dell'inizio del Mondiale.",
+   "sappiamo": "Vasseur ha lasciato e Vigna guida la squadra ad interim.",
+   "non_sappiamo": "Chi sarà il successore e quando verrà annunciato.",
+   "numeri": [
+    "14 dicembre: dimissioni di Vasseur",
+    "4 anni alla guida della Scuderia"
+   ],
+   "verifica": "Dimissioni e interim sono confermati dalla Ferrari, i nomi dei candidati no",
+   "fonti": [
+    {
+     "nome": "Sky Sport",
+     "url": "https://sport.sky.it/formula-1/2026/12/29/f1-ferrari-team-principal-news",
+     "orientamento": null
+    },
+    {
+     "nome": "365Scores",
+     "url": "https://www.365scores.com/it/news/formula-1/ferrari-il-nuovo-team-principal-slitta-a-gennaio-vigna-guida-ad-interim/",
+     "orientamento": null
+    },
+    {
+     "nome": "Corriere dello Sport",
+     "url": "https://www.corrieredellosport.it/news/formula-1/ferrari/2026/12/14-153292341/vasseur_lascia_la_ferrari_ufficiale_la_verit_sulle_sue_dimissioni_nel_comunicato_del_cavallino",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "muretto",
+    "nome_chi": "Ferrari",
+    "dal": "2026-12-14",
+    "idea": "Al muretto manca il capo.",
+    "descrizione": "Un muretto dei box visto da dietro, con il posto centrale vuoto"
+   }
+  },
+  {
+   "filo": "red-bull-tecnici",
+   "nome": "Red Bull",
+   "titolo": "Red Bull blinda i capi di telaio e motore",
+   "stato": "Nuovo",
+   "tema": "Formula 1",
+   "cambiato": "I due avevano già un contratto. Lunedì la squadra ne ha annunciato il prolungamento.",
+   "fatto": [
+    "Red Bull ha rinnovato Pierre Waché, direttore tecnico, e Ben Hodgkinson, che guida la parte motori.",
+    "La squadra parla di accordi a lungo termine e non dà la scadenza."
+   ],
+   "conta": "Chi progetta la macchina di Verstappen resta al suo posto.",
+   "analisi": "Il 2026 è stato il primo anno di Red Bull con un motore proprio, sviluppato con Ford. Verstappen ha vinto cinque gare ed è arrivato secondo nel Mondiale. La squadra ha chiuso terza tra i costruttori. Con questi rinnovi restano insieme chi disegna il telaio e chi costruisce il motore.",
+   "sappiamo": "I rinnovi sono ufficiali e a lungo termine.",
+   "non_sappiamo": "La durata esatta: secondo Crash arriverebbero a fine decennio.",
+   "numeri": [
+    "5 vittorie di Verstappen nel 2026",
+    "3° posto tra i costruttori"
+   ],
+   "verifica": "L'annuncio è della squadra, su X, e tre testate lo riportano. La durata non è ufficiale",
+   "fonti": [
+    {
+     "nome": "Red Bull su X",
+     "url": "https://x.com/redbullracing/status/2137629657373573483",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Motorsport Week",
+     "url": "https://motorsportweek.com/2026/12/29/red-bull-f1-major-announcement",
+     "orientamento": null
+    },
+    {
+     "nome": "Crash",
+     "url": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+     "orientamento": null
+    },
+    {
+     "nome": "RacingNews365",
+     "url": "https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "monta",
+    "nome_chi": "Hodgkinson, motore",
+    "nome_con": "Waché, telaio",
+    "idea": "Motore e telaio restano insieme.",
+    "descrizione": "Una monoposto in due metà che si uniscono: il motore in arancio, il telaio in nero"
+   }
+  },
+  {
+   "filo": "tetto-stipendi-piloti",
+   "nome": "FIA",
+   "titolo": "FIA, il presidente apre a un limite agli stipendi",
+   "stato": "Nuovo",
+   "tema": "Formula 1",
+   "cambiato": "Gli stipendi dei piloti sono fuori dal tetto di spesa. Lunedì il presidente della FIA ha suggerito di limitarli.",
+   "fatto": [
+    "Mohammed Ben Sulayem ne ha parlato a Dubai, al World Sports Summit.",
+    "Ha detto che alcuni piloti superano i 110 milioni di dollari, senza fare nomi.",
+    "Non ha indicato una cifra né tempi."
+   ],
+   "conta": "Un limite cambierebbe il potere dei team più ricchi di comprare i campioni.",
+   "analisi": "Dal 2021 le squadre hanno un tetto di spesa, che nel 2026 è di 215 milioni di dollari. Gli stipendi dei piloti ne restano fuori. Ben Sulayem ha criticato anche altri costi, come cambi da 9 milioni di euro. Per ora è un'idea lanciata da un palco: non ci sono un testo né un passaggio formale con le squadre.",
+   "sappiamo": "Ben Sulayem ha lanciato l'idea in pubblico.",
+   "non_sappiamo": "Se la FIA la proporrà davvero alle squadre e con quale limite.",
+   "numeri": [
+    "Oltre 110 milioni di dollari per i più pagati, secondo Ben Sulayem",
+    "215 milioni di dollari: tetto di spesa dei team nel 2026"
+   ],
+   "verifica": "Le testate concordano sulle parole di Ben Sulayem. Non esiste una proposta formale",
+   "fonti": [
+    {
+     "nome": "Motorsport.com",
+     "url": "https://sports.yahoo.com/f1/articles/fia-president-ben-sulayem-calls-141146279.html",
+     "orientamento": null
+    },
+    {
+     "nome": "RacingNews365",
+     "url": "https://racingnews365.com/fia-president-hints-at-new-rule-impacting-verstappen-and-hamilton-i-will-be-hated",
+     "orientamento": null
+    },
+    {
+     "nome": "News.GP",
+     "url": "https://www.news.gp/en/fia-president-suggests-salary-cap-for-f1-drivers",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "tetto",
+    "ipotesi": true,
+    "numero": "110",
+    "testo": "milioni di dollari",
+    "idea": "Il limite è solo un'ipotesi, per questo è tratteggiato.",
+    "descrizione": "Tre pile di monete e una linea tratteggiata: la più alta la supera"
+   }
+  }
+ ]
 }

@@ -57,7 +57,7 @@ def storia(o, n, base, link):
 
 def crea(e):
     d = e['data']; base = f'{SITO}newsletter/{d}/'; lk = lambda f='': f'{SITO}#{d}_{f}' if f else SITO
-    st, al, ap = e['storie'], e['altre'], e['approfondimenti']; tot = len(st + al + ap)
+    st, al, ap = e['storie'], e['altre'], e['approfondimenti']; f1 = e.get('formula1') or []; tot = len(st + al + ap + f1)
     oggetto = e['apertura']['titolo']; ante = e['da_raccontare'][0]
     dv = lambda o, dove: f' <span style="font-size:13px;font-weight:700;white-space:nowrap;color:{Y if dove else G}">Da verificare</span>' if o.get('stato') == 'Da verificare' else ''
     righe = lambda v, dove=False: ''.join(f'<tr><td class="px" bgcolor="{K if dove else P}" style="padding:14px 32px;border-top:1px solid {"#3a3936" if dove else "#d6d0c3"};{F}"><a href="{lk(o["filo"])}" style="color:{P if dove else K};text-decoration:none"><b style="font-size:18px;line-height:1.25;font-weight:800;letter-spacing:-0.2px">{e_(o["titolo"])}</b>{dv(o, dove)}<br><span style="font-size:15px;line-height:1.45;color:{"#b5afa3" if dove else "#4a463f"}">{e_(o["conta"])}</span></a></td></tr>\n' for o in v)
@@ -68,6 +68,9 @@ def crea(e):
     corpo += f'<tr><td style="padding:0;background-color:{K}" bgcolor="{K}"><a href="{lk()}" style="text-decoration:none"><img src="{base}manifesto.jpg" width="600" alt="Il manifesto di oggi: un disegno per ognuna delle {tot} notizie" style="display:block;width:100%;max-width:600px;height:auto;border:0;{F};font-size:15px;color:{P}"></a></td></tr>\n'
     corpo += riga(f'<h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{P}">Le altre {len(al)}</h2>', K, '14px 32px 20px') + righe(al, True) + riga('&nbsp;', K, '0 32px 12px')
     corpo += riga(f'<h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{K}">Per chi ha tempo</h2>', P, '34px 32px 20px') + righe(ap) + riga('&nbsp;', P, '0 32px 12px')
+    if f1:
+        corpo += riga(f'<h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{P}">Formula 1</h2>', K, '34px 32px 20px')
+        corpo += f'<tr><td style="padding:0;background-color:{K}" bgcolor="{K}"><a href="{lk(f1[0]["filo"])}" style="text-decoration:none"><img src="{base}{f1[0]["filo"]}.jpg" width="600" alt="{e_(f1[0]["grafica"].get("descrizione"))}" style="display:block;width:100%;max-width:600px;height:auto;border:0;{F};font-size:15px;color:{P}"></a></td></tr>\n' + righe(f1, True) + riga('&nbsp;', K, '0 32px 12px')
     corpo += riga(f'<p style="margin:0;{F};font-size:210px;line-height:190px;font-weight:900;letter-spacing:-8px;color:{O}">0</p><p style="margin:14px 0 0;{F};font-size:36px;line-height:1.1;font-weight:900;letter-spacing:-1px;color:{K}">Hai finito.</p>'
         + par(f'Le analisi, i numeri e le fonti di tutte le {tot} notizie sono nell\'edizione completa.', m='10px 0 24px')
         + f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{K}" style="background-color:{K}"><a href="{lk()}" style="display:inline-block;padding:15px 24px;{F};font-size:17px;font-weight:800;color:{P};text-decoration:none">Apri l\'edizione</a></td></tr></table>'
@@ -84,6 +87,7 @@ def crea(e):
     T = [f'NOTIZIE IN 3 MINUTI\n{quando(d)}\n\n{oggetto}', *e['da_raccontare']]
     for i, o in enumerate(st): T.append(f'{len(st) - i}. {o["titolo"].upper()}{" (da verificare)" if o.get("stato") == "Da verificare" else ""}\nCosa è cambiato: {o["cambiato"]}\n{" ".join(o["fatto"])}\nPerché conta: {o["conta"]}\nPer te: {per_te(o)}\nFonti: {", ".join(f["nome"] for f in o["fonti"])}\n{lk(o["filo"])}')
     T.append(f'LE ALTRE {len(al)}\n' + '\n'.join(f'- {o["titolo"]}{" (da verificare)" if o.get("stato") == "Da verificare" else ""}. {o["conta"]}' for o in al)); T.append('PER CHI HA TEMPO\n' + '\n'.join(f'- {o["titolo"]}. {o["conta"]}' for o in ap))
+    if f1: T.append('FORMULA 1\n' + '\n'.join(f'- {o["titolo"]}. {o["conta"]}' for o in f1))
     T.append(f'0. HAI FINITO.\nEdizione completa: {lk()}\nTelegram: {TELEGRAM}\n\nAnnulla l\'iscrizione: {DISISCRIZIONE}\n{MITTENTE}')
     return doc, '\n\n'.join(T) + '\n', {'oggetto': oggetto, 'anteprima': ante}
 
@@ -105,16 +109,16 @@ def main():
     with sync_playwright() as p:
         b = p.chromium.launch(); g = b.new_page(viewport={'width': 600, 'height': 330}, device_scale_factor=2)
         g.goto(f'http://127.0.0.1:{srv.server_port}/carosello.html'); g.wait_for_function('window.pronto')
-        g.evaluate('e=>{const L=[...e.storie,...e.altre,...e.approfondimenti];return Grafiche.serveMappa(L)?Grafiche.carica():0}', e)
+        g.evaluate('e=>{const L=[...e.storie,...e.altre,...e.approfondimenti,...(e.formula1||[])];return Grafiche.serveMappa(L)?Grafiche.carica():0}', e)
         TELA = '''(w,h,vb,c)=>{document.body.innerHTML=`<svg id="tela" xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" style="position:fixed;left:0;top:0;width:${w}px;height:${h}px;font:700 15px 'Inter Tight','Inter Display',Inter,Arial">${c}</svg>`}'''
-        for o in e['storie']:
+        for o in e['storie'] + (e.get('formula1') or [])[:1]:
             g.evaluate('''o=>{const G=o.grafica||{tipo:'titolo',fondo:'nero',nome:o.nome},x={...o,grafica:G},s=Grafiche.fondo(x)+Grafiche.draw(x,1);(''' + TELA + ''')(600,330,'0 0 400 220',`<rect width="400" height="220" fill="${Grafiche.FONDI[G.fondo]||'#111'}"/>${s}${Grafiche.grana(400,220,420,.62)}`)}''', o)
             g.screenshot(path=str(out / f'{o["filo"]}.jpg'), type='jpeg', quality=88)
         g.set_viewport_size({'width': 600, 'height': 230})
         g.evaluate('''()=>{const {K,Y,P,O}=Grafiche,L=[200,77],s=(f)=>`<path d="${Grafiche.incisione(L,'raggi')}" fill="${Grafiche.SOLCO[f]}"/>`,t=(x,y,z,q,c,a='start')=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" style="font-size:${z}px;font-weight:900;letter-spacing:-.03em">${q}</text>`,y=Grafiche.lama([[200,-10],[420,-10],[420,170],[200,170]],1.3,4,22);(''' + TELA + ''')(600,230,'0 0 400 153.333',`<rect width="400" height="154" fill="${K}"/>${s(K)}<clipPath id="g"><path d="${y}"/></clipPath><path d="${y}" fill="${Y}"/><g clip-path="url(#g)">${s(Y)}</g>${t(197.5,130.5,150,3,P,'middle')}${t(200,132,150,3,O,'middle')}${t(20,37,25,'Notizie in',P)}${t(380,136,25,'minuti',K,'end')}${Grafiche.grana(400,154,300,.62)}`)}''')
         g.screenshot(path=str(out / 'testata.jpg'), type='jpeg', quality=88)
         g.set_viewport_size({'width': 600, 'height': 640})
-        g.evaluate('''e=>{const L=[...e.storie,...e.altre,...e.approfondimenti],M=Memoria.manifesto(L,360,370,12).svg;(''' + TELA + ''')(600,640,'0 0 600 640',`<rect width="600" height="640" fill="#111"/>${M.replace('<svg ','<svg x="32" y="40" width="536" height="551" ')}${Grafiche.grana(600,640,900,1)}`)}''', e)
+        g.evaluate('''e=>{const L=[...e.storie,...e.altre,...e.approfondimenti,...(e.formula1||[])],M=Memoria.manifesto(L,360,370,12).svg;(''' + TELA + ''')(600,640,'0 0 600 640',`<rect width="600" height="640" fill="#111"/>${M.replace('<svg ','<svg x="32" y="40" width="536" height="551" ')}${Grafiche.grana(600,640,900,1)}`)}''', e)
         g.screenshot(path=str(out / 'manifesto.jpg'), type='jpeg', quality=88)
         b.close()
     (out / 'index.html').write_text(doc, encoding='utf-8'); (out / 'testo.txt').write_text(testo, encoding='utf-8')
