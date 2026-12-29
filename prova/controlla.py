@@ -11,7 +11,7 @@ OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text(
 TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
 GESTI = set(re.findall(r'^ (\w+)\(d,A,r,z', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-SERVE = {'taglia': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'sciame': ['n'], 'fila': ['n'], 'flusso': ['nome_chi', 'nome_con'], 'tavolo': ['nome_chi', 'nome_con'], 'sommerge': ['livello'], 'mercato': ['valori'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
+SERVE = {'taglia': ['nome_chi', 'nome_con'], 'calendario': ['data', 'nome_chi'], 'strada': ['n', 'chi'], 'gru': ['n'], 'pagina': ['n'], 'orbita': ['n', 'su'], 'wafer': ['n'], 'folla': ['n', 'su'], 'parentesi': ['nome_chi', 'nome_con'], 'muro': ['nome_con'], 'emiciclo': ['n', 'su'], 'sciame': ['n'], 'fila': ['n'], 'flusso': ['nome_chi', 'nome_con'], 'tavolo': ['nome_chi', 'nome_con'], 'sommerge': ['livello'], 'mercato': ['valori'], 'pila': ['n'], 'quota': ['n', 'su'], 'cresce': ['da', 'a'], 'livello': ['da', 'a'], 'supera': ['valore', 'limite'], 'equilibrio': ['a', 'b'],
          'trasforma': ['con'], 'scadenza': ['n'], 'manca': ['n', 'su'], 'diffonde': ['n']}
 PAROLE = dict(zip('uno due tre quattro cinque sei sette otto nove dieci undici dodici'.split(), range(1, 13))) | {'un': 1, 'una': 1, 'cento': 100, 'venti': 20}
 FORME = {'testo', 'linea', 'griglia', 'cerchio', 'rettangolo', 'tracciato'}
@@ -98,7 +98,7 @@ def idea(g, err, q, testo):
     """La grafica deve dire quello che dice la notizia: ogni numero disegnato deve comparire nel testo."""
     k = g.get('gesto')
     if k not in GESTI: return err(q + f'gesto sconosciuto: {k}')
-    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa', 'sciame', 'flusso', 'sommerge', 'fila', 'tavolo', 'rete', 'mercato'): err(q + 'manca "chi"')
+    if not g.get('chi') and k not in ('quota', 'taglia', 'emiciclo', 'spegne', 'mappa', 'sciame', 'flusso', 'sommerge', 'fila', 'tavolo', 'rete', 'mercato', 'calendario', 'gru', 'progetto', 'pagina', 'orbita', 'wafer', 'folla', 'parentesi'): err(q + 'manca "chi"')
     for c in SERVE.get(k, []):
         if g.get(c) is None: err(q + f'il gesto {k} vuole "{c}"')
     for c in ('chi', 'con'):
@@ -112,6 +112,12 @@ def idea(g, err, q, testo):
         for x in (v[0], v[-1]):
             if float(x) not in numeri(testo): err(q + f'mercato: il primo e l\'ultimo valore ({x}) devono comparire in "numeri"')
         if not g['valori'][0].get('nome') or not g['valori'][-1].get('nome'): err(q + 'mercato: scrivi la data nel primo e nell\'ultimo valore')
+    if k == 'calendario':
+        if not data_ok(g.get('data')): err(q + 'calendario: "data" e\' AAAA-MM-GG')
+        else:
+            d = dt.date.fromisoformat(g['data'])
+            if not re.search(rf'(?<!\d){d.day}°? {MESI.split("|")[d.month - 1]}', testo): err(q + f'calendario: {g["data"]} non compare nel testo')
+    if k in ('orbita', 'folla', 'wafer') and not 0 < g.get('n', 0) <= (g.get('su') or 100) <= 150: err(q + f'{k}: "n" fino a "su", massimo 150')
     if k == 'tavolo' and g.get('presenti', 'chi') not in ('nessuno', 'chi', 'entrambi'): err(q + 'tavolo: "presenti" e\' nessuno, chi o entrambi')
     if k == 'mappa': mappa(g, err, q, testo)
     noti = numeri(testo)
