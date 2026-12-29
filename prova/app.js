@@ -102,7 +102,7 @@ function sync(){
 }
 
 function ui(){
-  $('state').textContent=paused?'In pausa':'';
+  $('state').textContent=paused?'In pausa':D[i]?.o.tema||'';
   $('pause').dataset.on=paused;$('pause').setAttribute('aria-label',paused?'Riprendi':'Metti in pausa');$('pause').hidden=m==='calma'&&!voice;
   $('voice').textContent=voice?'Voce attiva':'Ascolta';$('voice').setAttribute('aria-pressed',voice);
   $('three').setAttribute('aria-label',mode==='play'?"Torna all'inizio":"Avvia l'edizione");
@@ -126,7 +126,7 @@ function load(dir){
   $('credit').textContent=o.grafica.credito||'';
   document.querySelector('#txt h2').textContent=o.titolo;
   let h='';s.c.forEach((c,k)=>{if(c.first)h+=(k?'</p>':'')+(c.l==='Per te'?'<p class="te">':'<p>')+(c.l?`<b>${c.l}</b> `:'');h+=c.t.split(' ').map(w=>`<i>${esc(w)}</i>`).join(' ')+' '});
-  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?loghi(o)+`<span>${esc(biasTesto(o))}</span>`:'';$('txt').scrollTop=0;
+  $('words').innerHTML=h+'</p>';$('src').innerHTML=o.fonti?(o.accordo?`<span class="linea">${esc(o.accordo.linea)}</span>`:loghi(o)+`<span>${esc(biasTesto(o))}</span>`):'';$('txt').scrollTop=0;
   words=[...$('words').querySelectorAll('i')];let n=0;words.forEach(w=>{w.at=n/s.len;n+=w.textContent.length+1});
   if(fili[o.filo]&&o.guardare){fili[o.filo]=segui(o);save()}
   const x=$('txt');x.style.setProperty('--d',dir);x.classList.remove('in');void x.offsetWidth;x.classList.add('in');
@@ -178,7 +178,7 @@ function finish(){
   const L=mine.length?mine:S.filter(o=>o.guardare.data).map(o=>({nome:o.nome,testo:o.guardare.testo,data:o.guardare.data})).sort(by).slice(0,3);
   $('th').textContent=mine.length?'I tuoi fili, in ordine di data':L.length?'Le prossime date':'';
   $('threads').innerHTML=L.map(x=>`<li><b>${esc(x.nome)}, ${x.data?giorno(x.data):'data da definire'}</b>${esc(x.testo)}</li>`).join('');
-  $('extra').innerHTML=gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti);$('arch').hidden=INDICE.length<2;$('fin').scrollTop=0;
+  $('extra').innerHTML=resto();$('arch').hidden=INDICE.length<2;$('fin').scrollTop=0;
 }
 function go(d){
   if(mode!=='play')return;buzz();
@@ -197,12 +197,14 @@ function panel(title,html,send){
 }
 function shut(){if(!sheet)return;sheet=false;$('shade').hidden=true;back?.focus?.({preventScroll:true});ui();sync();if(mode==='cover')lascia()}
 const blocco=(t,x)=>x&&x.length?`<h3>${t}</h3>`+[].concat(x).map(p=>`<p>${esc(p)}</p>`).join(''):'';
+/* Certo, conteso, manca: al posto dell'orientamento, su che cosa le fonti concordano e su che cosa no. Campo facoltativo "accordo" */
+const accordo=a=>`<div class="acc"><p class="certo"><b>Certo</b>${esc(a.certo)}</p>${(a.conteso||[]).map(c=>`<div class="conteso"><p><b>Conteso</b>${esc(c.tema)}</p><dl>${c.versioni.map(v=>`<div><dt>${esc(v.chi)}</dt><dd>${esc(v.dice)}</dd></div>`).join('')}</dl></div>`).join('')}${a.manca?`<p class="manca"><b>Manca</b>${esc(a.manca)}</p>`:''}</div>`;
 /* Analisi completa: vale per storie, altre notizie e approfondimenti. I campi assenti non compaiono */
 function analisi(o,intera){
-  aperta=o;buzz();const B=E.blindspot?.filo===o.filo?E.blindspot.testo:'';
-  panel(o.titolo,(o.stato?`<p class="tag">${esc(o.stato)}</p>`:'')+(intera?blocco('Cosa è successo',o.fatto):'')+blocco('Cosa è cambiato',o.cambiato)
+  aperta=o;buzz();const B=E.blindspot?.filo===o.filo&&!o.accordo?E.blindspot.testo:'';
+  panel(o.titolo,(o.stato?`<p class="tag">${esc(o.stato)}</p>`:'')+(intera?blocco('Cosa è successo',o.fatto):'')+(o.accordo?accordo(o.accordo):'')+blocco('Cosa è cambiato',o.cambiato)
    +blocco('Perché conta',[o.conta,o.analisi].filter(Boolean))
-   +(o.sappiamo?`<div class="know"><p><b>Sappiamo</b>${esc(o.sappiamo)}</p><p><b>Non sappiamo</b>${esc(o.non_sappiamo)}</p></div>`:'')
+   +(o.sappiamo&&!o.accordo?`<div class="know"><p><b>Sappiamo</b>${esc(o.sappiamo)}</p><p><b>Non sappiamo</b>${esc(o.non_sappiamo)}</p></div>`:'')
    +blocco('Limiti',o.limiti)
    +(o.numeri?.length?`<h3>I numeri</h3><ul class="num">${o.numeri.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
    +blocco('Il contesto',o.dettagli)
@@ -210,10 +212,13 @@ function analisi(o,intera){
    +ordinate(o).filter(x=>/^https?:\/\//.test(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${logo(x)}<span class="nome">${esc(x.nome)}</span>${x.orientamento?`<small>${esc(x.orientamento)}</small>`:''}</a>`).join(''),true);
 }
 function open(){const o=D[i]?.o;if(mode==='play'&&!sheet&&o.filo)analisi(o)}
-const tutte=()=>[...S,...(E.altre||[]),...(E.approfondimenti||[])];
+/* stesso tema vicino: i temi seguono l'ordine in cui compaiono, quindi la notizia piu' importante resta prima */
+const perTema=L=>{const T=[...new Set(L.map(o=>o.tema))];return[...L].sort((a,b)=>T.indexOf(a.tema)-T.indexOf(b.tema))};
+const tutte=()=>[...S,...perTema([...(E.altre||[]),...(E.approfondimenti||[])])];
+const resto=()=>{const L=tutte().slice(S.length);return L.every(o=>o.tema)?[...new Set(L.map(o=>o.tema))].map(x=>gruppo(x,L.filter(o=>o.tema===x))).join(''):gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti)};
 const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
-const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti));
+const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+resto());
 const scegli=e=>{const id=e.target.closest('[data-filo]')?.dataset.filo;if(id){analisi(tutte().find(o=>o.filo===id),true);return true}};
 const archivio=()=>panel('Edizioni passate',INDICE.map(q=>`<button class="ed" data-ed="${esc(q)}">${esc(lunga(q))}</button>`).join(''));
 const metodo=()=>panel('Come lavoriamo','<p>Una storia entra se ha un impatto concreto, è una novità reale e può cambiare qualcosa per chi legge.</p><p>Ogni fonte porta all\'articolo consultato, con il suo orientamento quando è noto: sinistra, neutrale, destra o fonte primaria. La barra conta solo le fonti consultate, senza percentuali.</p><p>Il «Punto cieco del giorno» è la storia con la copertura più sbilanciata.</p><p>Quello che non si sa è scritto in «Non sappiamo».</p><p>Le grafiche con la scritta «Schema» spiegano un fatto, non sono mappe né misure.</p>');
@@ -238,7 +243,7 @@ T.onclick=()=>{if(turned){turned=false;return}if(mode==='play'){buzz();home()}el
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
 $('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=scegli;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
-$('more').onclick=open;$('src').onclick=()=>{open();$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
+$('more').onclick=open;$('src').onclick=()=>{open();if(!D[i]?.o.accordo)$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
   if(a&&inTg){e.preventDefault();tg.openLink(a.href)}
   if(q){shut();boot(q)}else scegli(e)};
@@ -299,7 +304,7 @@ async function boot(q,filo){
     if(!e)throw Error('nessuna edizione valida');
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
-    S=[...e.storie].sort((a,b)=>mine(a)-mine(b));E=e;
+    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;
     /* senza grafica propria il motore prova a ricavarla dal testo, altrimenti mostra il nome in grande */
     tutte().forEach((o,n)=>o.grafica??={...(Grafiche.leggi(o)||{tipo:'titolo',nome:o.nome}),fondo:['nero','giallo','carta'][n%3],descrizione:o.titolo});home();
     const at=tutte().findIndex(o=>o.filo===filo);if(at>=0){pick('calma');start(at)}
