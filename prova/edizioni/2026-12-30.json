@@ -1,0 +1,1041 @@
+{
+ "data": "2026-12-30",
+ "apertura": {
+  "titolo": "Cuba divide gli alleati, manovra è legge",
+  "frasi": [
+   "Sono le due cose da sapere subito.",
+   "Poi: scambio di prigionieri, Spagna, gas russo e scadenza TIM."
+  ]
+ },
+ "da_raccontare": [
+  "Francia e Regno Unito non hanno sostenuto il raid statunitense a Cuba e il Consiglio di sicurezza non ha deciso nulla.",
+  "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani, prima della pausa di Capodanno.",
+  "La manovra 2027 è legge con 107 sì al Senato e nuove regole dal 1 gennaio."
+ ],
+ "storie": [
+  {
+   "filo": "cuba",
+   "nome": "Cuba",
+   "titolo": "Cuba, alleati divisi dopo il raid statunitense",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "eccezione",
+   "cambiato": "Il Consiglio di sicurezza non ha preso decisioni. Nella notte Trump ha difeso il raid davanti ad alleati latinoamericani.",
+   "fatto": [
+    "Il Consiglio di sicurezza ha chiuso la riunione del 29 dicembre senza decisioni.",
+    "Francia e Regno Unito non hanno sostenuto l'azione statunitense.",
+    "Nella notte Trump ha promesso una Cuba libera."
+   ],
+   "conta": "La frattura tra alleati rende più difficile chiudere la crisi.",
+   "analisi": "Washington sostiene che il bersaglio serviva a un programma di droni. Cuba nega di avere armi offensive. Reuters riferisce che le agenzie statunitensi seguivano il programma, ma non vedevano una capacità di attacco contro gli Stati Uniti. La tecnologia sarebbe vecchia. Intanto Putin ha chiamato Díaz-Canel per esprimere solidarietà. Argentina, Colombia, El Salvador e Trinidad e Tobago hanno sostenuto il raid. Cile e Honduras non hanno preso posizione. Il segnale decisivo è un nuovo attacco o un canale di colloqui confermato da entrambe le parti.",
+   "numeri": [
+    "1 ferito a L'Avana secondo il presidente cubano Díaz-Canel",
+    "90 miglia, circa 150 chilometri, tra Cuba e Florida secondo Reuters",
+    "Riunione del Consiglio di sicurezza il 29 dicembre, senza decisioni"
+   ],
+   "verifica": "3 origini aperte. Raid e frattura confermati. Capacità cubana di attacco non confermata",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "USA Today",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/29/cuba-us-strikes-trump-updates--live/93403082007/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "1",
+    "testo": "ferito a L'Avana",
+    "descrizione": "Il numero 1: ferito a L'Avana",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il Consiglio di sicurezza ha chiuso la riunione di emergenza del 29 dicembre senza decisioni.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "per_te": [
+    "Contano voli e restrizioni, ancora in movimento."
+   ],
+   "guardare": {
+    "testo": "Un nuovo attacco statunitense o colloqui confermati da Washington e L'Avana.",
+    "data": null
+   },
+   "dettagli": [
+    "Washington sostiene che il bersaglio serviva a un programma di droni. Cuba nega di avere armi offensive. Reuters riferisce che le agenzie statunitensi seguivano il programma, ma non vedevano una capacità di attacco contro gli Stati Uniti.",
+    "La tecnologia sarebbe vecchia. Intanto Putin ha chiamato Díaz-Canel per esprimere solidarietà. Argentina, Colombia, El Salvador e Trinidad e Tobago hanno sostenuto il raid. Cile e Honduras non hanno preso posizione. Il segnale decisivo è un nuovo attacco o un canale di colloqui confermato da entrambe le parti."
+   ]
+  },
+  {
+   "filo": "ucraina-missili",
+   "nome": "Ucraina",
+   "titolo": "Ucraina e Russia scambiano 700 prigionieri",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "oggi",
+   "cambiato": "Oggi e domani torna a casa l'ultima parte dei prigionieri dell'accordo di Abu Dhabi.",
+   "fatto": [
+    "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani, 30 e 31 dicembre.",
+    "Gli elenchi sono concordati secondo i negoziatori delle due parti.",
+    "Il 29 dicembre attacchi russi su Zaporizhzhia hanno ucciso almeno 3 persone secondo le autorità regionali."
+   ],
+   "conta": "Lo scambio chiude l'accordo di dicembre e precede la pausa di Capodanno.",
+   "analisi": "Lo scambio è l'ultima parte di un'operazione da circa 3.400 prigionieri concordata a Abu Dhabi a novembre. A metà dicembre erano tornati circa 2.000 prigionieri in due giorni. Dall'invasione di febbraio 2022 oltre 18.000 persone sono tornate dalla prigionia, militari e civili inclusi, secondo cifre ufficiali delle due parti. La pausa di Capodanno dura 48 ore. Le date vanno lette con i fusi: la sera del 30 in Italia è già notte a Mosca. Resta il rischio di un attacco missilistico annunciato da Kiev.",
+   "numeri": [
+    "700 prigionieri per parte il 30 e 31 dicembre, totale 1.400",
+    "Circa 3.400 prigionieri nell'operazione di dicembre",
+    "Circa 2.000 già scambiati a metà dicembre",
+    "Oltre 18.000 tornati dalla prigionia da febbraio 2022, militari e civili",
+    "Almeno 3 morti a Zaporizhzhia il 29 dicembre secondo le autorità regionali",
+    "Pausa di Capodanno di 48 ore"
+   ],
+   "verifica": "3 origini aperte. Scambio confermato dalle due parti. Bilancio di Zaporizhzhia da autorità regionali",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Military.com",
+     "url": "https://www.military.com/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "Corriere delle Alpi",
+     "url": "https://www.corrierealpi.it/italia/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana-ghdk8qjy",
+     "orientamento": null,
+     "origine": "ANSA"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "700",
+    "testo": "prigionieri per parte",
+    "descrizione": "Il numero 700: prigionieri per parte",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani, 30 e 31 dicembre.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "per_te": [
+    "Per le famiglie coinvolte conta il ritorno prima di Capodanno. Per l'Europa conta se la pausa regge."
+   ],
+   "guardare": {
+    "testo": "La conferma dei numeri effettivi dello scambio e il rispetto della pausa.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "Lo scambio è l'ultima parte di un'operazione da circa 3.400 prigionieri concordata a Abu Dhabi a novembre. A metà dicembre erano tornati circa 2.000 prigionieri in due giorni. Dall'invasione di febbraio 2022 oltre 18.000 persone sono tornate dalla prigionia, militari e civili inclusi, secondo cifre ufficiali delle due parti.",
+    "La pausa di Capodanno dura 48 ore. Le date vanno lette con i fusi: la sera del 30 in Italia è già notte a Mosca. Resta il rischio di un attacco missilistico annunciato da Kiev."
+   ]
+  },
+  {
+   "filo": "manovra",
+   "nome": "Manovra",
+   "titolo": "Manovra 2027 è legge con 107 sì al Senato",
+   "stato": "Aggiornamento",
+   "tema": "Italia",
+   "mattina": "deciso",
+   "cambiato": "Il voto finale del Senato chiude la manovra senza modifiche.",
+   "fatto": [
+    "Il Senato ha approvato la manovra 2027 in via definitiva il 29 dicembre con 107 sì e 60 no.",
+    "Prima il governo aveva ottenuto la fiducia con 112 sì e 66 no.",
+    "Il testo è quello della Camera del 22 dicembre. Restano firma e pubblicazione in Gazzetta Ufficiale."
+   ],
+   "conta": "Dal 1 gennaio valgono nuove regole su tasse, pensioni e imprese.",
+   "analisi": "La fiducia ha blindato il testo e impedito modifiche al Senato. Così la legge chiude entro il 31 dicembre e non torna alla Camera. Le misure valgono circa 26 miliardi di euro secondo le cronache del voto. Per chi legge contano tre cose. L'aliquota al 33 per cento arriva a redditi fino a 55.000 euro, solo nel 2027. Quota 64 apre pensioni anticipate nel 2027. La soglia del regime forfettario sale a 100.000 euro di ricavi. L'esenzione dall'imposta sul valore aggiunto resta a 85.000 euro.",
+   "numeri": [
+    "107 sì e 60 no al voto finale del Senato il 29 dicembre",
+    "112 sì e 66 no alla fiducia",
+    "Circa 26 miliardi di euro il valore della manovra secondo le cronache",
+    "Aliquota 33 per cento fino a 55.000 euro, solo nel 2027",
+    "Regime forfettario fino a 100.000 euro di ricavi",
+    "Esenzione imposta sul valore aggiunto a 85.000 euro"
+   ],
+   "verifica": "3 origini aperte. Voti confermati. Pubblicazione in Gazzetta Ufficiale da seguire",
+   "fonti": [
+    {
+     "nome": "Corriere delle Alpi",
+     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
+     "orientamento": null,
+     "origine": "ANSA"
+    },
+    {
+     "nome": "Il Centro Tirreno",
+     "url": "https://ilcentrotirreno.it/sito/politica/297665-manovra-via-libera-definitivo-dal-senato-107-si-e-60-contrari.html",
+     "orientamento": null,
+     "origine": "Adnkronos"
+    },
+    {
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "107",
+    "testo": "sì al Senato",
+    "descrizione": "Il numero 107: sì al Senato"
+   },
+   "sappiamo": "Il Senato ha approvato la manovra 2027 in via definitiva il 29 dicembre con 107 sì e 60 no.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "per_te": [
+    "Controlla busta paga, pensione e regime fiscale con le decorrenze del testo pubblicato."
+   ],
+   "guardare": {
+    "testo": "La pubblicazione in Gazzetta Ufficiale entro il 31 dicembre.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "La fiducia ha blindato il testo e impedito modifiche al Senato. Così la legge chiude entro il 31 dicembre e non torna alla Camera. Le misure valgono circa 26 miliardi di euro secondo le cronache del voto.",
+    "Per chi legge contano tre cose. L'aliquota al 33 per cento arriva a redditi fino a 55.000 euro, solo nel 2027. Quota 64 apre pensioni anticipate nel 2027. La soglia del regime forfettario sale a 100.000 euro di ricavi. L'esenzione dall'imposta sul valore aggiunto resta a 85.000 euro."
+   ]
+  },
+  {
+   "filo": "spagna",
+   "nome": "Spagna",
+   "titolo": "Spagna, il re propone Feijóo premier",
+   "stato": "Nuovo",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "Il re ha scelto il candidato. Ora serve il voto del Congresso.",
+   "fatto": [
+    "Il re Felipe VI ha proposto il 29 dicembre Alberto Núñez Feijóo come candidato premier.",
+    "Vox e Unione del popolo navarrese hanno promesso il voto a favore.",
+    "Il voto di investitura è fissato il 12 e 13 gennaio secondo le cronache spagnole."
+   ],
+   "conta": "La Spagna ha i numeri per un governo di destra, senza ancora un accordo completo.",
+   "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi. È un perimetro diverso, non un altro risultato. Vox ha promesso l'investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione. Se Vox entrasse, sarebbe la prima volta al governo nazionale dalla fine della dittatura di Franco secondo Reuters.",
+   "numeri": [
+    "186 seggi promessi su 350",
+    "176 seggi per la maggioranza assoluta",
+    "Partito popolare 132 seggi, Vox 52, Unione del popolo navarrese 2",
+    "Investitura il 12 e 13 gennaio 2027"
+   ],
+   "verifica": "3 fonti aperte e conto dei seggi spiegato. Accordo di governo non ancora chiuso",
+   "fonti": [
+    {
+     "nome": "WTBX",
+     "url": "https://wtbx.com/2026/12/29/spanish-king-nominates-conservative-feijoo-for-premiership-bid-2/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Demócrata",
+     "url": "https://www.democrata.es/en/politics/extension-felipe-vi-proposes-feijoo-as-a-candidate-for-investiture-after-the-round-of-consultations/",
+     "orientamento": null
+    },
+    {
+     "nome": "El Constitucional",
+     "url": "https://www.elconstitucional.es/en/national/king-felipe-vi-designates-feijoo-as-candidate-for-the-presidency-of-the-government-with-the-absolute-majority-guaranteed-thanks-to-vox-and-upn_13008_102.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "186",
+    "testo": "voti promessi su 350",
+    "descrizione": "Il numero 186: voti promessi su 350"
+   },
+   "sappiamo": "Il re Felipe VI ha proposto il 29 dicembre Alberto Núñez Feijóo come candidato premier.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "per_te": [
+    "Per imprese e mercati conta se Vox entra nel governo o sostiene da fuori."
+   ],
+   "guardare": {
+    "testo": "L'accordo con Vox su governo o appoggio esterno.",
+    "data": "2027-01-13"
+   },
+   "dettagli": [
+    "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi.",
+    "È un perimetro diverso, non un altro risultato. Vox ha promesso l'investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione. Se Vox entrasse, sarebbe la prima volta al governo nazionale dalla fine della dittatura di Franco secondo Reuters."
+   ]
+  },
+  {
+   "filo": "gnl-russo",
+   "nome": "Gas russo",
+   "titolo": "Dal 1 gennaio stop al gas liquefatto russo",
+   "stato": "Aggiornamento",
+   "tema": "Economia",
+   "mattina": "spiega",
+   "cambiato": "Scade l'esenzione per i contratti lunghi di gas liquefatto russo.",
+   "fatto": [
+    "Dal 1 gennaio 2027 l'Unione europea vieta il gas naturale liquefatto russo anche con contratti lunghi.",
+    "I contratti brevi sono già vietati dal 25 aprile 2026.",
+    "Il gas via gasdotto con contratti lunghi può continuare fino al 30 settembre 2027."
+   ],
+   "conta": "L'Europa chiude la via regolare del gas russo via nave. Resta quella via tubo.",
+   "analisi": "Il divieto viene dal regolamento europeo 2026/261 e riguarda contratti firmati prima del 17 giugno 2025. A novembre le importazioni europee di gas liquefatto russo sono salite dell'84 per cento rispetto a ottobre, per circa 1,2 miliardi di euro. La quota russa delle importazioni europee di gas era il 13 per cento nel 2026 e potrebbe scendere a circa il 6 per cento dopo il divieto, secondo calcoli Reuters. Prima del 2022 era oltre il 40 per cento. La Russia dice che devierà le forniture altrove.",
+   "numeri": [
+    "Stop ai contratti lunghi dal 1 gennaio 2027",
+    "Contratti brevi vietati dal 25 aprile 2026",
+    "Gas via tubo fino al 30 settembre 2027 con contratti lunghi",
+    "Novembre più 84 per cento su ottobre, circa 1,2 miliardi di euro",
+    "Quota russa 13 per cento nel 2026, circa 6 per cento atteso dopo, oltre 40 per cento prima del 2022"
+   ],
+   "verifica": "2 origini aperte. Date del divieto confermate. Effetti sui volumi da verificare",
+   "fonti": [
+    {
+     "nome": "Baltic Wind",
+     "url": "https://balticwind.eu/eu-closes-last-route-for-russian-lng-on-1-january-as-long-term-contracts-lose-exemption/",
+     "orientamento": null
+    },
+    {
+     "nome": "Euronext",
+     "url": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Il Politico Web",
+     "url": "https://www.ilpoliticoweb.it/stop-gnl-russo-ue-1-gennaio-2027-bollette/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "1",
+    "testo": "gennaio, stop contratti lunghi",
+    "descrizione": "Il numero 1: gennaio, stop contratti lunghi"
+   },
+   "sappiamo": "Dal 1 gennaio 2027 l'Unione europea vieta il gas naturale liquefatto russo anche con contratti lunghi.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "per_te": [
+    "Per bollette e imprese conta quanto gas arriva da altre rotte a gennaio."
+   ],
+   "guardare": {
+    "testo": "Le prime navi deviate e i dati di dicembre sulle importazioni.",
+    "data": "2027-01-31"
+   },
+   "dettagli": [
+    "Il divieto viene dal regolamento europeo 2026/261 e riguarda contratti firmati prima del 17 giugno 2025. A novembre le importazioni europee di gas liquefatto russo sono salite dell'84 per cento rispetto a ottobre, per circa 1,2 miliardi di euro. La quota russa delle importazioni europee di gas era il 13 per cento nel 2026 e potrebbe scendere a circa il 6 per cento dopo il divieto, secondo calcoli Reuters.",
+    "Prima del 2022 era oltre il 40 per cento. La Russia dice che devierà le forniture altrove."
+   ]
+  },
+  {
+   "filo": "tim-gigafactory",
+   "nome": "TIM",
+   "titolo": "TIM, oggi scade la gara per la gigafactory",
+   "stato": "Da verificare",
+   "tema": "Tecnologia",
+   "mattina": "oggi",
+   "cambiato": "La scadenza è oggi alle 17. La rinuncia italiana non è confermata ufficialmente.",
+   "fatto": [
+    "Secondo Reuters, TIM non ha riunito il consiglio del 29 dicembre sulla candidatura italiana.",
+    "Teleborsa riferisce rumours di rinuncia del consorzio guidato da TIM e Poste Italiane.",
+    "La scadenza per i grandi impianti è oggi 30 dicembre alle 17, ora di Lussemburgo e dell'Italia."
+   ],
+   "conta": "Se l'Italia non presenta la proposta, perde la gara per i grandi impianti.",
+   "analisi": "Il bando europeo prevede sette gigafactory in almeno sette Paesi e oltre 30 miliardi di investimenti attesi. Almeno 20 miliardi dovrebbero venire dai privati. Il sostegno europeo arriva a 1 miliardo per i grandi impianti e a 500 milioni per i medi. Per i medi la scadenza è il 4 febbraio 2027. Websim cita Reuters e Il Sole 24 Ore su dubbi di sostenibilità economica. TIM, Poste e governo non hanno confermato la rinuncia nelle fonti aperte. Il segnale è una proposta presentata entro le 17 o una comunicazione ufficiale.",
+   "numeri": [
+    "Scadenza grandi impianti oggi 30 dicembre alle 17",
+    "Sette gigafactory in almeno sette Paesi europei",
+    "Oltre 30 miliardi di investimenti attesi, almeno 20 miliardi privati",
+    "Sostegno europeo fino a 1 miliardo per i grandi impianti",
+    "Scadenza impianti medi 4 febbraio 2027, sostegno fino a 500 milioni"
+   ],
+   "verifica": "3 origini aperte, nessuna conferma ufficiale. Rinuncia riferita da fonti anonime e rumours",
+   "fonti": [
+    {
+     "nome": "Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/timposte-rumours-verso-dietrofront-nella-corsa-per-gigafactory-europea-51_2026-12-29_TLB.html",
+     "orientamento": null,
+     "origine": "Teleborsa"
+    },
+    {
+     "nome": "Websim",
+     "url": "https://www.websim.it/azioni/blue-chip/tim-italia-verso-la-rinuncia-alla-gara-ue-per-la-gigafactory-ai/",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Cronache di Borsa",
+     "url": "https://cronachediborsa.com/articoli/tim-gigafactory-ia-candidatura-italia-scadenza-ue/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "17",
+    "testo": "oggi, scadenza proposte",
+    "descrizione": "Il numero 17: oggi, scadenza proposte"
+   },
+   "sappiamo": "Secondo Reuters, TIM non ha riunito il consiglio del 29 dicembre sulla candidatura italiana.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "per_te": [
+    "Per il settore italiano conta se resta la via degli impianti medi a febbraio."
+   ],
+   "guardare": {
+    "testo": "Proposta presentata entro le 17 o comunicazione ufficiale di rinuncia.",
+    "data": "2026-12-30"
+   },
+   "dettagli": [
+    "Il bando europeo prevede sette gigafactory in almeno sette Paesi e oltre 30 miliardi di investimenti attesi. Almeno 20 miliardi dovrebbero venire dai privati. Il sostegno europeo arriva a 1 miliardo per i grandi impianti e a 500 milioni per i medi.",
+    "Per i medi la scadenza è il 4 febbraio 2027. Websim cita Reuters e Il Sole 24 Ore su dubbi di sostenibilità economica. TIM, Poste e governo non hanno confermato la rinuncia nelle fonti aperte. Il segnale è una proposta presentata entro le 17 o una comunicazione ufficiale."
+   ]
+  }
+ ],
+ "altre": [
+  {
+   "filo": "decreto-ucraina",
+   "nome": "Decreto Kiev",
+   "titolo": "Decreto Ucraina approvato, nuove armi rinviate",
+   "stato": "Nuovo",
+   "tema": "Italia",
+   "mattina": "deciso",
+   "cambiato": "Il Consiglio dei ministri ha rinnovato l'autorizzazione per il 2027.",
+   "fatto": [
+    "Il Consiglio dei ministri ha approvato il 29 dicembre il decreto per cedere mezzi e materiali all'Ucraina nel 2027.",
+    "Secondo Matteo Salvini, Giorgia Meloni si è impegnata a non autorizzare nuove armi fino alla fine della legislatura.",
+    "L'impegno è politico e non sta nel testo secondo le cronache aperte."
+   ],
+   "conta": "L'Italia resta nel sostegno a Kiev, ma rimanda le nuove forniture.",
+   "analisi": "Il decreto è una cornice giuridica, non un pacchetto di armi. Autorizza aiuti civili e militari nel 2027, con priorità a logistica, sanità, uso civile e difesa da attacchi aerei, missili, droni e attacchi informatici. Reuters conta 13 pacchetti inviati finora, con contenuti riservati. Un sondaggio Demopolis di dicembre dà il 56 per cento degli italiani contro le forniture di armi e il 40 per cento a favore. Il Parlamento avrà sessanta giorni per convertire il decreto.",
+   "numeri": [
+    "13 pacchetti militari e civili inviati finora secondo Reuters",
+    "56 per cento contro le forniture e 40 per cento a favore, sondaggio Demopolis di dicembre",
+    "Sessanta giorni per la conversione in Parlamento"
+   ],
+   "verifica": "2 origini aperte. Impegno politico riferito da Salvini, non nel testo",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ANSA Latina",
+     "url": "https://www.ansalatina.com/amp/americalatina/noticia/politica/2026/12/29/acuerdo-meloni-salvini-luz-verde-para-el-decreto-de-kiev_6aaac1df-4553-40a1-afa7-f7c2829efabf.html",
+     "orientamento": null,
+     "origine": "ANSA"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "13",
+    "testo": "pacchetti inviati finora",
+    "descrizione": "Il numero 13: pacchetti inviati finora",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il Consiglio dei ministri ha approvato il 29 dicembre il decreto per cedere mezzi e materiali all'Ucraina nel 2027.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "grecia-social",
+   "nome": "Grecia",
+   "titolo": "Grecia, social vietati sotto i 15 anni",
+   "stato": "Nuovo",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "La legge di ottobre si applica dal 1 gennaio.",
+   "fatto": [
+    "Dal 1 gennaio 2027 in Grecia niente account sui principali social sotto i 15 anni.",
+    "Kyriakos Mitsotakis ha annunciato l'applicazione della legge approvata a ottobre.",
+    "Meta e TikTok si sono impegnate a disattivare account esistenti secondo AFP."
+   ],
+   "conta": "La verifica dell'età diventa il punto vero della legge.",
+   "analisi": "Le piattaforme citate sono Facebook, Instagram, TikTok, LinkedIn, servizi social di YouTube e Snapchat. Il ministro Dimitris Papastergiou parla di multe fino al 6 per cento del fatturato mondiale. Il primo aggiornamento è atteso il 15 gennaio, poi ogni due settimane secondo AFP. La data di completamento delle disattivazioni va confermata dal ministero o dalle piattaforme. Senza un metodo di verifica credibile, il divieto rischia di restare sulla carta.",
+   "numeri": [
+    "Soglia di 15 anni dal 1 gennaio 2027",
+    "Multe fino al 6 per cento del fatturato mondiale secondo il ministro",
+    "Primo aggiornamento il 15 gennaio secondo AFP"
+   ],
+   "verifica": "2 origini aperte. Date di disattivazione da confermare",
+   "fonti": [
+    {
+     "nome": "Athens News",
+     "url": "https://www.athensnews.net/news/279532238/greece-to-enforce-social-media-ban-for-children-from-january-1",
+     "orientamento": null,
+     "origine": "AFP"
+    },
+    {
+     "nome": "Greek City Times",
+     "url": "https://greekcitytimes.gr/greek-news/greece-social-media-ban-under-15s-1-january/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "15",
+    "testo": "anni, soglia minima",
+    "descrizione": "Il numero 15: anni, soglia minima"
+   },
+   "sappiamo": "Dal 1 gennaio 2027 in Grecia niente account sui principali social sotto i 15 anni.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "finlandia-russia",
+   "nome": "Polonia",
+   "titolo": "Polonia e Finlandia, due risposte russe",
+   "stato": "Aggiornamento",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "Varsavia conferma il drone russo. Mosca ammette il missile in Finlandia.",
+   "fatto": [
+    "Donald Tusk ha detto il 29 dicembre che il drone caduto in Polonia il 26 dicembre era russo.",
+    "A Nuijamaa la parte russa ha riconosciuto il missile Kh-101 caduto in Finlandia il 23 dicembre.",
+    "La Russia ha espresso rammarico e parlato di guasto tecnico."
+   ],
+   "conta": "Mosca ammette con la Finlandia e nega con la Polonia.",
+   "analisi": "Tusk dice che la negazione russa è un tentativo di dividere la NATO e che manderà le prove al Cremlino. In Polonia edifici sono stati danneggiati e nessuno è rimasto ferito secondo le cronache aperte. Il modello del drone va attribuito ai procuratori polacchi finché non arriva una fonte primaria. La prossima riunione di frontiera finlandese e russa è attesa nella prima metà di gennaio. Il segnale è la risposta russa alle prove polacche.",
+   "numeri": [
+    "Drone caduto in Polonia il 26 dicembre",
+    "Missile caduto in Finlandia il 23 dicembre",
+    "Riunione di frontiera a Nuijamaa il 29 dicembre"
+   ],
+   "verifica": "4 fonti aperte, origini diverse. Modello del drone attribuito ai procuratori",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reflect",
+     "url": "https://en.reflect.ee/article/russia-expresses-regret-over-missile-airspace-violation-at-finnish-border-talks-b1e173",
+     "orientamento": null,
+     "origine": "ERR"
+    },
+    {
+     "nome": "CDS News",
+     "url": "https://cdsnews.com/article/tusk-rejects-putin-s-denial-says-polish-drone-was-russian-664761/",
+     "orientamento": null,
+     "origine": "Notes from Poland"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "2",
+    "testo": "confini violati a dicembre",
+    "descrizione": "Il numero 2: confini violati a dicembre",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Donald Tusk ha detto il 29 dicembre che il drone caduto in Polonia il 26 dicembre era russo.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "iran-nucleare",
+   "nome": "Iran",
+   "titolo": "Iran: niente colloqui senza fine di sanzioni",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "spiega",
+   "cambiato": "Teheran ha posto condizioni e Hormuz resta pericoloso.",
+   "fatto": [
+    "L'Iran dice che non negozia senza fine di sanzioni, blocco navale statunitense e guerra su tutti i fronti.",
+    "Una nave gas qatariota è stata colpita il 28 dicembre vicino a Hormuz, equipaggio illeso secondo la compagnia.",
+    "Non c'è attribuzione ufficiale degli attacchi alle navi."
+   ],
+   "conta": "La trattativa si ferma prima di cominciare, mentre le rotte restano a rischio.",
+   "analisi": "Le condizioni iraniane sono sette secondo un funzionario citato dalla televisione di Stato via Reuters. Il blocco navale è stato imposto ad aprile, tolto a giugno e reimposto a luglio secondo Reuters. A Hormuz i transiti dal 24 al 26 dicembre erano circa 35 al giorno, contro una base storica di circa 138 secondo i dati citati da gCaptain. Sono finestre diverse e vanno tenute separate. Il segnale è una risposta di Washington o nuovi incidenti confermati.",
+   "numeri": [
+    "7 condizioni iraniane secondo Reuters",
+    "Circa 35 transiti al giorno dal 24 al 26 dicembre a Hormuz",
+    "Base storica circa 138 transiti al giorno a Hormuz"
+   ],
+   "verifica": "3 origini aperte. Attribuzione degli attacchi ignota",
+   "fonti": [
+    {
+     "nome": "TBS News",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended-1645896",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "gCaptain",
+     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "35",
+    "testo": "transiti al giorno a Hormuz",
+    "descrizione": "Il numero 35: transiti al giorno a Hormuz",
+    "tono": "sobrio"
+   },
+   "sappiamo": "L'Iran dice che non negozia senza fine di sanzioni, blocco navale statunitense e guerra su tutti i fronti.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "gaza",
+   "nome": "Gaza",
+   "titolo": "Gaza: 75.000 morti registrati dall'ottobre 2023",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "spiega",
+   "cambiato": "Il ministero della Salute di Gaza ha aggiornato il totale registrato.",
+   "fatto": [
+    "Il ministero della Salute di Gaza ha annunciato 75.000 morti palestinesi registrati dal 7 ottobre 2023.",
+    "Il conteggio esclude morti per freddo, malnutrizione, malattia e crolli secondo il ministero.",
+    "Il mandato dei caschi blu in Libano scade il 31 dicembre, con ritiro lungo il 2027."
+   ],
+   "conta": "Il totale dice la scala della guerra. Il metodo del conteggio va detto.",
+   "analisi": "Il totale copre morti direttamente legati a operazioni militari secondo il ministero, via AFP. Non distingue civili e combattenti. Israele dice di colpire chi ricostruisce capacità militari e viola le tregue. In Libano circa 7.500 caschi blu restano durante il ritiro autorizzato. La decisione sul sostegno futuro è attesa entro il 31 marzo 2027. Non è vero che i caschi blu se ne vanno domani. Il segnale è un nuovo bilancio con data e perimetro chiari.",
+   "numeri": [
+    "75.000 morti registrati dal 7 ottobre 2023 secondo il ministero di Gaza",
+    "Circa 7.500 caschi blu in Libano durante il ritiro",
+    "Decisione sul sostegno futuro entro il 31 marzo 2027"
+   ],
+   "verifica": "3 origini aperte. Bilancio di una parte, perimetro dichiarato",
+   "fonti": [
+    {
+     "nome": "TBS News",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/gaza-war-death-toll-reaches-75000-health-ministry-1645796",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169034",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "75.000",
+    "testo": "morti registrati dal 2023",
+    "descrizione": "Il numero 75.000: morti registrati dal 2023",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il ministero della Salute di Gaza ha annunciato 75.000 morti palestinesi registrati dal 7 ottobre 2023.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "serbia",
+   "nome": "Serbia",
+   "titolo": "Serbia, Saičić vince con affluenza bassa",
+   "stato": "Aggiornamento",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "Risultati preliminari e nuovo premier in arrivo.",
+   "fatto": [
+    "Radomir Saičić ha vinto le presidenziali del 27 dicembre secondo risultati preliminari.",
+    "Dejan Šoškić, premier designato, non esclude investigatori russi sull'esplosione di Baric.",
+    "Šoškić si è detto contrario a ulteriori forniture militari serbe all'Ucraina."
+   ],
+   "conta": "La Serbia cambia guida e guarda anche a Mosca.",
+   "analisi": "Saičić è all'84,75 per cento preliminare su 98,64 per cento di 8.307 seggi, con affluenza circa 33 per cento secondo SeeNews. È un totale preliminare, non finale. L'esplosione di Baric ha fatto 20 morti e oltre 1.700 feriti secondo Reuters e SeeNews. Šoškić ha 59 anni, è stato nominato il 23 dicembre e l'insediamento è atteso entro metà gennaio. Il segnale è la formazione del governo e la reazione europea.",
+   "numeri": [
+    "84,75 per cento preliminare per Saičić",
+    "98,64 per cento di 8.307 seggi conteggiati",
+    "Affluenza circa 33 per cento",
+    "20 morti e oltre 1.700 feriti a Baric secondo Reuters e SeeNews",
+    "59 anni, età di Dejan Šoškić"
+   ],
+   "verifica": "2 origini aperte. Risultati preliminari, non finali",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "SeeNews",
+     "url": "https://seenews.com/news/student-backed-candidate-wins-serbias-presidential-vote-prelim-results-1307432",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "33%",
+    "testo": "affluenza alle presidenziali",
+    "descrizione": "Il numero 33%: affluenza alle presidenziali",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Radomir Saičić ha vinto le presidenziali del 27 dicembre secondo risultati preliminari.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "haiti",
+   "nome": "Haiti",
+   "titolo": "Haiti, arrivano circa 750 soldati ivoriani",
+   "stato": "Nuovo",
+   "tema": "Mondo",
+   "mattina": "deciso",
+   "cambiato": "La forza contro le bande riceve un contingente grande.",
+   "fatto": [
+    "La Costa d'Avorio ha iniziato a inviare circa 750 soldati ad Haiti il 29 dicembre.",
+    "La forza è sostenuta dall'ONU e contrasta le bande.",
+    "Il Ciad ha già inviato circa 400 persone e ne ha promesse 1.500 secondo Reuters."
+   ],
+   "conta": "La forza internazionale prova a colmare vuoti di soldi, mezzi e personale.",
+   "analisi": "Il tetto autorizzato è 5.500 militari e poliziotti e 50 civili, con mandato fino al 31 marzo 2027 secondo fonti secondarie aperte. Quasi 1,5 milioni di sfollati interni ad Haiti secondo IOM citata nelle stesse fonti. Inizia a inviare non vuol dire contingente completo sul posto. Il numero va scritto circa 750 finché una fonte primaria non chiarisce 750 o 760. Il segnale è quanti arrivano davvero e dove vengono schierati.",
+   "numeri": [
+    "Circa 750 soldati ivoriani in invio",
+    "Circa 400 persone già inviate dal Ciad, 1.500 promesse",
+    "Tetto autorizzato 5.500 militari e poliziotti",
+    "Quasi 1,5 milioni di sfollati interni secondo IOM",
+    "50 civili nel tetto autorizzato",
+    "760 soldati in alcune fonti, non confermato"
+   ],
+   "verifica": "2 fonti aperte, una Reuters. Arrivi effettivi da confermare",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "African Bulletin 24",
+     "url": "https://africanbulletin24.com/stories/cote-divoire-750-soldiers-haiti-gang-suppression-force-first-deployment",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "750",
+    "testo": "soldati ivoriani in invio",
+    "descrizione": "Il numero 750: soldati ivoriani in invio",
+    "tono": "sobrio"
+   },
+   "sappiamo": "La Costa d'Avorio ha iniziato a inviare circa 750 soldati ad Haiti il 29 dicembre.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "robbyant",
+   "nome": "Robbyant",
+   "titolo": "Robbyant raccoglie 6 miliardi di yuan",
+   "stato": "Nuovo",
+   "tema": "Investimenti",
+   "mattina": "deciso",
+   "cambiato": "Round grande per modelli di intelligenza artificiale per robot.",
+   "fatto": [
+    "Robbyant ha annunciato un round Serie A da 6 miliardi di yuan.",
+    "La società è stata fondata da Ant Group nel dicembre 2024.",
+    "Più di 20 investitori hanno partecipato secondo la società."
+   ],
+   "conta": "In Cina i capitali puntano sul programma che comanda i robot.",
+   "analisi": "Robbyant vende intelligenza per robot costruiti anche da altri, con partner come Ti5 e Leju Robotics. Se i modelli diventano uno standard, il valore si sposta dal metallo al software. La valutazione non è stata dichiarata dalla società. Due fonti anonime citate da Reuters parlano di oltre 20 miliardi di yuan. Importo e investitori vanno attribuiti all'annuncio finché non arriva una conferma indipendente.",
+   "numeri": [
+    "6 miliardi di yuan dichiarati da Robbyant",
+    "Oltre 20 investitori secondo la società",
+    "Fondata nel dicembre 2024",
+    "Valutazione non dichiarata, oltre 20 miliardi secondo fonti anonime Reuters"
+   ],
+   "verifica": "2 fonti aperte dalla dichiarazione della società. Valutazione non dichiarata",
+   "fonti": [
+    {
+     "nome": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "TNGlobal",
+     "url": "https://technode.global/2026/12/29/chinas-ant-founded-robbyant-raises-840m-for-robot-ai-models/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "6",
+    "testo": "miliardi di yuan raccolti",
+    "descrizione": "Il numero 6: miliardi di yuan raccolti"
+   },
+   "sappiamo": "Robbyant ha annunciato un round Serie A da 6 miliardi di yuan.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "ardian-wyre",
+   "nome": "Ardian",
+   "titolo": "Ardian compra il 56,8% della fibra Wyre",
+   "stato": "Nuovo",
+   "tema": "Investimenti",
+   "mattina": "deciso",
+   "cambiato": "Liberty Global vende il controllo della rete belga.",
+   "fatto": [
+    "Liberty Global vende il 56,8 per cento di Wyre ad Ardian per 711 milioni di euro.",
+    "Wyre costruisce fibra nelle Fiandre e gestisce la rete via cavo di Telenet.",
+    "La chiusura è attesa a metà 2027. Liberty Global conserverà il 10 per cento."
+   ],
+   "conta": "I fondi privati comprano reti in fibra mentre gli operatori riducono i debiti.",
+   "analisi": "Telenet riceverà 418 milioni lordi per ridurre il debito. Liberty Global riceverà 293 milioni lordi, quasi quanto il prestito da 300 milioni garantito dalla quota Wyre. Dopo la chiusura Ardian avrà il 56,8 per cento, Fluvius il 33,2 e Liberty Global il 10. La vendita prepara separazione e quotazione di Ziggo Group nel secondo trimestre 2027. I termini vengono soprattutto dal comunicato Liberty Global.",
+   "numeri": [
+    "711 milioni di euro per il 56,8 per cento di Wyre",
+    "418 milioni lordi a Telenet",
+    "293 milioni lordi a Liberty Global",
+    "Chiusura attesa a metà 2027",
+    "300 milioni di euro prestito garantito dalla quota Wyre",
+    "Fluvius 33,2 per cento dopo la chiusura"
+   ],
+   "verifica": "Fonte primaria e ripresa del comunicato. Approvazioni da seguire",
+   "fonti": [
+    {
+     "nome": "Liberty Global",
+     "url": "https://www.libertyglobal.com/liberty-global-sale-stake-wyre/",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Pulse2",
+     "url": "https://pulse2.com/ardian-to-acquire-56-8-stake-in-wyre-from-liberty-global-for-e711-million-830-million/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "711",
+    "testo": "milioni di euro",
+    "descrizione": "Il numero 711: milioni di euro"
+   },
+   "sappiamo": "Liberty Global vende il 56,8 per cento di Wyre ad Ardian per 711 milioni di euro.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "cypher-games",
+   "nome": "Cypher",
+   "titolo": "Cypher Games raccoglie 75 milioni di dollari",
+   "stato": "Nuovo",
+   "tema": "Investimenti",
+   "mattina": "deciso",
+   "cambiato": "Round Serie B per lo studio di Istanbul.",
+   "fatto": [
+    "Cypher Games ha annunciato un round Serie B da 75 milioni di dollari.",
+    "Il totale raccolto arriva a 119 milioni di dollari.",
+    "La valutazione non è stata dichiarata."
+   ],
+   "conta": "Il capitale torna sui giochi mobili quando un titolo entra in classifica.",
+   "analisi": "Secondo Dealroom citata nelle fonti, è il più grande round in Turchia nel 2026. Il gioco Royal Smash è tra i primi tre su Google Play e tra i primi quindici su App Store negli Stati Uniti secondo lo studio legale della società. PocketGamer.biz cita stime AppMagic di 13,2 milioni di dollari da acquisti dentro il gioco. Sono stime, non ricavi dichiarati. Classifiche vanno lette con categoria e periodo.",
+   "numeri": [
+    "75 milioni di dollari Serie B",
+    "119 milioni di dollari raccolti in totale",
+    "30 milioni di dollari Serie A nel 2025",
+    "13,2 milioni di dollari stimati da acquisti nel gioco secondo AppMagic"
+   ],
+   "verifica": "2 fonti aperte, una consulente della società. Ricavi stimati, non dichiarati",
+   "fonti": [
+    {
+     "nome": "Wilson Sonsini",
+     "url": "https://www.wsgr.com/en/insights/firm-advises-cypher-games-on-dollar75-million-series-b.html",
+     "orientamento": null
+    },
+    {
+     "nome": "PocketGamer.biz",
+     "url": "https://www.pocketgamer.biz/trkiyes-cypher-games-raises-75-million/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "75",
+    "testo": "milioni di dollari",
+    "descrizione": "Il numero 75: milioni di dollari"
+   },
+   "sappiamo": "Cypher Games ha annunciato un round Serie B da 75 milioni di dollari.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  },
+  {
+   "filo": "moore-threads",
+   "nome": "Moore",
+   "titolo": "Moore Threads mostra S6000, ricavi ancora zero",
+   "stato": "Nuovo",
+   "tema": "Tecnologia",
+   "mattina": "deciso",
+   "cambiato": "Nuovo chip cinese per addestrare grandi modelli.",
+   "fatto": [
+    "Moore Threads ha presentato a Pechino il processore MTT S6000.",
+    "Ha mostrato un progetto di sistema da 100.000 processori grafici.",
+    "Nel documento alla Borsa dice che i nuovi prodotti non hanno ancora generato ricavi di vendita."
+   ],
+   "conta": "La Cina mostra un'alternativa ai chip americani. La prova commerciale manca.",
+   "analisi": "Secondo la società il server con 16 chip S6000 offre circa cinque volte le prestazioni della piattaforma precedente. Il confronto va letto con cautela, perché il nuovo server contiene più chip. Moore Threads ha già consegnato un sistema da 20.000 processori della generazione precedente. Il salto annunciato è da 20.000 a 100.000, senza prezzi, date di consegna né ordini dichiarati. Servono benchmark indipendenti.",
+   "numeri": [
+    "100.000 processori nel progetto annunciato",
+    "20.000 processori già consegnati nella generazione precedente",
+    "16 chip nel server S6000",
+    "Ricavi dei nuovi prodotti ancora zero secondo il documento alla Borsa"
+   ],
+   "verifica": "2 testate specializzate aperte su documento e conferenza. Benchmark indipendenti assenti",
+   "fonti": [
+    {
+     "nome": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/moore-threads-unveils-s6000-training-gpu-100k-gpu-cluster",
+     "orientamento": null
+    },
+    {
+     "nome": "PiEV Core",
+     "url": "https://pievcore.com/enews/moore-threads-mtt-s6000-new-ai-gpu-256-gpu-supernode-and-100000-gpu-cluster-plan",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "100.000",
+    "testo": "processori nel progetto",
+    "descrizione": "Il numero 100.000: processori nel progetto"
+   },
+   "sappiamo": "Moore Threads ha presentato a Pechino il processore MTT S6000.",
+   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+  }
+ ],
+ "approfondimenti": [
+  {
+   "filo": "mercati-chiusure",
+   "nome": "Mercati",
+   "titolo": "Chip giù a Wall Street, tassi sopra il 5%",
+   "fatto": [
+    "Martedì 29 dicembre l'indice S&P 500 ha chiuso a 7.393,40 punti, in calo dello 0,34 per cento.",
+    "Il Nasdaq Composite ha chiuso a 24.936,33 punti, in calo dello 0,61 per cento.",
+    "Il rendimento del titolo statunitense a dieci anni è salito a circa il 5,06 per cento."
+   ],
+   "conta": "Tassi alti e dubbi sui chip pesano sulle azioni tecnologiche.",
+   "analisi": "Secondo Reuters, a pesare sono stati dubbi sul commercio dell'intelligenza artificiale, rendimenti in salita e attacchi statunitensi a Cuba. Micron è scesa del 4,5 per cento e Nvidia dell'1,2 per cento. Alphabet è scesa dell'1,6 per cento dopo il furto di codice di due modelli Gemini dichiarato da Google. Il rendimento a dieci anni ha toccato il 5,105 per cento durante la seduta, massimo dal 4 dicembre secondo Reuters. Tokyo martedì era salita: Nikkei più 1,35 per cento alla chiusura del 29 dicembre. Scambi ridotti di fine anno rendono i movimenti meno solidi.",
+   "numeri": [
+    "S&P 500 chiusura 29 dicembre 7.393,40, meno 0,34 per cento",
+    "Nasdaq Composite chiusura 29 dicembre 24.936,33, meno 0,61 per cento",
+    "Dow Jones chiusura 29 dicembre 50.455,94, meno 0,05 per cento",
+    "Rendimento dieci anni circa 5,06 per cento, massimo 5,105 per cento dal 4 dicembre secondo Reuters",
+    "Nikkei chiusura 29 dicembre più 1,35 per cento",
+    "Micron meno 4,5 per cento e Nvidia meno 1,2 per cento il 29 dicembre",
+    "Alphabet meno 1,6 per cento il 29 dicembre"
+   ],
+   "limiti": "Solo chiusure di martedì 29 dicembre, Tokyo compresa. Scambi ridotti di fine anno. Non è un consiglio di investimento.",
+   "verifica": "Chiusure concordi tra Reuters ripresa e dati di chiusura. Cause attribuite a Reuters",
+   "fonti": [
+    {
+     "nome": "LSE",
+     "url": "https://www.lse.co.uk/news/us-stocks-sampp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-3vi8c55oxg9p4u9.html",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Ora Mercati",
+     "url": "https://oramercati.it/articoli/2026-12-29-chiusura-wall-street/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "5,06%",
+    "testo": "rendimento a dieci anni",
+    "descrizione": "Il numero 5,06%: rendimento a dieci anni"
+   },
+   "tema": "Economia",
+   "mattina": "deciso"
+  },
+  {
+   "filo": "cervello-topo",
+   "nome": "Cervello",
+   "titolo": "Mappa del cervello di topo, circuiti specializzati",
+   "fatto": [
+    "Uno studio su Nature Neuroscience mappa circuiti specializzati nel cervello di topo.",
+    "La sintesi aperta cita 851 esperimenti e circa 100 tipi di neuroni.",
+    "Gli input arrivano da 314 regioni cerebrali."
+   ],
+   "conta": "Una mappa più fine aiuta a capire come il cervello divide il lavoro.",
+   "analisi": "La mappa collega tipi di neuroni e regioni di provenienza degli input. Può aiutare a formulare ipotesi su circuiti specifici, ma è cervello di topo e non una cura né una mappa umana. Nella sintesi aperta mancano numero di topi, finanziatori e limiti completi. Per questo l'approfondimento resta prudente e rimanda allo studio originale. Il valore è nel metodo e nei dati aperti, se confermati dal testo completo.",
+   "numeri": [
+    "851 esperimenti citati nella sintesi",
+    "Circa 100 tipi di neuroni",
+    "Input da 314 regioni cerebrali"
+   ],
+   "limiti": "Studio su topi. Sintesi aperta senza numero di animali, finanziatori e limiti completi.",
+   "verifica": "Sintesi aperta dello studio. Dettagli da testo originale",
+   "fonti": [
+    {
+     "nome": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "314",
+    "testo": "regioni cerebrali",
+    "descrizione": "Il numero 314: regioni cerebrali"
+   },
+   "tema": "Scienza",
+   "mattina": "deciso"
+  },
+  {
+   "filo": "proofpoint-varonis",
+   "nome": "Proofpoint",
+   "titolo": "Proofpoint chiude Varonis per 6,3 miliardi",
+   "fatto": [
+    "Proofpoint ha completato l'acquisto di Varonis per circa 6,3 miliardi di dollari in contanti.",
+    "Gli azionisti Varonis ricevono 49,75 dollari per azione.",
+    "Varonis non è più quotata al Nasdaq."
+   ],
+   "conta": "Proteggere i dati diventa centrale con agenti di intelligenza artificiale in azienda.",
+   "analisi": "Proofpoint protegge persone, posta e agenti. Varonis trova dati sensibili e controlla chi può usarli. Insieme dichiarano circa 3,5 miliardi di dollari di ricavi ricorrenti annui e più di 16.000 grandi imprese clienti. Thoma Bravo resta azionista di maggioranza di Proofpoint. Un fondo con oltre il 2 per cento di Varonis aveva contestato il prezzo, ma gli azionisti hanno approvato con 86,48 milioni di voti a favore. Resta l'integrazione dei prodotti.",
+   "numeri": [
+    "Circa 6,3 miliardi di dollari valore operazione dichiarato",
+    "49,75 dollari per azione Varonis",
+    "Circa 3,5 miliardi di dollari ricavi ricorrenti dichiarati",
+    "Più di 16.000 grandi imprese clienti dichiarate",
+    "86,48 milioni di voti a favore dell'operazione"
+   ],
+   "limiti": "Ricavi e clienti dichiarati dalla società. Integrazione da verificare.",
+   "verifica": "Fonte primaria societaria e testata economica aperta",
+   "fonti": [
+    {
+     "nome": "Proofpoint",
+     "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "CTech",
+     "url": "https://www.calcalistech.com/ctechnews/article/zh71hdxhz",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "6,3",
+    "testo": "miliardi di dollari",
+    "descrizione": "Il numero 6,3: miliardi di dollari"
+   },
+   "tema": "Investimenti",
+   "mattina": "deciso"
+  }
+ ],
+ "blindspot": {
+  "filo": "gaza",
+  "testo": "Sul totale di Gaza parlano ministero locale, Israele e agenzie. Manca una verifica indipendente completa dei nomi e delle cause di morte."
+ }
+}
