@@ -33,12 +33,13 @@
     "90 miglia, circa 150 chilometri, tra Cuba e Florida secondo Reuters",
     "Riunione del Consiglio di sicurezza il 29 dicembre, senza decisioni"
    ],
-   "verifica": "3 origini aperte. Raid e frattura confermati. Capacità cubana di attacco non confermata",
+   "verifica": "4 articoli, 3 testate: Reuters conta una, poi USA Today e Al Jazeera. Capacità cubana di attacco non confermata",
    "fonti": [
     {
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
-     "orientamento": "Neutrale"
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
     },
     {
      "nome": "Reuters",
@@ -219,7 +220,7 @@
    "fatto": [
     "Il re Felipe VI ha proposto il 29 dicembre Alberto Núñez Feijóo come candidato premier.",
     "Vox e Unione del popolo navarrese hanno promesso il voto a favore.",
-    "Il voto di investitura è fissato il 12 e 13 gennaio secondo le cronache spagnole."
+    "Feijóo chiede il voto di investitura nella settimana dall’11 gennaio. La data non è ancora fissata."
    ],
    "conta": "La Spagna ha i numeri per un governo di destra, senza ancora un accordo completo.",
    "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi. È un perimetro diverso, non un altro risultato. Vox ha promesso l'investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione. Se Vox entrasse, sarebbe la prima volta al governo nazionale dalla fine della dittatura di Franco secondo Reuters.",
@@ -227,9 +228,9 @@
     "186 seggi promessi su 350",
     "176 seggi per la maggioranza assoluta",
     "Partito popolare 132 seggi, Vox 52, Unione del popolo navarrese 2",
-    "Investitura il 12 e 13 gennaio 2027"
+    "Investitura chiesta nella settimana dall’11 gennaio 2027, data da fissare"
    ],
-   "verifica": "3 fonti aperte e conto dei seggi spiegato. Accordo di governo non ancora chiuso",
+   "verifica": "3 articoli, 3 testate: WTBX con origine Reuters, Demócrata ed El Constitucional. Conto dei seggi spiegato",
    "fonti": [
     {
      "nome": "WTBX",
@@ -262,7 +263,7 @@
    ],
    "guardare": {
     "testo": "L'accordo con Vox su governo o appoggio esterno.",
-    "data": "2027-01-13"
+    "data": null
    },
    "dettagli": [
     "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi.",
@@ -488,7 +489,7 @@
   {
    "filo": "finlandia-russia",
    "nome": "Polonia",
-   "titolo": "Polonia e Finlandia, due risposte russe",
+   "titolo": "Polonia: Mosca nega il drone. Finlandia: ammette il missile",
    "stato": "Aggiornamento",
    "tema": "Europa",
    "mattina": "deciso",
@@ -505,7 +506,7 @@
     "Missile caduto in Finlandia il 23 dicembre",
     "Riunione di frontiera a Nuijamaa il 29 dicembre"
    ],
-   "verifica": "4 fonti aperte, origini diverse. Modello del drone attribuito ai procuratori",
+   "verifica": "3 articoli, 3 testate: Reuters, Reflect con origine ERR, CDS News con origine Notes from Poland. Modello del drone attribuito ai procuratori",
    "fonti": [
     {
      "nome": "Reuters",
@@ -962,23 +963,28 @@
    "titolo": "Mappa del cervello di topo, circuiti specializzati",
    "fatto": [
     "Uno studio su Nature Neuroscience mappa circuiti specializzati nel cervello di topo.",
-    "La sintesi aperta cita 851 esperimenti e circa 100 tipi di neuroni.",
-    "Gli input arrivano da 314 regioni cerebrali."
+    "Lo studio originale riporta 851 esperimenti e cinque moduli collegati.",
+    "Gli input sono misurati da 314 strutture cerebrali."
    ],
    "conta": "Una mappa più fine aiuta a capire come il cervello divide il lavoro.",
-   "analisi": "La mappa collega tipi di neuroni e regioni di provenienza degli input. Può aiutare a formulare ipotesi su circuiti specifici, ma è cervello di topo e non una cura né una mappa umana. Nella sintesi aperta mancano numero di topi, finanziatori e limiti completi. Per questo l'approfondimento resta prudente e rimanda allo studio originale. Il valore è nel metodo e nei dati aperti, se confermati dal testo completo.",
+   "analisi": "La mappa collega tipi di neuroni e regioni di provenienza degli input. Può aiutare a formulare ipotesi su circuiti specifici, ma è cervello di topo e non una cura né una mappa umana. Lo studio originale conferma esperimenti, strutture e cinque moduli. Resta una risorsa descrittiva: non dimostra da sola che cosa faccia ogni circuito nel comportamento.",
    "numeri": [
-    "851 esperimenti citati nella sintesi",
-    "Circa 100 tipi di neuroni",
-    "Input da 314 regioni cerebrali"
+    "851 esperimenti nello studio originale",
+    "Cinque moduli collegati tra corteccia, talamo e striato",
+    "Input da 314 strutture cerebrali"
    ],
-   "limiti": "Studio su topi. Sintesi aperta senza numero di animali, finanziatori e limiti completi.",
-   "verifica": "Sintesi aperta dello studio. Dettagli da testo originale",
+   "limiti": "Studio su topi, descrittivo. Non è una mappa umana e non dimostra una cura.",
+   "verifica": "Studio originale su Nature Neuroscience e sintesi di Medical Xpress. Dati principali concordi",
    "fonti": [
     {
      "nome": "Medical Xpress",
      "url": "https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html",
      "orientamento": null
+    },
+    {
+     "nome": "Nature Neuroscience",
+     "url": "https://www.nature.com/articles/s41593-026-02525-4",
+     "orientamento": "Fonte primaria"
     }
    ],
    "grafica": {
