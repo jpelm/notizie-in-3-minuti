@@ -193,6 +193,9 @@ def controlla(p):
     if not a.get('titolo') or not frasi(a.get('frasi')): err('apertura: servono "titolo" e "frasi"')
     if not frasi(e.get('da_raccontare')) or len(e['da_raccontare']) != 3: err('"da_raccontare" deve avere 3 frasi')
     if '\u2014' in p.read_text('utf-8'): avv('contiene trattini lunghi: usa virgola o due punti')
+    if p.stem >= '2026-12-30':
+        for riempitivo in ('restano da confermare gli sviluppi', 'sviluppi delle prossime ore', 'resta da vedere come evolverà', 'situazione in evoluzione'):
+            if riempitivo in p.read_text('utf-8').lower(): err(f'riempitivo generico vietato: "{riempitivo}": scrivi l\'incognita vera della notizia')
     st = e.get('storie') or []
     if not 5 <= len(st) <= 7: err(f'servono da 5 a 7 storie, meglio 6 (ora {len(st)})')
     visti = set()
