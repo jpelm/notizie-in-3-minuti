@@ -1,18 +1,134 @@
 {
  "data": "2026-12-30",
  "apertura": {
-  "titolo": "Cuba divide gli alleati, manovra è legge",
+  "titolo": "Manovra e bollette: cosa cambia da venerdì",
   "frasi": [
-   "Sono le due cose da sapere subito.",
-   "Poi: scambio di prigionieri, Spagna, gas russo e gigafactory."
+   "Prima i conti di casa, poi il mondo.",
+   "Dodici notizie: Cuba, i raid sull'Ucraina, il furto a Google e una riparazione nello spazio."
   ]
  },
  "da_raccontare": [
-  "Francia e Regno Unito non hanno sostenuto il raid statunitense a Cuba e il Consiglio di sicurezza non ha deciso nulla.",
-  "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani, prima della pausa di Capodanno.",
-  "La manovra 2027 è legge: nuove regole su tasse, pensioni e partite IVA dal 1° gennaio."
+  "Dal 1° gennaio niente bollo per un'auto fino a 80 kW, e con la manovra cambiano anche Irpef e partite IVA.",
+  "Nella notte la Russia ha colpito la rete elettrica ucraina, a poche ore dallo scambio di 1.400 prigionieri.",
+  "A Google hanno rubato il codice di due modelli Gemini con la credenziale di un dipendente."
  ],
  "storie": [
+  {
+   "filo": "manovra",
+   "nome": "Manovra",
+   "titolo": "Manovra: che cosa cambia da venerdì",
+   "stato": "Aggiornamento",
+   "tema": "Italia",
+   "mattina": "deciso",
+   "cambiato": "Il Senato ha dato il sì definitivo. Le nuove regole partono dal 1° gennaio.",
+   "fatto": [
+    "Niente più bollo per un'auto a benzina, diesel o ibrida fino a 80 kW, circa 109 cavalli.",
+    "Chi guadagna tra 50.000 e 55.000 euro risparmia fino a 500 euro di Irpef, solo nel 2027.",
+    "Le partite IVA restano nel forfettario fino a 100.000 euro di ricavi."
+   ],
+   "conta": "Sono soldi che entrano o escono dai conti di milioni di famiglie già da questa settimana.",
+   "analisi": "L'esenzione dal bollo diventa permanente, senza limiti di reddito. Vale per un solo veicolo a persona: con due auto sotto gli 80 kW conta quella meno potente. Sopra la soglia si paga per intero. Da maggio si può andare in pensione con Quota 64. Arriva anche un contributo unico di 300 euro per spese sanitarie, su richiesta, per chi ha compiuto 75 anni e ha una pensione sotto una certa soglia. La manovra vale circa 26 miliardi di euro ed è passata con 107 sì e 60 no, senza modifiche rispetto alla Camera.",
+   "numeri": [
+    "80 kW, circa 109 cavalli: soglia per non pagare il bollo",
+    "Fino a 500 euro di Irpef in meno tra 50.000 e 55.000 euro di reddito",
+    "100.000 euro: nuovo limite del forfettario, prima 85.000",
+    "300 euro per chi ha compiuto 75 anni, su richiesta",
+    "107 sì e 60 no al Senato"
+   ],
+   "verifica": "Lo raccontano ANSA, Altroconsumo e Forbes Italia, concordi su voti, soglie e date",
+   "fonti": [
+    {
+     "nome": "Corriere delle Alpi",
+     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
+     "orientamento": null,
+     "origine": "ANSA"
+    },
+    {
+     "nome": "Altroconsumo",
+     "url": "https://www.altroconsumo.it/auto-e-moto/automobili/news/sospensione-bollo-auto-2027",
+     "orientamento": null
+    },
+    {
+     "nome": "Forbes Italia",
+     "url": "https://forbes.it/2026/12/29/manovra-2027-cosa-prevede-quota-64-irpef/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "numero": "80 kW",
+    "testo": "sotto, niente bollo",
+    "idea": "La sbarra si alza: sotto gli 80 kW si passa senza pagare.",
+    "descrizione": "Un'auto arancio passa sotto una sbarra che si alza",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 336,
+      "largo": 1400,
+      "alto": 300,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 376,
+      "y": 138,
+      "largo": 30,
+      "alto": 98,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 330,
+      "y": 34,
+      "largo": 190,
+      "alto": 13,
+      "gira": 62,
+      "colore": "nero",
+      "da": {
+       "x": 281,
+       "y": 108,
+       "gira": 0
+      },
+      "quando": [
+       0.06,
+       0.28
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "auto",
+      "x": 236,
+      "y": 132,
+      "misura": 170,
+      "colore": "arancio",
+      "interno": "giallo",
+      "da": {
+       "x": -110
+      },
+      "quando": [
+       0.14,
+       0.46
+      ],
+      "ritmo": "lento"
+     }
+    ]
+   },
+   "sappiamo": "La legge è approvata e vale dal 1° gennaio 2027.",
+   "non_sappiamo": "Quando si potrà chiedere il contributo da 300 euro e con quale procedura.",
+   "per_te": [
+    "I kW dell'auto sono sul libretto, alla voce P.2."
+   ],
+   "guardare": {
+    "testo": "La pubblicazione in Gazzetta Ufficiale, attesa entro domani.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "L'esenzione dal bollo diventa permanente, senza limiti di reddito. Vale per un solo veicolo a persona: con due auto sotto gli 80 kW conta quella meno potente. Sopra la soglia si paga per intero. Da maggio si può andare in pensione con Quota 64. Arriva anche un contributo unico di 300 euro per spese sanitarie, su richiesta, per chi ha compiuto 75 anni e ha una pensione sotto una certa soglia.",
+    "La manovra vale circa 26 miliardi di euro ed è passata con 107 sì e 60 no, senza modifiche rispetto alla Camera."
+   ]
+  },
   {
    "filo": "cuba",
    "nome": "Cuba",
@@ -80,44 +196,42 @@
   {
    "filo": "ucraina-missili",
    "nome": "Ucraina",
-   "titolo": "Ucraina e Russia scambiano 700 prigionieri",
+   "titolo": "Raid russi nella notte, poi lo scambio di prigionieri",
    "stato": "Aggiornamento",
    "tema": "Conflitti",
    "mattina": "oggi",
-   "cambiato": "Oggi e domani torna a casa l'ultima parte dei prigionieri dell'accordo di Abu Dhabi.",
+   "cambiato": "Nella notte la Russia ha colpito la rete elettrica ucraina, a poche ore dalla tregua di Capodanno.",
    "fatto": [
-    "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani.",
-    "Avviene in Bielorussia. Le due parti hanno confermato.",
-    "Il 29 dicembre attacchi russi su Zaporizhzhia hanno ucciso almeno 3 persone."
+    "Decine di migliaia di persone sono senza luce e riscaldamento a Kyiv, Odesa e in altre città.",
+    "Oggi e domani tornano a casa 700 prigionieri per parte, attraverso la Bielorussia.",
+    "Poi inizia una tregua di 48 ore."
    ],
-   "conta": "Lo scambio chiude l'accordo di dicembre e precede la pausa di Capodanno.",
-   "analisi": "Lo scambio è l'ultima parte di un'operazione da circa 3.400 prigionieri, concordata ad Abu Dhabi a novembre con la mediazione degli Stati Uniti. A metà dicembre erano tornati circa 2.000 prigionieri in due giorni. Dall'invasione di febbraio 2022 oltre 18.000 persone sono tornate dalla prigionia, militari e civili inclusi, secondo cifre ufficiali delle due parti. Subito dopo inizia la pausa di Capodanno, che dura 48 ore. Kiev avverte però che prima della pausa può arrivare un grande attacco missilistico russo.",
+   "conta": "È lo scambio più grande della guerra e arriva insieme a uno degli attacchi più pesanti.",
+   "analisi": "Kiev avvertiva da giorni che la Russia avrebbe colpito prima della pausa, come già accaduto prima della tregua di Natale. Mosca parla di attacco massiccio contro obiettivi militari ed energetici. Le autorità ucraine contano almeno 6 morti tra la regione di Kyiv e Zaporizhzhia. Lo scambio chiude un'operazione da circa 3.400 prigionieri, concordata ad Abu Dhabi a novembre con la mediazione degli Stati Uniti. A metà dicembre ne erano tornati circa 2.000. La tregua di Natale era stata violata, dicono entrambe le parti: per questo la prossima resta fragile.",
    "numeri": [
-    "700 prigionieri per parte il 30 e 31 dicembre, totale 1.400",
-    "Circa 3.400 prigionieri nell'operazione di dicembre",
-    "Circa 2.000 già scambiati a metà dicembre",
-    "Oltre 18.000 tornati dalla prigionia da febbraio 2022, militari e civili",
-    "Almeno 3 morti a Zaporizhzhia il 29 dicembre secondo le autorità regionali",
-    "Pausa di Capodanno di 48 ore"
+    "700 prigionieri per parte, 1.400 in tutto, il 30 e 31 dicembre",
+    "Circa 3.400 prigionieri scambiati a dicembre, contando anche questi",
+    "Almeno 6 morti nella notte secondo le autorità ucraine",
+    "48 ore di tregua a Capodanno"
    ],
-   "verifica": "Lo raccontano Reuters, Associated Press e ANSA. Lo scambio è confermato dalle due parti, il bilancio di Zaporizhzhia viene dalle autorità regionali",
+   "verifica": "Lo raccontano Associated Press, CNN, Reuters e ABC News. I morti sono contati dalle autorità ucraine",
    "fonti": [
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "Military.com",
-     "url": "https://www.military.com/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire",
+     "nome": "The Seattle Times",
+     "url": "https://www.seattletimes.com/news/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/",
      "orientamento": "Neutrale",
      "origine": "Associated Press"
     },
     {
-     "nome": "Corriere delle Alpi",
-     "url": "https://www.corrierealpi.it/italia/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana-ghdk8qjy",
+     "nome": "KRDO",
+     "url": "https://krdo.com/news/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
      "orientamento": null,
-     "origine": "ANSA"
+     "origine": "CNN"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+     "orientamento": "Neutrale"
     },
     {
      "nome": "ABC News",
@@ -352,87 +466,152 @@
     "idea": "Due file di prigionieri si separano: ognuna cammina verso casa.",
     "descrizione": "Di notte due file di persone camminano in direzioni opposte, verso due case con la luce arancio alla porta"
    },
-   "sappiamo": "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani, 30 e 31 dicembre.",
-   "non_sappiamo": "Se lo scambio avverrà tutto tra oggi e domani e quanti civili sono compresi.",
+   "sappiamo": "Le due parti hanno confermato lo scambio e la Russia ha confermato il raid della notte.",
+   "non_sappiamo": "Se la tregua reggerà e quanto durerà il blackout.",
    "per_te": [
-    "Per le famiglie coinvolte conta il ritorno prima di Capodanno. Per l'Europa conta se la pausa regge."
+    "Per l'Europa conta se la tregua diventa un inizio di trattativa o resta una pausa."
    ],
    "guardare": {
-    "testo": "La conferma dei numeri effettivi dello scambio e il rispetto della pausa.",
+    "testo": "Se le armi tacciono davvero nelle 48 ore di Capodanno.",
     "data": "2026-12-31"
    },
    "dettagli": [
-    "Lo scambio è l'ultima parte di un'operazione da circa 3.400 prigionieri, concordata ad Abu Dhabi a novembre con la mediazione degli Stati Uniti. A metà dicembre erano tornati circa 2.000 prigionieri in due giorni. Dall'invasione di febbraio 2022 oltre 18.000 persone sono tornate dalla prigionia, militari e civili inclusi, secondo cifre ufficiali delle due parti.",
-    "Subito dopo inizia la pausa di Capodanno, che dura 48 ore. Kiev avverte però che prima della pausa può arrivare un grande attacco missilistico russo."
+    "Kiev avvertiva da giorni che la Russia avrebbe colpito prima della pausa, come già accaduto prima della tregua di Natale. Mosca parla di attacco massiccio contro obiettivi militari ed energetici. Le autorità ucraine contano almeno 6 morti tra la regione di Kyiv e Zaporizhzhia. Lo scambio chiude un'operazione da circa 3.400 prigionieri, concordata ad Abu Dhabi a novembre con la mediazione degli Stati Uniti.",
+    "A metà dicembre ne erano tornati circa 2.000. La tregua di Natale era stata violata, dicono entrambe le parti: per questo la prossima resta fragile."
    ]
   },
   {
-   "filo": "manovra",
-   "nome": "Manovra",
-   "titolo": "Manovra 2027 è legge con 107 sì al Senato",
-   "stato": "Aggiornamento",
-   "tema": "Italia",
-   "mattina": "deciso",
-   "cambiato": "Il voto finale del Senato chiude la manovra senza modifiche.",
+   "filo": "bollette-2027",
+   "nome": "Bollette",
+   "titolo": "Bollette 2027, chi rinnova a prezzo fisso paga di più",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "spiega",
+   "cambiato": "Facile.it stima un aumento del 34 per cento per chi firma oggi un contratto a prezzo fisso.",
    "fatto": [
-    "Il Senato ha approvato la manovra 2027 in via definitiva il 29 dicembre con 107 sì e 60 no.",
-    "Prima il governo aveva ottenuto la fiducia con 112 sì e 66 no.",
-    "Il testo è quello della Camera, senza modifiche. La legge vale dal 1° gennaio 2027."
+    "Una famiglia tipo passerebbe da 2.222 a 2.968 euro l'anno, luce e gas insieme.",
+    "Con il prezzo variabile la spesa resterebbe intorno a 3.000 euro, come nel 2026.",
+    "Dal 1° gennaio l'Europa vieta il gas russo via nave."
    ],
-   "conta": "Dal 1° gennaio 2027 valgono nuove regole su tasse, pensioni e imprese.",
-   "analisi": "La fiducia ha impedito modifiche al Senato, così la legge non torna alla Camera e chiude entro il 31 dicembre. Le misure valgono circa 26 miliardi di euro. Tre cambiano di più i conti di chi lavora. L'aliquota al 33 per cento arriva a redditi fino a 55.000 euro, solo nel 2027: il risparmio massimo è di 500 euro. Quota 64 apre nuove pensioni anticipate, da maggio. Il regime forfettario sale a 100.000 euro di ricavi, ma l'esenzione dall'imposta sul valore aggiunto resta a 85.000 euro.",
+   "conta": "Sono quasi 250 euro al mese per una famiglia tipo.",
+   "analisi": "Le quotazioni erano scese, poi la guerra in Iran le ha riportate su. Chi aveva bloccato il prezzo a inizio 2026 ha risparmiato fino a 780 euro rispetto al variabile, ma ora deve rinnovare a condizioni peggiori. Il governo ha approvato un tetto al costo del gas usato dalle centrali elettriche: può alleggerire la luce, non il gas di casa. L'Arera azzera per sei mesi due voci del gas. La stima è di un portale che guadagna confrontando offerte e riguarda una famiglia di Milano: altrove i numeri cambiano.",
    "numeri": [
-    "107 sì e 60 no al voto finale del Senato il 29 dicembre",
-    "112 sì e 66 no alla fiducia",
-    "Legge in vigore dal 1° gennaio 2027",
-    "Circa 26 miliardi di euro il valore della manovra secondo le cronache",
-    "Regime forfettario fino a 100.000 euro di ricavi",
-    "Esenzione imposta sul valore aggiunto a 85.000 euro",
-    "Aliquota 33 per cento fino a 55.000 euro, solo nel 2027: risparmio massimo 500 euro",
-    "2 giorni all'entrata in vigore"
+    "Da 2.222 a 2.968 euro l'anno a prezzo fisso, stima Facile.it",
+    "Circa 3.013 euro a prezzo variabile, erano 3.009 nel 2026",
+    "Consumi della stima: 2.700 kWh di luce e 1.400 metri cubi di gas",
+    "Il gas russo scende dal 13 al 6 per cento delle importazioni europee, calcolo Reuters"
    ],
-   "verifica": "Lo raccontano ANSA, Adnkronos e Forbes Italia, concordi su voti e misure",
+   "verifica": "La stima è di Facile.it, riportata da Sky TG24. Le nuove regole sono raccontate da Edilizia.com e Benzinga, il divieto europeo da Reuters",
    "fonti": [
     {
-     "nome": "Corriere delle Alpi",
-     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
-     "orientamento": null,
-     "origine": "ANSA"
+     "nome": "Sky TG24",
+     "url": "https://tg24.sky.it/economia/2026/12/30/bollette-luce-gas-aumento-prezzi-2027",
+     "orientamento": "Neutrale",
+     "origine": "Facile.it"
     },
     {
-     "nome": "Il Centro Tirreno",
-     "url": "https://ilcentrotirreno.it/sito/politica/297665-manovra-via-libera-definitivo-dal-senato-107-si-e-60-contrari.html",
-     "orientamento": null,
-     "origine": "Adnkronos"
-    },
-    {
-     "nome": "Forbes Italia",
-     "url": "https://forbes.it/2026/12/29/manovra-2027-cosa-prevede-quota-64-irpef/",
+     "nome": "Benzinga Italia",
+     "url": "https://it.benzinga.com/news/italy/economy/cosa-cambia-1-gennaio-2027-pensioni-irpef-bollette-bollo-auto",
      "orientamento": null
+    },
+    {
+     "nome": "Edilizia.com",
+     "url": "https://www.edilizia.com/economia-finanza/decreto-bollette-2027-testo-camera-luce-gas/",
+     "orientamento": null
+    },
+    {
+     "nome": "Euronext",
+     "url": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
     }
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "calendario",
-    "idea": "Fra due giorni la legge è in vigore.",
-    "descrizione": "Un calendario sul primo gennaio, con due fogli che si staccano",
-    "data": "2027-01-01",
-    "n": 2,
-    "nome_chi": "Manovra"
+    "fondo": "carta",
+    "gesto": "cresce",
+    "idea": "La stessa casa consuma uguale e paga di più.",
+    "descrizione": "Una fiamma piccola con scritto 2.222 euro e una più grande, arancio, con scritto 2.968",
+    "chi": "fiamma",
+    "da": 2222,
+    "a": 2968,
+    "valori": true,
+    "unita": " €"
    },
-   "sappiamo": "Il Senato ha approvato la manovra 2027 in via definitiva il 29 dicembre con 107 sì e 60 no.",
-   "non_sappiamo": "Quante persone useranno Quota 64: requisiti maturati entro il 31 dicembre 2026, domanda entro il 30 aprile 2027, pensione non prima del 1° maggio 2027.",
+   "sappiamo": "Le offerte a prezzo fisso costano più di un anno fa e il divieto sul gas russo via nave parte il 1° gennaio.",
+   "non_sappiamo": "Quanto peserà davvero il tetto sulle centrali, che aspetta il via libera della Commissione europea.",
    "per_te": [
-    "Controlla busta paga, pensione e regime fiscale con le decorrenze del testo pubblicato."
+    "La data di scadenza del prezzo bloccato è scritta sul contratto e in bolletta."
    ],
    "guardare": {
-    "testo": "La domanda per Quota 64, da presentare entro il 30 aprile 2027.",
-    "data": "2027-04-30"
+    "testo": "Il via libera europeo al tetto sul gas per le centrali.",
+    "data": null
    },
    "dettagli": [
-    "La fiducia ha impedito modifiche al Senato, così la legge non torna alla Camera e chiude entro il 31 dicembre. Le misure valgono circa 26 miliardi di euro. Tre cambiano di più i conti di chi lavora.",
-    "L'aliquota al 33 per cento arriva a redditi fino a 55.000 euro, solo nel 2027: il risparmio massimo è di 500 euro. Quota 64 apre nuove pensioni anticipate, da maggio. Il regime forfettario sale a 100.000 euro di ricavi, ma l'esenzione dall'imposta sul valore aggiunto resta a 85.000 euro."
+    "Le quotazioni erano scese, poi la guerra in Iran le ha riportate su. Chi aveva bloccato il prezzo a inizio 2026 ha risparmiato fino a 780 euro rispetto al variabile, ma ora deve rinnovare a condizioni peggiori. Il governo ha approvato un tetto al costo del gas usato dalle centrali elettriche: può alleggerire la luce, non il gas di casa.",
+    "L'Arera azzera per sei mesi due voci del gas. La stima è di un portale che guadagna confrontando offerte e riguarda una famiglia di Milano: altrove i numeri cambiano."
+   ]
+  },
+  {
+   "filo": "google-gemini",
+   "nome": "Google",
+   "titolo": "Rubato a Google il codice di due Gemini",
+   "stato": "Nuovo",
+   "tema": "Tecnologia",
+   "mattina": "deciso",
+   "cambiato": "È il primo furto dichiarato di tecnologia di intelligenza artificiale a un grande gruppo della Silicon Valley, dicono gli esperti.",
+   "fatto": [
+    "Un intruso ha copiato codice di Gemini 4 Hydrogen e Gemini 4 Carbon il 24 e 25 dicembre.",
+    "È entrato in un ambiente di prova sfruttando la credenziale di un dipendente.",
+    "Google ha bloccato l'accesso e avvisato le forze dell'ordine."
+   ],
+   "conta": "Se una copia finisce nelle mani sbagliate, può girare senza i freni di sicurezza.",
+   "analisi": "Alphabet lo ha comunicato ieri all'autorità di Borsa americana. La domanda decisiva è che cosa sia uscito. Il solo codice, per alcuni esperti, serve a poco. I pesi, cioè il risultato dell'addestramento, permetterebbero invece di usare i modelli senza protezioni, anche per scopi pericolosi. Google non ha chiarito questo punto. Dice di avere bloccato l'accesso, di non vedere manomissioni e di avere avvisato le forze dell'ordine. I due modelli erano già disponibili al pubblico, ma chi li usa non ne riceve una copia. Ieri il titolo ha perso l'1,6 per cento.",
+   "numeri": [
+    "2 modelli copiati: Gemini 4 Hydrogen e Gemini 4 Carbon",
+    "24 e 25 dicembre: i giorni dell'intrusione",
+    "Meno 1,6 per cento il titolo Alphabet il 29 dicembre"
+   ],
+   "verifica": "Lo raccontano BleepingComputer, CNBC e Al Jazeera, dalla comunicazione di Alphabet alla Borsa",
+   "fonti": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "orientamento": null
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "rompe",
+    "idea": "La serratura ha ceduto da dentro, con una chiave vera.",
+    "descrizione": "Un lucchetto spezzato in due metà, una arancio",
+    "chi": "lucchetto",
+    "numero": "2",
+    "testo": "modelli copiati"
+   },
+   "sappiamo": "Google ha confermato il furto di codice di due modelli e l'uso di una credenziale interna.",
+   "non_sappiamo": "Se sono stati copiati anche i pesi, e chi è stato.",
+   "per_te": [
+    "Secondo Google i dati di chi usa Gemini non sono coinvolti."
+   ],
+   "guardare": {
+    "testo": "Se Google dirà che cosa è uscito esattamente.",
+    "data": null
+   },
+   "dettagli": [
+    "Alphabet lo ha comunicato ieri all'autorità di Borsa americana. La domanda decisiva è che cosa sia uscito. Il solo codice, per alcuni esperti, serve a poco. I pesi, cioè il risultato dell'addestramento, permetterebbero invece di usare i modelli senza protezioni, anche per scopi pericolosi. Google non ha chiarito questo punto.",
+    "Dice di avere bloccato l'accesso, di non vedere manomissioni e di avere avvisato le forze dell'ordine. I due modelli erano già disponibili al pubblico, ma chi li usa non ne riceve una copia. Ieri il titolo ha perso l'1,6 per cento."
    ]
   },
   {
@@ -504,137 +683,6 @@
    "dettagli": [
     "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è 133 del Partito popolare, 52 di Vox e 1 dell'Unione del popolo navarrese. Con questi numeri Feijóo può passare alla prima votazione, attesa il 13 gennaio.",
     "Resta aperta la parte più difficile: Vox ha promesso il voto, ma non ha deciso se entrare nel governo o sostenerlo da fuori. Feijóo preferisce una coalizione e la trattativa sul programma continua. I socialisti hanno già annunciato il voto contrario."
-   ]
-  },
-  {
-   "filo": "gnl-russo",
-   "nome": "Gas russo",
-   "titolo": "Dal 1 gennaio stop al gas liquefatto russo",
-   "stato": "Aggiornamento",
-   "tema": "Economia",
-   "mattina": "spiega",
-   "cambiato": "Scade l'esenzione per i contratti lunghi di gas liquefatto russo.",
-   "fatto": [
-    "Dal 1 gennaio 2027 l'Unione europea vieta il gas naturale liquefatto russo anche con contratti lunghi.",
-    "I contratti brevi sono già vietati dal 25 aprile 2026.",
-    "Il gas via gasdotto con contratti lunghi può continuare fino al 30 settembre 2027."
-   ],
-   "conta": "L'Europa chiude la via regolare del gas russo via nave. Resta quella via tubo.",
-   "analisi": "Il divieto viene dal regolamento europeo 2026/261 e chiude l'ultima esenzione, quella dei contratti firmati prima del 17 giugno 2025. Prima dello stop l'Europa ha fatto scorta: a novembre le importazioni di gas liquefatto russo sono salite dell'84 per cento su ottobre, per circa 1,2 miliardi di euro. Secondo calcoli Reuters la quota russa del gas importato in Europa scende da circa il 13 per cento del 2026 al 6 per cento. Prima del 2022 era oltre il 40. Mosca dice che venderà altrove.",
-   "numeri": [
-    "Stop ai contratti lunghi dal 1 gennaio 2027",
-    "Contratti brevi vietati dal 25 aprile 2026",
-    "Gas via tubo fino al 30 settembre 2027 con contratti lunghi",
-    "Novembre più 84 per cento su ottobre, circa 1,2 miliardi di euro",
-    "Quota russa 13 per cento nel 2026, circa 6 per cento atteso dopo, oltre 40 per cento prima del 2022"
-   ],
-   "verifica": "Lo raccontano Baltic Wind, Reuters e Il Politico Web. Le date del divieto sono confermate, gli effetti sui volumi restano da vedere",
-   "fonti": [
-    {
-     "nome": "Baltic Wind",
-     "url": "https://balticwind.eu/eu-closes-last-route-for-russian-lng-on-1-january-as-long-term-contracts-lose-exemption/",
-     "orientamento": null
-    },
-    {
-     "nome": "Euronext",
-     "url": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
-     "orientamento": "Neutrale",
-     "origine": "Reuters"
-    },
-    {
-     "nome": "Il Politico Web",
-     "url": "https://www.ilpoliticoweb.it/stop-gnl-russo-ue-1-gennaio-2027-bollette/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "muro",
-    "idea": "La nave del gas russo trova l'Europa chiusa.",
-    "descrizione": "Una nave che trasporta gas ferma davanti a un muro con la scritta Europa",
-    "chi": "gasiera",
-    "nome_con": "Europa",
-    "numero": "1",
-    "testo": "gennaio, lo stop"
-   },
-   "sappiamo": "Dal 1 gennaio 2027 l'Unione europea vieta il gas naturale liquefatto russo anche con contratti lunghi.",
-   "non_sappiamo": "Da dove arriverà il gas che manca e a che prezzo.",
-   "per_te": [
-    "Per bollette e imprese conta quanto gas arriva da altre rotte a gennaio."
-   ],
-   "guardare": {
-    "testo": "Le prime navi deviate e i dati di dicembre sulle importazioni.",
-    "data": "2027-01-31"
-   },
-   "dettagli": [
-    "Il divieto viene dal regolamento europeo 2026/261 e chiude l'ultima esenzione, quella dei contratti firmati prima del 17 giugno 2025. Prima dello stop l'Europa ha fatto scorta: a novembre le importazioni di gas liquefatto russo sono salite dell'84 per cento su ottobre, per circa 1,2 miliardi di euro. Secondo calcoli Reuters la quota russa del gas importato in Europa scende da circa il 13 per cento del 2026 al 6 per cento.",
-    "Prima del 2022 era oltre il 40. Mosca dice che venderà altrove."
-   ]
-  },
-  {
-   "filo": "tim-gigafactory",
-   "nome": "TIM",
-   "titolo": "Gigafactory, TIM e Poste verso la rinuncia",
-   "stato": "Da verificare",
-   "tema": "Tecnologia",
-   "mattina": "oggi",
-   "cambiato": "La gara europea scade oggi alle 17. Il consorzio italiano non dovrebbe presentarsi, ma manca una conferma ufficiale.",
-   "fatto": [
-    "Secondo Reuters, TIM non ha riunito il consiglio che il 29 dicembre doveva approvare la candidatura.",
-    "Il Fatto Quotidiano di oggi dà la rinuncia per certa.",
-    "TIM e Poste Italiane non hanno commentato."
-   ],
-   "conta": "Senza candidatura l'Italia resta fuori dai grandi centri europei di calcolo.",
-   "analisi": "Il bando europeo prevede sette gigafactory, grandi centri di calcolo per l'intelligenza artificiale, con oltre 30 miliardi di investimenti attesi. Almeno 20 miliardi dovrebbero venire dai privati. Il sostegno europeo arriva a 1 miliardo per i grandi impianti e a 500 milioni per i medi. I dubbi italiani sono sui conti: chi riempirà tutta quella capacità e chi la pagherà. L'Italia può ancora provarci in piccolo, perché per gli impianti medi la scadenza è il 4 febbraio 2027.",
-   "numeri": [
-    "Scadenza grandi impianti oggi 30 dicembre alle 17",
-    "Sette gigafactory in almeno sette Paesi europei",
-    "Oltre 30 miliardi di investimenti attesi, almeno 20 miliardi privati",
-    "Sostegno europeo fino a 1 miliardo per i grandi impianti",
-    "Scadenza impianti medi 4 febbraio 2027, sostegno fino a 500 milioni"
-   ],
-   "verifica": "Lo raccontano Reuters, Teleborsa e Il Fatto Quotidiano, da fonti anonime. Nessuna conferma ufficiale da TIM o Poste",
-   "fonti": [
-    {
-     "nome": "Borsa Italiana",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/timposte-rumours-verso-dietrofront-nella-corsa-per-gigafactory-europea-51_2026-12-29_TLB.html",
-     "orientamento": null,
-     "origine": "Teleborsa"
-    },
-    {
-     "nome": "Websim",
-     "url": "https://www.websim.it/azioni/blue-chip/tim-italia-verso-la-rinuncia-alla-gara-ue-per-la-gigafactory-ai/",
-     "orientamento": null,
-     "origine": "Reuters"
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/30/il-flop-di-palazzo-chigi-poste-tim-rinuncia-alla-gara-europea-per-la-gigafactory-dellia/8615679/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "progetto",
-    "idea": "La fabbrica resta un disegno.",
-    "descrizione": "Una persona guarda il contorno tratteggiato di una grande fabbrica in un campo vuoto",
-    "numero": "ore 17",
-    "testo": "scade la gara"
-   },
-   "sappiamo": "Secondo Reuters, TIM non ha riunito il consiglio del 29 dicembre sulla candidatura italiana.",
-   "non_sappiamo": "Se TIM presenterà la domanda entro le 17 o si ritirerà davvero.",
-   "per_te": [
-    "Per il settore italiano conta se resta la via degli impianti medi a febbraio."
-   ],
-   "guardare": {
-    "testo": "Proposta presentata entro le 17 o comunicazione ufficiale di rinuncia.",
-    "data": "2026-12-30"
-   },
-   "dettagli": [
-    "Il bando europeo prevede sette gigafactory, grandi centri di calcolo per l'intelligenza artificiale, con oltre 30 miliardi di investimenti attesi. Almeno 20 miliardi dovrebbero venire dai privati. Il sostegno europeo arriva a 1 miliardo per i grandi impianti e a 500 milioni per i medi.",
-    "I dubbi italiani sono sui conti: chi riempirà tutta quella capacità e chi la pagherà. L'Italia può ancora provarci in piccolo, perché per gli impianti medi la scadenza è il 4 febbraio 2027."
    ]
   }
  ],
@@ -746,135 +794,72 @@
    "non_sappiamo": "Con quale metodo le piattaforme verificheranno l'età, e quanti ragazzi lo aggireranno."
   },
   {
-   "filo": "finlandia-russia",
-   "nome": "Polonia e Finlandia",
-   "titolo": "Mosca ammette il missile, nega il drone in Polonia",
-   "stato": "Aggiornamento",
-   "tema": "Europa",
-   "mattina": "deciso",
-   "cambiato": "Varsavia conferma il drone russo. Mosca ammette il missile in Finlandia.",
-   "fatto": [
-    "Donald Tusk ha detto il 29 dicembre che il drone caduto in Polonia il 26 dicembre era russo.",
-    "A Nuijamaa la parte russa ha riconosciuto il missile Kh-101 caduto in Finlandia il 23 dicembre.",
-    "La Russia ha espresso rammarico e parlato di guasto tecnico."
-   ],
-   "conta": "Mosca ammette con la Finlandia e nega con la Polonia.",
-   "analisi": "In Finlandia Mosca ha espresso rammarico e parlato di guasto tecnico. In Polonia Putin nega tutto. Per Tusk è un tentativo di dividere la NATO: ha mostrato foto del drone e dice che le prove andranno al Cremlino. In Polonia ci sono stati danni a edifici e nessun ferito. Il prossimo incontro di frontiera tra finlandesi e russi è atteso nella prima metà di gennaio.",
-   "numeri": [
-    "Drone caduto in Polonia il 26 dicembre",
-    "Missile caduto in Finlandia il 23 dicembre",
-    "Riunione di frontiera a Nuijamaa il 29 dicembre"
-   ],
-   "verifica": "Lo raccontano Reuters e la radio pubblica estone ERR. L'origine russa del drone viene dagli investigatori polacchi, Mosca la nega",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "ERR Reflect",
-     "url": "https://en.reflect.ee/article/russia-expresses-regret-over-missile-airspace-violation-at-finnish-border-talks-b1e173",
-     "orientamento": null,
-     "origine": "ERR"
-    },
-    {
-     "nome": "CDS News",
-     "url": "https://cdsnews.com/article/tusk-rejects-putin-s-denial-says-polish-drone-was-russian-664761/",
-     "orientamento": null,
-     "origine": "Notes from Poland"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "mappa",
-    "idea": "Due Paesi confinanti, due risposte diverse di Mosca.",
-    "descrizione": "Mappa: Finlandia e Polonia in evidenza accanto alla Russia",
-    "paesi": [
-     "Finlandia",
-     "Polonia"
-    ],
-    "vicini": [
-     "Russia"
-    ],
-    "centro": [
-     26,
-     59.8
-    ],
-    "largo": 4300,
-    "tono": "sobrio"
-   },
-   "sappiamo": "Donald Tusk ha detto il 29 dicembre che il drone caduto in Polonia il 26 dicembre era russo.",
-   "non_sappiamo": "Se il drone fosse armato e se Mosca risponderà alle prove polacche."
-  },
-  {
-   "filo": "iran-nucleare",
-   "nome": "Iran",
-   "titolo": "Iran: niente colloqui senza fine di sanzioni",
-   "stato": "Aggiornamento",
+   "filo": "yemen-arabia",
+   "nome": "Yemen",
+   "titolo": "Yemen, raid su un porto: gli Houthi accusano Riad",
+   "stato": "Da verificare",
    "tema": "Conflitti",
    "mattina": "spiega",
-   "cambiato": "Teheran ha posto condizioni e Hormuz resta pericoloso.",
+   "cambiato": "Lo scontro tra Arabia Saudita e Houthi si allarga ai porti e all'energia.",
    "fatto": [
-    "L'Iran dice che non negozia senza fine di sanzioni, blocco navale statunitense e guerra su tutti i fronti.",
-    "La nave gasiera qatariota Bu Samra è stata colpita il 28 dicembre a Hormuz, equipaggio illeso.",
-    "Nessuno ha rivendicato l'attacco alla nave."
+    "Un raid ha colpito Mocha, porto sul Mar Rosso. Il ministero houthi parla di 37 morti, Riad non ha commentato.",
+    "Gli Houthi dicono di avere colpito tre siti energetici e un aeroporto in Arabia Saudita. Riad non conferma.",
+    "Hanno anche chiesto di evacuare sette porti sauditi sul Mar Rosso."
    ],
-   "conta": "La trattativa si ferma prima di cominciare, mentre le rotte restano a rischio.",
-   "analisi": "Le condizioni iraniane sono sette, secondo un funzionario citato dalla televisione di Stato. La principale è la fine del blocco navale statunitense, tolto a giugno e reimposto a luglio. Intanto a Hormuz si passa poco: dal 24 al 26 dicembre circa 35 transiti al giorno, contro una media storica di circa 138. Per il Qatar è la quarta nave gasiera colpita a dicembre. Il segnale da guardare è la risposta di Washington.",
+   "conta": "Da lì passano petrolio e merci dirette in Europa, mentre anche Hormuz è pericoloso.",
+   "analisi": "La guerra in Yemen si è riaccesa a luglio, dopo anni di relativa calma. Da una parte ci sono gli Houthi, sostenuti dall'Iran; dall'altra il governo riconosciuto e l'Arabia Saudita. Un funzionario di quel governo dice che si colpiscono gruppi armati e che la zona di Mocha era chiusa ai civili. Secondo gli Houthi sono morti lavoratori e soccorritori. Reuters non ha potuto verificare il bilancio.",
    "numeri": [
-    "7 condizioni iraniane secondo Reuters",
-    "Circa 35 transiti al giorno dal 24 al 26 dicembre a Hormuz",
-    "Base storica circa 138 transiti al giorno a Hormuz"
+    "37 morti a Mocha secondo il ministero della Salute houthi, non verificati",
+    "7 porti sauditi indicati nell'avviso houthi",
+    "Luglio 2026: ripresa dei combattimenti"
    ],
-   "verifica": "Lo raccontano Reuters e gCaptain. Non si sa chi ha attaccato le navi",
+   "verifica": "Lo raccontano Reuters e Associated Press. Bilancio e attacchi in Arabia Saudita sono dichiarati dagli Houthi, senza verifica indipendente",
    "fonti": [
     {
-     "nome": "TBS News",
-     "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended-1645896",
+     "nome": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold",
      "orientamento": "Neutrale",
      "origine": "Reuters"
     },
     {
-     "nome": "gCaptain",
-     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
-     "orientamento": "Neutrale"
+     "nome": "KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
     },
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
-     "orientamento": "Neutrale",
-     "origine": "Reuters"
+     "nome": "The Times Indian",
+     "url": "https://www.timesindian.com/world-news/houthis-claim-strikes-on-saudi-energy-sites-warn-red-sea-ports",
+     "orientamento": null
     }
    ],
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
     "gesto": "mappa",
-    "idea": "Il passaggio stretto dove le navi vengono colpite.",
-    "descrizione": "Mappa dello stretto di Hormuz, tra Iran e Oman",
+    "idea": "La guerra dello Yemen arriva sulle rotte del Mar Rosso.",
+    "descrizione": "Mappa: lo Yemen in evidenza, con il porto di Mocha sul Mar Rosso",
+    "tono": "sobrio",
     "paesi": [
-     "Iran"
+     "Yemen"
     ],
     "vicini": [
-     "Oman",
-     "Emirati Arabi Uniti"
+     "Arabia Saudita",
+     "Eritrea"
     ],
     "punto": {
-     "nome": "Hormuz",
-     "lon": 56.45,
-     "lat": 26.55
+     "nome": "Mocha",
+     "lon": 43.25,
+     "lat": 13.32
     },
     "centro": [
-     55.6,
-     26.6
+     44.5,
+     16
     ],
-    "largo": 1100,
-    "tono": "sobrio"
+    "largo": 2100
    },
-   "sappiamo": "L'Iran dice che non negozia senza fine di sanzioni, blocco navale statunitense e guerra su tutti i fronti.",
-   "non_sappiamo": "Chi ha attaccato le navi e se Teheran chiuderà davvero Hormuz."
+   "sappiamo": "Mocha è stata colpita e i combattimenti sono ripresi da luglio.",
+   "non_sappiamo": "Quante sono le vittime e se i siti sauditi sono stati davvero colpiti."
   },
   {
    "filo": "gaza",
@@ -920,303 +905,70 @@
    "non_sappiamo": "Quanti morti mancano dal conteggio, sotto le macerie o fuori dagli ospedali."
   },
   {
-   "filo": "serbia",
-   "nome": "Serbia",
-   "titolo": "Serbia, vince Saičić ma vota uno su tre",
-   "stato": "Aggiornamento",
-   "tema": "Europa",
-   "mattina": "deciso",
-   "cambiato": "Risultati quasi completi, e un nuovo premier in arrivo.",
-   "fatto": [
-    "Radomir Saičić ha vinto le presidenziali del 27 dicembre secondo risultati preliminari.",
-    "Dejan Šoškić, premier designato, non esclude investigatori russi sull'esplosione di Baric.",
-    "Il partito dell'ex presidente Vučić ha boicottato il voto."
-   ],
-   "conta": "Il movimento degli studenti ha ora presidenza e maggioranza in Parlamento.",
-   "analisi": "Saičić, professore di chimica, ha circa l'85 per cento con quasi tutti i seggi scrutinati. L'affluenza è stata circa del 33 per cento, contro il 58 del 2022: pesano il boicottaggio e il lutto per l'esplosione nella fabbrica di armi di Baric, con 20 morti e oltre 1.700 feriti. Šoškić si dice contrario a nuove forniture militari serbe all'Ucraina. L'insediamento è atteso entro metà gennaio.",
-   "numeri": [
-    "Circa 85 per cento a Saičić, risultati preliminari",
-    "Affluenza circa 33 per cento, era 58 nel 2022",
-    "20 morti e oltre 1.700 feriti a Baric"
-   ],
-   "verifica": "Lo raccontano Reuters, SeeNews e RTÉ. I risultati sono preliminari",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "SeeNews",
-     "url": "https://seenews.com/news/student-backed-candidate-wins-serbias-presidential-vote-prelim-results-1307432",
-     "orientamento": null
-    },
-    {
-     "nome": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/",
-     "orientamento": null
-    },
-    {
-     "nome": "TLDR Daily News",
-     "url": "https://tldrdailynews.com/news/top-news/politics/serbian-chemistry-professor-saicic-wins-presidency-with-85percent-of-vote-prmvvbhsn",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "folla",
-    "idea": "Ha votato una persona su tre.",
-    "descrizione": "Cento persone, 33 in arancio",
-    "n": 33,
-    "su": 100,
-    "numero": "33%",
-    "testo": "ha votato",
-    "tono": "sobrio"
-   },
-   "sappiamo": "Radomir Saičić ha vinto le presidenziali del 27 dicembre secondo risultati preliminari.",
-   "non_sappiamo": "I risultati definitivi e se investigatori russi lavoreranno davvero su Baric."
-  },
-  {
-   "filo": "haiti",
-   "nome": "Haiti",
-   "titolo": "Haiti, arrivano circa 750 soldati ivoriani",
+   "filo": "iss-riparazione",
+   "nome": "Spazio",
+   "titolo": "Stazione spaziale, riparata la pompa che la raffredda",
    "stato": "Nuovo",
-   "tema": "Mondo",
+   "tema": "Scienza",
    "mattina": "deciso",
-   "cambiato": "La forza contro le bande riceve un contingente grande.",
+   "cambiato": "Dopo otto giorni la Stazione spaziale ha di nuovo due sistemi di raffreddamento.",
    "fatto": [
-    "La Costa d'Avorio ha iniziato a inviare circa 750 soldati ad Haiti il 29 dicembre.",
-    "La forza è sostenuta dall'ONU e contrasta le bande.",
-    "Il Ciad ha già inviato circa 400 persone e ne ha promesse 1.500 secondo Reuters."
+    "Anil Menon, della NASA, e Joshua Kutryk, canadese, hanno finito la riparazione il 29 dicembre.",
+    "Sono usciti nello spazio 3 volte, la prima alla vigilia di Natale.",
+    "L'ultima uscita è durata 6 ore e 27 minuti."
    ],
-   "conta": "La forza internazionale prova a colmare vuoti di soldi, mezzi e personale.",
-   "analisi": "La forza può arrivare a 5.500 tra militari e poliziotti, con un mandato fino al 31 marzo 2027. Finora mancano soldi, mezzi e uomini. Ad Haiti gli sfollati interni sono quasi 1,5 milioni, secondo l'Organizzazione internazionale per le migrazioni. L'invio è appena cominciato: il contingente ivoriano non è ancora tutto sul posto. Conta quanti soldati arrivano davvero e in quali quartieri di Port-au-Prince.",
+   "conta": "Con un solo sistema la Stazione doveva limitare le attività, e un secondo guasto sarebbe stato serio.",
+   "analisi": "La pompa spinge ammoniaca nei tubi esterni e porta via il calore di computer ed esperimenti. Si era fermata il 21 dicembre, su 1 dei 2 impianti. Gli astronauti l'hanno smontata, sostituita con un ricambio già a bordo e ricollegata lavorando con i guanti, agganciati a un braccio robotico. Il centro di controllo di Houston dice che la nuova pompa funziona perfettamente.",
    "numeri": [
-    "Circa 750 soldati ivoriani in invio",
-    "Circa 400 persone già inviate dal Ciad, 1.500 promesse",
-    "Tetto autorizzato 5.500 militari e poliziotti",
-    "Quasi 1,5 milioni di sfollati interni secondo IOM"
+    "3 uscite nello spazio in 6 giorni",
+    "6 ore e 27 minuti: durata dell'ultima",
+    "1 impianto fermo su 2 dal 21 dicembre"
    ],
-   "verifica": "Lo raccontano Reuters e African Bulletin 24. Gli arrivi effettivi sono da confermare",
+   "verifica": "Lo raccontano NPR, CTV News e la NASA",
    "fonti": [
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/",
-     "orientamento": "Neutrale"
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+     "orientamento": "Sinistra"
     },
     {
-     "nome": "African Bulletin 24",
-     "url": "https://africanbulletin24.com/stories/cote-divoire-750-soldiers-haiti-gang-suppression-force-first-deployment",
+     "nome": "CTV News",
+     "url": "https://ctvnews.ca/sci-tech/article/astronauts-successfully-replace-cooling-pump-on-iss-nasa",
      "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "mappa",
-    "idea": "I soldati attraversano l'Atlantico.",
-    "descrizione": "Mappa: un percorso dalla Costa d'Avorio ad Haiti",
-    "paesi": [
-     "Costa d'Avorio",
-     "Haiti"
-    ],
-    "punto": {
-     "nome": "Port-au-Prince",
-     "lon": -72.3,
-     "lat": 18.5
-    },
-    "percorso": [
-     [
-      -6,
-      6.5
-     ],
-     [
-      -20,
-      12.5
-     ],
-     [
-      -38,
-      17
-     ],
-     [
-      -56,
-      19
-     ],
-     [
-      -72.3,
-      18.5
-     ]
-    ],
-    "centro": [
-     -36,
-     10
-    ],
-    "largo": 10500,
-    "tono": "sobrio"
-   },
-   "sappiamo": "La Costa d'Avorio ha iniziato a inviare circa 750 soldati ad Haiti il 29 dicembre.",
-   "non_sappiamo": "Quando i soldati arriveranno davvero e con quali regole di ingaggio."
-  },
-  {
-   "filo": "robbyant",
-   "nome": "Robbyant",
-   "titolo": "Robbyant raccoglie 6 miliardi di yuan",
-   "stato": "Nuovo",
-   "tema": "Investimenti",
-   "mattina": "deciso",
-   "cambiato": "Round grande per modelli di intelligenza artificiale per robot.",
-   "fatto": [
-    "Robbyant ha annunciato un round Serie A da 6 miliardi di yuan.",
-    "La società è stata fondata da Ant Group nel dicembre 2024.",
-    "Più di 20 investitori hanno partecipato secondo la società."
-   ],
-   "conta": "In Cina i capitali puntano sul programma che comanda i robot.",
-   "analisi": "Robbyant vende intelligenza per robot costruiti anche da altri, con partner come Ti5 e Leju Robotics. Se i modelli diventano uno standard, il valore si sposta dal metallo al software. La valutazione non è stata dichiarata dalla società. Due fonti anonime citate da Reuters parlano di oltre 20 miliardi di yuan. Importo e investitori sono dichiarati dalla società, senza conferme indipendenti.",
-   "numeri": [
-    "6 miliardi di yuan dichiarati da Robbyant",
-    "Oltre 20 investitori secondo la società",
-    "Fondata nel dicembre 2024",
-    "Valutazione non dichiarata, oltre 20 miliardi secondo fonti anonime Reuters"
-   ],
-   "verifica": "Lo raccontano Reuters e TNGlobal, dalla dichiarazione della società. La valutazione non è dichiarata",
-   "fonti": [
-    {
-     "nome": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece",
-     "orientamento": null,
-     "origine": "Reuters"
     },
     {
-     "nome": "TNGlobal",
-     "url": "https://technode.global/2026/12/29/chinas-ant-founded-robbyant-raises-840m-for-robot-ai-models/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "unisce",
-    "idea": "I capitali si attaccano al cervello dei robot.",
-    "descrizione": "Una moneta e un robot collegati da una linea arancio",
-    "chi": "moneta",
-    "con": "robot",
-    "numero": "6",
-    "testo": "miliardi di yuan"
-   },
-   "sappiamo": "Robbyant ha annunciato un round Serie A da 6 miliardi di yuan.",
-   "non_sappiamo": "La valutazione della società e quanti soldi sono già stati versati."
-  },
-  {
-   "filo": "ardian-wyre",
-   "nome": "Ardian",
-   "titolo": "Ardian compra il 56,8% della fibra Wyre",
-   "stato": "Nuovo",
-   "tema": "Investimenti",
-   "mattina": "deciso",
-   "cambiato": "Liberty Global vende il controllo della rete belga.",
-   "fatto": [
-    "Liberty Global vende il 56,8 per cento di Wyre ad Ardian per 711 milioni di euro.",
-    "Wyre costruisce fibra nelle Fiandre e gestisce la rete via cavo di Telenet.",
-    "La chiusura è attesa a metà 2027. Liberty Global conserverà il 10 per cento."
-   ],
-   "conta": "I fondi privati comprano reti in fibra mentre gli operatori riducono i debiti.",
-   "analisi": "Telenet riceverà 418 milioni lordi per ridurre il debito. Liberty Global riceverà 293 milioni lordi, quasi quanto il prestito da 300 milioni garantito dalla quota Wyre. Dopo la chiusura Ardian avrà il 56,8 per cento, Fluvius il 33,2 e Liberty Global il 10. La vendita prepara separazione e quotazione di Ziggo Group nel secondo trimestre 2027. I termini vengono soprattutto dal comunicato Liberty Global.",
-   "numeri": [
-    "711 milioni di euro per il 56,8 per cento di Wyre",
-    "418 milioni lordi a Telenet",
-    "293 milioni lordi a Liberty Global",
-    "Chiusura attesa a metà 2027",
-    "300 milioni di euro prestito garantito dalla quota Wyre",
-    "Fluvius 33,2 per cento dopo la chiusura"
-   ],
-   "verifica": "Lo raccontano Liberty Global, che vende, e Pulse2. Le approvazioni sono da seguire",
-   "fonti": [
-    {
-     "nome": "Liberty Global",
-     "url": "https://www.libertyglobal.com/liberty-global-sale-stake-wyre/",
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
      "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Pulse2",
-     "url": "https://pulse2.com/ardian-to-acquire-56-8-stake-in-wyre-from-liberty-global-for-e711-million-830-million/",
-     "orientamento": null
     }
    ],
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "rete",
-    "idea": "Più di metà della rete cambia padrone.",
-    "descrizione": "Case collegate in rete, un gruppo in arancio",
-    "chi": "casa",
-    "numero": "711",
-    "testo": "milioni di euro"
+    "gesto": "orbita",
+    "idea": "Due persone riparano la loro casa mentre gira intorno alla Terra.",
+    "descrizione": "La Terra vista dallo spazio, con una stazione arancio in orbita",
+    "n": 1,
+    "su": 1,
+    "numero": "3",
+    "testo": "uscite nello spazio"
    },
-   "sappiamo": "Liberty Global vende il 56,8 per cento di Wyre ad Ardian per 711 milioni di euro.",
-   "non_sappiamo": "Se le autorità approveranno l’acquisto e a quali condizioni."
-  },
-  {
-   "filo": "moore-threads",
-   "nome": "Moore",
-   "titolo": "Moore Threads mostra S6000, ricavi ancora zero",
-   "stato": "Nuovo",
-   "tema": "Tecnologia",
-   "mattina": "deciso",
-   "cambiato": "Nuovo chip cinese per addestrare grandi modelli.",
-   "fatto": [
-    "Moore Threads ha presentato a Pechino il processore MTT S6000.",
-    "Ha mostrato un progetto di sistema da 100.000 processori grafici.",
-    "Nel documento alla Borsa dice che i nuovi prodotti non hanno ancora generato ricavi di vendita."
-   ],
-   "conta": "La Cina mostra un'alternativa ai chip americani. La prova commerciale manca.",
-   "analisi": "Secondo la società il server con 16 chip S6000 offre circa cinque volte le prestazioni della piattaforma precedente. Il confronto va letto con cautela, perché il nuovo server contiene più chip. Moore Threads ha già consegnato un sistema da 20.000 processori della generazione precedente. Il salto annunciato è da 20.000 a 100.000, senza prezzi, date di consegna né ordini dichiarati. Servono benchmark indipendenti.",
-   "numeri": [
-    "100.000 processori nel progetto annunciato",
-    "20.000 processori già consegnati nella generazione precedente",
-    "16 chip nel server S6000",
-    "Ricavi dei nuovi prodotti ancora zero secondo il documento alla Borsa"
-   ],
-   "verifica": "Lo raccontano Chip Dispatch e PiEV Core, da documento e conferenza della società. Mancano test indipendenti",
-   "fonti": [
-    {
-     "nome": "Chip Dispatch",
-     "url": "https://chipdispatch.com/articles/moore-threads-unveils-s6000-training-gpu-100k-gpu-cluster",
-     "orientamento": null
-    },
-    {
-     "nome": "PiEV Core",
-     "url": "https://pievcore.com/enews/moore-threads-mtt-s6000-new-ai-gpu-256-gpu-supernode-and-100000-gpu-cluster-plan",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "cresce",
-    "idea": "La promessa è cinque volte quello che è stato consegnato.",
-    "descrizione": "Un chip piccolo con scritto 20.000 e uno grande, arancio, con scritto 100.000",
-    "chi": "chip",
-    "da": 20000,
-    "a": 100000,
-    "valori": true
-   },
-   "sappiamo": "Moore Threads ha presentato a Pechino il processore MTT S6000.",
-   "non_sappiamo": "Se il nuovo processore regge il confronto con quelli americani nei test indipendenti."
+   "sappiamo": "La nuova pompa è accesa e funziona.",
+   "non_sappiamo": "Perché la vecchia pompa si sia guastata."
   }
  ],
  "approfondimenti": [
   {
    "filo": "mercati-chiusure",
    "nome": "Mercati",
-   "titolo": "Chip giù a Wall Street, tassi sopra il 5%",
+   "titolo": "Wall Street scende, il costo del denaro sale oltre il 5%",
    "fatto": [
     "Martedì 29 dicembre l'indice S&P 500 ha chiuso a 7.393,40 punti, in calo dello 0,34 per cento.",
     "Il Nasdaq Composite ha chiuso a 24.936,33 punti, in calo dello 0,61 per cento.",
     "Il rendimento del titolo statunitense a dieci anni è salito a circa il 5,06 per cento."
    ],
-   "conta": "Tassi alti e dubbi sui chip pesano sulle azioni tecnologiche.",
-   "analisi": "Secondo Reuters pesano i dubbi sugli investimenti in intelligenza artificiale, i rendimenti in salita e il raid statunitense a Cuba. Micron ha perso il 4,5 per cento, Nvidia l'1,2. Alphabet ha perso l'1,6 dopo il furto di codice di due modelli Gemini, dichiarato da Google. Il rendimento a dieci anni ha toccato il 5,105 per cento, massimo dal 4 dicembre. Tokyo invece era salita dell'1,35 per cento. A fine anno si scambia poco e i movimenti contano meno.",
+   "conta": "Se il denaro costa di più in America, prima o poi costa di più anche altrove.",
+   "analisi": "Il rendimento dei titoli di Stato americani a dieci anni è il prezzo di riferimento del denaro nel mondo: quando sale, costano di più mutui, prestiti e debiti pubblici. Ieri ha toccato il 5,105 per cento, massimo dal 4 dicembre. Secondo Reuters pesano anche i dubbi sugli investimenti in intelligenza artificiale: Micron ha perso il 4,5 per cento, Nvidia l'1,2. A fine anno si scambia poco e i movimenti contano meno.",
    "numeri": [
     "S&P 500 chiusura 29 dicembre 7.393,40, meno 0,34 per cento",
     "Nasdaq Composite chiusura 29 dicembre 24.936,33, meno 0,61 per cento",
@@ -1255,95 +1007,6 @@
     "testo": "tasso a dieci anni"
    },
    "tema": "Economia",
-   "mattina": "deciso"
-  },
-  {
-   "filo": "cervello-topo",
-   "nome": "Cervello",
-   "titolo": "Mappa del cervello di topo, circuiti specializzati",
-   "fatto": [
-    "Uno studio su Nature Neuroscience mappa circuiti specializzati nel cervello di topo.",
-    "Lo studio originale riporta 851 esperimenti e cinque moduli collegati.",
-    "Gli input sono misurati da 314 strutture cerebrali."
-   ],
-   "conta": "Una mappa più fine aiuta a capire come il cervello divide il lavoro.",
-   "analisi": "La mappa collega tipi di neuroni e regioni di provenienza degli input. Può aiutare a formulare ipotesi su circuiti specifici, ma è cervello di topo e non una cura né una mappa umana. Lo studio originale conferma esperimenti, strutture e cinque moduli. Resta una risorsa descrittiva: non dimostra da sola che cosa faccia ogni circuito nel comportamento.",
-   "numeri": [
-    "851 esperimenti nello studio originale",
-    "Cinque moduli collegati tra corteccia, talamo e striato",
-    "Input da 314 strutture cerebrali"
-   ],
-   "limiti": "Studio su topi, descrittivo. Non è una mappa umana e non dimostra una cura.",
-   "verifica": "Studio originale su Nature Neuroscience, raccontato anche da Medical Xpress",
-   "fonti": [
-    {
-     "nome": "Medical Xpress",
-     "url": "https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html",
-     "orientamento": null
-    },
-    {
-     "nome": "Nature Neuroscience",
-     "url": "https://www.nature.com/articles/s41593-026-02525-4",
-     "orientamento": "Fonte primaria"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "rete",
-    "idea": "Cinque gruppi di neuroni lavorano insieme.",
-    "descrizione": "Una rete di nodi, cinque collegati in arancio",
-    "chi": "cervello",
-    "n": 5,
-    "numero": "5",
-    "testo": "moduli collegati"
-   },
-   "tema": "Scienza",
-   "mattina": "deciso"
-  },
-  {
-   "filo": "proofpoint-varonis",
-   "nome": "Proofpoint",
-   "titolo": "Proofpoint chiude Varonis per 6,3 miliardi",
-   "fatto": [
-    "Proofpoint ha completato l'acquisto di Varonis per circa 6,3 miliardi di dollari in contanti.",
-    "Gli azionisti Varonis ricevono 49,75 dollari per azione.",
-    "Varonis non è più quotata al Nasdaq."
-   ],
-   "conta": "Proteggere i dati diventa centrale con agenti di intelligenza artificiale in azienda.",
-   "analisi": "Proofpoint protegge persone, posta e agenti. Varonis trova dati sensibili e controlla chi può usarli. Insieme dichiarano circa 3,5 miliardi di dollari di ricavi ricorrenti annui e più di 16.000 grandi imprese clienti. Thoma Bravo resta azionista di maggioranza. Un fondo con oltre il 2 per cento di Varonis aveva contestato il prezzo, ma gli azionisti hanno approvato. Resta da integrare i prodotti.",
-   "numeri": [
-    "Circa 6,3 miliardi di dollari valore operazione dichiarato",
-    "49,75 dollari per azione Varonis",
-    "Circa 3,5 miliardi di dollari ricavi ricorrenti dichiarati",
-    "Più di 16.000 grandi imprese clienti dichiarate",
-    "86,48 milioni di voti a favore dell'operazione"
-   ],
-   "limiti": "Ricavi e clienti dichiarati dalla società. Integrazione da verificare.",
-   "verifica": "Lo raccontano Proofpoint, che compra, e CTech",
-   "fonti": [
-    {
-     "nome": "Proofpoint",
-     "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "CTech",
-     "url": "https://www.calcalistech.com/ctechnews/article/zh71hdxhz",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "cattura",
-    "idea": "Chi protegge le persone prende chi protegge i dati.",
-    "descrizione": "Un lucchetto arancio chiuso tra due parentesi nere",
-    "chi": "lucchetto",
-    "numero": "6,3",
-    "testo": "miliardi di dollari"
-   },
-   "tema": "Investimenti",
    "mattina": "deciso"
   }
  ],
@@ -1490,6 +1153,107 @@
     "data": "2027-03-21",
     "nome_chi": "Gedda o Lusail?"
    }
+  }
+ ],
+ "seguiti": [
+  {
+   "filo": "tim-gigafactory",
+   "nome": "TIM e la gigafactory europea",
+   "punto": "La gara scade oggi alle 17. Il Fatto Quotidiano dà la rinuncia per certa, TIM e Poste non hanno commentato. Torna in edizione quando c'è una decisione ufficiale.",
+   "fonti": [
+    {
+     "nome": "Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/timposte-rumours-verso-dietrofront-nella-corsa-per-gigafactory-europea-51_2026-12-29_TLB.html",
+     "orientamento": null,
+     "origine": "Teleborsa"
+    },
+    {
+     "nome": "Websim",
+     "url": "https://www.websim.it/azioni/blue-chip/tim-italia-verso-la-rinuncia-alla-gara-ue-per-la-gigafactory-ai/",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/30/il-flop-di-palazzo-chigi-poste-tim-rinuncia-alla-gara-europea-per-la-gigafactory-dellia/8615679/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "filo": "iran-nucleare",
+   "nome": "Iran e stretto di Hormuz",
+   "punto": "Teheran rifiuta colloqui finché restano sanzioni e blocco navale. Il 28 dicembre una nave gasiera del Qatar è stata colpita a Hormuz, equipaggio illeso.",
+   "fonti": [
+    {
+     "nome": "TBS News",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended-1645896",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "gCaptain",
+     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    }
+   ]
+  },
+  {
+   "filo": "finlandia-russia",
+   "nome": "Russia, Finlandia e Polonia",
+   "punto": "Mosca ha ammesso che il missile caduto in Finlandia era suo. Nega invece il drone in Polonia, che per gli investigatori polacchi è russo.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ERR Reflect",
+     "url": "https://en.reflect.ee/article/russia-expresses-regret-over-missile-airspace-violation-at-finnish-border-talks-b1e173",
+     "orientamento": null,
+     "origine": "ERR"
+    },
+    {
+     "nome": "CDS News",
+     "url": "https://cdsnews.com/article/tusk-rejects-putin-s-denial-says-polish-drone-was-russian-664761/",
+     "orientamento": null,
+     "origine": "Notes from Poland"
+    }
+   ]
+  },
+  {
+   "filo": "serbia",
+   "nome": "Serbia",
+   "punto": "Saičić ha vinto le presidenziali con circa l'85 per cento, ma ha votato una persona su tre. Il governo Šoškić dovrebbe insediarsi entro metà gennaio.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "SeeNews",
+     "url": "https://seenews.com/news/student-backed-candidate-wins-serbias-presidential-vote-prelim-results-1307432",
+     "orientamento": null
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/",
+     "orientamento": null
+    },
+    {
+     "nome": "TLDR Daily News",
+     "url": "https://tldrdailynews.com/news/top-news/politics/serbian-chemistry-professor-saicic-wins-presidency-with-85percent-of-vote-prmvvbhsn",
+     "orientamento": null
+    }
+   ]
   }
  ]
 }

@@ -81,7 +81,7 @@ Risponde a tre domande: **che cosa si è mosso, perché secondo le fonti, che ef
 | Lettura | Che cosa contiene | Quante |
 |---|---|---|
 | **3 minuti** | Solo le notizie con più impatto e le fonti più solide | 6 `storie` |
-| **Ho tempo** | Tutto quello che merita | Da 15 a 40 in totale |
+| **Ho tempo** | Le 6 storie, più quelle che meritano davvero | Da 10 a 12 in totale, mai oltre 14 |
 
 **Per entrare nei 3 minuti** una notizia supera due prove:
 
@@ -92,28 +92,62 @@ Risponde a tre domande: **che cosa si è mosso, perché secondo le fonti, che ef
 
 **Nelle 6 storie servono almeno quattro temi diversi, e al massimo due storie per tema.** Così i 3 minuti danno il quadro della giornata e non solo la notizia più rumorosa.
 
-**"Ho tempo" si compone così:**
+**"Ho tempo" si compone così:** 6 `storie`, 4 o 5 `altre` complete, 1 `approfondimento` (2 solo se servono). Niente brevi, niente quote per area o per tema. Se le notizie forti sono 9, l'edizione ne ha 9.
 
-- circa 11 `altre` complete, con analisi e grafica;
-- 3 `approfondimenti`: scienza, tecnologia o capitali, mercati. Senza mercati sono 2;
-- fino a 20 **brevi**, dentro `altre`, dopo quelle complete.
+### La prova della colazione
 
-**Una breve** ha `"breve": true` e solo questi campi: `filo`, `nome`, `titolo`, `stato`, `tema`, `mattina`, `cambiato`, `fatto` (una o due frasi, massimo 45 parole), `conta` (una frase), `fonti`. Niente analisi né grafica. Le regole sulle fonti non cambiano: con una sola è `Da verificare`.
+Per ogni notizia: **"La racconterei a mio padre a colazione? Che cosa mi chiederebbe subito dopo?"** Se la risposta alla prima è no, resta fuori. Se non sai rispondere alla seconda, la notizia non è pronta.
 
-**40 è il tetto, non l'obiettivo.** Si parte da circa 25 e si sale quando due edizioni di fila passano la revisione con poche correzioni. Se manca il tempo si tagliano prima le brevi, mai le verifiche.
+- **Prima il lettore, poi l'istituzione.** Non "la manovra passa con 107 sì" ma "niente bollo fino a 80 kW". Il voto va nei `numeri`.
+- **Fuori i comunicati aziendali.** Un round, un'acquisizione, un chip annunciato entrano solo se cambiano qualcosa per chi non lavora in quel settore.
+- **Di rilievo e fresca, tutte e due.** Di rilievo: cambia qualcosa per molte persone o fa capire dove va il mondo. Fresca: il fatto è successo o è stato deciso nelle ultime 24 ore, o succede oggi.
+- **Una storia già uscita non è fresca.** Sta in `seguiti`, non in edizione. Rientra solo con un aggiornamento che cambia il quadro: vedi sotto.
+- **Guarda dentro le notizie:** se un fatto forte è una riga di un'altra notizia (il furto a Google dentro i mercati), diventa una notizia sua.
+- **Almeno una notizia pratica** (soldi, bollette, salute, lavoro, viaggi) e **almeno una che si legge con piacere** (scienza, spazio, cultura), se ci sono davvero.
+- **Controllo finale sulle prime pagine:** apri la rassegna di Sky TG24, Il Post ed Euronews. Se una notizia è su tutte e da noi manca, spiega perché.
 
-In tutta l'edizione: almeno **sei aree** diverse, non più di **una notizia su cinque** su guerre, almeno **tre** su venture capital, private equity o tecnologia. Se la giornata chiede altro, si cambia e si spiega nella conferma.
+### Le storie già aperte: `seguiti`
+
+L'edizione è per le notizie nuove. L'evoluzione delle altre sta in fondo, in "Le storie che seguiamo", per chi la vuole: punto di oggi e titoli dei giorni passati, che l'app aggiunge da sola.
+
+**Una storia aperta torna in edizione solo se risponde sì ad almeno una domanda:**
+
+1. È stata presa una decisione che non si può ignorare? (legge approvata, accordo firmato, guerra iniziata o finita)
+2. È cambiato chi vince, chi paga o chi rischia?
+3. Chi ha letto l'ultima puntata oggi si è fatto un'idea sbagliata?
+
+Non bastano: una dichiarazione, un nuovo bilancio, un altro giorno di attesa, un'indiscrezione in più.
+
+Esempi del 30 dicembre: la manovra rientra (è legge), la Spagna rientra (il re ha scelto), TIM resta nei `seguiti` (manca la decisione).
+
+| Campo | Contenuto |
+|---|---|
+| `filo` | Lo stesso delle edizioni passate, mai cambiarlo |
+| `nome` | Come lo chiamerebbe il lettore: "Iran e stretto di Hormuz" |
+| `punto` | A che punto è oggi, massimo 45 parole, comprensibile anche a chi arriva adesso |
+| `fonti` | Almeno una, aggiornata |
+
+Massimo 8. Una storia ferma da 7 giorni esce. Un `filo` sta in edizione o nei `seguiti`, mai in tutti e due.
+
+### Prima si sceglie, poi si scrive
+
+1. **Entro le 23:00** manda a Jacopo **20 titoli**, uno per riga, in ordine di forza: titolo, perché conta in una frase, fonti trovate.
+2. Jacopo taglia e risponde. **Se non risponde entro mezzanotte**, tieni i 12 più forti secondo la prova della colazione e scrivilo nella conferma.
+3. Scrivi solo quelli scelti. Il tempo risparmiato va in fonti e scene.
+4. **Alle 6:00** controlla che cosa è successo nella notte: una notizia grande può sostituire la dodicesima, o cambiare una storia già scritta.
+
+Esempio da seguire: l'edizione del 30 dicembre 2026 in `prova/edizioni/`, scesa da 19 a 12 notizie.
 
 ## 7. Che cosa scrivere nella conferma
 
-Una riga per area e per tema: quante notizie guardate, quale scelta, quale scartata e perché. Un'area vuota va bene, un'area non guardata si dichiara. Così Jacopo vede dove la scansione è debole.
+Le notizie scelte, le tre escluse più a fatica e perché. Le aree si guardano tutte, ma non devono comparire tutte: un'area vuota va bene, un'area non guardata si dichiara. Così Jacopo vede dove la scansione è debole.
 
 ## Sei regole di selezione
 
 Jacopo, 30 dicembre 2026.
 
 1. Per ogni notizia scrivi in una frase che cosa il lettore capisce o può fare dopo averla letta. Se la frase è generica, scartala, anche se serve a una quota.
-2. Le quote sono un controllo finale, non un motivo per inserire. Se una quota non si riempie con notizie valide, dichiaralo.
+2. Non esistono quote da riempire. Conta solo la prova della colazione.
 3. Le guerre si contano per argomento, non per sezione.
 4. Le fonti sono indipendenti solo se l'origine è diversa: due testate che riprendono Reuters valgono una.
 5. Nei titoli usa soglie stabili, non totali giornalieri.
@@ -124,7 +158,7 @@ Jacopo, 30 dicembre 2026.
 
 ## Formula 1
 
-Tre notizie al giorno, in fondo all'edizione, nel campo `formula1`. Stanno fuori dai 3 minuti e non contano nel totale delle 15-40.
+Tre notizie al giorno, in fondo all'edizione, nel campo `formula1`. Stanno fuori dai 3 minuti e non contano nel totale delle 10-12.
 
 - **Formato:** come `altre`, con `"tema": "Formula 1"`, `sappiamo`, `non_sappiamo` e sempre una grafica.
 - **Che cosa entra:** decisioni ufficiali, regole, contratti, risultati, tecnica. Una sulla Ferrari quando c'è un fatto vero, non per obbligo.
