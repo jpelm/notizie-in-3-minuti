@@ -94,7 +94,7 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `storie` | 6 storie (ammesse da 5 a 7), dalla più importante. Solo impatto alto e almeno 3 fonti indipendenti, o 2 se una è primaria |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
 | `altre` | **Obbligatorio.** 4 o 5 altre notizie complete, in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
-| `seguiti` | Le storie già aperte senza novità decisive: `filo`, `nome`, `punto`, `fonti`. Regole in `SCANSIONE.md` |
+| `seguiti` | Le storie già aperte senza novità decisive: `filo`, `nome`, `punto`, `cambio` facoltativo, `fonti`. Regole in `SCANSIONE.md` |
 | `approfondimenti` | **Obbligatorio.** Da 1 a 3, da fonte primaria: scienza, tecnologia o capitali, mercati. Come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
 | `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 
@@ -108,7 +108,7 @@ Per ogni storia:
 | `nome` | Etichetta breve, massimo 14 caratteri |
 | `titolo` | Massimo 62 caratteri. Se la storia continua, dice cosa è cambiato |
 | `stato` | `Nuovo`, `Aggiornamento` o `Da verificare` |
-| `tema` | `Italia`, `Europa`, `Mondo`, `Conflitti`, `Economia`, `Investimenti`, `Tecnologia` o `Scienza`. Uno solo, per tutte le notizie |
+| `tema` | `Italia`, `Europa`, `Mondo`, `Conflitti`, `Difesa` (anche intelligence), `Economia`, `Investimenti`, `Tecnologia` o `Scienza`. Uno solo, per tutte le notizie |
 | `mattina` | Perché regge fino a sera: `oggi`, `deciso`, `notte`, `spiega` o `eccezione`. Vale per tutte le notizie, vedi `SCANSIONE.md`. Non compare nell'app |
 | `cambiato` | Cosa è cambiato rispetto a prima |
 | `fatto` | Elenco di frasi: cosa è successo |

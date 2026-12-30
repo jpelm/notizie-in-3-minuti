@@ -88,9 +88,28 @@ Risponde a tre domande: **che cosa si è mosso, perché secondo le fonti, che ef
 1. **Impatto:** cambia qualcosa per molte persone, per l'Italia o l'Europa, oppure per un intero settore. Curiosa non basta.
 2. **Fonti:** almeno **3 indipendenti**, oppure 2 se una è la fonte primaria. Articoli con la stessa `origine` contano come uno. Se non ci arriva va in `altre`, per quanto sia bella.
 
-**Ogni notizia ha un `tema`**, uno solo, scelto per quello che conta di più al lettore: `Italia`, `Europa`, `Mondo`, `Conflitti`, `Economia`, `Investimenti` (venture capital e private equity), `Tecnologia`, `Scienza`. L'app mette vicine le notizie dello stesso tema.
+**Ogni notizia ha un `tema`**, uno solo, scelto per quello che conta di più al lettore: `Italia`, `Europa`, `Mondo`, `Conflitti`, `Difesa`, `Economia`, `Investimenti` (venture capital e private equity), `Tecnologia`, `Scienza`. L'app mette vicine le notizie dello stesso tema.
 
-**Nelle 6 storie servono almeno quattro temi diversi, e al massimo due storie per tema.** Così i 3 minuti danno il quadro della giornata e non solo la notizia più rumorosa.
+### L'apertura è il mondo
+
+Regola di Jacopo: **si apre con politica estera, guerre, difesa e intelligence.**
+
+- **Le prime 3 storie** hanno tema `Conflitti`, `Mondo` o `Difesa`. Il controllo si ferma se non è così. Anche il titolo dell'apertura e la prima frase da raccontare vengono da lì.
+- **La quarta** di solito resta sul mondo, se la giornata lo offre.
+- **Le ultime 2** sono libere: economia, tecnologia, Italia. Qui sta la notizia pratica.
+- **Da guardare ogni mattina, tutti:** Stati Uniti, Cina, Giappone, Russia, Iran, Israele, più ogni focolaio della sezione 2. Guardare tutti non vuol dire pubblicare tutti: apre chi ha il fatto più importante.
+- **Più storie di conflitto vanno bene**, se sono fatti diversi. Due notizie sulla stessa guerra diventano una.
+
+**`Difesa`** comprende forze armate, armi e industria militare, basi, alleanze, deterrenza nucleare, spionaggio, sabotaggi, attacchi informatici di Stato.
+
+| Da dove cominciare | Per che cosa |
+|---|---|
+| Reuters, Associated Press, Defense News, Breaking Defense, Janes | Decisioni, armi, contratti, esercitazioni |
+| RID, Analisi Difesa | Italia e NATO |
+| Institute for the Study of War, IISS, RUSI, CSIS | Contesto e mappe, non primi annunci |
+| The Record, Bellingcat, comunicati delle agenzie nazionali | Intelligence, spionaggio, attacchi di Stato |
+
+**Con l'intelligence la cautela è doppia.** Un servizio segreto che parla ha uno scopo. Si scrive sempre "secondo", si dice quale governo parla e che cosa non mostra, e lo stato è `Da verificare` se manca una conferma indipendente. Mai pubblicare posizioni di truppe o dettagli utili a colpire qualcuno.
 
 **"Ho tempo" si compone così:** 6 `storie`, 4 o 5 `altre` complete, 1 `approfondimento` (2 solo se servono). Niente brevi, niente quote per area o per tema. Se le notizie forti sono 9, l'edizione ne ha 9.
 
@@ -101,7 +120,7 @@ Per ogni notizia: **"La racconterei a mio padre a colazione? Che cosa mi chieder
 - **Prima il lettore, poi l'istituzione.** Non "la manovra passa con 107 sì" ma "niente bollo fino a 80 kW". Il voto va nei `numeri`.
 - **Fuori i comunicati aziendali.** Un round, un'acquisizione, un chip annunciato entrano solo se cambiano qualcosa per chi non lavora in quel settore.
 - **Di rilievo e fresca, tutte e due.** Di rilievo: cambia qualcosa per molte persone o fa capire dove va il mondo. Fresca: il fatto è successo o è stato deciso nelle ultime 24 ore, o succede oggi.
-- **Una storia già uscita non è fresca.** Sta in `seguiti`, non in edizione. Rientra solo con un aggiornamento che cambia il quadro: vedi sotto.
+- **Una storia già uscita non è fresca.** Sta in `seguiti`, non in edizione. Rientra solo per un fatto eclatante: vedi sotto.
 - **Guarda dentro le notizie:** se un fatto forte è una riga di un'altra notizia (il furto a Google dentro i mercati), diventa una notizia sua.
 - **Almeno una notizia pratica** (soldi, bollette, salute, lavoro, viaggi) e **almeno una che si legge con piacere** (scienza, spazio, cultura), se ci sono davvero.
 - **Controllo finale sulle prime pagine:** apri la rassegna di Sky TG24, Il Post ed Euronews. Se una notizia è su tutte e da noi manca, spiega perché.
@@ -110,32 +129,42 @@ Per ogni notizia: **"La racconterei a mio padre a colazione? Che cosa mi chieder
 
 L'edizione è per le notizie nuove. L'evoluzione delle altre sta in fondo, in "Le storie che seguiamo", per chi la vuole: punto di oggi e titoli dei giorni passati, che l'app aggiunge da sola.
 
-**Una storia aperta torna in edizione solo se risponde sì ad almeno una domanda:**
+**Regola: una storia aperta NON va in edizione.** Altrimenti sembrano le notizie di ieri. Ha la sua sezione, e lì si aggiorna.
 
-1. È stata presa una decisione che non si può ignorare? (legge approvata, accordo firmato, guerra iniziata o finita)
-2. È cambiato chi vince, chi paga o chi rischia?
-3. Chi ha letto l'ultima puntata oggi si è fatto un'idea sbagliata?
+**Rientra solo per un fatto eclatante**, di quelli che il lettore ricorderà tra un mese:
 
-Non bastano: una dichiarazione, un nuovo bilancio, un altro giorno di attesa, un'indiscrezione in più.
+- una guerra comincia, finisce o si allarga a un altro Paese
+- una tregua o un accordo viene firmato o crolla
+- un capo di Stato o di governo cade, muore o viene arrestato
+- un attacco di scala mai vista, o l'uso di un'arma nuova
+- una legge o una sentenza definitiva cambia le regole per tutti
 
-Esempi del 30 dicembre: la manovra rientra (è legge), la Spagna rientra (il re ha scelto), TIM resta nei `seguiti` (manca la decisione).
+**Non sono eclatanti:** un altro raid, un bilancio che sale, una dichiarazione, una riunione senza decisioni, un rinvio, un'indiscrezione, una data che si avvicina. Vanno in `cambio`, dentro la sezione.
+
+**In caso di dubbio resta nella sezione.** Al massimo 2 rientri per edizione. Molti giorni saranno zero, ed è normale.
+
+**L'apertura sul mondo si fa con fatti nuovi**, non con la puntata di oggi delle solite guerre: una decisione, un'operazione, un'alleanza, un caso di spionaggio, una crisi che nasce.
 
 | Campo | Contenuto |
 |---|---|
 | `filo` | Lo stesso delle edizioni passate, mai cambiarlo |
 | `nome` | Come lo chiamerebbe il lettore: "Iran e stretto di Hormuz" |
 | `punto` | A che punto è oggi, massimo 45 parole, comprensibile anche a chi arriva adesso |
+| `cambio` | Facoltativo: che cosa si è mosso nelle ultime 24 ore, una frase, massimo 25 parole. L'app mette in cima chi ce l'ha |
 | `fonti` | Almeno una, aggiornata |
 
-**Se una storia uscita negli ultimi 7 giorni rientra in edizione, scrivi il campo `rientra`:** una frase con il fatto nuovo che cambia il quadro. Il lettore non lo vede. Senza, il controllo si ferma.
+**Se una storia uscita negli ultimi 7 giorni rientra in edizione, scrivi il campo `rientra`:** una frase con il fatto eclatante. Il lettore non lo vede. Senza, il controllo si ferma.
 
-Massimo 8. Una storia ferma da 7 giorni esce. Un `filo` sta in edizione o nei `seguiti`, mai in tutti e due.
+**Ogni focolaio aperto ci sta sempre**, se oggi non è in edizione: Ucraina e Russia, Israele, Gaza e Libano, Iran e Golfo, Yemen e Mar Rosso, Cina, Taiwan e Giappone, Sudan, Cuba e Caraibi. A Jacopo questa sezione interessa: va curata come l'edizione, con il `punto` riscritto ogni giorno e non copiato.
+
+Massimo 14. Le altre storie, se sono ferme da 7 giorni, escono. Un `filo` sta in edizione o nei `seguiti`, mai in tutti e due.
 
 ### Che cosa blocca la consegna
 
 `prova/controlla.py` si ferma se trova uno di questi errori, tutti successi il 30 dicembre 2026:
 
-- più di 4 notizie già in edizione ieri
+- una delle prime 3 storie che non è politica estera, guerra, difesa o intelligence
+- più di 2 storie già uscite negli ultimi 7 giorni
 - una storia già uscita senza `rientra`, o con lo stesso titolo di ieri
 - più di una notizia di Formula 1 già uscita ieri
 - appunti di lavoro nei testi
