@@ -2,13 +2,13 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo/icona-180.png">
 <title>Notizie in 3 minuti</title>
 <meta name="description" content="Le notizie che contano, in 3 minuti: cosa è successo, cosa cambia per te, cosa guardare.">
 <meta property="og:title" content="Notizie in 3 minuti">
 <meta property="og:image" content="https://jpelm.github.io/notizie-in-3-minuti/cover.png">
-<link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="logo/icona-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;900&display=swap">
@@ -34,20 +34,21 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #three::before{content:"";position:absolute;inset:-8px}
 #three[data-w="2"]{font-size:min(56dvh,68vw);letter-spacing:-.05em}
 .play #three{left:40px;top:calc(36px + var(--st));font-size:58px}.play #three[data-w="2"]{font-size:46px}
-.end #three{color:#262626;z-index:0;pointer-events:none;top:50%}.end #three::after{display:none}
+.end #three{color:#262626;z-index:0;pointer-events:none;top:50%}.end #three::after{display:none}.end:has(#fin.con) #three{opacity:0}
 /* sopra il 3: la sua area toccabile e piu alta della cifra */
 #cover{position:fixed;inset:0;z-index:6;pointer-events:none}
 #cover h1{font-size:clamp(34px,8.5vw,72px)}
 #cover h1 span{position:absolute;left:var(--g);top:calc(max(3.5dvh,18px) + var(--st))}
 #cover h1 span+span{left:auto;top:auto;right:var(--g);bottom:calc(158px + var(--sb))}
 #cover div{position:absolute;left:var(--g);right:var(--g);bottom:calc(16px + var(--sb))}
-#cover footer{display:flex;gap:16px;align-items:center;margin-top:8px;min-height:44px}#cover p{flex:1;font-size:15px;line-height:1.35}#all{pointer-events:auto;padding:0;text-decoration:underline;text-underline-offset:4px;flex:none}
+#cover footer{display:flex;gap:16px;align-items:center;margin-top:8px;min-height:44px}#cover p{flex:1;font-size:15px;line-height:1.35}#f1{position:absolute;right:var(--g);top:calc(18px + var(--st));background:var(--ink);color:var(--paper);pointer-events:auto;font-weight:800}#f1[hidden]{display:none}#all{pointer-events:auto;padding:0;text-decoration:underline;text-underline-offset:4px;flex:none}
 #modes{pointer-events:auto;display:flex;border:3px solid var(--ink)}
 #modes button{flex:1;padding:0 4px;min-height:50px}#modes button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
 </style>
 <button id="three" data-n="3" aria-label="Avvia l'edizione">3</button>
 <section id="cover">
   <h1><span>Notizie in</span> <span id="unit">minuti</span></h1>
+  <button id="f1" hidden>Formula 1</button>
   <div><section id="modes" aria-label="Quanto tempo hai?"><button data-m="breve">30 secondi</button><button data-m="tre">3 minuti</button><button data-m="calma">Ho tempo</button></section>
   <footer><p id="note"></p><button id="all">Tutta l'edizione</button></footer></div>
 </section>
@@ -58,8 +59,14 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #state{margin-right:auto;font-weight:700;font-size:14px;line-height:1.15}#pause,#esci{padding:0;width:44px;flex:none;display:grid;place-items:center}#pause svg,#esci svg{width:24px;height:24px;fill:currentColor}#pause .r,#pause[data-on=true] .p{display:none}#pause[data-on=true] .r{display:inline}
 #stage{display:grid;grid-template-rows:minmax(84px,1fr) auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer;overflow:hidden}
 #pic{position:relative;overflow:hidden;transition:background .4s}
+#pic::after{content:"";position:absolute;inset:0;background:var(--grana);background-size:220px;pointer-events:none}#presa,#giorno,#credit{z-index:1}
 #pic svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;font:700 15px "Inter Tight",Inter,Arial,sans-serif}
-.goccia{position:fixed;z-index:4;pointer-events:none}.goccia svg,.goccia i{position:absolute;inset:0;width:100%;height:100%}.goccia svg{fill:var(--orange)}.goccia i{border-radius:50%;background:var(--orange);opacity:0}
+.filo{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+/* mentre il filo e' in viaggio, l'arancio della scena aspetta */
+#pic.attesa :is([fill="#ff4d00"],[stroke="#ff4d00"]){opacity:0}
+#giorno{position:absolute;right:12px;top:12px;background:var(--ink);color:var(--paper);outline:2px solid var(--paper);font-size:13px;font-weight:700;padding:3px 9px;pointer-events:none}#giorno:empty{display:none}
+#presa{position:absolute;left:0;top:0;width:52px;height:52px;min-height:0;margin:-26px 0 0 -26px;padding:0;display:grid;place-items:center;touch-action:none;cursor:grab;animation:presa .4s cubic-bezier(.2,.8,.2,1)}#presa i{width:36px;height:36px;border-radius:50%;background:var(--paper);border:3px solid var(--ink);display:grid;place-items:center}#presa svg{position:static!important;width:20px!important;height:20px!important;fill:none;stroke:var(--ink);stroke-width:3}#presa.giu svg{transform:rotate(90deg)}
+@keyframes presa{from{opacity:0;transform:scale(.4)}}
 #credit{position:absolute;right:0;bottom:0;background:var(--ink);color:var(--paper);font-size:13px;padding:2px 8px}#credit:empty{display:none}
 #txt{padding:clamp(10px,2dvh,28px) var(--g) 8px}
 #txt h2{font-size:clamp(23px,min(7vw,4.1dvh),52px);margin-bottom:clamp(6px,1.2dvh,18px)}
@@ -71,7 +78,7 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 /* sinistra blu, neutrale grigio, destra rosso scuro (l'arancio resta di cio' che cambia), fonte primaria nero */
 .sin{--o:#2f6fe4}.neu{--o:#a9a497}.des{--o:#b3122b}.pri{--o:#111}
 #src{display:flex;align-items:center;gap:10px;min-height:44px;margin:5px var(--g) 0;padding:0;font-size:14px;font-weight:600;line-height:1.2;text-align:left}#src:empty{visibility:hidden}
-.calma #stage{grid-template-rows:minmax(84px,26dvh) minmax(0,1fr)}.calma #txt{overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain;padding-bottom:20px}.calma #words{font-size:clamp(17px,4.6vw,21px);line-height:1.42}
+.calma #stage{grid-template-rows:minmax(84px,26dvh) minmax(0,1fr)}.calma #stage.autore{grid-template-rows:minmax(84px,40dvh) minmax(0,1fr)}.calma #txt{overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain;padding-bottom:20px}.calma #words{font-size:clamp(17px,4.6vw,21px);line-height:1.42}
 .in{animation:in .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes in{from{transform:translateX(calc(var(--d,1)*36px));opacity:0}}
 .keys{display:flex;gap:6px;padding:0 var(--g)}.keys button{padding:0 8px;font-size:16px}
@@ -84,12 +91,12 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 @media(max-height:700px){#player{grid-template-rows:60px minmax(0,1fr) auto auto 24px}.play #three{top:calc(30px + var(--st))}#src{min-height:38px;margin-top:3px}#line{padding-block:8px}}
 @media(min-width:860px){
 #stage{grid-template:minmax(0,1fr)/1.15fr 1fr}#txt{align-self:center;padding:24px 5vw}
-.calma #stage{grid-template-rows:minmax(0,1fr)}.calma #txt{max-height:100%}#txt h2{font-size:clamp(32px,3.5vw,58px)}#words{font-size:clamp(17px,1.5vw,24px)}
+.calma #stage,.calma #stage.autore{grid-template-rows:minmax(0,1fr)}.calma #txt{max-height:100%}#txt h2{font-size:clamp(32px,3.5vw,58px)}#words{font-size:clamp(17px,1.5vw,24px)}
 .keys{justify-content:space-between}#src{justify-content:center}.keys #more,.keys #follow{flex:0 1 240px}.keys #follow{margin-left:auto}.keys #more{margin-right:auto}}
 </style>
 <main id="player" hidden>
   <div class="bar"><span id="state" role="status"></span><button id="voice" aria-pressed="false">Ascolta</button><button id="pause" aria-label="Metti in pausa"><svg viewBox="0 0 24 24"><path class="p" d="M7 4h4v16H7zM14 4h4v16h-4z"/><path class="r" d="M7 3l14 9-14 9z"/></svg></button><button id="esci" aria-label="Torna all'inizio"><svg viewBox="0 0 24 24"><path d="M4.500 4.500l15 15M19.500 4.500l-15 15" fill="none" stroke="currentColor" stroke-width="3.500"/></svg></button></div>
-  <div id="stage"><div id="pic"><svg viewBox="0 0 400 220" role="img"></svg><span id="credit"></span></div><article id="txt"><h2></h2><div id="words"></div></article></div>
+  <div id="stage"><div id="pic"><svg id="fondo" viewBox="0 0 400 220" aria-hidden="true"></svg><svg id="scena" viewBox="0 0 400 220" role="img"></svg><span id="credit"></span><span id="giorno"></span><button id="presa" hidden aria-label="Trascina per muovere la scena"><i><svg viewBox="0 0 24 24"><path d="M3 12h18M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></i></button></div><article id="txt"><h2></h2><div id="words"></div></article></div>
   <div class="keys"><button id="prev" aria-label="Storia precedente"><svg viewBox="0 0 24 24"><path d="M21 12H4M11 5l-7 7 7 7"/></svg></button><button id="follow" aria-pressed="false">Segui il filo</button><button id="more">Approfondisci</button><button id="next" aria-label="Storia successiva"><svg viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button></div>
   <button id="src" aria-label="Fonti e orientamento"></button>
   <div id="line" aria-hidden="true"></div>
@@ -107,14 +114,21 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 .know{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:16px}
 .know p{margin:0;padding:12px 14px;background:var(--ink);color:var(--paper);max-width:none}.know p+p{background:var(--paper);color:var(--ink)}
 .know b{display:block;font-weight:900}
+.acc{margin:16px 0;display:grid;gap:3px}.acc p{margin:0;max-width:none}.acc b{display:block;font-weight:900}.acc>*{padding:12px 14px}.certo{background:var(--ink);color:var(--paper)}.conteso{background:var(--paper);color:var(--ink)}.conteso dl{display:grid;grid-template-columns:1fr 1fr;margin:10px 0 0}.conteso dl>div{padding-right:12px}.conteso dl>div+div{border-left:2px solid var(--ink);padding:0 0 0 12px}.conteso dt{font-weight:900}.conteso dd{margin:0}.manca{border:2px dashed var(--ink)}#src .linea{font-weight:700;text-align:left}
 #sheet a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;border-top:2px solid var(--ink);color:inherit;font-weight:700}
 #sheet small{font-size:14px;font-weight:600}.ed b{display:block;line-height:1.25}.ed small{display:flex;align-items:center;gap:8px;margin-top:5px;font-size:14px;font-weight:600}.ed:has(b){padding:11px 0!important}#extra{margin-top:26px}#extra h3{margin-top:18px}#extra .ed{border-color:#444;font-size:clamp(17px,1.6vw,22px);line-height:1.3}#extra .pri{--o:#8d887c}
+.nota{margin:6px 0 4px;font-size:15px;line-height:1.35;opacity:.75}.ev{border-top:2px solid currentColor;padding:12px 0}#extra .ev{border-color:#444}.ev summary{cursor:pointer;font-weight:800;font-size:18px;line-height:1.3;min-height:28px}.ev p{margin:8px 0;font-size:16px;line-height:1.4}.ev ol{margin:0 0 10px;padding:0 0 0 14px;list-style:none;border-left:3px solid var(--orange,#ff4d00);font-size:15px;line-height:1.35}.ev li{margin:6px 0}.ev li b{display:block}.ev small{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
 .ed{display:block;width:100%;text-align:left;padding:0;min-height:52px;border-top:2px solid var(--ink)}.ed::first-letter{text-transform:uppercase}
 #fin nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px}#fin nav button,#fin nav a{display:inline-flex;align-items:center;min-height:44px;padding:0;font-size:16px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:4px}
 #send{margin-top:8px;width:100%}
 #fin{position:fixed;inset:0;z-index:2;overflow:auto;padding:calc(max(4dvh,20px) + var(--st)) var(--g) calc(24px + var(--sb))}
 #fin h1{font-size:clamp(38px,9vw,76px);margin-bottom:20px}
 #fin h3{font-size:17px;font-weight:700;color:var(--yellow);margin:0 0 6px}
+#manifesto{margin:0 0 8px}#manifesto svg{display:block;font:700 15px "Inter Tight",Inter,Arial,sans-serif}#manifesto>svg{width:100%;max-height:72dvh}#manifesto g[role]{cursor:pointer;transform-box:fill-box;transform-origin:center}#manifesto g[role]:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+#fin .sotto{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:34px}.sotto p{font-weight:700;font-size:16px}#stampa{background:var(--yellow);color:var(--ink);flex:none}
+.prima{display:flex;gap:10px;overflow-x:auto;margin:6px 0 16px;padding-bottom:4px}.prima figure{margin:0;flex:0 0 200px}.prima svg{display:block;width:100%;aspect-ratio:400/220;font:700 15px "Inter Tight",Inter,Arial,sans-serif}.prima figcaption{font-size:14px;font-weight:600;line-height:1.25;margin-top:5px}.prima figcaption b{display:block}
+#foto{position:fixed;inset:0;z-index:9;background:var(--ink);color:var(--paper);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px;padding:calc(14px + var(--st)) var(--g) calc(14px + var(--sb));text-align:center}#foto img{width:100%;height:100%;object-fit:contain}#foto button{background:var(--yellow);color:var(--ink)}
+@media(min-width:860px){#fin.con{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:0 5vw;align-items:start}#fin.con>*{grid-column:2}#fin.con>#sx{grid-column:1;grid-row:1/9;position:sticky;top:0}#manifesto>svg{max-height:78dvh}}
 #fin ul{list-style:none;margin:0 0 14px;padding:0}#fin li{padding:9px 0;border-top:2px solid #444;font-size:clamp(17px,1.6vw,22px);line-height:1.3;font-weight:600}
 #fin li b{display:block;color:var(--orange)}
 #fin .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px 5vw}
@@ -123,9 +137,10 @@ button{font:inherit;font-weight:700;color:inherit;background:none;border:0;paddi
 #again{background:var(--orange);color:var(--ink);padding:0 20px}
 </style>
 <div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true" aria-labelledby="st"><header><h2 id="st"></h2><button id="close">Chiudi</button></header><div id="body"></div><button id="send">Manda questa storia</button></section></div>
-<section id="fin" hidden><h1>Sei aggiornato.</h1><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><div id="extra"></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="all2">Tutta l'edizione</button><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav></section>
+<section id="fin" hidden><h1>Sei aggiornato.</h1><div id="sx"><div id="manifesto"></div><div class="sotto"><p id="data"></p><button id="stampa">Manda il manifesto</button></div></div><div class="cols"><div><h3>Da raccontare a cena</h3><ul id="take"></ul><button id="copy">Manda le tre frasi</button></div><div><h3 id="th"></h3><ul id="threads"></ul></div></div><div id="extra"></div><footer><span>A domani, 8:00</span><button id="again">Ricomincia</button></footer><nav aria-label="Altro"><button id="all2">Tutta l'edizione</button><button id="arch" hidden>Edizioni passate</button><button id="how">Come lavoriamo</button><a href="mailto:jacopo@nexmatica.com?subject=Feedback%20Notizie%20in%203%20minuti">Scrivi un feedback</a></nav></section>
 
-<script src="grafiche.js"></script>
-<script src="app.js"></script>
+<script src="grafiche.js?v=a418512b"></script>
+<script src="memoria.js?v=9c33e58d"></script>
+<script src="app.js?v=38577cc0"></script>
 </body>
 </html>

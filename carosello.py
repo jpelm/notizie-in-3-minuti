@@ -34,6 +34,8 @@ def main():
         shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
         for i in range(1, len(r['alt']) + 1):
             apri(f'{base}&slide={i}'); pg.screenshot(path=str(out / f'{i}.jpg'), type='jpeg', quality=94)
+        if formato == 'giorno':
+            pg.set_viewport_size({'width': 1080, 'height': 1920}); apri(base.replace('formato=giorno', 'formato=manifesto')); pg.screenshot(path=str(out / 'manifesto.jpg'), type='jpeg', quality=94)
         b.close()
     (out / 'testo.txt').write_text(r['testo'] + '\n', encoding='utf-8')
     (out / 'alt.json').write_text(json.dumps(r['alt'], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

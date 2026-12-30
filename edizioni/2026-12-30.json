@@ -1,0 +1,1259 @@
+{
+ "data": "2026-12-30",
+ "apertura": {
+  "titolo": "Manovra e bollette: cosa cambia da venerdì",
+  "frasi": [
+   "Prima i conti di casa, poi il mondo.",
+   "Dodici notizie: Cuba, i raid sull'Ucraina, il furto a Google e una riparazione nello spazio."
+  ]
+ },
+ "da_raccontare": [
+  "Dal 1° gennaio niente bollo per un'auto fino a 80 kW, e con la manovra cambiano anche Irpef e partite IVA.",
+  "Nella notte la Russia ha colpito la rete elettrica ucraina, a poche ore dallo scambio di 1.400 prigionieri.",
+  "A Google hanno rubato il codice di due modelli Gemini con la credenziale di un dipendente."
+ ],
+ "storie": [
+  {
+   "filo": "manovra",
+   "nome": "Manovra",
+   "titolo": "Manovra: che cosa cambia da venerdì",
+   "stato": "Aggiornamento",
+   "tema": "Italia",
+   "mattina": "deciso",
+   "cambiato": "Il Senato ha dato il sì definitivo. Le nuove regole partono dal 1° gennaio.",
+   "fatto": [
+    "Niente più bollo per un'auto a benzina, diesel o ibrida fino a 80 kW, circa 109 cavalli.",
+    "Chi guadagna tra 50.000 e 55.000 euro risparmia fino a 500 euro di Irpef, solo nel 2027.",
+    "Le partite IVA restano nel forfettario fino a 100.000 euro di ricavi."
+   ],
+   "conta": "Sono soldi che entrano o escono dai conti di milioni di famiglie già da questa settimana.",
+   "analisi": "L'esenzione dal bollo diventa permanente, senza limiti di reddito. Vale per un solo veicolo a persona: con due auto sotto gli 80 kW conta quella meno potente. Sopra la soglia si paga per intero. Da maggio si può andare in pensione con Quota 64. Arriva anche un contributo unico di 300 euro per spese sanitarie, su richiesta, per chi ha compiuto 75 anni e ha una pensione sotto una certa soglia. La manovra vale circa 26 miliardi di euro ed è passata con 107 sì e 60 no, senza modifiche rispetto alla Camera.",
+   "numeri": [
+    "80 kW, circa 109 cavalli: soglia per non pagare il bollo",
+    "Fino a 500 euro di Irpef in meno tra 50.000 e 55.000 euro di reddito",
+    "100.000 euro: nuovo limite del forfettario, prima 85.000",
+    "300 euro per chi ha compiuto 75 anni, su richiesta",
+    "107 sì e 60 no al Senato"
+   ],
+   "verifica": "Lo raccontano ANSA, Altroconsumo e Forbes Italia, concordi su voti, soglie e date",
+   "fonti": [
+    {
+     "nome": "Corriere delle Alpi",
+     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
+     "orientamento": null,
+     "origine": "ANSA"
+    },
+    {
+     "nome": "Altroconsumo",
+     "url": "https://www.altroconsumo.it/auto-e-moto/automobili/news/sospensione-bollo-auto-2027",
+     "orientamento": null
+    },
+    {
+     "nome": "Forbes Italia",
+     "url": "https://forbes.it/2026/12/29/manovra-2027-cosa-prevede-quota-64-irpef/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "numero": "80 kW",
+    "testo": "sotto, niente bollo",
+    "idea": "La sbarra si alza: sotto gli 80 kW si passa senza pagare.",
+    "descrizione": "Un'auto arancio passa sotto una sbarra che si alza",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 336,
+      "largo": 1400,
+      "alto": 300,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 376,
+      "y": 138,
+      "largo": 30,
+      "alto": 98,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 330,
+      "y": 34,
+      "largo": 190,
+      "alto": 13,
+      "gira": 62,
+      "colore": "nero",
+      "da": {
+       "x": 281,
+       "y": 108,
+       "gira": 0
+      },
+      "quando": [
+       0.06,
+       0.28
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "auto",
+      "x": 236,
+      "y": 132,
+      "misura": 170,
+      "colore": "arancio",
+      "interno": "giallo",
+      "da": {
+       "x": -110
+      },
+      "quando": [
+       0.14,
+       0.46
+      ],
+      "ritmo": "lento"
+     }
+    ]
+   },
+   "sappiamo": "La legge è approvata e vale dal 1° gennaio 2027.",
+   "non_sappiamo": "Quando si potrà chiedere il contributo da 300 euro e con quale procedura.",
+   "per_te": [
+    "I kW dell'auto sono sul libretto, alla voce P.2."
+   ],
+   "guardare": {
+    "testo": "La pubblicazione in Gazzetta Ufficiale, attesa entro domani.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "L'esenzione dal bollo diventa permanente, senza limiti di reddito. Vale per un solo veicolo a persona: con due auto sotto gli 80 kW conta quella meno potente. Sopra la soglia si paga per intero. Da maggio si può andare in pensione con Quota 64. Arriva anche un contributo unico di 300 euro per spese sanitarie, su richiesta, per chi ha compiuto 75 anni e ha una pensione sotto una certa soglia.",
+    "La manovra vale circa 26 miliardi di euro ed è passata con 107 sì e 60 no, senza modifiche rispetto alla Camera."
+   ]
+  },
+  {
+   "filo": "cuba",
+   "nome": "Cuba",
+   "titolo": "Cuba, alleati divisi dopo il raid statunitense",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "eccezione",
+   "cambiato": "Il Consiglio di sicurezza non ha preso decisioni. Nella notte Trump ha difeso il raid davanti ad alleati latinoamericani.",
+   "fatto": [
+    "Il Consiglio di sicurezza ha chiuso la riunione del 29 dicembre senza decisioni.",
+    "Francia e Regno Unito non hanno sostenuto l'azione statunitense.",
+    "Nella notte Trump ha promesso una Cuba libera."
+   ],
+   "conta": "La frattura tra alleati rende più difficile chiudere la crisi.",
+   "analisi": "Washington sostiene che il bersaglio serviva a un programma di droni. Cuba nega di avere armi offensive. Reuters riferisce che le agenzie statunitensi seguivano il programma, ma non vedevano una capacità di attacco contro gli Stati Uniti. La tecnologia sarebbe vecchia. Intanto Putin ha chiamato Díaz-Canel per esprimere solidarietà. Argentina, Colombia, El Salvador e Trinidad e Tobago hanno sostenuto il raid. Cile e Honduras non hanno preso posizione. Il segnale decisivo è un nuovo attacco o un canale di colloqui confermato da entrambe le parti.",
+   "numeri": [
+    "1 ferito a L'Avana secondo il presidente cubano Díaz-Canel",
+    "90 miglia, circa 150 chilometri, tra Cuba e Florida secondo Reuters",
+    "Riunione del Consiglio di sicurezza il 29 dicembre, senza decisioni"
+   ],
+   "verifica": "Lo raccontano Reuters, USA Today e Al Jazeera. La capacità cubana di attacco non è confermata",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "USA Today",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/29/cuba-us-strikes-trump-updates--live/93403082007/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "tavolo",
+    "idea": "Gli alleati lasciano vuoto il posto accanto agli Stati Uniti.",
+    "descrizione": "Un tavolo con una persona da un lato e una sedia vuota, arancio, dall'altro",
+    "nome_chi": "Stati Uniti",
+    "nome_con": "Alleati europei",
+    "presenti": "chi",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il Consiglio di sicurezza ha chiuso la riunione di emergenza del 29 dicembre senza decisioni.",
+   "non_sappiamo": "Se Washington tenterà un nuovo raid e quanto Cuba può rispondere.",
+   "per_te": [
+    "Contano voli e restrizioni, ancora in movimento."
+   ],
+   "guardare": {
+    "testo": "Un nuovo attacco statunitense o colloqui confermati da Washington e L'Avana.",
+    "data": null
+   },
+   "dettagli": [
+    "Washington sostiene che il bersaglio serviva a un programma di droni. Cuba nega di avere armi offensive. Reuters riferisce che le agenzie statunitensi seguivano il programma, ma non vedevano una capacità di attacco contro gli Stati Uniti.",
+    "La tecnologia sarebbe vecchia. Intanto Putin ha chiamato Díaz-Canel per esprimere solidarietà. Argentina, Colombia, El Salvador e Trinidad e Tobago hanno sostenuto il raid. Cile e Honduras non hanno preso posizione. Il segnale decisivo è un nuovo attacco o un canale di colloqui confermato da entrambe le parti."
+   ]
+  },
+  {
+   "filo": "ucraina-missili",
+   "nome": "Ucraina",
+   "titolo": "Raid russi nella notte, poi lo scambio di prigionieri",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "oggi",
+   "cambiato": "Nella notte la Russia ha colpito la rete elettrica ucraina, a poche ore dalla tregua di Capodanno.",
+   "fatto": [
+    "Decine di migliaia di persone sono senza luce e riscaldamento a Kyiv, Odesa e in altre città.",
+    "Oggi e domani tornano a casa 700 prigionieri per parte, attraverso la Bielorussia.",
+    "Poi inizia una tregua di 48 ore."
+   ],
+   "conta": "È lo scambio più grande della guerra e arriva insieme a uno degli attacchi più pesanti.",
+   "analisi": "Kiev avvertiva da giorni che la Russia avrebbe colpito prima della pausa, come già accaduto prima della tregua di Natale. Mosca parla di attacco massiccio contro obiettivi militari ed energetici. Le autorità ucraine contano almeno 6 morti tra la regione di Kyiv e Zaporizhzhia. Lo scambio chiude un'operazione da circa 3.400 prigionieri, concordata ad Abu Dhabi a novembre con la mediazione degli Stati Uniti. A metà dicembre ne erano tornati circa 2.000. La tregua di Natale era stata violata, dicono entrambe le parti: per questo la prossima resta fragile.",
+   "numeri": [
+    "700 prigionieri per parte, 1.400 in tutto, il 30 e 31 dicembre",
+    "Circa 3.400 prigionieri scambiati a dicembre, contando anche questi",
+    "Almeno 6 morti nella notte secondo le autorità ucraine",
+    "48 ore di tregua a Capodanno"
+   ],
+   "verifica": "Lo raccontano Associated Press, CNN, Reuters e ABC News. I morti sono contati dalle autorità ucraine",
+   "fonti": [
+    {
+     "nome": "The Seattle Times",
+     "url": "https://www.seattletimes.com/news/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "KRDO",
+     "url": "https://krdo.com/news/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
+     "orientamento": null,
+     "origine": "CNN"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "autore",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 474,
+      "largo": 1400,
+      "alto": 600,
+      "colore": "buio1"
+     },
+     {
+      "cosa": "casa",
+      "x": 48,
+      "y": 122,
+      "misura": 112,
+      "colore": "buio3",
+      "interno": "buio3",
+      "piano": 0.12
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 48,
+      "y": 155,
+      "largo": 22,
+      "alto": 36,
+      "colore": "arancio",
+      "piano": 0.12,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.2,
+       0.42
+      ]
+     },
+     {
+      "cosa": "casa",
+      "x": 352,
+      "y": 122,
+      "misura": 112,
+      "colore": "buio3",
+      "interno": "buio3",
+      "piano": 0.12
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 352,
+      "y": 155,
+      "largo": 22,
+      "alto": 36,
+      "colore": "arancio",
+      "piano": 0.12,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.2,
+       0.42
+      ]
+     },
+     {
+      "cosa": "cammina",
+      "x": 186,
+      "y": 159.0,
+      "misura": 34,
+      "colore": "carta",
+      "specchio": true,
+      "da": {
+       "x": 195.8,
+       "opaco": 0
+      },
+      "quando": [
+       0.12,
+       0.43
+      ],
+      "ritmo": "lento",
+      "passo": 1.0,
+      "fase": 0.0,
+      "piano": 0.25
+     },
+     {
+      "cosa": "cammina",
+      "x": 166,
+      "y": 164.0,
+      "misura": 40,
+      "colore": "carta",
+      "specchio": true,
+      "da": {
+       "x": 189.8,
+       "opaco": 0
+      },
+      "quando": [
+       0.09,
+       0.4
+      ],
+      "ritmo": "lento",
+      "passo": 1.4,
+      "fase": 1.7,
+      "piano": 0.35
+     },
+     {
+      "cosa": "cammina",
+      "x": 143,
+      "y": 168.5,
+      "misura": 47,
+      "colore": "carta",
+      "specchio": true,
+      "da": {
+       "x": 182.9,
+       "opaco": 0
+      },
+      "quando": [
+       0.06,
+       0.37
+      ],
+      "ritmo": "lento",
+      "passo": 1.8,
+      "fase": 3.4,
+      "piano": 0.45
+     },
+     {
+      "cosa": "cammina",
+      "x": 116,
+      "y": 172.5,
+      "misura": 55,
+      "colore": "carta",
+      "specchio": true,
+      "da": {
+       "x": 174.8,
+       "opaco": 0
+      },
+      "quando": [
+       0.03,
+       0.34
+      ],
+      "ritmo": "lento",
+      "passo": 2.2,
+      "fase": 5.1,
+      "piano": 0.55
+     },
+     {
+      "cosa": "cammina",
+      "x": 214,
+      "y": 159.0,
+      "misura": 34,
+      "colore": "carta",
+      "specchio": false,
+      "da": {
+       "x": 204.2,
+       "opaco": 0
+      },
+      "quando": [
+       0.12,
+       0.43
+      ],
+      "ritmo": "lento",
+      "passo": 1.0,
+      "fase": 2.0,
+      "piano": 0.25
+     },
+     {
+      "cosa": "cammina",
+      "x": 234,
+      "y": 164.0,
+      "misura": 40,
+      "colore": "carta",
+      "specchio": false,
+      "da": {
+       "x": 210.2,
+       "opaco": 0
+      },
+      "quando": [
+       0.09,
+       0.4
+      ],
+      "ritmo": "lento",
+      "passo": 1.4,
+      "fase": 3.7,
+      "piano": 0.35
+     },
+     {
+      "cosa": "cammina",
+      "x": 257,
+      "y": 168.5,
+      "misura": 47,
+      "colore": "carta",
+      "specchio": false,
+      "da": {
+       "x": 217.1,
+       "opaco": 0
+      },
+      "quando": [
+       0.06,
+       0.37
+      ],
+      "ritmo": "lento",
+      "passo": 1.8,
+      "fase": 5.4,
+      "piano": 0.45
+     },
+     {
+      "cosa": "cammina",
+      "x": 284,
+      "y": 172.5,
+      "misura": 55,
+      "colore": "carta",
+      "specchio": false,
+      "da": {
+       "x": 225.2,
+       "opaco": 0
+      },
+      "quando": [
+       0.03,
+       0.34
+      ],
+      "ritmo": "lento",
+      "passo": 2.2,
+      "fase": 7.1,
+      "piano": 0.55
+     }
+    ],
+    "idea": "Due file di prigionieri si separano: ognuna cammina verso casa.",
+    "descrizione": "Di notte due file di persone camminano in direzioni opposte, verso due case con la luce arancio alla porta"
+   },
+   "sappiamo": "Le due parti hanno confermato lo scambio e la Russia ha confermato il raid della notte.",
+   "non_sappiamo": "Se la tregua reggerà e quanto durerà il blackout.",
+   "per_te": [
+    "Per l'Europa conta se la tregua diventa un inizio di trattativa o resta una pausa."
+   ],
+   "guardare": {
+    "testo": "Se le armi tacciono davvero nelle 48 ore di Capodanno.",
+    "data": "2026-12-31"
+   },
+   "dettagli": [
+    "Kiev avvertiva da giorni che la Russia avrebbe colpito prima della pausa, come già accaduto prima della tregua di Natale. Mosca parla di attacco massiccio contro obiettivi militari ed energetici. Le autorità ucraine contano almeno 6 morti tra la regione di Kyiv e Zaporizhzhia. Lo scambio chiude un'operazione da circa 3.400 prigionieri, concordata ad Abu Dhabi a novembre con la mediazione degli Stati Uniti.",
+    "A metà dicembre ne erano tornati circa 2.000. La tregua di Natale era stata violata, dicono entrambe le parti: per questo la prossima resta fragile."
+   ]
+  },
+  {
+   "filo": "bollette-2027",
+   "nome": "Bollette",
+   "titolo": "Bollette 2027, chi rinnova a prezzo fisso paga di più",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "spiega",
+   "cambiato": "Facile.it stima un aumento del 34 per cento per chi firma oggi un contratto a prezzo fisso.",
+   "fatto": [
+    "Una famiglia tipo passerebbe da 2.222 a 2.968 euro l'anno, luce e gas insieme.",
+    "Con il prezzo variabile la spesa resterebbe intorno a 3.000 euro, come nel 2026.",
+    "Dal 1° gennaio l'Europa vieta il gas russo via nave."
+   ],
+   "conta": "Sono quasi 250 euro al mese per una famiglia tipo.",
+   "analisi": "Le quotazioni erano scese, poi la guerra in Iran le ha riportate su. Chi aveva bloccato il prezzo a inizio 2026 ha risparmiato fino a 780 euro rispetto al variabile, ma ora deve rinnovare a condizioni peggiori. Il governo ha approvato un tetto al costo del gas usato dalle centrali elettriche: può alleggerire la luce, non il gas di casa. L'Arera azzera per sei mesi due voci del gas. La stima è di un portale che guadagna confrontando offerte e riguarda una famiglia di Milano: altrove i numeri cambiano.",
+   "numeri": [
+    "Da 2.222 a 2.968 euro l'anno a prezzo fisso, stima Facile.it",
+    "Circa 3.013 euro a prezzo variabile, erano 3.009 nel 2026",
+    "Consumi della stima: 2.700 kWh di luce e 1.400 metri cubi di gas",
+    "Il gas russo scende dal 13 al 6 per cento delle importazioni europee, calcolo Reuters"
+   ],
+   "verifica": "La stima è di Facile.it, riportata da Sky TG24. Le nuove regole sono raccontate da Edilizia.com e Benzinga, il divieto europeo da Reuters",
+   "fonti": [
+    {
+     "nome": "Sky TG24",
+     "url": "https://tg24.sky.it/economia/2026/12/30/bollette-luce-gas-aumento-prezzi-2027",
+     "orientamento": "Neutrale",
+     "origine": "Facile.it"
+    },
+    {
+     "nome": "Benzinga Italia",
+     "url": "https://it.benzinga.com/news/italy/economy/cosa-cambia-1-gennaio-2027-pensioni-irpef-bollette-bollo-auto",
+     "orientamento": null
+    },
+    {
+     "nome": "Edilizia.com",
+     "url": "https://www.edilizia.com/economia-finanza/decreto-bollette-2027-testo-camera-luce-gas/",
+     "orientamento": null
+    },
+    {
+     "nome": "Euronext",
+     "url": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "cresce",
+    "idea": "La stessa casa consuma uguale e paga di più.",
+    "descrizione": "Una fiamma piccola con scritto 2.222 euro e una più grande, arancio, con scritto 2.968",
+    "chi": "fiamma",
+    "da": 2222,
+    "a": 2968,
+    "valori": true,
+    "unita": " €"
+   },
+   "sappiamo": "Le offerte a prezzo fisso costano più di un anno fa e il divieto sul gas russo via nave parte il 1° gennaio.",
+   "non_sappiamo": "Quanto peserà davvero il tetto sulle centrali, che aspetta il via libera della Commissione europea.",
+   "per_te": [
+    "La data di scadenza del prezzo bloccato è scritta sul contratto e in bolletta."
+   ],
+   "guardare": {
+    "testo": "Il via libera europeo al tetto sul gas per le centrali.",
+    "data": null
+   },
+   "dettagli": [
+    "Le quotazioni erano scese, poi la guerra in Iran le ha riportate su. Chi aveva bloccato il prezzo a inizio 2026 ha risparmiato fino a 780 euro rispetto al variabile, ma ora deve rinnovare a condizioni peggiori. Il governo ha approvato un tetto al costo del gas usato dalle centrali elettriche: può alleggerire la luce, non il gas di casa.",
+    "L'Arera azzera per sei mesi due voci del gas. La stima è di un portale che guadagna confrontando offerte e riguarda una famiglia di Milano: altrove i numeri cambiano."
+   ]
+  },
+  {
+   "filo": "google-gemini",
+   "nome": "Google",
+   "titolo": "Rubato a Google il codice di due Gemini",
+   "stato": "Nuovo",
+   "tema": "Tecnologia",
+   "mattina": "deciso",
+   "cambiato": "È il primo furto dichiarato di tecnologia di intelligenza artificiale a un grande gruppo della Silicon Valley, dicono gli esperti.",
+   "fatto": [
+    "Un intruso ha copiato codice di Gemini 4 Hydrogen e Gemini 4 Carbon il 24 e 25 dicembre.",
+    "È entrato in un ambiente di prova sfruttando la credenziale di un dipendente.",
+    "Google ha bloccato l'accesso e avvisato le forze dell'ordine."
+   ],
+   "conta": "Se una copia finisce nelle mani sbagliate, può girare senza i freni di sicurezza.",
+   "analisi": "Alphabet lo ha comunicato ieri all'autorità di Borsa americana. La domanda decisiva è che cosa sia uscito. Il solo codice, per alcuni esperti, serve a poco. I pesi, cioè il risultato dell'addestramento, permetterebbero invece di usare i modelli senza protezioni, anche per scopi pericolosi. Google non ha chiarito questo punto. Dice di avere bloccato l'accesso, di non vedere manomissioni e di avere avvisato le forze dell'ordine. I due modelli erano già disponibili al pubblico, ma chi li usa non ne riceve una copia. Ieri il titolo ha perso l'1,6 per cento.",
+   "numeri": [
+    "2 modelli copiati: Gemini 4 Hydrogen e Gemini 4 Carbon",
+    "24 e 25 dicembre: i giorni dell'intrusione",
+    "Meno 1,6 per cento il titolo Alphabet il 29 dicembre"
+   ],
+   "verifica": "Lo raccontano BleepingComputer, CNBC e Al Jazeera, dalla comunicazione di Alphabet alla Borsa",
+   "fonti": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "orientamento": null
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "rompe",
+    "idea": "La serratura ha ceduto da dentro, con una chiave vera.",
+    "descrizione": "Un lucchetto spezzato in due metà, una arancio",
+    "chi": "lucchetto",
+    "numero": "2",
+    "testo": "modelli copiati"
+   },
+   "sappiamo": "Google ha confermato il furto di codice di due modelli e l'uso di una credenziale interna.",
+   "non_sappiamo": "Se sono stati copiati anche i pesi, e chi è stato.",
+   "per_te": [
+    "Secondo Google i dati di chi usa Gemini non sono coinvolti."
+   ],
+   "guardare": {
+    "testo": "Se Google dirà che cosa è uscito esattamente.",
+    "data": null
+   },
+   "dettagli": [
+    "Alphabet lo ha comunicato ieri all'autorità di Borsa americana. La domanda decisiva è che cosa sia uscito. Il solo codice, per alcuni esperti, serve a poco. I pesi, cioè il risultato dell'addestramento, permetterebbero invece di usare i modelli senza protezioni, anche per scopi pericolosi. Google non ha chiarito questo punto.",
+    "Dice di avere bloccato l'accesso, di non vedere manomissioni e di avere avvisato le forze dell'ordine. I due modelli erano già disponibili al pubblico, ma chi li usa non ne riceve una copia. Ieri il titolo ha perso l'1,6 per cento."
+   ]
+  },
+  {
+   "filo": "spagna",
+   "nome": "Spagna",
+   "titolo": "Spagna, il re propone Feijóo premier",
+   "stato": "Nuovo",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "Il re ha scelto il candidato. Ora serve il voto del Congresso.",
+   "fatto": [
+    "Il re Felipe VI ha proposto Alberto Núñez Feijóo, leader del Partito popolare, il 29 dicembre.",
+    "Vox e l'Unione del popolo navarrese hanno promesso il voto a favore.",
+    "Il Congresso discute il 12 e 13 gennaio."
+   ],
+   "conta": "La Spagna ha i numeri per un governo di destra, senza ancora un accordo completo.",
+   "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è 133 del Partito popolare, 52 di Vox e 1 dell'Unione del popolo navarrese. Con questi numeri Feijóo può passare alla prima votazione, attesa il 13 gennaio. Resta aperta la parte più difficile: Vox ha promesso il voto, ma non ha deciso se entrare nel governo o sostenerlo da fuori. Feijóo preferisce una coalizione e la trattativa sul programma continua. I socialisti hanno già annunciato il voto contrario.",
+   "numeri": [
+    "186 seggi promessi su 350",
+    "176 seggi per la maggioranza assoluta",
+    "Partito popolare 133 seggi, Vox 52, Unione del popolo navarrese 1",
+    "Dibattito di investitura il 12 e 13 gennaio 2027, voto atteso il 13 gennaio"
+   ],
+   "verifica": "Lo raccontano Reuters, Demócrata ed EFE. La data del dibattito è stata fissata il 29 dicembre dalla presidente del Congresso",
+   "fonti": [
+    {
+     "nome": "WTBX",
+     "url": "https://wtbx.com/2026/12/29/spanish-king-nominates-conservative-feijoo-for-premiership-bid-2/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Demócrata",
+     "url": "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/",
+     "orientamento": null
+    },
+    {
+     "nome": "Público",
+     "url": "https://www.publico.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero.html",
+     "orientamento": "Sinistra",
+     "origine": "EFE"
+    },
+    {
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/29/cayetana-alvarez-de-toledo-convoca-la-investidura-de-feijoo-para-los-dias-12-y-13-de-enero/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "emiciclo",
+    "idea": "I seggi promessi superano la metà del Parlamento.",
+    "descrizione": "Un emiciclo con 186 seggi accesi su 350, oltre la linea di metà",
+    "n": 186,
+    "su": 350,
+    "numero": "186",
+    "testo": "seggi su 350"
+   },
+   "sappiamo": "Il re Felipe VI ha proposto il 29 dicembre Alberto Núñez Feijóo come candidato premier.",
+   "non_sappiamo": "Se Vox entrerà nel governo o lo sosterrà da fuori, e con quale programma.",
+   "per_te": [
+    "Per imprese e mercati conta se Vox entra nel governo o sostiene da fuori."
+   ],
+   "guardare": {
+    "testo": "Il voto di investitura del 13 gennaio e l'accordo con Vox su governo o appoggio esterno.",
+    "data": "2027-01-13"
+   },
+   "dettagli": [
+    "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è 133 del Partito popolare, 52 di Vox e 1 dell'Unione del popolo navarrese. Con questi numeri Feijóo può passare alla prima votazione, attesa il 13 gennaio.",
+    "Resta aperta la parte più difficile: Vox ha promesso il voto, ma non ha deciso se entrare nel governo o sostenerlo da fuori. Feijóo preferisce una coalizione e la trattativa sul programma continua. I socialisti hanno già annunciato il voto contrario."
+   ]
+  }
+ ],
+ "altre": [
+  {
+   "filo": "decreto-ucraina",
+   "nome": "Decreto Kiev",
+   "titolo": "Decreto Ucraina approvato, nuove armi rinviate",
+   "stato": "Nuovo",
+   "tema": "Italia",
+   "mattina": "deciso",
+   "cambiato": "Il Consiglio dei ministri ha rinnovato l'autorizzazione per il 2027.",
+   "fatto": [
+    "Il Consiglio dei ministri ha approvato il 29 dicembre il decreto per cedere mezzi e materiali all'Ucraina nel 2027.",
+    "Secondo Matteo Salvini, Giorgia Meloni si è impegnata a non autorizzare nuove armi fino alla fine della legislatura.",
+    "È un impegno politico, non scritto nel decreto."
+   ],
+   "conta": "L'Italia resta nel sostegno a Kiev, ma rimanda le nuove forniture.",
+   "analisi": "Il decreto è una cornice: autorizza a cedere mezzi e materiali militari e civili, ma ogni invio richiede un atto separato. La priorità va a logistica, sanità e difesa da missili, droni e attacchi informatici. Reuters conta 13 pacchetti inviati finora, con contenuti riservati. Per un sondaggio Demopolis di dicembre il 56 per cento degli italiani è contrario alle forniture di armi. Il Parlamento ha sessanta giorni per convertirlo in legge.",
+   "numeri": [
+    "13 pacchetti militari e civili inviati finora secondo Reuters",
+    "56 per cento degli italiani contro le forniture, sondaggio Demopolis di dicembre",
+    "Sessanta giorni per la conversione in Parlamento"
+   ],
+   "verifica": "Lo raccontano Reuters, ANSA e Askanews. L'impegno sulle armi è riferito da Salvini, non sta nel testo",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ANSA Latina",
+     "url": "https://www.ansalatina.com/amp/americalatina/noticia/politica/2026/12/29/acuerdo-meloni-salvini-luz-verde-para-el-decreto-de-kiev_6aaac1df-4553-40a1-afa7-f7c2829efabf.html",
+     "orientamento": null,
+     "origine": "ANSA"
+    },
+    {
+     "nome": "Askanews",
+     "url": "https://askanews.it/2026/12/29/ok-del-cdm-al-decreto-aiuti-per-lucraina-salvini-no-armi-fino-a-fine-legislatura/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "gru",
+    "idea": "Il prossimo invio resta appeso.",
+    "descrizione": "Tredici casse a terra e una, arancio, appesa a una gru",
+    "n": 13,
+    "numero": "13",
+    "testo": "pacchetti già inviati",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il Consiglio dei ministri ha approvato il 29 dicembre il decreto per cedere mezzi e materiali all'Ucraina nel 2027.",
+   "non_sappiamo": "Quando partirà il prossimo invio: il sottosegretario Fazzolari lo colloca a fine 2027."
+  },
+  {
+   "filo": "grecia-social",
+   "nome": "Grecia",
+   "titolo": "Grecia, social vietati sotto i 15 anni",
+   "stato": "Nuovo",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "La legge di ottobre si applica dal 1 gennaio.",
+   "fatto": [
+    "Dal 1 gennaio 2027 in Grecia niente account sui principali social sotto i 15 anni.",
+    "Kyriakos Mitsotakis ha annunciato l'applicazione della legge approvata a ottobre.",
+    "Meta e TikTok disattiveranno gli account esistenti da gennaio, con l'obiettivo di finire entro febbraio."
+   ],
+   "conta": "La verifica dell'età diventa il punto vero della legge.",
+   "analisi": "Il divieto riguarda Facebook, Instagram, TikTok, LinkedIn e i servizi social di YouTube e Snapchat. Tocca alle piattaforme verificare l'età: rischiano multe fino al 6 per cento del fatturato mondiale, mentre bambini e genitori non pagano nulla. La Grecia dice di essere il primo Paese europeo ad avere il via libera della Commissione. Il primo controllo pubblico è atteso il 15 gennaio. Senza un metodo di verifica credibile, il divieto resta sulla carta.",
+   "numeri": [
+    "Soglia di 15 anni dal 1 gennaio 2027",
+    "Multe fino al 6 per cento del fatturato mondiale secondo il ministro",
+    "Primo aggiornamento il 15 gennaio secondo AFP"
+   ],
+   "verifica": "Lo raccontano AFP, Greek City Times e The Hans India. La fine delle disattivazioni è un obiettivo, non un obbligo già rispettato",
+   "fonti": [
+    {
+     "nome": "Athens News",
+     "url": "https://www.athensnews.net/news/279532238/greece-to-enforce-social-media-ban-for-children-from-january-1",
+     "orientamento": null,
+     "origine": "AFP"
+    },
+    {
+     "nome": "Greek City Times",
+     "url": "https://greekcitytimes.gr/greek-news/greece-social-media-ban-under-15s-1-january/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Hans India",
+     "url": "https://www.thehansindia.com/news/international/greece-to-enforce-social-media-ban-for-children-under-15-years-from-january-1-1157574",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "muro",
+    "idea": "Il telefono si ferma davanti alla soglia dei 15 anni.",
+    "descrizione": "Un telefono arancio fermo davanti a un muro con la scritta 15 anni",
+    "chi": "telefono",
+    "nome_con": "Grecia",
+    "numero": "15",
+    "testo": "anni, l'età minima"
+   },
+   "sappiamo": "Dal 1 gennaio 2027 in Grecia niente account sui principali social sotto i 15 anni.",
+   "non_sappiamo": "Con quale metodo le piattaforme verificheranno l'età, e quanti ragazzi lo aggireranno."
+  },
+  {
+   "filo": "yemen-arabia",
+   "nome": "Yemen",
+   "titolo": "Yemen, raid su un porto: gli Houthi accusano Riad",
+   "stato": "Da verificare",
+   "tema": "Conflitti",
+   "mattina": "spiega",
+   "cambiato": "Lo scontro tra Arabia Saudita e Houthi si allarga ai porti e all'energia.",
+   "fatto": [
+    "Un raid ha colpito Mocha, porto sul Mar Rosso. Il ministero houthi parla di 37 morti, Riad non ha commentato.",
+    "Gli Houthi dicono di avere colpito tre siti energetici e un aeroporto in Arabia Saudita. Riad non conferma.",
+    "Hanno anche chiesto di evacuare sette porti sauditi sul Mar Rosso."
+   ],
+   "conta": "Da lì passano petrolio e merci dirette in Europa, mentre anche Hormuz è pericoloso.",
+   "analisi": "La guerra in Yemen si è riaccesa a luglio, dopo anni di relativa calma. Da una parte ci sono gli Houthi, sostenuti dall'Iran; dall'altra il governo riconosciuto e l'Arabia Saudita. Un funzionario di quel governo dice che si colpiscono gruppi armati e che la zona di Mocha era chiusa ai civili. Secondo gli Houthi sono morti lavoratori e soccorritori. Reuters non ha potuto verificare il bilancio.",
+   "numeri": [
+    "37 morti a Mocha secondo il ministero della Salute houthi, non verificati",
+    "7 porti sauditi indicati nell'avviso houthi",
+    "Luglio 2026: ripresa dei combattimenti"
+   ],
+   "verifica": "Lo raccontano Reuters e Associated Press. Bilancio e attacchi in Arabia Saudita sono dichiarati dagli Houthi, senza verifica indipendente",
+   "fonti": [
+    {
+     "nome": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "The Times Indian",
+     "url": "https://www.timesindian.com/world-news/houthis-claim-strikes-on-saudi-energy-sites-warn-red-sea-ports",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "mappa",
+    "idea": "La guerra dello Yemen arriva sulle rotte del Mar Rosso.",
+    "descrizione": "Mappa: lo Yemen in evidenza, con il porto di Mocha sul Mar Rosso",
+    "tono": "sobrio",
+    "paesi": [
+     "Yemen"
+    ],
+    "vicini": [
+     "Arabia Saudita",
+     "Eritrea"
+    ],
+    "punto": {
+     "nome": "Mocha",
+     "lon": 43.25,
+     "lat": 13.32
+    },
+    "centro": [
+     44.5,
+     16
+    ],
+    "largo": 2100
+   },
+   "sappiamo": "Mocha è stata colpita e i combattimenti sono ripresi da luglio.",
+   "non_sappiamo": "Quante sono le vittime e se i siti sauditi sono stati davvero colpiti."
+  },
+  {
+   "filo": "gaza",
+   "nome": "Gaza",
+   "titolo": "Gaza: superati i 75.000 morti registrati",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "spiega",
+   "cambiato": "Il ministero della Salute di Gaza ha aggiornato il totale registrato.",
+   "fatto": [
+    "Il ministero della Salute di Gaza ha annunciato il 29 dicembre 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
+    "Il ministero opera sotto l’autorità di Hamas. L’ONU considera affidabili i suoi dati.",
+    "Il conteggio esclude morti per freddo, malnutrizione, malattia e crolli secondo il ministero."
+   ],
+   "conta": "Il totale dice la scala della guerra. Il metodo del conteggio va detto.",
+   "analisi": "Il totale copre i morti legati direttamente a operazioni militari, dice il ministero. Non distingue tra civili e combattenti. Israele dice di colpire chi ricostruisce capacità militari e viola le tregue. Il conteggio può crescere anche senza nuovi attacchi, quando si identificano corpi trovati sotto le macerie. Per questo il dato va letto con la sua data e il suo metodo, non come un bilancio definitivo.",
+   "numeri": [
+    "75.002 morti registrati dal 7 ottobre 2023 secondo il ministero di Gaza"
+   ],
+   "verifica": "Lo raccontano AFP e Demócrata. Il bilancio è del ministero della Salute di Gaza, sotto l'autorità di Hamas, e l'ONU lo considera affidabile",
+   "fonti": [
+    {
+     "nome": "TBS News",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/gaza-war-death-toll-reaches-75000-health-ministry-1645796",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "Demócrata",
+     "url": "https://www.democrata.es/internacional/la-ofensiva-de-israel-en-gaza-deja-mas-de-75-000-palestinos-muertos-segun-las-autoridades/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "numero",
+    "fondo": "nero",
+    "numero": "75.002",
+    "testo": "morti registrati dal 2023",
+    "descrizione": "Il numero 75.002: morti registrati dal 2023",
+    "tono": "sobrio"
+   },
+   "sappiamo": "Il ministero della Salute di Gaza ha annunciato 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
+   "non_sappiamo": "Quanti morti mancano dal conteggio, sotto le macerie o fuori dagli ospedali."
+  },
+  {
+   "filo": "iss-riparazione",
+   "nome": "Spazio",
+   "titolo": "Stazione spaziale, riparata la pompa che la raffredda",
+   "stato": "Nuovo",
+   "tema": "Scienza",
+   "mattina": "deciso",
+   "cambiato": "Dopo otto giorni la Stazione spaziale ha di nuovo due sistemi di raffreddamento.",
+   "fatto": [
+    "Anil Menon, della NASA, e Joshua Kutryk, canadese, hanno finito la riparazione il 29 dicembre.",
+    "Sono usciti nello spazio 3 volte, la prima alla vigilia di Natale.",
+    "L'ultima uscita è durata 6 ore e 27 minuti."
+   ],
+   "conta": "Con un solo sistema la Stazione doveva limitare le attività, e un secondo guasto sarebbe stato serio.",
+   "analisi": "La pompa spinge ammoniaca nei tubi esterni e porta via il calore di computer ed esperimenti. Si era fermata il 21 dicembre, su 1 dei 2 impianti. Gli astronauti l'hanno smontata, sostituita con un ricambio già a bordo e ricollegata lavorando con i guanti, agganciati a un braccio robotico. Il centro di controllo di Houston dice che la nuova pompa funziona perfettamente.",
+   "numeri": [
+    "3 uscite nello spazio in 6 giorni",
+    "6 ore e 27 minuti: durata dell'ultima",
+    "1 impianto fermo su 2 dal 21 dicembre"
+   ],
+   "verifica": "Lo raccontano NPR, CTV News e la NASA",
+   "fonti": [
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "CTV News",
+     "url": "https://ctvnews.ca/sci-tech/article/astronauts-successfully-replace-cooling-pump-on-iss-nasa",
+     "orientamento": null
+    },
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "orbita",
+    "idea": "Due persone riparano la loro casa mentre gira intorno alla Terra.",
+    "descrizione": "La Terra vista dallo spazio, con una stazione arancio in orbita",
+    "n": 1,
+    "su": 1,
+    "numero": "3",
+    "testo": "uscite nello spazio"
+   },
+   "sappiamo": "La nuova pompa è accesa e funziona.",
+   "non_sappiamo": "Perché la vecchia pompa si sia guastata."
+  }
+ ],
+ "approfondimenti": [
+  {
+   "filo": "mercati-chiusure",
+   "nome": "Mercati",
+   "titolo": "Wall Street scende, il costo del denaro sale oltre il 5%",
+   "fatto": [
+    "Martedì 29 dicembre l'indice S&P 500 ha chiuso a 7.393,40 punti, in calo dello 0,34 per cento.",
+    "Il Nasdaq Composite ha chiuso a 24.936,33 punti, in calo dello 0,61 per cento.",
+    "Il rendimento del titolo statunitense a dieci anni è salito a circa il 5,06 per cento."
+   ],
+   "conta": "Se il denaro costa di più in America, prima o poi costa di più anche altrove.",
+   "analisi": "Il rendimento dei titoli di Stato americani a dieci anni è il prezzo di riferimento del denaro nel mondo: quando sale, costano di più mutui, prestiti e debiti pubblici. Ieri ha toccato il 5,105 per cento, massimo dal 4 dicembre. Secondo Reuters pesano anche i dubbi sugli investimenti in intelligenza artificiale: Micron ha perso il 4,5 per cento, Nvidia l'1,2. A fine anno si scambia poco e i movimenti contano meno.",
+   "numeri": [
+    "S&P 500 chiusura 29 dicembre 7.393,40, meno 0,34 per cento",
+    "Nasdaq Composite chiusura 29 dicembre 24.936,33, meno 0,61 per cento",
+    "Dow Jones chiusura 29 dicembre 50.455,94, meno 0,05 per cento",
+    "Rendimento dieci anni circa 5,06 per cento, massimo 5,105 per cento dal 4 dicembre secondo Reuters",
+    "Nikkei chiusura 29 dicembre più 1,35 per cento",
+    "Micron meno 4,5 per cento e Nvidia meno 1,2 per cento il 29 dicembre",
+    "Alphabet meno 1,6 per cento il 29 dicembre"
+   ],
+   "limiti": "Solo chiusure di martedì 29 dicembre, Tokyo compresa. Scambi ridotti di fine anno. Non è un consiglio di investimento.",
+   "verifica": "Chiusure di martedì 29 dicembre, raccontate da Reuters e Ora Mercati. Le cause sono attribuite da Reuters",
+   "fonti": [
+    {
+     "nome": "LSE",
+     "url": "https://www.lse.co.uk/news/us-stocks-sampp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-3vi8c55oxg9p4u9.html",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Ora Mercati",
+     "url": "https://oramercati.it/articoli/2026-12-29-chiusura-wall-street/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "supera",
+    "idea": "Il rendimento passa la soglia del 5 per cento.",
+    "descrizione": "Una moneta arancio sopra una linea tratteggiata",
+    "chi": "moneta",
+    "valore": 5.06,
+    "limite": 5,
+    "nome_limite": "5 per cento",
+    "numero": "5,06%",
+    "testo": "tasso a dieci anni"
+   },
+   "tema": "Economia",
+   "mattina": "deciso"
+  }
+ ],
+ "blindspot": {
+  "filo": "gaza",
+  "testo": "Sul totale di Gaza parlano ministero locale, Israele e agenzie. Manca una verifica indipendente completa dei nomi e delle cause di morte."
+ },
+ "formula1": [
+  {
+   "filo": "ferrari-team-principal",
+   "nome": "Ferrari",
+   "titolo": "Ferrari ha contattato Horner, scrive la BBC",
+   "stato": "Da verificare",
+   "tema": "Formula 1",
+   "cambiato": "Il posto è vuoto dal 14 dicembre, quando si è dimesso Vasseur. Il 28 dicembre la BBC ha scritto che la Ferrari ha contattato Christian Horner.",
+   "fatto": [
+    "Secondo la BBC il presidente John Elkann valuta seriamente l'ex capo della Red Bull. Il vicepresidente Piero Ferrari lo sostiene, l'amministratore delegato Benedetto Vigna è contrario.",
+    "Con Horner sono in corsa Jérôme d'Ambrosio, oggi vice team principal, e Massimo Rivola, dell'Aprilia: per la Gazzetta dello Sport d'Ambrosio ha le stesse possibilità degli altri due.",
+    "La Ferrari dice solo che valuta candidati interni ed esterni."
+   ],
+   "conta": "Chi guiderà la Ferrari dice chi comanda davvero a Maranello: Horner vorrebbe rispondere a Elkann, non a Vigna.",
+   "analisi": "Horner ha guidato la Red Bull fino a luglio 2025, quando è stato licenziato. D'Ambrosio è già dentro la squadra e conosce Hamilton dai tempi Mercedes. Rivola ha lavorato dieci anni in Ferrari e conosce Leclerc. Intanto la squadra è guidata ad interim da Vigna e non c'è un accordo.",
+   "sappiamo": "Vasseur ha lasciato e Vigna guida la squadra ad interim.",
+   "non_sappiamo": "Se Horner accetterebbe la struttura attuale e quando la Ferrari deciderà.",
+   "numeri": [
+    "14 dicembre: dimissioni di Vasseur",
+    "4 anni di Vasseur alla guida della Scuderia"
+   ],
+   "verifica": "Lo raccontano BBC Sport e Gazzetta dello Sport. La Ferrari non conferma il contatto",
+   "fonti": [
+    {
+     "nome": "News.GP",
+     "url": "https://www.news.gp/en/ferrari-approach-christian-horner-over-team-principal-role-bbc-reports",
+     "orientamento": null,
+     "origine": "BBC Sport"
+    },
+    {
+     "nome": "PlanetF1",
+     "url": "https://www.planetf1.com/news/christian-horner-ferrari-jerome-dambrosio",
+     "orientamento": null,
+     "origine": "La Gazzetta dello Sport"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "ritratto",
+    "persona": "christian-horner",
+    "nome_chi": "Ferrari",
+    "testo": "vuoto dal 14 dicembre",
+    "credito": "Foto di Brian Minkoff, CC BY-SA 4.0, elaborata",
+    "idea": "Horner guarda il posto vuoto della Ferrari.",
+    "descrizione": "Christian Horner, inciso in nero, guarda una sedia arancio vuota"
+   }
+  },
+  {
+   "filo": "red-bull-tecnici",
+   "nome": "Red Bull",
+   "titolo": "Red Bull blinda i capi di telaio e motore",
+   "stato": "Aggiornamento",
+   "tema": "Formula 1",
+   "cambiato": "I due avevano già un contratto. Il 28 dicembre la squadra ne ha annunciato il prolungamento.",
+   "fatto": [
+    "Red Bull ha rinnovato Pierre Waché, direttore tecnico, e Ben Hodgkinson, che guida la parte motori.",
+    "La squadra parla di accordi a lungo termine. La durata non è stata comunicata."
+   ],
+   "conta": "Chi progetta telaio e motore della macchina di Verstappen resta al suo posto per i prossimi anni.",
+   "analisi": "Il 2026 è stato il primo anno di Red Bull con un motore proprio, sviluppato con Ford. Verstappen ha vinto cinque gare ed è arrivato secondo nel Mondiale. La squadra ha chiuso terza tra i costruttori. Con questi rinnovi restano insieme chi disegna il telaio e chi costruisce il motore.",
+   "sappiamo": "I rinnovi sono ufficiali e a lungo termine.",
+   "non_sappiamo": "La durata esatta, non comunicata dalla squadra: secondo Crash arriverebbe a fine decennio.",
+   "numeri": [
+    "5 vittorie di Verstappen nel 2026",
+    "3° posto tra i costruttori"
+   ],
+   "verifica": "Annuncio della squadra del 28 dicembre, raccontato da Crash e RacingNews365. La durata non è comunicata",
+   "fonti": [
+    {
+     "nome": "Red Bull su X",
+     "url": "https://x.com/redbullracing/status/2137629657373573483",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Crash",
+     "url": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+     "orientamento": null
+    },
+    {
+     "nome": "RacingNews365",
+     "url": "https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "monta",
+    "nome_chi": "Hodgkinson, motore",
+    "nome_con": "Waché, telaio",
+    "idea": "Motore e telaio restano insieme.",
+    "descrizione": "Una monoposto in due metà che si uniscono: il motore in arancio, il telaio in nero"
+   }
+  },
+  {
+   "filo": "calendario-f1-2027",
+   "nome": "Calendario",
+   "titolo": "Arabia e Qatar potrebbero scambiarsi la data",
+   "stato": "Da verificare",
+   "tema": "Formula 1",
+   "cambiato": "Il calendario 2027 è ufficiale da settembre. Ora la testata italiana AutoRacer scrive che la Formula 1 valuta uno scambio.",
+   "fatto": [
+    "Il Qatar correrebbe il 21 marzo, seconda gara dell'anno. L'Arabia Saudita andrebbe al 5 dicembre.",
+    "Il motivo sarebbe la sicurezza: il timore di attacchi dallo Yemen verso l'Arabia Saudita.",
+    "Un portavoce della Formula 1 ha detto a GPFans che il calendario resta quello annunciato."
+   ],
+   "conta": "Nel 2026 la guerra ha già cancellato la gara saudita e spostato il Bahrain in Malaysia: l'inizio della stagione può cambiare ancora.",
+   "analisi": "Spostare Gedda a dicembre farebbe guadagnare mesi, nella speranza che la zona si calmi. La stagione dovrebbe aprirsi in Bahrain il 14 marzo, dopo i test di fine febbraio. Il circuito malese di Sepang, indicato come riserva, ha smentito il 29 dicembre di trattare per ospitare la prima gara. Per ora non c'è nessuna decisione ufficiale.",
+   "sappiamo": "Il calendario ufficiale non è cambiato e Sepang nega trattative.",
+   "non_sappiamo": "Se lo scambio si farà e quando la Formula 1 deciderà.",
+   "numeri": [
+    "21 marzo: data attuale del Gran Premio dell'Arabia Saudita",
+    "5 dicembre: data attuale del Gran Premio del Qatar",
+    "14 marzo: prima gara, in Bahrain"
+   ],
+   "verifica": "L'ipotesi è di AutoRacer, riferita da GPFans. La smentita di Sepang è su Motorsport.com. La Formula 1 non conferma lo scambio",
+   "fonti": [
+    {
+     "nome": "GPFans",
+     "url": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
+     "orientamento": null,
+     "origine": "AutoRacer"
+    },
+    {
+     "nome": "Motorsport.com",
+     "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "calendario",
+    "idea": "La data che potrebbe cambiare padrone.",
+    "descrizione": "Un calendario sul 21 marzo",
+    "data": "2027-03-21",
+    "nome_chi": "Gedda o Lusail?"
+   }
+  }
+ ],
+ "seguiti": [
+  {
+   "filo": "tim-gigafactory",
+   "nome": "TIM e la gigafactory europea",
+   "punto": "La gara scade oggi alle 17. Il Fatto Quotidiano dà la rinuncia per certa, TIM e Poste non hanno commentato. Torna in edizione quando c'è una decisione ufficiale.",
+   "fonti": [
+    {
+     "nome": "Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/timposte-rumours-verso-dietrofront-nella-corsa-per-gigafactory-europea-51_2026-12-29_TLB.html",
+     "orientamento": null,
+     "origine": "Teleborsa"
+    },
+    {
+     "nome": "Websim",
+     "url": "https://www.websim.it/azioni/blue-chip/tim-italia-verso-la-rinuncia-alla-gara-ue-per-la-gigafactory-ai/",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/30/il-flop-di-palazzo-chigi-poste-tim-rinuncia-alla-gara-europea-per-la-gigafactory-dellia/8615679/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "filo": "iran-nucleare",
+   "nome": "Iran e stretto di Hormuz",
+   "punto": "Teheran rifiuta colloqui finché restano sanzioni e blocco navale. Il 28 dicembre una nave gasiera del Qatar è stata colpita a Hormuz, equipaggio illeso.",
+   "fonti": [
+    {
+     "nome": "TBS News",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended-1645896",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "gCaptain",
+     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    }
+   ]
+  },
+  {
+   "filo": "finlandia-russia",
+   "nome": "Russia, Finlandia e Polonia",
+   "punto": "Mosca ha ammesso che il missile caduto in Finlandia era suo. Nega invece il drone in Polonia, che per gli investigatori polacchi è russo.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ERR Reflect",
+     "url": "https://en.reflect.ee/article/russia-expresses-regret-over-missile-airspace-violation-at-finnish-border-talks-b1e173",
+     "orientamento": null,
+     "origine": "ERR"
+    },
+    {
+     "nome": "CDS News",
+     "url": "https://cdsnews.com/article/tusk-rejects-putin-s-denial-says-polish-drone-was-russian-664761/",
+     "orientamento": null,
+     "origine": "Notes from Poland"
+    }
+   ]
+  },
+  {
+   "filo": "serbia",
+   "nome": "Serbia",
+   "punto": "Saičić ha vinto le presidenziali con circa l'85 per cento, ma ha votato una persona su tre. Il governo Šoškić dovrebbe insediarsi entro metà gennaio.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "SeeNews",
+     "url": "https://seenews.com/news/student-backed-candidate-wins-serbias-presidential-vote-prelim-results-1307432",
+     "orientamento": null
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/",
+     "orientamento": null
+    },
+    {
+     "nome": "TLDR Daily News",
+     "url": "https://tldrdailynews.com/news/top-news/politics/serbian-chemistry-professor-saicic-wins-presidency-with-85percent-of-vote-prmvvbhsn",
+     "orientamento": null
+    }
+   ]
+  }
+ ]
+}
