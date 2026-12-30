@@ -275,7 +275,7 @@ const tutte=()=>[...S,...perTema([...(E.altre||[]),...(E.approfondimenti||[])]),
 const resto=()=>{const L=tutte().slice(S.length);return L.every(o=>o.tema)?[...new Set(L.map(o=>o.tema))].map(x=>gruppo(x,L.filter(o=>o.tema===x))).join(''):gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti)+gruppo(F1,pista())};
 
 /* le storie gia' aperte: fuori dall'edizione finche' non succede qualcosa di grosso. Punto di oggi e titoli dei giorni scorsi */
-const evoluzione=()=>{const L=E.seguiti||[];return L.length?`<h3>Le storie che seguiamo</h3><p class="nota">Oggi niente di decisivo. Tocca per vedere a che punto sono.</p>`+L.map(x=>`<details class="ev"><summary>${esc(x.nome)}</summary><p>${esc(x.punto)}</p>${passate(x).length?`<ol>${passate(x).map(y=>`<li><b>${esc(giorno(y.data))}</b> ${esc(y.titolo)}</li>`).join('')}</ol>`:''}<small>${loghi(x,4)}${esc(x.fonti.map(f=>f.nome).join(', '))}</small></details>`).join(''):''};
+const evoluzione=(tit=true)=>{const L=[...(E.seguiti||[])].sort((a,b)=>!!b.cambio-!!a.cambio),n=L.filter(x=>x.cambio).length;return L.length?(tit?'<h3>Le storie che seguiamo</h3>':'')+`<p class="nota">${n?(n>1?n+' si sono mosse':'Una si è mossa')+' nelle ultime 24 ore.':'Oggi niente di decisivo.'} Tocca per vedere a che punto sono.</p>`+L.map(x=>`<details class="ev"><summary>${esc(x.nome)}${x.cambio?`<span>${esc(x.cambio)}</span>`:''}</summary><p>${esc(x.punto)}</p>${passate(x).length?`<ol>${passate(x).map(y=>`<li><b>${esc(giorno(y.data))}</b> ${esc(y.titolo)}</li>`).join('')}</ol>`:''}<small>${loghi(x,4)}${esc(x.fonti.map(f=>f.nome).join(', '))}</small></details>`).join(''):''};
 const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
 const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+resto()+evoluzione());
@@ -301,7 +301,7 @@ T.onpointermove=e=>{if(k!==null)T.style.setProperty('--r',clamp((e.clientX-k)/4,
 T.onpointerup=T.onpointercancel=e=>{if(k===null)return;const d=e.clientX-k;k=null;T.style.setProperty('--r','0deg');if(Math.abs(d)>12)turned=true;if(Math.abs(d)>40){buzz();pick(ORD[clamp(ORD.indexOf(m)+Math.sign(d),0,2)])}};
 T.onclick=()=>{if(turned){turned=false;return}if(mode==='play'){buzz();home()}else if(E){buzz('medium');start()}else boot()};
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
-$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('f1').onclick=()=>{buzz('medium');pick('calma');start(0,'',true)};$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=$('manifesto').onclick=scegli;$('manifesto').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();scegli(e)}};$('stampa').onclick=mandaManifesto;
+$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('f1').onclick=()=>{buzz('medium');pick('calma');start(0,'',true)};$('corso').onclick=()=>{buzz();panel('Le storie che seguiamo',evoluzione(false))};$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=$('manifesto').onclick=scegli;$('manifesto').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();scegli(e)}};$('stampa').onclick=mandaManifesto;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
 $('more').onclick=open;$('src').onclick=()=>{open();if(!D[i]?.o.accordo)$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
@@ -365,7 +365,7 @@ async function boot(q,filo){
     if(!e)throw Error('nessuna edizione valida');
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
-    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;pista().forEach(o=>o.tema=F1);$('f1').hidden=!pista().length;
+    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;pista().forEach(o=>o.tema=F1);$('f1').hidden=!pista().length;$('corso').hidden=!(E.seguiti||[]).length;
     await Promise.race([st,new Promise(r=>setTimeout(r,1200))]);
     /* i confini si scaricano solo se oggi c'e' una mappa, e si preparano mentre il lettore e' sulla copertina */
     if(Grafiche.serveMappa(tutte()))Grafiche.carica(tutte()).then(()=>{if(mode==='play')paint();tutte().filter(o=>o.grafica?.gesto==='mappa').forEach((o,n)=>setTimeout(()=>Grafiche.draw(o,0),200+n*120))});

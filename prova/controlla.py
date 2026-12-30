@@ -8,7 +8,7 @@ OBBL = {'autore': ['elementi', 'idea'], 'idea': ['gesto', 'idea'], 'scena': ['el
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
 OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
+TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Difesa', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
 # account ufficiali di Formula 1 da cui si puo' citare un post (vedi SCANSIONE.md)
 X_UFFICIALI = {x.lower() for x in 'F1 fia ScuderiaFerrari redbullracing MercedesAMGF1 McLarenF1 AstonMartinF1 HaasF1Team LewisHamilton Charles_Leclerc Max33Verstappen LandoNorris GeorgeRussell63'.split()}
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
@@ -287,8 +287,8 @@ def controlla(p):
         senza_tema = [str(s.get('filo')) for s in tutte if s.get('tema') not in TEMI]
         if senza_tema: err(f'"tema" assente o non valido in {len(senza_tema)} notizie ({", ".join(senza_tema[:4])}): {", ".join(TEMI)}')
         for x in TEMI:
-            if sum(s.get('tema') == x for s in st) > 2: avv(f'piu\' di due storie con tema {x}: varia i 3 minuti')
-        if st and len({s.get('tema') for s in st}) < 4: avv('meno di quattro temi nelle storie: varia i 3 minuti')
+            if p.stem < '2026-12-31' and sum(s.get('tema') == x for s in st) > 2: avv(f'piu\' di due storie con tema {x}: varia i 3 minuti')
+        if p.stem < '2026-12-31' and st and len({s.get('tema') for s in st}) < 4: avv('meno di quattro temi nelle storie: varia i 3 minuti')
         vuote = [str(s.get('filo')) for s in tutte if not s.get('mattina')]
         if vuote: avv(f'manca "mattina" in {len(vuote)} notizie ({", ".join(vuote[:4])}): vedi SCANSIONE.md')
         for s in tutte:
@@ -301,7 +301,8 @@ def controlla(p):
         if sum(s.get('mattina') == 'eccezione' for s in st) > 1: avv('piu\' di una "eccezione" nelle storie: le altre invecchiano prima di sera')
         if st and not any(s.get('mattina') == 'oggi' for s in st): avv('nessuna storia dice che cosa succede oggi: controlla l\'agenda')
     seg = e.get('seguiti') or []
-    if len(seg) > 8: err(f'"seguiti" ha {len(seg)} storie: massimo 8')
+    if len(seg) > 14: err(f'"seguiti" ha {len(seg)} storie: massimo 14')
+    if p.stem > '2026-12-30' and len(seg) < 5: avv(f'"seguiti" ha {len(seg)} storie: ogni focolaio aperto che non e\' in edizione deve starci')
     for s in seg:
         q = f'seguiti ({s.get("filo")}): '
         if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or ''): err(q + '"filo" non valido')
@@ -309,6 +310,7 @@ def controlla(p):
         for k in ('nome', 'punto'):
             if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
         if parole(s.get('punto') or '') > 45: err(q + f'"punto" di {parole(s["punto"])} parole: massimo 45')
+        if parole(s.get('cambio') or '') > 25: err(q + f'"cambio" di {parole(s["cambio"])} parole: massimo 25')
         fonti(s, err, q)
     if p.stem > '2026-12-30': scelta(p, e, err, avv)
     b = e.get('blindspot')
@@ -318,17 +320,19 @@ APPUNTI = re.compile(r"fonti secondarie|va(?:nno)? attribuit|va(?:nno)? tenut[ae
 
 def scelta(p, e, err, avv):
     """Gli errori del 30 dicembre 2026, resi impossibili: storie di ieri, Formula 1 uguale, appunti nei testi."""
+    fuori = [s.get('filo') for s in (e.get('storie') or [])[:3] if s.get('tema') not in ('Conflitti', 'Mondo', 'Difesa')]
+    if fuori: err(f'apertura: le prime 3 storie sono politica estera, guerre, difesa o intelligence. Sposta {", ".join(map(str, fuori))}')
     vecchie = [json.loads(x.read_text('utf-8')) for x in sorted(DIR.glob('20*.json')) if x.stem < p.stem][-7:]
     if not vecchie: return
     prende = lambda d, *g: [s for k in g for s in d.get(k) or []]
     ieri = {s['filo']: s for s in prende(vecchie[-1], 'storie', 'altre', 'approfondimenti', 'formula1')}
     prima = {s['filo'] for d in vecchie for s in prende(d, 'storie', 'altre', 'approfondimenti', 'formula1')}
     oggi = prende(e, 'storie', 'altre', 'approfondimenti')
-    torna = [s for s in oggi if s.get('filo') in ieri]
-    if len(torna) > 4: err(f'{len(torna)} notizie erano gia\' in edizione ieri ({", ".join(s["filo"] for s in torna)}): massimo 4. Le altre vanno in "seguiti"')
+    torna = [s for s in oggi if s.get('filo') in prima]
+    if len(torna) > 2: err(f'{len(torna)} notizie sono storie gia\' uscite negli ultimi giorni ({", ".join(s["filo"] for s in torna)}): massimo 2, e solo per fatti eclatanti. Le altre stanno in "seguiti"')
     for s in oggi + prende(e, 'formula1'):
         f = s.get('filo') or ''
-        if f in prima and parole(s.get('rientra') or '') < 5: err(f'{f}: e\' una storia gia\' uscita. Scrivi in "rientra" quale fatto nuovo cambia il quadro, oppure spostala in "seguiti"')
+        if f in prima and parole(s.get('rientra') or '') < 5: err(f'{f}: e\' una storia gia\' uscita. Va in "seguiti". Rientra solo per un fatto eclatante, da scrivere in "rientra"')
         if f in ieri and s.get('titolo') == ieri[f].get('titolo'): err(f'{f}: stesso titolo di ieri, quindi non c\'e\' una notizia nuova')
         simili = sorted(x for x in prima if x != f and x.split('-')[0] == f.split('-')[0])
         if f not in prima and simili: avv(f'{f}: somiglia a {", ".join(simili)}. Se e\' la stessa storia usa lo stesso "filo"')
