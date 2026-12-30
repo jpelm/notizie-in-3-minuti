@@ -33,17 +33,11 @@
     "90 miglia, circa 150 chilometri, tra Cuba e Florida secondo Reuters",
     "Riunione del Consiglio di sicurezza il 29 dicembre, senza decisioni"
    ],
-   "verifica": "4 articoli, 3 testate: Reuters conta una, poi USA Today e Al Jazeera. Capacità cubana di attacco non confermata",
+   "verifica": "3 fonti, 3 testate: Reuters, USA Today e Al Jazeera. Capacità cubana di attacco non confermata",
    "fonti": [
     {
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
-     "orientamento": "Neutrale",
-     "origine": "Reuters"
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
      "orientamento": "Neutrale",
      "origine": "Reuters"
     },
@@ -220,17 +214,17 @@
    "fatto": [
     "Il re Felipe VI ha proposto il 29 dicembre Alberto Núñez Feijóo come candidato premier.",
     "Vox e Unione del popolo navarrese hanno promesso il voto a favore.",
-    "Feijóo chiede il voto di investitura nella settimana dall’11 gennaio. La data non è ancora fissata."
+    "La presidente del Congresso ha fissato il dibattito il 12 e 13 gennaio."
    ],
    "conta": "La Spagna ha i numeri per un governo di destra, senza ancora un accordo completo.",
-   "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi. È un perimetro diverso, non un altro risultato. Vox ha promesso l'investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione. Se Vox entrasse, sarebbe la prima volta al governo nazionale dalla fine della dittatura di Franco secondo Reuters.",
+   "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi. Vox ha promesso l’investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione.",
    "numeri": [
     "186 seggi promessi su 350",
     "176 seggi per la maggioranza assoluta",
     "Partito popolare 132 seggi, Vox 52, Unione del popolo navarrese 2",
-    "Investitura chiesta nella settimana dall’11 gennaio 2027, data da fissare"
+    "Dibattito di investitura il 12 e 13 gennaio 2027, voto atteso il 13 gennaio"
    ],
-   "verifica": "3 articoli, 3 testate: WTBX con origine Reuters, Demócrata ed El Constitucional. Conto dei seggi spiegato",
+   "verifica": "3 articoli, 3 testate: WTBX con origine Reuters, Demócrata e Público con origine EFE. Data fissata il 29 dicembre dalla presidente del Congresso. Conto dei seggi spiegato",
    "fonti": [
     {
      "nome": "WTBX",
@@ -240,13 +234,14 @@
     },
     {
      "nome": "Demócrata",
-     "url": "https://www.democrata.es/en/politics/extension-felipe-vi-proposes-feijoo-as-a-candidate-for-investiture-after-the-round-of-consultations/",
+     "url": "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/",
      "orientamento": null
     },
     {
-     "nome": "El Constitucional",
-     "url": "https://www.elconstitucional.es/en/national/king-felipe-vi-designates-feijoo-as-candidate-for-the-presidency-of-the-government-with-the-absolute-majority-guaranteed-thanks-to-vox-and-upn_13008_102.html",
-     "orientamento": null
+     "nome": "Público",
+     "url": "https://www.publico.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero.html",
+     "orientamento": "Sinistra",
+     "origine": "EFE"
     }
    ],
    "grafica": {
@@ -262,8 +257,8 @@
     "Per imprese e mercati conta se Vox entra nel governo o sostiene da fuori."
    ],
    "guardare": {
-    "testo": "L'accordo con Vox su governo o appoggio esterno.",
-    "data": null
+    "testo": "Il voto di investitura del 13 gennaio e l'accordo con Vox su governo o appoggio esterno.",
+    "data": "2027-01-13"
    },
    "dettagli": [
     "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi.",
@@ -506,7 +501,7 @@
     "Missile caduto in Finlandia il 23 dicembre",
     "Riunione di frontiera a Nuijamaa il 29 dicembre"
    ],
-   "verifica": "3 articoli, 3 testate: Reuters, Reflect con origine ERR, CDS News con origine Notes from Poland. Modello del drone attribuito ai procuratori",
+   "verifica": "3 articoli, 3 testate: Reuters, ERR Reflect con origine ERR, CDS News con origine Notes from Poland. Modello del drone attribuito ai procuratori",
    "fonti": [
     {
      "nome": "Reuters",
@@ -514,7 +509,7 @@
      "orientamento": "Neutrale"
     },
     {
-     "nome": "Reflect",
+     "nome": "ERR Reflect",
      "url": "https://en.reflect.ee/article/russia-expresses-regret-over-missile-airspace-violation-at-finnish-border-talks-b1e173",
      "orientamento": null,
      "origine": "ERR"
@@ -591,24 +586,24 @@
   {
    "filo": "gaza",
    "nome": "Gaza",
-   "titolo": "Gaza: 75.000 morti registrati dall'ottobre 2023",
+   "titolo": "Gaza: 75.002 morti registrati dall’ottobre 2023",
    "stato": "Aggiornamento",
    "tema": "Conflitti",
    "mattina": "spiega",
    "cambiato": "Il ministero della Salute di Gaza ha aggiornato il totale registrato.",
    "fatto": [
-    "Il ministero della Salute di Gaza ha annunciato 75.000 morti palestinesi registrati dal 7 ottobre 2023.",
+    "Il ministero della Salute di Gaza ha annunciato 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
     "Il conteggio esclude morti per freddo, malnutrizione, malattia e crolli secondo il ministero.",
     "Il mandato dei caschi blu in Libano scade il 31 dicembre, con ritiro lungo il 2027."
    ],
    "conta": "Il totale dice la scala della guerra. Il metodo del conteggio va detto.",
    "analisi": "Il totale copre morti direttamente legati a operazioni militari secondo il ministero, via AFP. Non distingue civili e combattenti. Israele dice di colpire chi ricostruisce capacità militari e viola le tregue. In Libano circa 7.500 caschi blu restano durante il ritiro autorizzato. La decisione sul sostegno futuro è attesa entro il 31 marzo 2027. Non è vero che i caschi blu se ne vanno domani. Il segnale è un nuovo bilancio con data e perimetro chiari.",
    "numeri": [
-    "75.000 morti registrati dal 7 ottobre 2023 secondo il ministero di Gaza",
+    "75.002 morti registrati dal 7 ottobre 2023 secondo il ministero di Gaza",
     "Circa 7.500 caschi blu in Libano durante il ritiro",
     "Decisione sul sostegno futuro entro il 31 marzo 2027"
    ],
-   "verifica": "3 origini aperte. Bilancio di una parte, perimetro dichiarato",
+   "verifica": "4 articoli, 4 testate: TBS News con origine AFP, UN News, CNN e Shehab News Agency. Bilancio di una parte, perimetro dichiarato",
    "fonti": [
     {
      "nome": "TBS News",
@@ -625,17 +620,22 @@
      "nome": "CNN",
      "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta",
      "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Shehab News Agency",
+     "url": "https://shehabnews.net/en/post?id=174496&slug=gaza-health-ministry-three-killed-seven-injured-in-24-hours",
+     "orientamento": null
     }
    ],
    "grafica": {
     "tipo": "numero",
     "fondo": "nero",
-    "numero": "75.000",
+    "numero": "75.002",
     "testo": "morti registrati dal 2023",
-    "descrizione": "Il numero 75.000: morti registrati dal 2023",
+    "descrizione": "Il numero 75.002: morti registrati dal 2023",
     "tono": "sobrio"
    },
-   "sappiamo": "Il ministero della Salute di Gaza ha annunciato 75.000 morti palestinesi registrati dal 7 ottobre 2023.",
+   "sappiamo": "Il ministero della Salute di Gaza ha annunciato 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
    "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
   },
   {
