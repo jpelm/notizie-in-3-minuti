@@ -256,7 +256,10 @@ def controlla(p):
         if any(f.get('orientamento') not in (None, 'Fonte primaria') for f in s.get('fonti') or []): err(f'formula1 ({s.get("filo")}): nello sport niente orientamento politico, solo null o "Fonte primaria"')
     tot = len(st) + len(e.get('altre') or []) + len(e.get('approfondimenti') or [])
     if p.stem > '2026-12-26':
-        if tot < 15: err(f'"Ho tempo" ha {tot} notizie: il minimo e\' 15')
+        nuovo = p.stem >= '2026-12-30'
+        if nuovo and tot < 8: err(f'l\'edizione ha {tot} notizie: il minimo e\' 8')
+        elif nuovo and tot > 14: err(f'l\'edizione ha {tot} notizie: massimo 14, meglio 10-12. Taglia le piu\' deboli')
+        elif not nuovo and tot < 15: err(f'"Ho tempo" ha {tot} notizie: il minimo e\' 15')
         elif tot > 40: err(f'"Ho tempo" ha {tot} notizie: il massimo e\' 40')
     if not 1 <= len(e.get('approfondimenti') or []) <= 3: err('servono da 1 a 3 approfondimenti')
     if not e.get('blindspot'): avv('manca il blindspot: va bene solo se nessuna copertura e\' sbilanciata')
@@ -297,6 +300,16 @@ def controlla(p):
             if len(ind) < (2 if prim else 3): err(f'storia ({s.get("filo")}): {len(ind)} fonti indipendenti. Nei 3 minuti ne servono 3, o 2 con una primaria: aggiungine o spostala in "altre"')
         if sum(s.get('mattina') == 'eccezione' for s in st) > 1: avv('piu\' di una "eccezione" nelle storie: le altre invecchiano prima di sera')
         if st and not any(s.get('mattina') == 'oggi' for s in st): avv('nessuna storia dice che cosa succede oggi: controlla l\'agenda')
+    seg = e.get('seguiti') or []
+    if len(seg) > 8: err(f'"seguiti" ha {len(seg)} storie: massimo 8')
+    for s in seg:
+        q = f'seguiti ({s.get("filo")}): '
+        if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or ''): err(q + '"filo" non valido')
+        elif s['filo'] in visti: err(q + 'e\' gia\' nell\'edizione di oggi: sta da una parte sola')
+        for k in ('nome', 'punto'):
+            if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
+        if parole(s.get('punto') or '') > 45: err(q + f'"punto" di {parole(s["punto"])} parole: massimo 45')
+        fonti(s, err, q)
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 
@@ -327,7 +340,8 @@ for p in ed[-30:]:
     e = json.loads(p.read_text('utf-8'))
     for s in (e.get('storie') or []) + (e.get('altre') or []) + (e.get('formula1') or []):
         if s.get('grafica') and s['grafica'].get('tipo') != 'foto': storia.setdefault(s['filo'], []).append({'data': p.stem, 'titolo': s['titolo'], 'grafica': s['grafica']})
-storia = {k: v[-7:] for k, v in storia.items() if len(v) > 1}
+seguite = {s['filo'] for s in json.loads(ed[-1].read_text('utf-8')).get('seguiti') or []}
+storia = {k: v[-7:] for k, v in storia.items() if len(v) > 1 or k in seguite}
 (DIR / 'storia.json').write_text(json.dumps(storia, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
 # sigla di versione: se il motore cambia, il browser lo riscarica invece di usare quello vecchio in memoria
 for pagina in ('index.html', 'carosello.html'):

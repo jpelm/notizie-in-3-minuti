@@ -215,7 +215,7 @@ function finish(da=[]){
   const L=mine.length?mine:S.filter(o=>o.guardare.data).map(o=>({nome:o.nome,testo:o.guardare.testo,data:o.guardare.data})).sort(by).slice(0,3);
   $('th').textContent=mine.length?'I tuoi fili, in ordine di data':L.length?'Le prossime date':'';
   $('threads').innerHTML=L.map(x=>`<li><b>${esc(x.nome)}, ${x.data?giorno(x.data):'data da definire'}</b>${esc(x.testo)}</li>`).join('');
-  $('extra').innerHTML=resto();$('arch').hidden=INDICE.length<2;$('fin').scrollTop=0;stampa(lette,fin,da);
+  $('extra').innerHTML=resto()+evoluzione();$('arch').hidden=INDICE.length<2;$('fin').scrollTop=0;stampa(lette,fin,da);
 }
 /* Il manifesto: i pezzi arancio delle notizie lette. Toccane uno per riaprirla */
 let foglio=null;
@@ -273,9 +273,12 @@ function open(){const o=D[i]?.o;if(mode==='play'&&!sheet&&o.filo)analisi(o)}
 const perTema=L=>{const T=[...new Set(L.map(o=>o.tema))];return[...L].sort((a,b)=>T.indexOf(a.tema)-T.indexOf(b.tema))};
 const tutte=()=>[...S,...perTema([...(E.altre||[]),...(E.approfondimenti||[])]),...pista()];
 const resto=()=>{const L=tutte().slice(S.length);return L.every(o=>o.tema)?[...new Set(L.map(o=>o.tema))].map(x=>gruppo(x,L.filter(o=>o.tema===x))).join(''):gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti)+gruppo(F1,pista())};
+
+/* le storie gia' aperte: fuori dall'edizione finche' non succede qualcosa di grosso. Punto di oggi e titoli dei giorni scorsi */
+const evoluzione=()=>{const L=E.seguiti||[];return L.length?`<h3>Le storie che seguiamo</h3><p class="nota">Oggi niente di decisivo. Tocca per vedere a che punto sono.</p>`+L.map(x=>`<details class="ev"><summary>${esc(x.nome)}</summary><p>${esc(x.punto)}</p>${passate(x).length?`<ol>${passate(x).map(y=>`<li><b>${esc(giorno(y.data))}</b> ${esc(y.titolo)}</li>`).join('')}</ol>`:''}<small>${loghi(x,4)}${esc(x.fonti.map(f=>f.nome).join(', '))}</small></details>`).join(''):''};
 const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
-const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+resto());
+const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+resto()+evoluzione());
 const scegli=e=>{const id=e.target.closest('[data-filo]')?.dataset.filo;if(id){analisi(tutte().find(o=>o.filo===id),true);return true}};
 const archivio=()=>panel('Edizioni passate',INDICE.map(q=>`<button class="ed" data-ed="${esc(q)}">${esc(lunga(q))}</button>`).join(''));
 const metodo=()=>panel('Come lavoriamo','<p>Una storia entra se ha un impatto concreto, è una novità reale e può cambiare qualcosa per chi legge.</p><p>Ogni fonte porta all\'articolo consultato, con il suo orientamento quando è noto: sinistra, neutrale, destra o fonte primaria. La barra conta solo le fonti consultate, senza percentuali.</p><p>Il «Punto cieco del giorno» è la storia con la copertura più sbilanciata.</p><p>Quello che non si sa è scritto in «Non sappiamo».</p><p>Le grafiche con la scritta «Schema» spiegano un fatto, non sono mappe né misure.</p>');
