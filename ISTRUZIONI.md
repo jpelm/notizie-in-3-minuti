@@ -202,6 +202,45 @@ Tu dici **che cosa succede, a chi e con quali numeri**. Il motore compone da sol
 | `arriva`, `parte`, `percorso` | Verso, via da, lungo una strada | `con` |
 | `ignoto` | Non si sa | `n` |
 
+#### Scene a tutto campo: parti sempre da qui
+
+Sono le scene migliori del motore. Prima di usarne una, completa questa frase: **"chi guarda solo il disegno capisce che..."**. Se la risposta è una cifra, scegli un'altra scena. Il modello `numero` si usa **al massimo 2 volte per edizione**, solo quando la cifra è la notizia: dal 31 dicembre 2026 oltre 2 il controllo si ferma.
+
+| `gesto` | Chi guarda capisce che | Campi | Esempio |
+|---|---|---|---|
+| `muro` | qualcosa arriva e trova chiuso | `chi`, `nome_con`, `numero`, `testo` | la nave del gas russo davanti all'Europa |
+| `taglia` | un legame si spezza | `nome_chi`, `nome_con` | un Paese rompe con un altro |
+| `flusso` | qualcosa smette di passare, o torna a passare | `nome_chi`, `nome_con`, `apre: true` se riparte | un gasdotto chiuso |
+| `tavolo` | si tratta, o qualcuno manca | `nome_chi`, `nome_con`, `presenti`: `chi`, `entrambi`, `nessuno` | l'Iran non si siede |
+| `emiciclo` | c'è o manca la maggioranza | `n`, `su`, `numero`, `testo` | 186 seggi su 350 |
+| `calendario` | una data cambia le cose | `data`, `nome_chi`, `n` giorni che mancano (da 0 a 5) | la manovra in vigore il 1° gennaio |
+| `strada` | manca ancora molto | `chi` la meta, `n` tratti | 44 giorni al voto |
+| `gru` | il prossimo resta appeso | `n` già consegnati | 13 pacchetti inviati, uno fermo |
+| `progetto` | esiste solo sulla carta | `numero`, `testo` | una fabbrica annunciata |
+| `pagina` | un testo c'è ma non si legge | `n` articoli | una legge non pubblicata |
+| `folla` | quante persone su cento | `n`, `su: 100` | ha votato una su tre |
+| `rete` | qualcosa passa da un punto agli altri | `chi`, `n` facoltativo | un attacco informatico, una rete in vendita |
+| `pila` | se ne aggiunge uno | `chi`, `n`, `nuovi` | l'ultima di dieci rate |
+| `cresce` | quanto è più grande di prima | `chi`, `da`, `a`, `valori: true` | da 20.000 a 100.000 chip |
+| `supera` | passa una soglia | `chi`, `valore`, `limite`, `nome_limite` | un tasso sopra il 5 per cento |
+| `mercato` | come si è mosso un prezzo | `valori`: `[{"nome", "v"}]`, `unita` | una settimana di Borsa |
+| `mappa` | dove succede | `paesi`, `punto`, `confine`, `percorso`, `vicini`, `centro`, `largo` | un confine violato |
+| `sciame` | quanti ne arrivano | `chi`, `n` | un attacco di droni |
+| `fila` | persone costrette a partire | `n` | sfollati |
+| `spegne` | la luce se ne va | `resta` da 0 a 1 | un blackout |
+| `sommerge` | l'acqua sale | `livello` da 0 a 100 | un'alluvione |
+| `orbita`, `wafer` | satelliti, chip | `n`, `su` | 6 satelliti nuovi su 45 |
+| `parentesi` | qualcuno rifiuta un'etichetta | `nome_chi`, `nome_con` | Taiwan e Cina |
+
+Regole che valgono per tutte:
+
+- `idea` è una frase con un verbo: "Il prossimo invio resta appeso". Non "13 pacchetti".
+- L'arancio è solo ciò che cambia oggi. Lo decide il motore.
+- Lo stesso gesto al massimo 3 volte, `mappa` al massimo 6.
+- Se una storia continua, la scena può tornare e andare avanti: il calendario di ieri perde un foglio.
+- La scena `autore` la prepara Claude durante la revisione, una al giorno. Tu segnala nella conferma quale notizia la merita.
+- Modello da copiare: `prova/edizioni/2026-12-30.json`.
+
 - `chi` e `con`: un oggetto del catalogo, oppure `{"d": "..."}`, un tracciato disegnato per quella notizia in un riquadro 100 x 100 centrato su 0,0. Forma piena, riconoscibile dalla sagoma.
 - `numero` e `testo`: il dato grande in alto, facoltativi. `nome_chi` e `nome_con`: etichette, massimo 18 caratteri.
 - `tono: "sobrio"` **obbligatorio** con guerra, morti, feriti, violenza o malattia, in ogni tipo di grafica: niente effetti d'ingresso, impatti o accenti.
