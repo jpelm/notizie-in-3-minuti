@@ -127,7 +127,24 @@ Esempi del 30 dicembre: la manovra rientra (è legge), la Spagna rientra (il re 
 | `punto` | A che punto è oggi, massimo 45 parole, comprensibile anche a chi arriva adesso |
 | `fonti` | Almeno una, aggiornata |
 
+**Se una storia uscita negli ultimi 7 giorni rientra in edizione, scrivi il campo `rientra`:** una frase con il fatto nuovo che cambia il quadro. Il lettore non lo vede. Senza, il controllo si ferma.
+
 Massimo 8. Una storia ferma da 7 giorni esce. Un `filo` sta in edizione o nei `seguiti`, mai in tutti e due.
+
+### Che cosa blocca la consegna
+
+`prova/controlla.py` si ferma se trova uno di questi errori, tutti successi il 30 dicembre 2026:
+
+- più di 4 notizie già in edizione ieri
+- una storia già uscita senza `rientra`, o con lo stesso titolo di ieri
+- più di una notizia di Formula 1 già uscita ieri
+- appunti di lavoro nei testi
+- più di 2 grafiche con solo una cifra
+- meno di 8 o più di 14 notizie
+
+Un blocco non si aggira cambiando nome al `filo` o una parola al titolo: si cambia notizia. Se alle 7:30 il controllo è ancora fermo, scrivi a Jacopo quali errori restano.
+
+**Dopo che l'edizione è online**, ordine, testi e apertura si cambiano solo se Jacopo lo chiede, e lo scrivi nella conferma.
 
 ### Prima si sceglie, poi si scrive
 
