@@ -33,7 +33,7 @@
     "90 miglia, circa 150 chilometri, tra Cuba e Florida secondo Reuters",
     "Riunione del Consiglio di sicurezza il 29 dicembre, senza decisioni"
    ],
-   "verifica": "3 fonti, 3 testate: Reuters, USA Today e Al Jazeera. Capacità cubana di attacco non confermata",
+   "verifica": "Lo raccontano Reuters, USA Today e Al Jazeera. La capacità cubana di attacco non è confermata",
    "fonti": [
     {
      "nome": "Reuters",
@@ -61,7 +61,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "Il Consiglio di sicurezza ha chiuso la riunione di emergenza del 29 dicembre senza decisioni.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "non_sappiamo": "Se Washington tenterà un nuovo raid e quanto Cuba può rispondere.",
    "per_te": [
     "Contano voli e restrizioni, ancora in movimento."
    ],
@@ -97,7 +97,7 @@
     "Almeno 3 morti a Zaporizhzhia il 29 dicembre secondo le autorità regionali",
     "Pausa di Capodanno di 48 ore"
    ],
-   "verifica": "3 origini aperte. Scambio confermato dalle due parti. Bilancio di Zaporizhzhia da autorità regionali",
+   "verifica": "Lo raccontano Reuters, Associated Press e ANSA. Lo scambio è confermato dalle due parti, il bilancio di Zaporizhzhia viene dalle autorità regionali",
    "fonti": [
     {
      "nome": "Reuters",
@@ -126,7 +126,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "Russia e Ucraina scambiano 700 prigionieri per parte oggi e domani, 30 e 31 dicembre.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "non_sappiamo": "Se lo scambio avverrà tutto tra oggi e domani e quanti civili sono compresi.",
    "per_te": [
     "Per le famiglie coinvolte conta il ritorno prima di Capodanno. Per l'Europa conta se la pausa regge."
    ],
@@ -162,7 +162,7 @@
     "Regime forfettario fino a 100.000 euro di ricavi",
     "Esenzione imposta sul valore aggiunto a 85.000 euro"
    ],
-   "verifica": "3 origini aperte. Voti confermati. Pubblicazione in Gazzetta Ufficiale da seguire",
+   "verifica": "Lo raccontano ANSA, Adnkronos e Il Politico Web. I voti sono confermati, la pubblicazione in Gazzetta Ufficiale è da seguire",
    "fonti": [
     {
      "nome": "Corriere delle Alpi",
@@ -190,7 +190,7 @@
     "descrizione": "Il numero 107: sì al Senato"
    },
    "sappiamo": "Il Senato ha approvato la manovra 2027 in via definitiva il 29 dicembre con 107 sì e 60 no.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "non_sappiamo": "Quando la legge sarà pubblicata in Gazzetta Ufficiale ed entrerà in vigore.",
    "per_te": [
     "Controlla busta paga, pensione e regime fiscale con le decorrenze del testo pubblicato."
    ],
@@ -217,14 +217,14 @@
     "La presidente del Congresso ha fissato il dibattito il 12 e 13 gennaio."
    ],
    "conta": "La Spagna ha i numeri per un governo di destra, senza ancora un accordo completo.",
-   "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi. Vox ha promesso l’investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione.",
+   "analisi": "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 133, Vox 52 e Unione del popolo navarrese 1. I 2 seggi della lista congiunta UPN-PP in Navarra vanno uno al Partito popolare e uno ai navarresi. Vox ha promesso l’investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione.",
    "numeri": [
     "186 seggi promessi su 350",
     "176 seggi per la maggioranza assoluta",
-    "Partito popolare 132 seggi, Vox 52, Unione del popolo navarrese 2",
+    "Partito popolare 133 seggi, Vox 52, Unione del popolo navarrese 1",
     "Dibattito di investitura il 12 e 13 gennaio 2027, voto atteso il 13 gennaio"
    ],
-   "verifica": "3 articoli, 3 testate: WTBX con origine Reuters, Demócrata e Público con origine EFE. Data fissata il 29 dicembre dalla presidente del Congresso. Conto dei seggi spiegato",
+   "verifica": "Lo raccontano Reuters, Demócrata ed EFE. La data del dibattito è stata fissata il 29 dicembre dalla presidente del Congresso",
    "fonti": [
     {
      "nome": "WTBX",
@@ -252,7 +252,7 @@
     "descrizione": "Il numero 186: voti promessi su 350"
    },
    "sappiamo": "Il re Felipe VI ha proposto il 29 dicembre Alberto Núñez Feijóo come candidato premier.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "non_sappiamo": "Se Vox entrerà nel governo o lo sosterrà da fuori, e con quale programma.",
    "per_te": [
     "Per imprese e mercati conta se Vox entra nel governo o sostiene da fuori."
    ],
@@ -261,8 +261,7 @@
     "data": "2027-01-13"
    },
    "dettagli": [
-    "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 132 seggi, Vox 52 e Unione del popolo navarrese 2. Reuters scrive 134 per il Partito popolare perché conta la lista congiunta con i navarresi.",
-    "È un perimetro diverso, non un altro risultato. Vox ha promesso l'investitura, ma non ha deciso se entrare nel governo. Feijóo preferisce una coalizione. Se Vox entrasse, sarebbe la prima volta al governo nazionale dalla fine della dittatura di Franco secondo Reuters."
+    "I seggi promessi sono 186 su 350, dieci sopra la maggioranza assoluta di 176. Il conto è Partito popolare 133 seggi, Vox 52 e Unione del popolo navarrese 1. I 2 seggi della lista congiunta UPN-PP in Navarra vanno uno per partito."
    ]
   },
   {
@@ -287,7 +286,7 @@
     "Novembre più 84 per cento su ottobre, circa 1,2 miliardi di euro",
     "Quota russa 13 per cento nel 2026, circa 6 per cento atteso dopo, oltre 40 per cento prima del 2022"
    ],
-   "verifica": "2 origini aperte. Date del divieto confermate. Effetti sui volumi da verificare",
+   "verifica": "Lo raccontano Baltic Wind, Reuters e Il Politico Web. Le date del divieto sono confermate, gli effetti sui volumi restano da vedere",
    "fonti": [
     {
      "nome": "Baltic Wind",
@@ -314,7 +313,7 @@
     "descrizione": "Il numero 1: gennaio, stop contratti lunghi"
    },
    "sappiamo": "Dal 1 gennaio 2027 l'Unione europea vieta il gas naturale liquefatto russo anche con contratti lunghi.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "non_sappiamo": "Quanto gas russo arriverà ancora con contratti brevi e a che prezzo.",
    "per_te": [
     "Per bollette e imprese conta quanto gas arriva da altre rotte a gennaio."
    ],
@@ -349,7 +348,7 @@
     "Sostegno europeo fino a 1 miliardo per i grandi impianti",
     "Scadenza impianti medi 4 febbraio 2027, sostegno fino a 500 milioni"
    ],
-   "verifica": "3 origini aperte, nessuna conferma ufficiale. Rinuncia riferita da fonti anonime e rumours",
+   "verifica": "Lo raccontano Teleborsa, Reuters e Cronache di Borsa. Nessuna conferma ufficiale da TIM, la rinuncia è riferita da fonti anonime",
    "fonti": [
     {
      "nome": "Borsa Italiana",
@@ -377,7 +376,7 @@
     "descrizione": "Il numero 17: oggi, scadenza proposte"
    },
    "sappiamo": "Secondo Reuters, TIM non ha riunito il consiglio del 29 dicembre sulla candidatura italiana.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore.",
+   "non_sappiamo": "Se TIM presenterà la domanda entro le 17 o si ritirerà davvero.",
    "per_te": [
     "Per il settore italiano conta se resta la via degli impianti medi a febbraio."
    ],
@@ -412,7 +411,7 @@
     "56 per cento contro le forniture e 40 per cento a favore, sondaggio Demopolis di dicembre",
     "Sessanta giorni per la conversione in Parlamento"
    ],
-   "verifica": "2 origini aperte. Impegno politico riferito da Salvini, non nel testo",
+   "verifica": "Lo raccontano Reuters e ANSA. L’impegno sulle armi è riferito da Salvini, non sta nel testo",
    "fonti": [
     {
      "nome": "Reuters",
@@ -435,7 +434,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "Il Consiglio dei ministri ha approvato il 29 dicembre il decreto per cedere mezzi e materiali all'Ucraina nel 2027.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Se il decreto conterrà davvero solo aiuti non militari, come dice Salvini."
   },
   {
    "filo": "grecia-social",
@@ -457,7 +456,7 @@
     "Multe fino al 6 per cento del fatturato mondiale secondo il ministro",
     "Primo aggiornamento il 15 gennaio secondo AFP"
    ],
-   "verifica": "2 origini aperte. Date di disattivazione da confermare",
+   "verifica": "Lo raccontano AFP e Greek City Times. Le date di chiusura degli account sono da confermare",
    "fonti": [
     {
      "nome": "Athens News",
@@ -479,7 +478,7 @@
     "descrizione": "Il numero 15: anni, soglia minima"
    },
    "sappiamo": "Dal 1 gennaio 2027 in Grecia niente account sui principali social sotto i 15 anni.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Come le piattaforme verificheranno l’età e da quando chiuderanno gli account."
   },
   {
    "filo": "finlandia-russia",
@@ -501,7 +500,7 @@
     "Missile caduto in Finlandia il 23 dicembre",
     "Riunione di frontiera a Nuijamaa il 29 dicembre"
    ],
-   "verifica": "3 articoli, 3 testate: Reuters, ERR Reflect con origine ERR, CDS News con origine Notes from Poland. Modello del drone attribuito ai procuratori",
+   "verifica": "Lo raccontano Reuters, la radio pubblica estone ERR e Notes from Poland. Il modello del drone è attribuito ai procuratori polacchi",
    "fonti": [
     {
      "nome": "Reuters",
@@ -530,7 +529,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "Donald Tusk ha detto il 29 dicembre che il drone caduto in Polonia il 26 dicembre era russo.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Chi ha lanciato il drone sulla Polonia e se era armato."
   },
   {
    "filo": "iran-nucleare",
@@ -552,7 +551,7 @@
     "Circa 35 transiti al giorno dal 24 al 26 dicembre a Hormuz",
     "Base storica circa 138 transiti al giorno a Hormuz"
    ],
-   "verifica": "3 origini aperte. Attribuzione degli attacchi ignota",
+   "verifica": "Lo raccontano Reuters e gCaptain. Non si sa chi ha attaccato le navi",
    "fonti": [
     {
      "nome": "TBS News",
@@ -581,18 +580,19 @@
     "tono": "sobrio"
    },
    "sappiamo": "L'Iran dice che non negozia senza fine di sanzioni, blocco navale statunitense e guerra su tutti i fronti.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Chi ha attaccato le navi e se Teheran chiuderà davvero Hormuz."
   },
   {
    "filo": "gaza",
    "nome": "Gaza",
-   "titolo": "Gaza: 75.002 morti registrati dall’ottobre 2023",
+   "titolo": "Gaza: superati i 75.000 morti registrati",
    "stato": "Aggiornamento",
    "tema": "Conflitti",
    "mattina": "spiega",
    "cambiato": "Il ministero della Salute di Gaza ha aggiornato il totale registrato.",
    "fatto": [
-    "Il ministero della Salute di Gaza ha annunciato 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
+    "Il ministero della Salute di Gaza ha annunciato il 29 dicembre 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
+    "Il ministero opera sotto l’autorità di Hamas. L’ONU considera affidabili i suoi dati.",
     "Il conteggio esclude morti per freddo, malnutrizione, malattia e crolli secondo il ministero.",
     "Il mandato dei caschi blu in Libano scade il 31 dicembre, con ritiro lungo il 2027."
    ],
@@ -603,7 +603,7 @@
     "Circa 7.500 caschi blu in Libano durante il ritiro",
     "Decisione sul sostegno futuro entro il 31 marzo 2027"
    ],
-   "verifica": "4 articoli, 4 testate: TBS News con origine AFP, UN News, CNN e Shehab News Agency. Bilancio di una parte, perimetro dichiarato",
+   "verifica": "Lo raccontano AFP, UN News, CNN e Demócrata. Il bilancio è del ministero della Salute di Gaza, sotto l’autorità di Hamas, e l’ONU lo considera affidabile",
    "fonti": [
     {
      "nome": "TBS News",
@@ -622,8 +622,8 @@
      "orientamento": "Sinistra"
     },
     {
-     "nome": "Shehab News Agency",
-     "url": "https://shehabnews.net/en/post?id=174496&slug=gaza-health-ministry-three-killed-seven-injured-in-24-hours",
+     "nome": "Demócrata",
+     "url": "https://www.democrata.es/internacional/la-ofensiva-de-israel-en-gaza-deja-mas-de-75-000-palestinos-muertos-segun-las-autoridades/",
      "orientamento": null
     }
    ],
@@ -636,7 +636,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "Il ministero della Salute di Gaza ha annunciato 75.002 morti palestinesi registrati dal 7 ottobre 2023.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Quanti morti mancano dal conteggio, sotto le macerie o fuori dagli ospedali."
   },
   {
    "filo": "serbia",
@@ -660,7 +660,7 @@
     "20 morti e oltre 1.700 feriti a Baric secondo Reuters e SeeNews",
     "59 anni, età di Dejan Šoškić"
    ],
-   "verifica": "2 origini aperte. Risultati preliminari, non finali",
+   "verifica": "Lo raccontano Reuters e SeeNews. I risultati sono preliminari, non finali",
    "fonti": [
     {
      "nome": "Reuters",
@@ -682,7 +682,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "Radomir Saičić ha vinto le presidenziali del 27 dicembre secondo risultati preliminari.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "I risultati finali e se l’opposizione contesterà il voto."
   },
   {
    "filo": "haiti",
@@ -707,7 +707,7 @@
     "50 civili nel tetto autorizzato",
     "760 soldati in alcune fonti, non confermato"
    ],
-   "verifica": "2 fonti aperte, una Reuters. Arrivi effettivi da confermare",
+   "verifica": "Lo raccontano Reuters e African Bulletin 24. Gli arrivi effettivi sono da confermare",
    "fonti": [
     {
      "nome": "Reuters",
@@ -729,7 +729,7 @@
     "tono": "sobrio"
    },
    "sappiamo": "La Costa d'Avorio ha iniziato a inviare circa 750 soldati ad Haiti il 29 dicembre.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Quando i soldati arriveranno davvero e con quali regole di ingaggio."
   },
   {
    "filo": "robbyant",
@@ -752,7 +752,7 @@
     "Fondata nel dicembre 2024",
     "Valutazione non dichiarata, oltre 20 miliardi secondo fonti anonime Reuters"
    ],
-   "verifica": "2 fonti aperte dalla dichiarazione della società. Valutazione non dichiarata",
+   "verifica": "Lo raccontano Reuters e TNGlobal, dalla dichiarazione della società. La valutazione non è dichiarata",
    "fonti": [
     {
      "nome": "The Hindu BusinessLine",
@@ -774,7 +774,7 @@
     "descrizione": "Il numero 6: miliardi di yuan raccolti"
    },
    "sappiamo": "Robbyant ha annunciato un round Serie A da 6 miliardi di yuan.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "La valutazione della società e quanti soldi sono già stati versati."
   },
   {
    "filo": "ardian-wyre",
@@ -799,7 +799,7 @@
     "300 milioni di euro prestito garantito dalla quota Wyre",
     "Fluvius 33,2 per cento dopo la chiusura"
    ],
-   "verifica": "Fonte primaria e ripresa del comunicato. Approvazioni da seguire",
+   "verifica": "Lo raccontano Liberty Global, che vende, e Pulse2. Le approvazioni sono da seguire",
    "fonti": [
     {
      "nome": "Liberty Global",
@@ -820,51 +820,7 @@
     "descrizione": "Il numero 711: milioni di euro"
    },
    "sappiamo": "Liberty Global vende il 56,8 per cento di Wyre ad Ardian per 711 milioni di euro.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
-  },
-  {
-   "filo": "cypher-games",
-   "nome": "Cypher",
-   "titolo": "Cypher Games raccoglie 75 milioni di dollari",
-   "stato": "Nuovo",
-   "tema": "Investimenti",
-   "mattina": "deciso",
-   "cambiato": "Round Serie B per lo studio di Istanbul.",
-   "fatto": [
-    "Cypher Games ha annunciato un round Serie B da 75 milioni di dollari.",
-    "Il totale raccolto arriva a 119 milioni di dollari.",
-    "La valutazione non è stata dichiarata."
-   ],
-   "conta": "Il capitale torna sui giochi mobili quando un titolo entra in classifica.",
-   "analisi": "Secondo Dealroom citata nelle fonti, è il più grande round in Turchia nel 2026. Il gioco Royal Smash è tra i primi tre su Google Play e tra i primi quindici su App Store negli Stati Uniti secondo lo studio legale della società. PocketGamer.biz cita stime AppMagic di 13,2 milioni di dollari da acquisti dentro il gioco. Sono stime, non ricavi dichiarati. Classifiche vanno lette con categoria e periodo.",
-   "numeri": [
-    "75 milioni di dollari Serie B",
-    "119 milioni di dollari raccolti in totale",
-    "30 milioni di dollari Serie A nel 2025",
-    "13,2 milioni di dollari stimati da acquisti nel gioco secondo AppMagic"
-   ],
-   "verifica": "2 fonti aperte, una consulente della società. Ricavi stimati, non dichiarati",
-   "fonti": [
-    {
-     "nome": "Wilson Sonsini",
-     "url": "https://www.wsgr.com/en/insights/firm-advises-cypher-games-on-dollar75-million-series-b.html",
-     "orientamento": null
-    },
-    {
-     "nome": "PocketGamer.biz",
-     "url": "https://www.pocketgamer.biz/trkiyes-cypher-games-raises-75-million/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "numero",
-    "fondo": "nero",
-    "numero": "75",
-    "testo": "milioni di dollari",
-    "descrizione": "Il numero 75: milioni di dollari"
-   },
-   "sappiamo": "Cypher Games ha annunciato un round Serie B da 75 milioni di dollari.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Se le autorità approveranno l’acquisto e a quali condizioni."
   },
   {
    "filo": "moore-threads",
@@ -887,7 +843,7 @@
     "16 chip nel server S6000",
     "Ricavi dei nuovi prodotti ancora zero secondo il documento alla Borsa"
    ],
-   "verifica": "2 testate specializzate aperte su documento e conferenza. Benchmark indipendenti assenti",
+   "verifica": "Lo raccontano Chip Dispatch e PiEV Core, da documento e conferenza della società. Mancano test indipendenti",
    "fonti": [
     {
      "nome": "Chip Dispatch",
@@ -908,7 +864,7 @@
     "descrizione": "Il numero 100.000: processori nel progetto"
    },
    "sappiamo": "Moore Threads ha presentato a Pechino il processore MTT S6000.",
-   "non_sappiamo": "Restano da confermare gli sviluppi delle prossime ore."
+   "non_sappiamo": "Se il nuovo processore regge il confronto con quelli americani nei test indipendenti."
   }
  ],
  "approfondimenti": [
@@ -933,7 +889,7 @@
     "Alphabet meno 1,6 per cento il 29 dicembre"
    ],
    "limiti": "Solo chiusure di martedì 29 dicembre, Tokyo compresa. Scambi ridotti di fine anno. Non è un consiglio di investimento.",
-   "verifica": "Chiusure concordi tra Reuters ripresa e dati di chiusura. Cause attribuite a Reuters",
+   "verifica": "Chiusure di martedì 29 dicembre, raccontate da Reuters e Ora Mercati. Le cause sono attribuite da Reuters",
    "fonti": [
     {
      "nome": "LSE",
@@ -974,7 +930,7 @@
     "Input da 314 strutture cerebrali"
    ],
    "limiti": "Studio su topi, descrittivo. Non è una mappa umana e non dimostra una cura.",
-   "verifica": "Studio originale su Nature Neuroscience e sintesi di Medical Xpress. Dati principali concordi",
+   "verifica": "Studio originale su Nature Neuroscience, raccontato anche da Medical Xpress",
    "fonti": [
     {
      "nome": "Medical Xpress",
@@ -1016,7 +972,7 @@
     "86,48 milioni di voti a favore dell'operazione"
    ],
    "limiti": "Ricavi e clienti dichiarati dalla società. Integrazione da verificare.",
-   "verifica": "Fonte primaria societaria e testata economica aperta",
+   "verifica": "Lo raccontano Proofpoint, che compra, e CTech",
    "fonti": [
     {
      "nome": "Proofpoint",
@@ -1065,7 +1021,7 @@
     "14 dicembre: dimissioni di Vasseur",
     "4 anni di Vasseur alla guida della Scuderia"
    ],
-   "verifica": "3 fonti indipendenti per origine: BBC Sport letta attraverso News.GP, Gazzetta dello Sport letta attraverso PlanetF1, Corriere dello Sport per le dimissioni di Vasseur. La Ferrari non conferma il contatto",
+   "verifica": "Lo raccontano BBC Sport e Gazzetta dello Sport. La Ferrari non conferma il contatto",
    "fonti": [
     {
      "nome": "News.GP",
@@ -1078,11 +1034,6 @@
      "url": "https://www.planetf1.com/news/christian-horner-ferrari-jerome-dambrosio",
      "orientamento": null,
      "origine": "La Gazzetta dello Sport"
-    },
-    {
-     "nome": "Corriere dello Sport",
-     "url": "https://www.corrieredellosport.it/news/formula-1/ferrari/2026/12/14-153292341/vasseur_lascia_la_ferrari_ufficiale_la_verit_sulle_sue_dimissioni_nel_comunicato_del_cavallino",
-     "orientamento": null
     }
    ],
    "grafica": {
@@ -1116,7 +1067,7 @@
     "5 vittorie di Verstappen nel 2026",
     "3° posto tra i costruttori"
    ],
-   "verifica": "Annuncio della squadra del 28 dicembre, fonte primaria su X, confermato da Crash e RacingNews365, origini diverse. Durata non comunicata",
+   "verifica": "Annuncio della squadra del 28 dicembre, raccontato da Crash e RacingNews365. La durata non è comunicata",
    "fonti": [
     {
      "nome": "Red Bull su X",
@@ -1164,7 +1115,7 @@
     "Oltre 110 milioni di dollari per i più pagati, secondo Ben Sulayem",
     "215 milioni di dollari: tetto di spesa dei team nel 2026"
    ],
-   "verifica": "2 fonti indipendenti per origine: RacingNews365 e News.GP con origine O Globo, concordi sulle parole di Ben Sulayem a Dubai il 28 dicembre. Non esiste una proposta formale",
+   "verifica": "Lo raccontano RacingNews365 e O Globo, concordi sulle parole di Ben Sulayem a Dubai il 28 dicembre. Non esiste una proposta formale",
    "fonti": [
     {
      "nome": "RacingNews365",
