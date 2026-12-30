@@ -108,6 +108,17 @@ In tutta l'edizione: almeno **sei aree** diverse, non più di **una notizia su c
 
 Una riga per area e per tema: quante notizie guardate, quale scelta, quale scartata e perché. Un'area vuota va bene, un'area non guardata si dichiara. Così Jacopo vede dove la scansione è debole.
 
+## Sei regole di selezione
+
+Jacopo, 30 dicembre 2026.
+
+1. Per ogni notizia scrivi in una frase che cosa il lettore capisce o può fare dopo averla letta. Se la frase è generica, scartala, anche se serve a una quota.
+2. Le quote sono un controllo finale, non un motivo per inserire. Se una quota non si riempie con notizie valide, dichiaralo.
+3. Le guerre si contano per argomento, non per sezione.
+4. Le fonti sono indipendenti solo se l'origine è diversa: due testate che riprendono Reuters valgono una.
+5. Nei titoli usa soglie stabili, non totali giornalieri.
+6. Nel resoconto indica le tre notizie più deboli e perché sono rimaste.
+
 ## Formula 1
 
 Tre notizie al giorno, in fondo all'edizione, nel campo `formula1`. Stanno fuori dai 3 minuti e non contano nel totale delle 15-40.
