@@ -278,7 +278,7 @@ def controlla(p):
         for x in set(ges) - {None}:
             if ges.count(x) > (6 if x == 'mappa' else 3): avv(f'gesto "{x}" usato {ges.count(x)} volte: varia')
         for x in set(tipi) - {None, 'scena', 'idea'}:
-            if tipi.count(x) > 2: avv(f'modello "{x}" usato {tipi.count(x)} volte: cerca un\'idea propria con "scena"')
+            if tipi.count(x) > 2: (err if p.stem > '2026-12-30' else avv)(f'modello "{x}" usato {tipi.count(x)} volte, al massimo 2: una cifra non racconta che cosa succede. Scegli un gesto dalla tabella "Scene a tutto campo" di ISTRUZIONI.md')
     if p.stem > '2026-12-29':
         tutte = st + (e.get('altre') or []) + (e.get('approfondimenti') or [])
         senza_tema = [str(s.get('filo')) for s in tutte if s.get('tema') not in TEMI]

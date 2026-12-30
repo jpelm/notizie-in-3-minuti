@@ -118,6 +118,9 @@ Jacopo, 30 dicembre 2026.
 4. Le fonti sono indipendenti solo se l'origine è diversa: due testate che riprendono Reuters valgono una.
 5. Nei titoli usa soglie stabili, non totali giornalieri.
 6. Nel resoconto indica le tre notizie più deboli e perché sono rimaste.
+7. Nei campi pubblicati non entrano appunti di lavoro. Vietate frasi come "secondo fonti secondarie aperte", "va attribuito finché", "va scritto circa", "finestre diverse da tenere separate": al lettore si dice che cosa si sa, chi lo dice e che cosa manca.
+8. Prima di consegnare rileggi `non_sappiamo` accanto a `fatto`: non devono contraddirsi.
+9. Le 3 notizie di Formula 1 non possono essere le stesse di ieri. Se una storia continua, serve un fatto nuovo.
 
 ## Formula 1
 
