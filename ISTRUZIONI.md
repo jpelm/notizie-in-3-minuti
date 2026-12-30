@@ -11,7 +11,7 @@ Ogni mattina **si crea un solo file di contenuti**, in `prova/edizioni/`. Dove g
 5. Pubblica su `main` solo i due file dentro `prova/edizioni/` e manda la conferma a Jacopo. **Non copiare nulla in `edizioni/`:** l'edizione va in linea dopo la revisione e il suo ok.
 6. Quando Jacopo conferma che è in linea, crea email e carosello da `edizioni/`, manda le anteprime e aspetta il suo ok.
 
-**Se non riesci a finire in tempo,** consegna meno notizie ma verificate, senza scendere sotto 15. Se non arrivi a 15 non consegnare: resta online l'edizione di ieri, con la sua data. Avvisa Jacopo.
+**Se non riesci a finire in tempo,** consegna meno notizie ma verificate, senza scendere sotto 8. Se non arrivi a 8 non consegnare: resta online l'edizione di ieri, con la sua data. Avvisa Jacopo.
 
 **Se scopri un errore dopo la pubblicazione,** segnalalo subito a Jacopo con la fonte e la correzione proposta.
 
@@ -76,7 +76,7 @@ Si riduce il numero delle notizie, mai i passaggi. Se tutta l'edizione è pronta
 
 - **30 secondi:** le 3 frasi di `da_raccontare`.
 - **3 minuti:** l'apertura e le 6 `storie`.
-- **Ho tempo:** da 15 a 40 notizie, senza timer: 6 `storie`, circa 11 `altre` complete, 3 `approfondimenti` e fino a 20 brevi. Come si compone sta in `SCANSIONE.md`. Il tetto non è un obiettivo: se la giornata ne offre 18 che meritano, sono 18.
+- **Ho tempo:** da 10 a 12 notizie, senza timer: 6 `storie`, 4 o 5 `altre` complete, 1 `approfondimento`. Come si compone sta in `SCANSIONE.md`. Il tetto non è un obiettivo: se la giornata ne offre 18 che meritano, sono 18.
 
 Varia temi e aree del mondo. Una notizia minore ma verificata vale più di una grande con una sola fonte debole.
 
@@ -93,7 +93,8 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
 | `storie` | 6 storie (ammesse da 5 a 7), dalla più importante. Solo impatto alto e almeno 3 fonti indipendenti, o 2 se una è primaria |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
-| `altre` | **Obbligatorio.** Circa 11 altre notizie complete, poi le brevi (`"breve": true`), in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
+| `altre` | **Obbligatorio.** 4 o 5 altre notizie complete, in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
+| `seguiti` | Le storie già aperte senza novità decisive: `filo`, `nome`, `punto`, `fonti`. Regole in `SCANSIONE.md` |
 | `approfondimenti` | **Obbligatorio.** Da 1 a 3, da fonte primaria: scienza, tecnologia o capitali, mercati. Come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
 | `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 
