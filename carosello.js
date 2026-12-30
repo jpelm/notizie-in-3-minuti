@@ -26,22 +26,24 @@ const riga=(t,x,y,z,c,w=700,an='start')=>`<text x="${x}" y="${y}" fill="${c}" te
 const etichetta=(t,x,y,f,c)=>`<rect x="${x}" y="${y}" width="${largo(t,38,900,-.01)+36}" height="60" fill="${f}"/>${riga(t,x+18,y+43,38,c,900)}`;
 
 /* il conto alla rovescia: la cifra sta a cavallo di due slide, meta' di qua e meta' di la' */
-const cifra=(n,lato,c)=>`<text x="${(lato==='dx'?W:0)+(n===1?64:0)}" y="1262" fill="${c}" text-anchor="middle" style="font-size:640px;font-weight:900;letter-spacing:-.04em">${n}</text>`;
+const cifra=(n,lato,c,f)=>{const x=(lato==='dx'?W:0)+(n===1?64:0),t=(dx,dy,q)=>`<text x="${x+dx}" y="${1262+dy}" fill="${q}" text-anchor="middle" style="font-size:640px;font-weight:900;letter-spacing:-.04em">${n}</text>`;return (c===O?t(-9,-7,f===P?Y:P):'')+t(0,0,c)};
+/* le stesse mani dell'app: fondo inciso dalla luce, taglio, grana. U = pixel per unita' della scena */
+const U=2.7,ALTO=198,TAGLIO=792;
+const solchi=(f,luce,segno,op=1)=>`<path transform="scale(${U})" d="${Grafiche.incisione(luce&&luce.map(v=>v/U),segno,-10,H/U+10)}" fill="${Grafiche.SOLCO[f]}" opacity="${op}"/>`;
 const sobrio=o=>(o.grafica||{}).tono==='sobrio';
 const inchiostro=f=>f===K?P:K;
-const slide=(f,corpo,alt)=>({alt,svg:`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}"><rect width="${W}" height="${H}" fill="${f}"/>${corpo}</svg>`});
+const slide=(f,corpo,alt)=>({alt,svg:`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}"><rect width="${W}" height="${H}" fill="${f}"/>${corpo}${Grafiche.grana(W,H,2600,1.7)}</svg>`});
 const giorno=d=>new Date(d+'T12:00').toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
-const testata=(e,c)=>riga('Notizie in 3 minuti',M,118,38,c,900)+riga(giorno(e.data).replace(/^./,x=>x.toUpperCase()),M,160,34,c,600);
+const testata=(e,c,f)=>{const g=giorno(e.data).replace(/^./,x=>x.toUpperCase());return `<path d="${Grafiche.lama([[M-22,66],[M+Math.max(largo('Notizie in 3 minuti',38,900),largo(g,34,600))+22,66],[M+Math.max(largo('Notizie in 3 minuti',38,900),largo(g,34,600))+22,180],[M-22,180]],2.5,3,90)}" fill="${f}"/>`+riga('Notizie in 3 minuti',M,114,38,c,900)+riga(g,M,158,34,c,600)};
 
 /* immagine e titolo */
 const figura=(e,o,n,testa)=>{
   const g=o.grafica||{tipo:'titolo',fondo:'nero',nome:o.nome},f=Grafiche.FONDI[g.fondo]||K,c=inchiostro(f),q=sobrio(o)?(f===K?'#3a3936':'#cfc9bb'):O;
-  const S=2.6,X=M-20*S,top=testa?204:112;
   const t=blocco(o.titolo,{x:M,y:800,l:W-M-250,h:H-M-800,da:112,a:64,peso:900,c,inter:1.02,ls:-.035,basso:true,nome:o.filo+' titolo'});
-  return slide(f,(testa?testata(e,c):'')
-    +`<g transform="translate(${X} ${top}) scale(${S})">${Grafiche.draw({...o,grafica:{...g}},1)}</g>`
-    +`<rect y="${top+592}" width="${W}" height="${H}" fill="${f}"/>`
-    +(n?cifra(n,'dx',q):'')+t.svg,`${o.titolo}. ${g.descrizione||''}`)};
+  const x={...o,grafica:{...g}},dis=Grafiche.fondo(x)+Grafiche.draw(x,1);
+  return slide(f,`<g transform="translate(0 ${ALTO}) scale(${U})">${dis}</g>`
+    +`<path d="${Grafiche.lama([[-20,TAGLIO],[W+20,TAGLIO],[W+20,H+20],[-20,H+20]],4,n||5,110)}" fill="${f}"/>`
+    +(g.credito?riga(g.credito,W-24,TAGLIO-18,22,f===K?K:P,700,'end').replace('<text','<text stroke="'+(f===K?P:K)+'" stroke-width="6" paint-order="stroke"'):'')+(testa?testata(e,c,f):'')+(n?cifra(n,'dx',q,f):'')+t.svg,`${o.titolo}. ${g.descrizione||''}`)};
 
 const fonti=(o,x,y,l,c)=>{let X=x,s='',n=0;const col={Sinistra:'#2f6fe0',Neutrale:'#9b958a',Destra:'#b3122a','Fonte primaria':c};
   for(const f of o.fonti){const w=largo(f.nome,30,700);if(X+w>x+l-(n<o.fonti.length-1?92:0))break;s+=riga(f.nome,X,y,30,c)+(f.orientamento?`<rect x="${X}" y="${y+12}" width="${w}" height="7" fill="${col[f.orientamento]}"/>`:'');X+=w+30;n++}
@@ -56,13 +58,13 @@ const parole=(o,n,dopo)=>{
   const pt=(Array.isArray(o.per_te)?o.per_te:[o.per_te||'']),px=290,pl=W-M-px;
   let testo=pt.join(' ');if(testo.length>120)testo=pt[0];
   const d=testo?blocco(testo,{x:px,y:926,l:pl,h:266,da:50,a:40,peso:500,c,inter:1.2,nome:o.filo+' per te'}):{svg:''};
-  return slide(f,etichetta('Cosa è cambiato',M,84,c,f)+a.svg+etichetta('Perché conta',M,y2,c,f)+b.svg
-    +cifra(n,'sx',q)+(testo?etichetta('Per te',px,842,c,f)+d.svg:'')+fonti(o,px,1258,pl,c),
+  return slide(f,(q===O?solchi(f,[0,1040],'cerchi',.6):'')+etichetta('Cosa è cambiato',M,84,c,f)+a.svg+etichetta('Perché conta',M,y2,c,f)+b.svg
+    +cifra(n,'sx',q,f)+(testo?etichetta('Per te',px,842,c,f)+d.svg:'')+fonti(o,px,1258,pl,c),
     `Cosa è cambiato: ${o.cambiato} Perché conta: ${o.conta}${testo?' Per te: '+testo:''} Fonti: ${o.fonti.map(x=>x.nome).join(', ')}.`)};
 
 /* lo zero: il carosello finisce, e lo dice */
 /* dopo una notizia grave lo zero e' spento: niente festa */
-const fine=(testo,sotto,grave)=>slide(grave?P:Y,`<text x="${W/2}" y="905" fill="${grave?'#cfc9bb':O}" text-anchor="middle" style="font-size:1010px;font-weight:900">0</text>`
+const fine=(testo,sotto,grave)=>slide(grave?P:Y,(grave?'':solchi(Y,[W/2,540],'raggi')+`<text x="${W/2-13}" y="895" fill="${P}" text-anchor="middle" style="font-size:1010px;font-weight:900">0</text>`)+`<text x="${W/2}" y="905" fill="${grave?'#cfc9bb':O}" text-anchor="middle" style="font-size:1010px;font-weight:900">0</text>`
   +blocco(testo,{x:M,y:930,l:W-2*M,h:200,da:112,a:90,peso:900,c:K,inter:1,ls:-.035,basso:true,nome:'fine'}).svg
   +blocco(sotto,{x:M,y:1162,l:W-2*M,h:110,da:42,a:38,peso:600,c:K,inter:1.22,nome:'fine'}).svg,`${testo} ${sotto}`);
 
@@ -73,7 +75,7 @@ const pagina=(f,tit,forte,piani,sx,dx,nome,tit2)=>{const c=inchiostro(f),prima=p
     A=blocco(forte,{x:M,y:176,l:W-2*M,h,da:84,a:50,peso:900,c,inter:1.06,ls:-.03,nome});y=176+A.alto+(tit2?148:50);
     B=piano?blocco(piano,{x:M,y,l:W-2*M,h:795-y,da:56,a:42,peso:500,c,inter:1.22,nome:nome+' testo'}):{svg:''};
     if(problemi.length===prima)break prova}
-  return slide(f,etichetta(tit,M,84,c,f)+A.svg+(tit2&&piano?etichetta(tit2,M,y-84,c,f):'')+B.svg+(sx||'')+(dx||''),`${tit}: ${forte} ${piano}`)};
+  return slide(f,((dx||sx||'').includes(O)?solchi(f,[sx?0:W,1040],'cerchi',.6):'')+etichetta(tit,M,84,c,f)+A.svg+(tit2&&piano?etichetta(tit2,M,y-84,c,f):'')+B.svg+(sx||'')+(dx||''),`${tit}: ${forte} ${piano}`)};
 const frasi=(t,max)=>{let s='';for(const x of String(t).match(/[^.!?]+(?:[.!?](?!\s|$)[^.!?]*)*[.!?]+/g)||[String(t)]){if((s+x).length>max)break;s+=x}return s.trim()};
 
 const accorcia=t=>{const r=[t];for(let m=t.length-1;m>40;){const x=frasi(t,m);if(!x)break;r.push(x);m=x.length-1}return r};
@@ -84,21 +86,24 @@ const bias=(o)=>{const c=K,col={Sinistra:'#2f6fe0',Neutrale:'#9b958a',Destra:'#b
   return slide(P,etichetta('Chi lo dice',M,84,c,P)+n.map((x,i)=>{const y=190+i*h,z=Math.min(60,560/largo(x.nome,1,900));return `<rect x="${M}" y="${y+10}" width="16" height="${h-26}" fill="${col[x.orientamento]||'none'}" ${x.orientamento?'':`stroke="${K}" stroke-width="3"`}/>`+riga(x.nome,M+44,y+h/2+16,z,c,900)+riga(nomi[x.orientamento]||'non classificata',W-M,y+h/2+14,34,c,500,'end')}).join('')+v.svg,
     `Fonti: ${n.map(x=>`${x.nome}, ${nomi[x.orientamento]||'non classificata'}`).join('; ')}. ${o.verifica}.`)};
 
-const tutte=e=>[...e.storie,...(e.altre||[]),...(e.approfondimenti||[])];
+const tutte=e=>[...e.storie,...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])];
 const crea=(e,formato='giorno',filo='')=>{
   problemi.length=0;const T=tutte(e),n=T.length;
-  const scelti=filo?filo.split(',').map(f=>{const o=e.storie.concat(formato==='storia'?e.altre:[]).find(x=>x.filo===f);if(!o)throw Error(`"${f}" non è tra le storie del ${e.data}`);return o}):e.storie.slice(0,formato==='storia'?1:3);
+  const scelti=filo?filo.split(',').map(f=>{const o=e.storie.concat(formato==='storia'?[...e.altre,...(e.formula1||[])]:[]).find(x=>x.filo===f);if(!o)throw Error(`"${f}" non è tra le storie del ${e.data}`);return o}):e.storie.slice(0,formato==='storia'?1:3);
   let S,testo;
   if(formato==='storia'){const o=scelti[0],q=sobrio(o)?'#cfc9bb':O;
     S=[figura(e,o,3,true),
-      pagina(P,'Cosa è cambiato',o.cambiato,accorcia(o.fatto.join(' ')),cifra(3,'sx',q),cifra(2,'dx',q),o.filo+' cambiato'),
-      pagina(sobrio(o)?P:Y,'Perché conta',o.conta,accorcia(frasi(o.analisi,330)),cifra(2,'sx',q),cifra(1,'dx',q),o.filo+' conta'),
-      pagina(P,'Cosa non sappiamo',o.non_sappiamo||o.limiti,[o.guardare?o.guardare.testo:o.sappiamo||''],cifra(1,'sx',q),'',o.filo+' non sappiamo',o.guardare?'Da guardare':'Cosa sappiamo'),
+      pagina(P,'Cosa è cambiato',o.cambiato,accorcia(o.fatto.join(' ')),cifra(3,'sx',q,P),cifra(2,'dx',q,P),o.filo+' cambiato'),
+      pagina(sobrio(o)?P:Y,'Perché conta',o.conta,accorcia(frasi(o.analisi,330)),cifra(2,'sx',q,sobrio(o)?P:Y),cifra(1,'dx',q,sobrio(o)?P:Y),o.filo+' conta'),
+      pagina(P,'Cosa non sappiamo',o.non_sappiamo||o.limiti,[o.guardare?o.guardare.testo:o.sappiamo||''],cifra(1,'sx',q,P),'',o.filo+' non sappiamo',o.guardare?'Da guardare':'Cosa sappiamo'),
       bias(o),fine('Ora la sai.',`Le altre ${n-1} notizie di oggi: link in bio.`,q!==O)];
     testo=`${o.titolo}.\n\n${o.fatto.join(' ')}\n\nPerché conta: ${o.conta}\n\nFonti: ${o.fonti.map(f=>f.nome).join(', ')}.\n\nLe altre ${n-1} notizie di oggi sono nel link in bio.`;
   }else{if(scelti.length!==3)throw Error('Il formato giorno vuole 3 storie');
     S=scelti.flatMap((o,i)=>[figura(e,o,3-i,!i),parole(o,3-i,scelti[i+1])]).concat(fine(sobrio(scelti[2])?'Per oggi è tutto.':'Hai finito.',`Vuoi le altre ${n-3} notizie di oggi? Sono nel link in bio.`,sobrio(scelti[2])));
     testo=`Le 3 notizie da sapere, ${giorno(e.data)}.\n\n${scelti.map((o,i)=>`${3-i}. ${o.titolo}`).join('\n')}\n\nFonti: ${[...new Set(scelti.flatMap(o=>o.fonti.map(f=>f.nome)))].join(', ')}.\n\nL'edizione completa, ${n} notizie, è nel link in bio.`}
   return {slide:S,testo,problemi:[...new Set(problemi)]}};
-return {crea,W,H,FONT};
+/* il manifesto del giorno, 1080 x 1920 per le storie: i margini alto e basso restano liberi per i comandi di Instagram */
+const manifesto=(e,L)=>{const w=360,h=470,k=(W-2*M)/w,c=Memoria.manifesto(L,w,h,13).svg;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" font-family="${FONT}" font-weight="700"><rect width="1080" height="1920" fill="${K}"/><path transform="scale(${U})" d="${Grafiche.incisione(null,'righe',-10,730)}" fill="#1c1b18"/>${c.replace('<svg ',`<svg x="${M}" y="270" width="${w*k}" height="${h*k}" style="width:${w*k}px;height:${h*k}px;font-size:15px" `)}${riga(giorno(e.data).replace(/^./,x=>x.toUpperCase()),M,290+h*k+92,64,P,900)}${riga(`${L.length} notizie. Notizie in 3 minuti`,M,290+h*k+150,36,P,600)}${Grafiche.grana(1080,1920,3600,1.7)}</svg>`};
+return {crea,manifesto,W,H,FONT};
 })();

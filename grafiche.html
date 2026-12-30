@@ -4,6 +4,7 @@
 <h1>Foglio di prova</h1><p>Guarda ogni immagine senza leggere il titolo. Se non capisci di cosa parla la notizia, l'idea non funziona. Grande: come finisce. Piccole: inizio e metà. Edizione diversa: aggiungi <b>#AAAA-MM-GG</b> all'indirizzo.</p><main></main>
 <script src="grafiche.js"></script><script>
 (async()=>{const g=async u=>(await fetch(u,{cache:'no-cache'})).json(),i=(await g('edizioni/indice.json')).sort().reverse(),e=await g(`edizioni/${location.hash.slice(1)||i[0]}.json`);
+await Grafiche.carica();
 for(const o of [...e.storie,...(e.altre||[]),...(e.approfondimenti||[])]){const x=document.createElement('figure');
  const auto=!o.grafica;if(auto)o.grafica={...(Grafiche.leggi(o,true)||{tipo:'titolo',nome:o.nome}),fondo:'nero'};
  const s=t=>`<svg viewBox="0 0 400 220" style="background:${Grafiche.FONDI[o.grafica.fondo]}">${Grafiche.draw(o,t)}</svg>`;
