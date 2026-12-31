@@ -170,10 +170,28 @@ Massimo 14. Le altre storie, se sono ferme da 7 giorni, escono. Un `filo` sta in
 - appunti di lavoro nei testi
 - più di 2 grafiche con solo una cifra
 - meno di 8 o più di 14 notizie
+- una storia con un `filo` che somiglia a uno già uscito, senza il campo `distinta`: una frase che spiega perché è davvero un'altra storia. Il lettore non la vede
 
 Un blocco non si aggira cambiando nome al `filo` o una parola al titolo: si cambia notizia. Se alle 7:30 il controllo è ancora fermo, scrivi a Jacopo quali errori restano.
 
 **Dopo che l'edizione è online**, ordine, testi e apertura si cambiano solo se Jacopo lo chiede, e lo scrivi nella conferma.
+
+### Prima di dire "non c'è altro di nuovo"
+
+Il 31 dicembre 2026 l'edizione aveva sei storie vecchie con un nome nuovo, e mancavano la Turchia che rimanda via gli S-400, il rapporto del Pentagono sulla Cina, il dazio sul rame e il Wyoming in emergenza per attacchi informatici. Erano tutte su Associated Press o Reuters da ore.
+
+Ogni sera e ogni mattina, **prima di scegliere**, fai queste ricerche con la data del giorno e annota il primo risultato davvero nuovo di ognuna:
+
+1. ministero della Difesa, NATO, Pentagono
+2. spionaggio, arresti, sabotaggio, intelligence
+3. Cina e Taiwan, forze armate
+4. Giappone e Corea, difesa e governo
+5. Casa Bianca: decreti, dazi, telefonate tra leader
+6. Israele, Iran, Turchia: decisioni di governo
+7. attacchi informatici a Stati e infrastrutture
+8. le prime pagine di Associated Press, Reuters e di due quotidiani italiani
+
+Se un tema non dà niente di nuovo, lo scrivi. Una storia vecchia non riempie il posto.
 
 ### Prima si sceglie, poi si scrive
 
