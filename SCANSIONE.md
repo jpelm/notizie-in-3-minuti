@@ -29,6 +29,14 @@ Un episodio non è piccolo perché le persone contino poco. È che da solo non f
 
 Documenti ufficiali, riviste scientifiche, agenzie internazionali, grandi testate, centri studi riconosciuti. L'elenco è `PRIMO` in `prova/controlla.py`, e **il controllo si ferma** se un link porta altrove, anche nei `dossier`. Conta il sito, non il nome: una copia di Reuters su un portale minore non passa. Se una fonte autorevole manca dall'elenco, chiedila a Jacopo. Per uno studio serve la rivista, non chi lo riassume.
 
+### "Non lo sappiamo" si scrive solo dopo averlo cercato
+
+Il 31 dicembre 2026 avevamo scritto che non si sapeva perché Washington e Mosca bloccassero la favorita all'ONU. La stampa internazionale, da Politico al Washington Post, ne scriveva da settimane. Ci eravamo fermati a una fonte sola.
+
+1. Ogni frase di `non_sappiamo` richiede **almeno due ricerche dedicate**, con la domanda scritta com'è: "perché la Russia si oppone a...". Una in inglese e una nella lingua del Paese coinvolto.
+2. **"Non dichiarato" non vuol dire "sconosciuto".** Se i governi tacciono ma la stampa autorevole ricostruisce, si scrive che cosa ricostruisce e chi lo dice.
+3. Quando qualcuno si oppone, si chiede sempre anche **chi sostiene invece**. Spesso è lì la notizia.
+
 ### Ogni mattina cerca anche
 
 1. Nazioni Unite, G7, G20, NATO, Unione europea: chi decide, chi blocca, che cosa scade oggi

@@ -40,7 +40,7 @@ def fonti(s, err, q):
 
 # dal 31 dicembre 2026: solo fonti di primo livello. Conta il sito del link, cosi' una copia su un sito minore non passa
 PRIMO = set('''reuters.com apnews.com afp.com ansa.it bloomberg.com ft.com wsj.com nytimes.com washingtonpost.com economist.com bbc.com bbc.co.uk theguardian.com thetimes.com cnn.com
-nbcnews.com cbsnews.com abcnews.com abcnews.go.com npr.org pbs.org cnbc.com qz.com usatoday.com politico.com politico.eu axios.com theatlantic.com foreignpolicy.com foreignaffairs.com time.com
+nbcnews.com cbsnews.com abcnews.com abcnews.go.com npr.org pbs.org cnbc.com qz.com usatoday.com politico.com politico.eu euobserver.com thejc.com thehill.com axios.com theatlantic.com foreignpolicy.com foreignaffairs.com time.com
 lemonde.fr lefigaro.fr faz.net spiegel.de zeit.de handelsblatt.com nzz.ch elpais.com euronews.com france24.com dw.com rfi.fr swissinfo.ch corriere.it repubblica.it ilsole24ore.com lastampa.it ilfoglio.it
 japantimes.co.jp asia.nikkei.com nhk.or.jp scmp.com straitstimes.com yna.co.kr en.yna.co.kr koreaherald.com aljazeera.com haaretz.com timesofisrael.com jpost.com kyivindependent.com thestandard.com.hk brecorder.com washingtontimes.com
 defensenews.com janes.com breakingdefense.com navalnews.com military.com tass.com globaltimes.cn xinhuanet.com err.ee reflect.ee addisstandard.com
@@ -62,7 +62,7 @@ def livello(e, err):
     for gruppo in ('storie', 'altre', 'approfondimenti', 'dossier'):
         for s in e.get(gruppo) or []:
             for f in s.get('fonti') or []:
-                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
+                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP', 'Politico') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
                 if re.match(r'https://github\.com/(openai|google-deepmind|anthropics)/', f.get('url') or ''): continue   # archivio ufficiale di chi pubblica
                 if not primo(f.get('url')): err(f'{s.get("filo") or s.get("id")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
 
