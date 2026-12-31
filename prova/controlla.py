@@ -38,8 +38,30 @@ def fonti(s, err, q):
         if not f.get('nome') or not str(f.get('url')).startswith('https://'): err(q + 'ogni fonte vuole "nome" e "url" https')
         if f.get('orientamento') not in ORIENT: err(q + f'orientamento non valido: {f.get("orientamento")}')
 
+# dal 31 dicembre 2026: solo fonti di primo livello. Conta il sito del link, cosi' una copia su un sito minore non passa
+PRIMO = set('''reuters.com apnews.com afp.com ansa.it bloomberg.com ft.com wsj.com nytimes.com washingtonpost.com economist.com bbc.com bbc.co.uk theguardian.com thetimes.com cnn.com
+nbcnews.com cbsnews.com abcnews.com abcnews.go.com npr.org pbs.org cnbc.com qz.com usatoday.com politico.com politico.eu axios.com theatlantic.com foreignpolicy.com foreignaffairs.com time.com
+lemonde.fr lefigaro.fr faz.net spiegel.de zeit.de handelsblatt.com nzz.ch elpais.com euronews.com france24.com dw.com rfi.fr swissinfo.ch corriere.it repubblica.it ilsole24ore.com lastampa.it ilfoglio.it
+japantimes.co.jp asia.nikkei.com nhk.or.jp scmp.com straitstimes.com yna.co.kr en.yna.co.kr koreaherald.com aljazeera.com haaretz.com timesofisrael.com jpost.com kyivindependent.com thestandard.com.hk brecorder.com washingtontimes.com
+defensenews.com janes.com breakingdefense.com navalnews.com military.com tass.com globaltimes.cn xinhuanet.com err.ee reflect.ee addisstandard.com
+understandingwar.org iiss.org csis.org cfr.org chathamhouse.org rand.org sipri.org crisisgroup.org securitycouncilreport.org ispionline.it carnegieendowment.org brookings.edu bruegel.org
+nature.com science.org cell.com thelancet.com nejm.org pnas.org arxiv.org eurekalert.org esa.int nasa.gov cern.ch eso.org noirlab.edu mpg.de mpia.de
+un.org wmo.int who.int imf.org worldbank.org oecd.org iea.org iaea.org nato.int europa.eu copernicus.eu ecb.europa.eu bis.org federalreserve.gov bancaditalia.it istat.it sec.gov
+quirinale.it governo.it arera.it gazzettaufficiale.it'''.split())
+UFFICIALI = re.compile(r'(\.|^)(gov|mil|edu|int)$|\.gov\.[a-z]{2}$|(^|\.)gov\.uk$|(^|\.)gouv\.fr$|(^|\.)uni-[a-z]+\.de$')
+def primo(url):
+    h = re.sub(r'^https?://(?:www\.)?([^/:?#]+).*', r'\1', str(url)).lower()
+    return bool(UFFICIALI.search(h)) or any('.'.join(h.split('.')[i:]) in PRIMO for i in range(h.count('.')))
+
+def livello(e, err):
+    for gruppo in ('storie', 'altre', 'approfondimenti', 'seguiti'):
+        for s in e.get(gruppo) or []:
+            for f in s.get('fonti') or []:
+                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
+                if not primo(f.get('url')): err(f'{s.get("filo")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
+
 def tutto(s):
-    return ' '.join(str(s.get(k) or '') if not isinstance(s.get(k), list) else ' '.join(map(str, s[k])) for k in ('titolo', 'fatto', 'cambiato', 'conta', 'analisi', 'numeri', 'dettagli', 'sappiamo', 'non_sappiamo', 'limiti'))
+    return ' '.join(str(s.get(k) or '') if not isinstance(s.get(k), list) else ' '.join(map(str, s[k])) for k in ('titolo', 'fatto', 'forze', 'cambiato', 'conta', 'analisi', 'numeri', 'dettagli', 'sappiamo', 'non_sappiamo', 'limiti'))
 
 NUM = re.compile(r'\d+(?:[.,:]\d+)*')
 MESI = 'gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre'
@@ -47,12 +69,12 @@ def cifre(t): return {n for n in NUM.findall(re.sub(rf'\d+°? (?:e \d+ )?(?:{MES
 
 def testo_intero(s, err, avv, q):
     """Frasi tagliate, e numeri dell'analisi che non compaiono tra i dati della notizia."""
-    for k in ('conta', 'analisi', 'sappiamo', 'non_sappiamo', 'limiti', 'fatto', 'per_te', 'dettagli'):
+    for k in ('conta', 'analisi', 'sappiamo', 'non_sappiamo', 'limiti', 'fatto', 'forze', 'per_te', 'dettagli'):
         for t in ([s[k]] if isinstance(s.get(k), str) else s.get(k) or []):
             t = str(t).strip()
             if t and (t[-1] not in '.!?»"”)' or re.search(r'[,;:]\.|\.\.(?!\.)|\s\.$', t)): err(q + f'"{k}" sembra tagliato: ...{t[-40:]}')
             elif k in ('analisi', 'dettagli') and len(re.split(r'(?<=[.!?])\s+', t)[-1].split()) < 3: err(q + f'"{k}" finisce con una frase troppo corta, forse tagliata: ...{t[-40:]}')
-    base = ' '.join(str(s.get(k) or '') for k in ('titolo', 'cambiato', 'fatto', 'numeri', 'sappiamo', 'dettagli'))
+    base = ' '.join(str(s.get(k) or '') for k in ('titolo', 'cambiato', 'fatto', 'forze', 'numeri', 'sappiamo', 'dettagli'))
     fuori = sorted(cifre(s.get('analisi')) - cifre(base))
     if fuori: avv(q + f'numeri solo nell\'analisi ({", ".join(fuori)}): ricontrollali sulla fonte e riportali in "numeri", oppure toglili')
     ori = [f.get('origine') or f.get('nome') for f in s.get('fonti') or []]
@@ -206,13 +228,16 @@ def controlla(p):
         visti.add(s.get('filo'))
         for k in ('nome', 'titolo', 'conta', 'analisi', 'cambiato', 'verifica', 'sappiamo', 'non_sappiamo'):
             if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
-        manca = [k for k in ('fatto', 'per_te', 'dettagli', 'numeri') if not frasi(s.get(k))]
+        alto = p.stem >= '2026-12-31'   # dal 31 dicembre 2026 "forze" prende il posto di "per_te"
+        manca = [k for k in ('fatto', 'forze' if alto else 'per_te', 'dettagli', 'numeri') if not frasi(s.get(k))]
+        if alto and s.get('per_te'): err(q + '"per_te" non si usa piu\': il lettore vuole capire il mondo. Scrivi "forze": che cosa ha prodotto il fatto')
+        if alto and s.get('analisi') and s['analisi'].strip()[:80] in ' '.join(s['dettagli']): err(q + '"dettagli" ripete l\'analisi: deve aggiungere storia, precedenti o la tesi contraria')
         if manca: err(q + f'servono elenchi di frasi in {manca}'); continue
         g = s.get('guardare') or {}
         if not g.get('testo'): err(q + 'manca "guardare.testo"'); continue
         if g.get('data') is not None and not data_ok(g['data']): err(q + '"guardare.data" deve essere AAAA-MM-GG oppure null')
-        if p.stem > '2026-12-26': lunghezze(s, avv, q, 80, 120); testo_intero(s, err, avv, q)
-        w = parole(*s['fatto'], *s['per_te'], s.get('conta') or '', g['testo'])
+        if p.stem > '2026-12-26': lunghezze(s, avv, q, 80, 160 if alto else 120); testo_intero(s, err, avv, q)
+        w = parole(s['cambiato'], *s['fatto'], *(s.get('forze') or []), s.get('conta') or '') if alto else parole(*s['fatto'], *s['per_te'], s.get('conta') or '', g['testo'])   # quello che si legge nei 3 minuti
         if s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
         if w > 85: err(q + f'{w} parole: il massimo e\' 85')
         elif w > 78: avv(q + f'{w} parole: meglio sotto 78')
@@ -236,7 +261,7 @@ def controlla(p):
             if gruppo in ('altre', 'formula1') and s.get('stato') not in STATI: err(q + f'stato non valido: {s.get("stato")}')
             if gruppo in ('altre', 'formula1') and not s.get('cambiato'): err(q + 'manca "cambiato"')
             if p.stem > '2026-12-26':
-                if not breve: lunghezze(s, avv, q)
+                if not breve: lunghezze(s, avv, q, 40, 90 if p.stem >= '2026-12-31' else 70)
                 testo_intero(s, err, avv, q)
             fonti(s, err, q)
     pista = e.get('formula1') or []
@@ -311,8 +336,15 @@ def controlla(p):
             if not isinstance(s.get(k), str) or not s[k].strip(): err(q + f'manca "{k}"')
         if parole(s.get('punto') or '') > 45: err(q + f'"punto" di {parole(s["punto"])} parole: massimo 45')
         if parole(s.get('cambio') or '') > 25: err(q + f'"cambio" di {parole(s["cambio"])} parole: massimo 25')
-        fonti(s, err, q)
-    if p.stem > '2026-12-30': scelta(p, e, err, avv)
+        if p.stem < '2026-12-31' or len(s.get('fonti') or []) != 1: fonti(s, err, q)
+    if p.stem > '2026-12-30':
+        scelta(p, e, err, avv); livello(e, err)
+        T = {s.get('tema') for g in ('storie', 'altre', 'approfondimenti') for s in e.get(g) or []}
+        if 'Scienza' not in {s.get('tema') for s in st}: err('nessuna notizia di Scienza nel percorso principale: il lettore vuole un quadro del mondo, non solo guerre')
+        if not T & {'Economia', 'Investimenti'}: err('nessuna notizia di economia')
+        if not e.get('trama') or not 30 <= parole(e['trama']) <= 80: err('"trama": da 30 a 80 parole su che cosa lega i fatti del giorno. E\' una lettura, non un fatto: si presenta come tale')
+        dif = sum(s.get('tema') in ('Conflitti', 'Difesa') for s in st)
+        if dif > 4: err(f'{dif} storie su {len(st)} sono guerra e difesa: massimo 4')
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 

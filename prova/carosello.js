@@ -55,12 +55,12 @@ const parole=(o,n,dopo)=>{
   const f=dopo&&Grafiche.FONDI[(dopo.grafica||{}).fondo]===P?K:P,c=inchiostro(f),q=sobrio(o)?(f===K?'#3a3936':'#cfc9bb'):O,l=W-2*M;
   const a=blocco(o.cambiato,{x:M,y:176,l,h:330,da:68,a:48,peso:700,c,nome:o.filo+' cambiato'}),y2=176+a.alto+64;
   const b=blocco(o.conta,{x:M,y:y2+84,l,h:790-y2-84,da:56,a:42,peso:500,c,inter:1.22,nome:o.filo+' conta'});
-  const pt=(Array.isArray(o.per_te)?o.per_te:[o.per_te||'']),px=290,pl=W-M-px;
+  const eti=o.per_te?'Per te':'Come ci si arriva',te=o.per_te||o.forze,pt=(Array.isArray(te)?te:[te||'']),px=290,pl=W-M-px;
   let testo=pt.join(' ');if(testo.length>120)testo=pt[0];
   const d=testo?blocco(testo,{x:px,y:926,l:pl,h:266,da:50,a:40,peso:500,c,inter:1.2,nome:o.filo+' per te'}):{svg:''};
   return slide(f,(q===O?solchi(f,[0,1040],'cerchi',.6):'')+etichetta('Cosa è cambiato',M,84,c,f)+a.svg+etichetta('Perché conta',M,y2,c,f)+b.svg
-    +cifra(n,'sx',q,f)+(testo?etichetta('Per te',px,842,c,f)+d.svg:'')+fonti(o,px,1258,pl,c),
-    `Cosa è cambiato: ${o.cambiato} Perché conta: ${o.conta}${testo?' Per te: '+testo:''} Fonti: ${o.fonti.map(x=>x.nome).join(', ')}.`)};
+    +cifra(n,'sx',q,f)+(testo?etichetta(eti,px,842,c,f)+d.svg:'')+fonti(o,px,1258,pl,c),
+    `Cosa è cambiato: ${o.cambiato} Perché conta: ${o.conta}${testo?` ${eti}: `+testo:''} Fonti: ${o.fonti.map(x=>x.nome).join(', ')}.`)};
 
 /* lo zero: il carosello finisce, e lo dice */
 /* dopo una notizia grave lo zero e' spento: niente festa */
