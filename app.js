@@ -27,7 +27,7 @@ const save=()=>{try{localStorage.setItem('tre.fili',JSON.stringify(fili))}catch{
 const segui=o=>({dal:fili[o.filo]?.dal||E.data,visto:E.data,nome:o.nome,testo:o.guardare.testo,data:o.guardare.data||null});
 
 const slide=(o,dur,parts)=>{const c=[];let n=0;for(const[l,ss]of parts)ss.forEach((x,j)=>{c.push({t:x,l:j?'':l,first:!j,a:n});n+=x.length+1});c.forEach(x=>x.a/=n);return{o,dur,c,len:n}};
-const parti=(o,tutto)=>[['Cosa è cambiato',tutto?[o.cambiato]:[]],['',o.fatto],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te||[]],['Cosa guardare',[o.guardare?.testo]],['Limiti',[o.limiti]]].map(([l,x])=>[l,x.filter(Boolean)]);
+const parti=(o,tutto)=>[[o.forze&&!tutto?'':'Cosa è cambiato',tutto||o.forze?[o.cambiato]:[]],['',o.fatto],['Come ci si arriva',o.forze||[]],['Perché conta',[o.conta,tutto&&o.analisi]],['Per te',o.per_te||[]],['Cosa guardare',[(tutto||!o.forze)&&o.guardare?.testo]],['Limiti',[o.limiti]]].map(([l,x])=>[l,x.filter(Boolean)]);
 const story=o=>slide(o,(TOTALE-APERTURA)/S.length,parti(o,m==='calma'));
 
 /* Formula 1: tre notizie in fondo all'edizione, fuori dai 3 minuti. Si aprono anche da sole, dalla copertina */
@@ -65,7 +65,7 @@ const DICI=[[/\b\d{1,3}(?:\.\d{3})+(?![\d.]*\d)/g,n=>n.replace(/\./g,'')],[/(\d)
 const dici=t=>DICI.reduce((x,[r,y])=>x.replace(r,y),String(t));
 const frasi=t=>(String(t).match(/[^.!?]+(?:[.!?](?!\s|$)[^.!?]*)*[.!?]*\s*/g)||[t]).filter(x=>x.trim());
 /* al posto delle etichette, domande brevi che cambiano da una storia all'altra */
-const LEGA={'Perché conta':['Perché conta? ','Che cosa significa? ','Perché ci interessa? '],'Per te':['E per te? ','In pratica? '],'Cosa guardare':['Da tenere d\'occhio: ','Il prossimo passaggio: '],'Limiti':['Attenzione, però. ']};
+const LEGA={'Come ci si arriva':['Come ci si è arrivati? ','Da dove viene? '],'Perché conta':['Perché conta? ','Che cosa significa? ','Perché ci interessa? '],'Per te':['E per te? ','In pratica? '],'Cosa guardare':['Da tenere d\'occhio: ','Il prossimo passaggio: '],'Limiti':['Attenzione, però. ']};
 const lega=l=>LEGA[l]?.[i%LEGA[l].length]||'';
 /* il copione di una storia: [testo, segmento, inizio, fine] con inizio e fine tra 0 e 1 dentro il segmento */
 function copione(da){
@@ -215,7 +215,7 @@ function finish(da=[]){
   const L=mine.length?mine:S.filter(o=>o.guardare.data).map(o=>({nome:o.nome,testo:o.guardare.testo,data:o.guardare.data})).sort(by).slice(0,3);
   $('th').textContent=mine.length?'I tuoi fili, in ordine di data':L.length?'Le prossime date':'';
   $('threads').innerHTML=L.map(x=>`<li><b>${esc(x.nome)}, ${x.data?giorno(x.data):'data da definire'}</b>${esc(x.testo)}</li>`).join('');
-  $('extra').innerHTML=resto()+evoluzione();$('arch').hidden=INDICE.length<2;$('fin').scrollTop=0;stampa(lette,fin,da);
+  $('extra').innerHTML=(E.trama?`<h3>Che cosa lega la giornata</h3><p class="trama">${esc(E.trama)}</p>`:'')+resto()+evoluzione();$('arch').hidden=INDICE.length<2;$('fin').scrollTop=0;stampa(lette,fin,da);
 }
 /* Il manifesto: i pezzi arancio delle notizie lette. Toccane uno per riaprirla */
 let foglio=null;
@@ -259,10 +259,11 @@ const prima=o=>{const L=passate(o);return L.length?`<h3>Com'era prima</h3><div c
 /* Analisi completa: vale per storie, altre notizie e approfondimenti. I campi assenti non compaiono */
 function analisi(o,intera){
   aperta=o;buzz();const B=E.blindspot?.filo===o.filo&&!o.accordo?E.blindspot.testo:'';
-  panel(o.titolo,(o.stato?`<p class="tag">${esc(o.stato)}</p>`:'')+(intera?blocco('Cosa è successo',o.fatto):'')+(o.accordo?accordo(o.accordo):'')+blocco('Cosa è cambiato',o.cambiato)
+  panel(o.titolo,(o.stato?`<p class="tag">${esc(o.stato)}</p>`:'')+(intera?blocco('Cosa è successo',o.fatto):'')+(o.accordo?accordo(o.accordo):'')+blocco('Cosa è cambiato',o.cambiato)+blocco('Come ci si arriva',o.forze)
    +blocco('Perché conta',[o.conta,o.analisi].filter(Boolean))
    +(o.sappiamo&&!o.accordo?`<div class="know"><p><b>Sappiamo</b>${esc(o.sappiamo)}</p><p><b>Non sappiamo</b>${esc(o.non_sappiamo)}</p></div>`:'')
    +blocco('Limiti',o.limiti)
+   +(o.forze?blocco('Da seguire',o.guardare?.testo):'')
    +(o.numeri?.length?`<h3>I numeri</h3><ul class="num">${o.numeri.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
    +prima(o)+blocco('Il contesto',o.dettagli)
    +`<h3 id="chi">Chi lo racconta</h3>${loghi(o,20)}<p>${esc(biasTesto(o))}.${o.verifica?' '+esc(o.verifica)+'.':''}</p>`+(B?`<p class="blind"><b>Punto cieco del giorno</b>${esc(B)}</p>`:'')
@@ -275,13 +276,16 @@ const tutte=()=>[...S,...perTema([...(E.altre||[]),...(E.approfondimenti||[])]),
 const resto=()=>{const L=tutte().slice(S.length);return L.every(o=>o.tema)?[...new Set(L.map(o=>o.tema))].map(x=>gruppo(x,L.filter(o=>o.tema===x))).join(''):gruppo('Altre notizie',E.altre)+gruppo('Approfondimenti',E.approfondimenti)+gruppo(F1,pista())};
 
 /* le storie gia' aperte: fuori dall'edizione finche' non succede qualcosa di grosso. Punto di oggi e titoli dei giorni scorsi */
-const evoluzione=()=>{const L=E.seguiti||[];return L.length?`<h3>Le storie che seguiamo</h3><p class="nota">Oggi niente di decisivo. Tocca per vedere a che punto sono.</p>`+L.map(x=>`<details class="ev"><summary>${esc(x.nome)}</summary><p>${esc(x.punto)}</p>${passate(x).length?`<ol>${passate(x).map(y=>`<li><b>${esc(giorno(y.data))}</b> ${esc(y.titolo)}</li>`).join('')}</ol>`:''}<small>${loghi(x,4)}${esc(x.fonti.map(f=>f.nome).join(', '))}</small></details>`).join(''):''};
+/* I grandi dossier: poche questioni aperte, con la domanda, lo stato, che cosa le deciderebbe e le tappe. Le edizioni vecchie hanno ancora "seguiti" */
+const dossier=(tit=true)=>{const L=[...E.dossier].sort((a,b)=>a.mosso<b.mosso?1:a.mosso>b.mosso?-1:0);
+  return(tit?'<h3>I grandi dossier</h3>':'')+'<p class="nota">Le questioni aperte che contano. Si aggiornano solo quando si muovono.</p>'+L.map(x=>{const O=tutte().filter(o=>x.fili.includes(o.filo));return `<details class="ev"><summary>${esc(x.nome)}<em>${esc(x.domanda)}</em>${x.cambio?`<span>${esc(x.cambio)}</span>`:''}</summary><p class="mosso">Ultimo movimento: ${esc(giorno(x.mosso))}</p><h4>A che punto siamo</h4><p>${esc(x.punto)}</p><h4>Che cosa lo deciderebbe</h4><p>${esc(x.decide)}</p><h4>Le tappe</h4><ol>${[...x.tappe].sort((a,b)=>a.data<b.data?1:-1).map(y=>`<li><b>${esc(giorno(y.data))}</b> ${esc(y.testo)}</li>`).join('')}</ol>${O.length?`<h4>Nell'edizione di oggi</h4>${O.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b></button>`).join('')}`:''}<div class="df">${x.fonti.map(f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener">${logo(f)}<span class="nome">${esc(f.nome)}</span></a>`).join('')}</div></details>`}).join('')};
+const evoluzione=(tit=true)=>{if(E.dossier?.length)return dossier(tit);const L=[...(E.seguiti||[])].sort((a,b)=>!!b.cambio-!!a.cambio),n=L.filter(x=>x.cambio).length;return L.length?(tit?'<h3>Le storie che seguiamo</h3>':'')+`<p class="nota">${n?(n>1?n+' si sono mosse':'Una si è mossa')+' nelle ultime 24 ore.':'Oggi niente di decisivo.'} Tocca per vedere a che punto sono.</p>`+L.map(x=>`<details class="ev"><summary>${esc(x.nome)}${x.cambio?`<span>${esc(x.cambio)}</span>`:''}</summary><p>${esc(x.punto)}</p>${passate(x).length?`<ol>${passate(x).map(y=>`<li><b>${esc(giorno(y.data))}</b> ${esc(y.titolo)}</li>`).join('')}</ol>`:''}<small>${loghi(x,4)}${esc(x.fonti.map(f=>f.nome).join(', '))}</small></details>`).join(''):''};
 const righe=L=>L.map(o=>`<button class="ed" data-filo="${esc(o.filo)}"><b>${esc(o.titolo)}</b><small>${loghi(o,4)}${o.stato?esc(o.stato)+'. ':''}${esc(biasTesto(o))}</small></button>`).join('');
 const gruppo=(t,L)=>L?.length?`<h3>${t}</h3>${righe(L)}`:'';
 const elenco=()=>E&&panel("Tutta l'edizione",gruppo('Le storie di oggi',S)+resto()+evoluzione());
 const scegli=e=>{const id=e.target.closest('[data-filo]')?.dataset.filo;if(id){analisi(tutte().find(o=>o.filo===id),true);return true}};
 const archivio=()=>panel('Edizioni passate',INDICE.map(q=>`<button class="ed" data-ed="${esc(q)}">${esc(lunga(q))}</button>`).join(''));
-const metodo=()=>panel('Come lavoriamo','<p>Una storia entra se ha un impatto concreto, è una novità reale e può cambiare qualcosa per chi legge.</p><p>Ogni fonte porta all\'articolo consultato, con il suo orientamento quando è noto: sinistra, neutrale, destra o fonte primaria. La barra conta solo le fonti consultate, senza percentuali.</p><p>Il «Punto cieco del giorno» è la storia con la copertura più sbilanciata.</p><p>Quello che non si sa è scritto in «Non sappiamo».</p><p>Le grafiche con la scritta «Schema» spiegano un fatto, non sono mappe né misure.</p>');
+const metodo=()=>panel('Come lavoriamo','<p>Una storia entra se cambia gli equilibri del mondo o quello che ne sappiamo, e se tra un anno conterà ancora.</p><p>Le fonti sono documenti ufficiali, riviste scientifiche, agenzie internazionali, grandi testate e centri studi riconosciuti. Ognuna porta all\'articolo consultato, con il suo orientamento quando è noto: sinistra, neutrale, destra o fonte primaria. La barra conta solo le fonti consultate, senza percentuali.</p><p>Il «Punto cieco del giorno» è la storia con la copertura più sbilanciata.</p><p>Quello che non si sa è scritto in «Non sappiamo».</p><p>Le grafiche con la scritta «Schema» spiegano un fatto, non sono mappe né misure.</p>');
 
 /* ---------- Condivisione ---------- */
 const code=o=>E.data+(o?'_'+o.filo:'');
@@ -301,7 +305,7 @@ T.onpointermove=e=>{if(k!==null)T.style.setProperty('--r',clamp((e.clientX-k)/4,
 T.onpointerup=T.onpointercancel=e=>{if(k===null)return;const d=e.clientX-k;k=null;T.style.setProperty('--r','0deg');if(Math.abs(d)>12)turned=true;if(Math.abs(d)>40){buzz();pick(ORD[clamp(ORD.indexOf(m)+Math.sign(d),0,2)])}};
 T.onclick=()=>{if(turned){turned=false;return}if(mode==='play'){buzz();home()}else if(E){buzz('medium');start()}else boot()};
 $('modes').onclick=e=>{const x=e.target.dataset.m;if(x){buzz();pick(x)}};
-$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('f1').onclick=()=>{buzz('medium');pick('calma');start(0,'',true)};$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=$('manifesto').onclick=scegli;$('manifesto').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();scegli(e)}};$('stampa').onclick=mandaManifesto;
+$('again').onclick=$('esci').onclick=home;$('arch').onclick=archivio;$('how').onclick=metodo;$('f1').onclick=()=>{buzz('medium');pick('calma');start(0,'',true)};$('corso').onclick=()=>{buzz();panel(E.dossier?.length?'I grandi dossier':'Le storie che seguiamo',evoluzione(false))};$('copy').onclick=()=>share();$('send').onclick=()=>share(aperta);$('all').onclick=$('all2').onclick=elenco;$('extra').onclick=$('manifesto').onclick=scegli;$('manifesto').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();scegli(e)}};$('stampa').onclick=mandaManifesto;
 $('pause').onclick=toggle;$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
 $('more').onclick=open;$('src').onclick=()=>{open();if(!D[i]?.o.accordo)$('chi')?.scrollIntoView()};$('close').onclick=shut;$('shade').onclick=e=>{if(e.target===$('shade'))shut()};
 $('body').onclick=e=>{const a=e.target.closest('a'),q=e.target.dataset.ed;
@@ -353,7 +357,7 @@ function tick(t){
 }
 
 const integra=e=>{const T=x=>typeof x==='string'&&x,L=x=>Array.isArray(x)&&x.length&&x.every(T),ok=s=>T(s.filo)&&T(s.nome)&&T(s.titolo)&&L(s.fatto)&&Array.isArray(s.fonti);
-  if(!T(e.data)||!T(e.apertura?.titolo)||!L(e.apertura.frasi)||!L(e.da_raccontare)||!e.storie?.length||!e.storie.every(s=>ok(s)&&L(s.per_te)&&T(s.guardare?.testo))||![...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])].every(ok))throw Error('campi mancanti');return e};
+  if(!T(e.data)||!T(e.apertura?.titolo)||!L(e.apertura.frasi)||!L(e.da_raccontare)||!e.storie?.length||!e.storie.every(s=>ok(s)&&(L(s.per_te)||L(s.forze))&&T(s.guardare?.testo))||![...(e.altre||[]),...(e.approfondimenti||[]),...(e.formula1||[])].every(ok))throw Error('campi mancanti');return e};
 /* Avvio: ultima edizione, oppure quella e la storia indicate dal link (AAAA-MM-GG_filo) */
 async function boot(q,filo){
   $('note').textContent='Carico l\'edizione...';
@@ -365,7 +369,7 @@ async function boot(q,filo){
     if(!e)throw Error('nessuna edizione valida');
     /* le storie dei fili seguiti che tornano passano in testa */
     const mine=o=>fili[o.filo]&&fili[o.filo].visto<e.data?0:1;
-    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;pista().forEach(o=>o.tema=F1);$('f1').hidden=!pista().length;
+    S=perTema([...e.storie].sort((a,b)=>mine(a)-mine(b)));E=e;pista().forEach(o=>o.tema=F1);$('f1').hidden=!pista().length;$('corso').hidden=!(E.dossier||E.seguiti||[]).length;$('corso').textContent=E.dossier?.length?'Dossier':'Storie in corso';
     await Promise.race([st,new Promise(r=>setTimeout(r,1200))]);
     /* i confini si scaricano solo se oggi c'e' una mappa, e si preparano mentre il lettore e' sulla copertina */
     if(Grafiche.serveMappa(tutte()))Grafiche.carica(tutte()).then(()=>{if(mode==='play')paint();tutte().filter(o=>o.grafica?.gesto==='mappa').forEach((o,n)=>setTimeout(()=>Grafiche.draw(o,0),200+n*120))});

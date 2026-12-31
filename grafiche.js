@@ -261,7 +261,7 @@ function mappa(d,c,buio){
   /* per cercare il posto ai nomi bastano i contorni in vista, alleggeriti */
   const V={},I={};for(const n in S){V[n]=S[n].filter(q=>{let a=1e9,b=-1e9,e=1e9,f=-1e9;for(const[x,y]of q){a=Math.min(a,x);b=Math.max(b,x);e=Math.min(e,y);f=Math.max(f,y)}return b>0&&a<400&&f>0&&e<220}).map(q=>q.filter((z,i)=>i%3===0||i===q.length-1));I[n]=V[n].flat().filter(([x,y])=>x>-20&&x<420&&y>-20&&y<240)}
   const occupa=(x,y)=>Object.values(V).some(L=>nelPoligono(L,x,y));
-  for(const n of new Set([...(d.paesi||[]),...(d.confine||[]),...(d.vicini||[])])){if(!V[n]?.length)continue;const si=su.has(n);let v=null;
+  for(const n of new Set([...(d.paesi||[]),...(d.confine||[]),...(d.vicini||[])])){if(!V[n]?.length||n===d.punto?.nome||d.muti?.includes(n))continue;const si=su.has(n);let v=null;
     for(const z of si?[30,26,22,19,16,14,13]:[19,17,15,13]){const w=n.length*z*.57;let best=-1;
       for(let x=14+w/2;x<=386-w/2;x+=9)for(let y=16;y<=206;y+=8){const L=w/2+(z>16?4:0),H=z*.5+(z>16?2:-1);if(![-1,1,-.8,-.6,-.4,-.2,0,.2,.4,.6,.8].every(k=>nelPoligono(V[n],x+k*L,y-H)&&nelPoligono(V[n],x+k*L,y+H)))continue;if(urta(scatola(x,y,w,z)))continue;let m=Math.min(x-w/2,400-x-w/2,y,220-y,46);for(const[a,b]of I[n]){const h=Math.hypot(Math.max(0,Math.abs(a-x)-w/2),Math.max(0,Math.abs(b-y)-z*.4));if(h<m)m=h}if(m>best){best=m;v=[x,y,z,w,si?mare:null]}}
       if(v)break}
