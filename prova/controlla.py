@@ -316,7 +316,7 @@ def controlla(p):
     b = e.get('blindspot')
     if b and (b.get('filo') not in visti or not b.get('testo')): err('blindspot: "filo" deve indicare una notizia di oggi, con un "testo"')
 
-APPUNTI = re.compile(r"fonti secondarie|va(?:nno)? attribuit|va(?:nno)? tenut[aei] separat|va(?:nno)? scritt[oaei]|va(?:nno)? lett[oaei] con i fusi|finch[eé] non arriva una (?:conferma|fonte)|cronache aperte|fonti aperte|da confermare con|vedi SCANSIONE|limite tecnico|da ricontrollare", re.I)
+APPUNTI = re.compile(r"fonti secondarie|va(?:nno)? attribuit|va(?:nno)? tenut[aei] separat|va(?:nno)? scritt[oaei]|va(?:nno)? lett[oaei] con i fusi|finch[eé] non arriva una (?:conferma|fonte)|cronache aperte|fonti aperte|non va cercat|qui non (?:sono|e') usat|da confermare con|vedi SCANSIONE|limite tecnico|da ricontrollare", re.I)
 
 def scelta(p, e, err, avv):
     """Gli errori del 30 dicembre 2026, resi impossibili: storie di ieri, Formula 1 uguale, appunti nei testi."""
@@ -335,9 +335,9 @@ def scelta(p, e, err, avv):
         if f in prima and parole(s.get('rientra') or '') < 5: err(f'{f}: e\' una storia gia\' uscita. Va in "seguiti". Rientra solo per un fatto eclatante, da scrivere in "rientra"')
         if f in ieri and s.get('titolo') == ieri[f].get('titolo'): err(f'{f}: stesso titolo di ieri, quindi non c\'e\' una notizia nuova')
         simili = sorted(x for x in prima if x != f and x.split('-')[0] == f.split('-')[0])
-        if f not in prima and simili: avv(f'{f}: somiglia a {", ".join(simili)}. Se e\' la stessa storia usa lo stesso "filo"')
+        if f not in prima and simili and parole(s.get('distinta') or '') < 6: err(f'{f}: somiglia a {", ".join(simili)}. Se e\' la stessa storia usa lo stesso "filo" e mettila in "seguiti". Se e\' davvero un\'altra, spiega perche\' in "distinta"')
         for k, v in s.items():
-            if k in ('fonti', 'grafica', 'rientra'): continue
+            if k in ('fonti', 'grafica', 'rientra', 'distinta'): continue
             m = APPUNTI.search(json.dumps(v, ensure_ascii=False))
             if m: err(f'{f}: in "{k}" e\' rimasto un appunto di lavoro ("{m[0]}"). Il lettore deve sapere che cosa si sa e chi lo dice')
     if len(e.get('formula1') or []) == 3 and sum(s.get('filo') in ieri for s in e['formula1']) > 1: err('formula1: almeno 2 notizie su 3 devono essere nuove rispetto a ieri')

@@ -1,62 +1,348 @@
 {
  "data": "2026-12-31",
  "apertura": {
-  "titolo": "Tregua in Ucraina, Sudan verso l'Etiopia",
+  "titolo": "La Turchia lascia i missili russi",
   "frasi": [
-   "Prima la politica estera e le guerre, poi i conti di casa.",
-   "Dodici notizie: Cuba, Libano, chip, bollette e mercati."
+   "Il mondo in sei storie, poi rame e mercati.",
+   "Dieci notizie: Taiwan, la tregua in Ucraina, il Libano senza caschi blu e gli hacker con l'IA."
   ]
  },
  "da_raccontare": [
-  "La tregua di Capodanno in Ucraina è iniziata dopo raid pesanti e oggi è atteso il secondo scambio di prigionieri.",
-  "La guerra in Sudan rischia di allargarsi all'Etiopia, con più di 10.000 persone in fuga dal 5 dicembre.",
-  "Per 3 milioni di clienti vulnerabili la bolletta della luce scende del 7,6 per cento nel primo trimestre."
+  "La Turchia ha mandato via i missili russi S-400 e ora può tornare a chiedere gli F-35 americani.",
+  "Per il Pentagono la Cina è più pronta a usare la forza su Taiwan, ma il suo arsenale nucleare rallenta.",
+  "Il Wyoming ha mobilitato la Guardia nazionale contro hacker aiutati dall'intelligenza artificiale."
  ],
  "storie": [
   {
+   "filo": "turchia-s400",
+   "nome": "Turchia",
+   "titolo": "La Turchia si libera dei missili russi S-400",
+   "stato": "Nuovo",
+   "tema": "Difesa",
+   "mattina": "deciso",
+   "cambiato": "Ankara ha annunciato ieri che i sistemi antiaerei comprati da Mosca hanno lasciato il Paese.",
+   "fatto": [
+    "Il ministro della Difesa ha informato per lettera il Pentagono.",
+    "Per quei missili gli Stati Uniti avevano escluso la Turchia dai caccia F-35 nel 2019.",
+    "Ankara non dice dove sono finiti."
+   ],
+   "conta": "Un grande esercito della NATO si allontana dalle armi russe e si riavvicina a Washington.",
+   "analisi": "Gli S-400 erano il simbolo dell'intesa tra Erdogan e Putin: comprati nel 2017, avevano portato alla Turchia l'esclusione dagli F-35 e le sanzioni americane del 2020. La legge statunitense vieta di darle i caccia finché tiene quel sistema, perché potrebbe raccogliere dati sull'aereo. La lettera serve a dimostrare che l'ostacolo è caduto. Trump aveva detto il 15 dicembre che i missili andavano a un Paese terzo, senza nominarlo. Erdogan ha parlato di contatti con l'Indonesia, che però nega di volerli. Il rientro nel programma F-35 non è ancora deciso.",
+   "numeri": [
+    "2017: la Turchia compra gli S-400 dalla Russia",
+    "2019: esclusione dal programma F-35",
+    "2020: sanzioni statunitensi"
+   ],
+   "verifica": "Lo raccontano Associated Press, Defense News e TASS, dall'annuncio del ministero turco. Manca una verifica pubblica degli Stati Uniti",
+   "fonti": [
+    {
+     "nome": "The Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/30/turkey-us-russia-missile-systems-fighter-jets/84fa0d10-042a-11f2-8f0a-79edf4db0f21_story.html",
+     "orientamento": "Sinistra",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+     "orientamento": null
+    },
+    {
+     "nome": "TASS",
+     "url": "https://tass.com/world/2243259",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "autore",
+    "fondo": "giallo",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 336,
+      "largo": 1400,
+      "alto": 300,
+      "colore": "nero"
+     },
+     {
+      "cosa": "caccia",
+      "x": 88,
+      "y": 112,
+      "misura": 96,
+      "colore": "grigio",
+      "opaco": 0.8,
+      "piano": 0.2
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 272,
+      "y": 163,
+      "largo": 190,
+      "alto": 12,
+      "colore": "nero",
+      "piano": 0.5,
+      "da": {
+       "x": 102
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 352,
+      "y": 144,
+      "largo": 34,
+      "alto": 40,
+      "colore": "nero",
+      "piano": 0.5,
+      "da": {
+       "x": 182
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 256,
+      "y": 146,
+      "largo": 150,
+      "alto": 17,
+      "colore": "arancio",
+      "piano": 0.5,
+      "da": {
+       "x": 86
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 256,
+      "y": 127,
+      "largo": 150,
+      "alto": 17,
+      "colore": "arancio",
+      "piano": 0.5,
+      "da": {
+       "x": 86
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 196,
+      "y": 176,
+      "misura": 22,
+      "colore": "nero",
+      "piano": 0.5,
+      "da": {
+       "x": 26
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 226,
+      "y": 176,
+      "misura": 22,
+      "colore": "nero",
+      "piano": 0.5,
+      "da": {
+       "x": 56
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 300,
+      "y": 176,
+      "misura": 22,
+      "colore": "nero",
+      "piano": 0.5,
+      "da": {
+       "x": 130
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 352,
+      "y": 176,
+      "misura": 22,
+      "colore": "nero",
+      "piano": 0.5,
+      "da": {
+       "x": 182
+      },
+      "quando": [
+       0.05,
+       0.55
+      ],
+      "ritmo": "lento"
+     }
+    ],
+    "idea": "I missili russi se ne vanno, l'F-35 aspetta.",
+    "descrizione": "Un camion porta via due lanciamissili arancio, mentre un caccia grigio resta sullo sfondo"
+   },
+   "sappiamo": "La Turchia dichiara che gli S-400 sono usciti dal Paese e lo ha scritto a Washington.",
+   "non_sappiamo": "Dove siano adesso e se gli Stati Uniti venderanno gli F-35 ad Ankara.",
+   "per_te": [
+    "Cambia l'equilibrio militare nel Mediterraneo orientale."
+   ],
+   "guardare": {
+    "testo": "La risposta del Pentagono e del Congresso.",
+    "data": null
+   },
+   "dettagli": [
+    "Gli S-400 erano il simbolo dell'intesa tra Erdogan e Putin: comprati nel 2017, avevano portato alla Turchia l'esclusione dagli F-35 e le sanzioni americane del 2020. La legge statunitense vieta di darle i caccia finché tiene quel sistema, perché potrebbe raccogliere dati sull'aereo. La lettera serve a dimostrare che l'ostacolo è caduto.",
+    "Trump aveva detto il 15 dicembre che i missili andavano a un Paese terzo, senza nominarlo. Erdogan ha parlato di contatti con l'Indonesia, che però nega di volerli. Il rientro nel programma F-35 non è ancora deciso."
+   ]
+  },
+  {
+   "filo": "cina-pentagono",
+   "distinta": "Riguarda le forze armate cinesi e Taiwan, non le regole sull'intelligenza artificiale dei giorni scorsi.",
+   "nome": "Cina",
+   "titolo": "Pentagono: la Cina è più pronta a prendere Taiwan",
+   "stato": "Nuovo",
+   "tema": "Difesa",
+   "mattina": "spiega",
+   "cambiato": "Il rapporto annuale del Pentagono dice che nel 2025 Pechino ha migliorato le opzioni per usare la forza.",
+   "fatto": [
+    "Le esercitazioni hanno provato blocco navale, sbarco e attacchi a navi e basi.",
+    "L'arsenale nucleare resta tra 600 e 700 testate e cresce più lentamente.",
+    "Le purghe hanno tolto di mezzo quasi tutti i vertici militari."
+   ],
+   "conta": "Da Taiwan arrivano i chip più avanzati: una crisi lì fermerebbe fabbriche in tutto il mondo.",
+   "analisi": "Il rapporto non dice che un attacco è vicino. Dice che la Cina vuole poter scegliere quando agire, tenendo lontani gli Stati Uniti. Nel 2025 ha sparato missili vicino a Taiwan, a una distanza mai vista dal 1996. C'è però un segnale opposto: la produzione di testate ha rallentato e la stima di mille entro il 2030 è ora in dubbio. Per il Pentagono le purghe creano problemi oggi e un esercito più controllato domani. Il giornale di Stato Global Times parla di mentalità egemonica americana. È una valutazione di parte.",
+   "numeri": [
+    "Tra 600 e 700 testate nucleari cinesi",
+    "Mille testate entro il 2030: stima ora in dubbio",
+    "1996: ultima volta di missili così vicini a Taiwan"
+   ],
+   "verifica": "Lo raccontano Associated Press, The Japan Times e The Washington Times dal rapporto del Pentagono, che è di parte",
+   "fonti": [
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+     "orientamento": "Sinistra",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/pentagon-china-intensified-military-preparations-taiwan-takeover-last/",
+     "orientamento": "Destra"
+    },
+    {
+     "nome": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1377217.shtml",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "mappa",
+    "idea": "Un braccio di mare separa la Cina da Taiwan.",
+    "descrizione": "Mappa dello stretto di Taiwan, con Taiwan in evidenza accanto alla Cina",
+    "paesi": [
+     "Taiwan"
+    ],
+    "vicini": [
+     "Cina"
+    ],
+    "punto": {
+     "nome": "Taiwan",
+     "lon": 121,
+     "lat": 23.8
+    },
+    "centro": [
+     119.8,
+     24.3
+    ],
+    "largo": 1500
+   },
+   "sappiamo": "La Cina si esercita su blocco e sbarco, e le sue testate restano tra 600 e 700.",
+   "non_sappiamo": "Se e quando Pechino deciderebbe di usare la forza.",
+   "per_te": [
+    "Telefoni, auto e computer dipendono in parte dai chip di Taiwan."
+   ],
+   "guardare": {
+    "testo": "Le esercitazioni cinesi intorno a Taiwan nelle prossime settimane.",
+    "data": null
+   },
+   "dettagli": [
+    "Il rapporto non dice che un attacco è vicino. Dice che la Cina vuole poter scegliere quando agire, tenendo lontani gli Stati Uniti. Nel 2025 ha sparato missili vicino a Taiwan, a una distanza mai vista dal 1996. C'è però un segnale opposto: la produzione di testate ha rallentato e la stima di mille entro il 2030 è ora in dubbio.",
+    "Per il Pentagono le purghe creano problemi oggi e un esercito più controllato domani. Il giornale di Stato Global Times parla di mentalità egemonica americana. È una valutazione di parte."
+   ]
+  },
+  {
    "filo": "ucraina-missili",
    "nome": "Ucraina",
-   "titolo": "Tregua iniziata dopo i raid, oggi altri prigionieri",
+   "titolo": "Ucraina, tregua iniziata e colloqui a gennaio",
    "stato": "Aggiornamento",
    "tema": "Conflitti",
    "mattina": "oggi",
-   "rientra": "La tregua di Capodanno è iniziata e lo scambio di prigionieri continua oggi con la seconda parte.",
-   "cambiato": "La tregua è cominciata ieri sera. Oggi è atteso il secondo scambio di prigionieri.",
+   "rientra": "La tregua è entrata in vigore e Trump e Putin hanno concordato di riaprire i negoziati a gennaio.",
+   "cambiato": "Le armi dovrebbero tacere da ieri sera. Trump e Putin puntano a riaprire i negoziati a gennaio.",
    "fatto": [
-    "La tregua di 48 ore è iniziata ieri sera e finisce la sera del 1° gennaio.",
-    "Mercoledì scambio di 350 prigionieri per parte. Oggi altri 350 per parte attesi.",
-    "Prima della pausa circa 55 missili e quasi 350 droni secondo Zelensky."
+    "La tregua dura 48 ore, fino alla sera del 1° gennaio.",
+    "Ieri scambio di 350 prigionieri per parte. Oggi ne sono attesi altrettanti.",
+    "Zelensky non crede che Putin voglia la pace."
    ],
-   "conta": "La diplomazia regge solo se la tregua regge.",
-   "analisi": "A mezzogiorno di mercoledì più di 420.000 famiglie erano senza luce secondo Zelensky, con Odesa ripristinata. Le autorità regionali ucraine contano 8 morti e almeno 56 feriti in un giorno, con 5 morti nella regione di Zaporizhzhia, 2 in quella di Donetsk e 1 a Boryspil. A Kryvyi Rih 223 minatori sono rimasti intrappolati sotto terra per il blackout. Mosca dice di aver colpito obiettivi militari ed energetici. Il Cremlino parla di nuovi colloqui ad Abu Dhabi a gennaio, ma è la versione russa della telefonata tra Trump e Putin. La pausa è la seconda di tre tregue per le feste e arriva dopo attacchi intensi da entrambe le parti nelle ore precedenti.",
+   "conta": "È il primo segnale di negoziato dopo l'incontro senza risultati di novembre.",
+   "analisi": "Trump e Putin si sono parlati ieri per circa 40 minuti. Secondo il Cremlino gli inviati americani Witkoff e Kushner preparano un nuovo incontro ad Abu Dhabi già a gennaio. Il primo, a novembre, non aveva prodotto risultati. Per Zelensky gli attacchi alla rete elettrica dicono il contrario: a mezzogiorno di ieri più di 420.000 famiglie erano senza luce. Prima della pausa le autorità ucraine hanno contato 8 morti e almeno 56 feriti in un giorno. Mosca dice di colpire obiettivi militari.",
    "numeri": [
-    "48 ore di tregua, dalle 23 di Kiev del 30 dicembre alla sera del 1° gennaio",
+    "48 ore di tregua, fino alla sera del 1° gennaio",
     "350 prigionieri per parte mercoledì e altri 350 per parte attesi oggi",
     "Circa 55 missili e quasi 350 droni prima della tregua secondo Zelensky",
     "Più di 420.000 famiglie senza luce a mezzogiorno del 30 dicembre secondo Zelensky",
-    "8 morti e almeno 56 feriti in un giorno secondo le autorità regionali ucraine",
-    "223 minatori intrappolati a Kryvyi Rih per il blackout"
+    "8 morti e almeno 56 feriti in un giorno secondo le autorità regionali ucraine"
    ],
-   "verifica": "Lo raccontano Reuters, AAP e le autorità regionali ucraine citate dal Kyiv Independent. I bilanci delle vittime sono ucraini e non verificati in modo indipendente",
+   "verifica": "Lo raccontano Reuters, AAP e The Kyiv Independent. I colloqui di gennaio sono annunciati dal Cremlino",
    "per_te": [
-    "Una tregua che tiene rende credibili i colloqui di gennaio."
+    "Se la tregua regge, i colloqui di gennaio diventano più credibili."
    ],
    "guardare": {
-    "testo": "Guarda il secondo scambio di oggi e le violazioni della tregua.",
+    "testo": "Il secondo scambio di oggi e le violazioni della tregua.",
     "data": "2026-12-31"
    },
-   "sappiamo": "La tregua è iniziata e la prima parte dello scambio è avvenuta mercoledì.",
-   "non_sappiamo": "Se la seconda parte dello scambio avverrà oggi e se la pausa resterà senza violazioni fino al 1° gennaio.",
+   "sappiamo": "La tregua è iniziata e la prima parte dello scambio è avvenuta.",
+   "non_sappiamo": "Se la tregua reggerà e se Kiev andrà ad Abu Dhabi a gennaio.",
    "dettagli": [
-    "Lo scambio completo sarebbe di 700 prigionieri per parte in due giorni. Kiev annuncia anche un altro scambio di 500 per parte intorno al 7 gennaio, ma Mosca non lo ha confermato.",
-    "La tregua di Natale era stata accusata di violazioni da entrambe le parti. Per questo le prossime ore contano più delle dichiarazioni."
+    "Trump e Putin si sono parlati ieri per circa 40 minuti. Secondo il Cremlino gli inviati americani Witkoff e Kushner preparano un nuovo incontro ad Abu Dhabi già a gennaio. Il primo, a novembre, non aveva prodotto risultati. Per Zelensky gli attacchi alla rete elettrica dicono il contrario: a mezzogiorno di ieri più di 420.000 famiglie erano senza luce.",
+    "Prima della pausa le autorità ucraine hanno contato 8 morti e almeno 56 feriti in un giorno. Mosca dice di colpire obiettivi militari."
    ],
    "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
-     "orientamento": "Neutrale"
-    },
     {
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/",
@@ -68,10 +354,9 @@
      "orientamento": null
     },
     {
-     "nome": "my.ua",
-     "url": "https://my.ua/en/news/cluster/2026-12-30-russian-attacks-cut-power-heating-and-water-hours-before-new-year-s-ceasefire-as-8-killed-56-injured-across-ukraine",
-     "orientamento": null,
-     "origine": "The Kyiv Independent"
+     "nome": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace",
+     "orientamento": null
     }
    ],
    "grafica": {
@@ -87,161 +372,20 @@
    }
   },
   {
-   "filo": "sudan-etiopia",
-   "nome": "Sudan",
-   "titolo": "Sudan, la guerra rischia di allargarsi all'Etiopia",
-   "stato": "Nuovo",
-   "tema": "Conflitti",
-   "mattina": "eccezione",
-   "cambiato": "Londra accusa i ribelli sudanesi di attaccare da territorio etiope. L'Etiopia respinge l'accusa.",
-   "fatto": [
-    "Londra dice che i ribelli attaccano il Gedaref da territorio etiope.",
-    "Più di 10.000 persone in fuga dal 5 dicembre secondo le Nazioni Unite.",
-    "Il Sudan ha chiuso il valico di Gallabat e Metema."
-   ],
-   "conta": "Una guerra civile può diventare guerra tra Stati.",
-   "analisi": "L'Etiopia accusa Londra di mancanza di obiettività e dice che l'esercito sudanese ha bombardato Metema domenica uccidendo civili, ma le cifre non sono verificate in modo indipendente. I ribelli dicono di essere schierati dentro il Sudan e negano un aiuto etiope. Nel Gedaref vivono già più di 55.000 rifugiati e più di 150.000 sfollati a rischio secondo le Nazioni Unite. Il punto decisivo è da dove partono gli attacchi, e su questo le versioni restano opposte. Francia e Stati Uniti hanno usato parole simili sugli attacchi oltre confine, ma restano posizioni di governi, non prove indipendenti sul terreno.",
-   "numeri": [
-    "Più di 10.000 persone in fuga da due distretti del Gedaref dal 5 dicembre",
-    "Più di 3.500 persone in fuga nel fine settimana secondo l'agenzia delle Nazioni Unite per le migrazioni",
-    "Più di 55.000 rifugiati e più di 150.000 sfollati già nel Gedaref a rischio"
-   ],
-   "verifica": "Lo raccontano Associated Press, la BBC e il governo britannico. Da dove partano gli attacchi non è verificato in modo indipendente",
-   "per_te": [
-    "Un allargamento può muovere rotte, aiuti e migrazioni."
-   ],
-   "guardare": {
-    "testo": "Guarda se il valico riapre e chi conferma i punti di partenza.",
-    "data": null
-   },
-   "sappiamo": "Migliaia di persone fuggono e Sudan ed Etiopia si accusano a vicenda sul confine.",
-   "non_sappiamo": "Se gli attacchi nel Gedaref partano davvero da territorio etiope e quante vittime ci siano state a Metema.",
-   "dettagli": [
-    "Londra dice di aver chiesto lunedì al Consiglio di sicurezza delle Nazioni Unite la fine degli attacchi e del sostegno esterno ai ribelli.",
-    "L'Etiopia dice di non aver attaccato il Sudan e di voler impedire che il suo territorio sia usato come base da entrambe le parti."
-   ],
-   "fonti": [
-    {
-     "nome": "Netscape",
-     "url": "https://isp.netscape.com/news/world/story/0001/20261230/ab66da704291e699f00a6cb680a9f368",
-     "orientamento": null,
-     "origine": "Associated Press"
-    },
-    {
-     "nome": "GOV.UK",
-     "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Capital FM",
-     "url": "https://capitalfm.africa/un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-border-conflict/?utm_source=rss&utm_medium=feed&utm_campaign=feed-main",
-     "orientamento": "Neutrale",
-     "origine": "BBC"
-    },
-    {
-     "nome": "Addis Standard",
-     "url": "https://addisstandard.com/deeply-concerned-uk-says-rsf-offensive-into-sudans-gedaref-launched-from-ethiopian-territory/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "mappa",
-    "idea": "La guerra attraversa il confine tra Sudan ed Etiopia.",
-    "descrizione": "Una mappa del Sudan e dell'Etiopia con il valico di Gallabat",
-    "tono": "sobrio",
-    "paesi": [
-     "Sudan",
-     "Etiopia"
-    ],
-    "punto": {
-     "nome": "Gallabat",
-     "lon": 36.4,
-     "lat": 12.95
-    },
-    "numero": "10.000",
-    "testo": "in fuga dal 5 dicembre"
-   }
-  },
-  {
-   "filo": "corea-nord-missili",
-   "nome": "Corea del Nord",
-   "titolo": "Corea del Nord, nuove unità nucleari da gennaio",
-   "stato": "Nuovo",
-   "tema": "Difesa",
-   "mattina": "deciso",
-   "cambiato": "Kim Jong Un dice che due nuove unità di missili intercontinentali entreranno in allerta da gennaio.",
-   "fatto": [
-    "Kim promette di espandere le forze nucleari e cementare lo status nucleare.",
-    "Due nuove unità strategiche in prontezza da gennaio 2027, secondo i media di Stato.",
-    "Kim cita Cuba e respinge la denuclearizzazione come condizione."
-   ],
-   "conta": "Cuba è diventata l'argomento di chi allarga l'arsenale nucleare.",
-   "analisi": "Tutto il discorso arriva dai media di Stato nordcoreani e i dispiegamenti non sono verificati in modo indipendente. Kim dice anche di avere buoni sentimenti verso Trump e che i due Paesi possono andare d'accordo se Washington rispetta lo status nucleare nordcoreano. Seul si rammarica della linea di confronto. La posizione statunitense riferita resta la denuclearizzazione completa, con dialogo senza condizioni. La distanza tra le due richieste è il fatto politico. Nessun luogo e nessun modello di missile sono stati nominati, quindi la prontezza annunciata non può essere controllata da fuori con i dati pubblici di oggi.",
-   "numeri": [
-    "2 nuove unità strategiche in prontezza da gennaio 2027 secondo i media di Stato nordcoreani",
-    "Missili intercontinentali mobili e sotterranei schierati in tre direzioni nel 2026 secondo Kim"
-   ],
-   "verifica": "Le parole di Kim arrivano dai media di Stato nordcoreani tramite Associated Press. Le reazioni di Seul arrivano dall'agenzia sudcoreana Yonhap",
-   "per_te": [
-    "Cresce il rischio che le armi nucleari diventino più normali."
-   ],
-   "guardare": {
-    "testo": "Guarda la risposta di Washington e i movimenti di missili a gennaio.",
-    "data": null
-   },
-   "sappiamo": "Kim ha legato l'espansione nucleare a Cuba e ha respinto la denuclearizzazione come condizione.",
-   "non_sappiamo": "Dove siano le nuove unità, con quali missili, e se siano davvero pronte da gennaio.",
-   "dettagli": [
-    "Kim indica Cina e Russia come priorità e promette sostegno politico e militare alla Russia per l'Ucraina.",
-    "La Corea del Sud viene descritta come l'avversario di cui diffidare di più, secondo il resoconto dei media di Stato."
-   ],
-   "fonti": [
-    {
-     "nome": "Military.com",
-     "url": "https://www.military.com/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country",
-     "orientamento": "Neutrale",
-     "origine": "KCNA"
-    },
-    {
-     "nome": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/world/2026/12/31/kim-jong-un-keeps-warm-words-for-trump-while-shunning-seoul",
-     "orientamento": null,
-     "origine": "Yonhap"
-    },
-    {
-     "nome": "Institute for the Study of War",
-     "url": "https://understandingwar.org/research/china-taiwan/korean-peninsula-update-december-30-2026/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "tavolo",
-    "idea": "Kim si siede al tavolo solo da potenza nucleare.",
-    "descrizione": "Un tavolo con la Corea del Nord seduta e il posto degli Stati Uniti vuoto",
-    "nome_chi": "Corea del Nord",
-    "nome_con": "Stati Uniti",
-    "presenti": "chi"
-   }
-  },
-  {
-   "filo": "libano-unifil",
+   "filo": "libano",
    "nome": "Libano",
    "titolo": "Libano, oggi finisce la missione ONU dopo quasi 50 anni",
-   "stato": "Nuovo",
+   "stato": "Aggiornamento",
    "tema": "Conflitti",
    "mattina": "oggi",
    "cambiato": "Il mandato dei caschi blu nel sud del Libano scade oggi, 31 dicembre, senza un successore concordato.",
    "fatto": [
-    "Il mandato nel sud del Libano scade oggi 31 dicembre, dopo quasi 50 anni.",
-    "Mercoledì drone israeliano su un autobus vicino a Tripoli, nessuna vittima riferita.",
-    "Israele parla di armi per Hezbollah. Hezbollah nega, prima ispezione libanese senza armi."
+    "Il mandato scade oggi, dopo quasi 50 anni.",
+    "Non è stato deciso chi vigilerà al loro posto.",
+    "Ieri un drone israeliano ha colpito un autobus vicino a Tripoli, nel nord."
    ],
-   "conta": "Da domani nessuno in uniforme ONU guarda il confine.",
-   "analisi": "Le Nazioni Unite restano in Libano con 25 agenzie e un ufficio politico rafforzato, ma senza la forza militare che vigilava sulla linea di confine. Il colpo a Tripoli mostra che il fronte non è solo il sud. Sul carico dell'autobus le versioni sono tre e l'ispezione libanese è solo iniziale, quindi il contenuto non è accertato. I due uomini siriani a bordo sono stati fermati dall'intelligence militare libanese per essere interrogati. Il mandato finisce senza una visione chiara di che cosa segue, ha detto il capo temporaneo dell'ufficio politico delle Nazioni Unite Jean Arnault.",
+   "conta": "Da domani i caschi blu non hanno più il compito di vigilare sul confine con Israele.",
+   "analisi": "Le Nazioni Unite restano in Libano con 25 agenzie e un ufficio politico, ma senza la missione militare che dal 1978 vigilava sulla linea di confine. Il suo capo temporaneo, Jean Arnault, ammette che manca una visione chiara di che cosa viene dopo. Il colpo vicino a Tripoli mostra che la tensione non riguarda solo il sud. Israele dice che l'autobus portava armi per Hezbollah, che nega. Una prima ispezione dell'esercito libanese non ne ha trovate. Due uomini siriani a bordo sono stati fermati per essere interrogati.",
    "numeri": [
     "31 dicembre 2026: scadenza del mandato nel sud del Libano",
     "Dal 1978: presenza dei caschi blu, quasi 50 anni",
@@ -249,17 +393,17 @@
    ],
    "verifica": "Il mandato è raccontato dalle Nazioni Unite. Sul colpo a Tripoli parlano Reuters, l'esercito israeliano, Hezbollah e l'esercito libanese con versioni opposte",
    "per_te": [
-    "Il Mediterraneo orientale resta senza cuscinetto internazionale sul confine."
+    "Nella missione hanno servito a lungo anche soldati italiani."
    ],
    "guardare": {
-    "testo": "Guarda chi sostituisce i caschi blu e l'ispezione completa dell'autobus.",
+    "testo": "Chi prenderà il posto dei caschi blu.",
     "data": null
    },
    "sappiamo": "Il mandato scade oggi e il contenuto dell'autobus colpito a Tripoli è contestato.",
    "non_sappiamo": "Chi vigilerà sul confine dal 1° gennaio e se sull'autobus ci fossero armi.",
    "dettagli": [
-    "Il Consiglio di sicurezza ha ribadito la responsabilità della missione per la calma lungo la Linea Blu, il confine tra Libano e Israele.",
-    "Tripoli è nel nord sunnita del Libano, lontano dal sud dove erano schierati i caschi blu."
+    "Le Nazioni Unite restano in Libano con 25 agenzie e un ufficio politico, ma senza la missione militare che dal 1978 vigilava sulla linea di confine. Il suo capo temporaneo, Jean Arnault, ammette che manca una visione chiara di che cosa viene dopo. Il colpo vicino a Tripoli mostra che la tensione non riguarda solo il sud.",
+    "Israele dice che l'autobus portava armi per Hezbollah, che nega. Una prima ispezione dell'esercito libanese non ne ha trovate. Due uomini siriani a bordo sono stati fermati per essere interrogati."
    ],
    "fonti": [
     {
@@ -287,88 +431,86 @@
     "tono": "sobrio",
     "data": "2026-12-31",
     "nome_chi": "UNIFIL"
-   }
+   },
+   "rientra": "Dopo quasi 50 anni finisce il mandato dei caschi blu nel sud del Libano, senza un successore."
   },
   {
-   "filo": "cuba",
-   "nome": "Cuba",
-   "titolo": "Cuba, voli fermi fino al 4 gennaio per l'Europa",
-   "stato": "Aggiornamento",
-   "tema": "Conflitti",
-   "mattina": "oggi",
-   "rientra": "I voli per Cuba sono sospesi con date diverse e il canale tra Putin, Trump e Díaz-Canel è diventato il fatto nuovo.",
-   "cambiato": "Air Europa ha cancellato i voli per Cuba fino al 4 gennaio. Putin ha riferito a Trump le vie d'uscita di Díaz-Canel, secondo il Cremlino.",
+   "filo": "wyoming-attacchi",
+   "nome": "Wyoming",
+   "titolo": "Hacker con l'IA, uno Stato USA chiama i militari",
+   "stato": "Nuovo",
+   "tema": "Difesa",
+   "mattina": "spiega",
+   "cambiato": "Il Wyoming ha dichiarato lo stato di emergenza e mobilitato la Guardia nazionale contro attacchi informatici.",
    "fatto": [
-    "Air Europa cancella i voli per Cuba fino al 4 gennaio.",
-    "American Airlines cancella fino al 1° gennaio, con 22 o 24 voli al giorno da Miami.",
-    "Divieto statunitense solo sulla Cuba orientale fino alle 20 italiane del 1° gennaio."
+    "Rubati dati personali di cittadini e dipendenti pubblici il giorno di Natale.",
+    "Alcuni attacchi sono stati aiutati dall'intelligenza artificiale, dicono i tecnici dello Stato.",
+    "Fuori uso siti del governo, registro delle imprese e servizi sanitari online."
    ],
-   "conta": "Chi viaggia trova rotte chiuse, Mosca parla con entrambe le parti.",
-   "analisi": "Non è uno stop totale: mercoledì voli charter dall'Avana hanno raggiunto Miami per la prima volta dopo i raid del 28 dicembre. Sul canale diplomatico parla il Cremlino: Putin avrebbe riferito a Trump le idee del presidente cubano Díaz-Canel per evitare un'escalation, senza che il contenuto sia noto. I funzionari cubani si contraddicono: uno parla di comunicazione senza negoziato, l'ambasciatore a Mosca nega trattative. Nessuna conferma statunitense del canale è stata trovata. L'agenzia europea per la sicurezza aerea raccomanda di evitare lo spazio aereo cubano almeno fino al 4 gennaio, data diversa da quella statunitense.",
+   "conta": "L'intelligenza artificiale rende gli attacchi più veloci, e un'amministrazione piccola non riesce a stare al passo.",
+   "analisi": "Gli attacchi sono arrivati a ondate tra l'8 e il 25 dicembre e hanno toccato anche gli stipendi pubblici. I tecnici deducono l'uso dell'intelligenza artificiale da velocità e precisione: è una valutazione, non una prova pubblica. Le autorità parlano di episodi coordinati contro uffici pubblici in più di 25 Stati. Anche Kansas e Maryland hanno dichiarato l'emergenza questo mese. Nessuno ha detto chi c'è dietro. I servizi vengono ricostruiti da zero e riaperti uno alla volta, solo dopo un controllo di sicurezza.",
    "numeri": [
-    "4 gennaio 2027: voli Air Europa cancellati fino a questa data",
-    "1° gennaio 2027: voli American Airlines cancellati fino a questa data",
-    "Da 22 a 24 voli al giorno tra Miami e Cuba per American Airlines",
-    "20 italiane del 1° gennaio: scadenza del divieto statunitense sulla Cuba orientale"
+    "Più di 25 Stati americani coinvolti, secondo le autorità del Wyoming",
+    "Dall'8 al 25 dicembre: le ondate di attacchi",
+    "Oltre 30 uffici dello Stato sotto verifica"
    ],
-   "verifica": "Lo raccontano Reuters, USA Today e The Times. Il canale di Putin è riferito dal Cremlino e non confermato da Washington",
-   "per_te": [
-    "Controlla la compagnia: Europa e Stati Uniti riprendono in date diverse."
-   ],
-   "guardare": {
-    "testo": "Guarda la scadenza del 1° gennaio e la ripresa dopo il 4 gennaio.",
-    "data": "2027-01-04"
-   },
-   "sappiamo": "Le compagnie europee restano ferme più a lungo di quelle statunitensi e alcuni charter sono ripartiti.",
-   "non_sappiamo": "Che cosa Díaz-Canel abbia proposto tramite Putin e se Washington lo consideri un negoziato.",
-   "dettagli": [
-    "Air China ha cancellato il volo di mercoledì Pechino, Madrid e L'Avana citando i rischi dello spazio aereo.",
-    "Il ministero degli Esteri britannico sconsiglia ogni viaggio a Cuba e dice che la situazione può peggiorare senza preavviso."
-   ],
+   "verifica": "Lo raccontano ABC News, BleepingComputer e The Washington Post, dalle dichiarazioni dello Stato",
    "fonti": [
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/",
-     "orientamento": "Neutrale"
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
+     "orientamento": "Sinistra"
     },
     {
-     "nome": "USA Today",
-     "url": "https://www.usatoday.com/story/news/world/2026/12/30/cuba-us-strikes-trump-updates--live/93416125007/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "The Times",
-     "url": "https://www.thetimes.com/travel/advice/is-it-safe-travel-cuba-havana-caribbean-jamaica-florida-airspace-t05ndrlc6",
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
      "orientamento": null
+    },
+    {
+     "nome": "The Washington Post",
+     "url": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/",
+     "orientamento": "Sinistra"
     }
    ],
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "flusso",
-    "idea": "Le rotte per Cuba si chiudono fino a gennaio.",
-    "descrizione": "Un flusso di voli che si ferma prima di Cuba",
-    "nome_chi": "Voli",
-    "nome_con": "Cuba",
-    "numero": "4 gennaio",
-    "testo": "voli europei fermi"
-   }
+    "gesto": "rete",
+    "idea": "L'attacco passa da un computer all'altro.",
+    "descrizione": "Server collegati in rete, un gruppo acceso in arancio",
+    "chi": "server",
+    "numero": "25",
+    "testo": "Stati e più coinvolti"
+   },
+   "sappiamo": "Sono stati rubati dati personali e la Guardia nazionale è mobilitata.",
+   "non_sappiamo": "Chi ha attaccato e quante persone sono coinvolte.",
+   "per_te": [
+    "La stessa password su più siti è il primo varco: cambiarla dove si ripete aiuta."
+   ],
+   "guardare": {
+    "testo": "Se Washington attribuirà gli attacchi a qualcuno.",
+    "data": null
+   },
+   "dettagli": [
+    "Gli attacchi sono arrivati a ondate tra l'8 e il 25 dicembre e hanno toccato anche gli stipendi pubblici. I tecnici deducono l'uso dell'intelligenza artificiale da velocità e precisione: è una valutazione, non una prova pubblica. Le autorità parlano di episodi coordinati contro uffici pubblici in più di 25 Stati.",
+    "Anche Kansas e Maryland hanno dichiarato l'emergenza questo mese. Nessuno ha detto chi c'è dietro. I servizi vengono ricostruiti da zero e riaperti uno alla volta, solo dopo un controllo di sicurezza."
+   ]
   },
   {
    "filo": "germania-sabotaggio",
    "nome": "Germania",
-   "titolo": "Germania, indagine federale sul sabotaggio ai droni",
+   "titolo": "Germania, incendio sventato: sospetti su Mosca",
    "stato": "Nuovo",
    "tema": "Difesa",
    "mattina": "deciso",
-   "cambiato": "La procura federale tedesca ha preso l'indagine sul presunto incendio preparato contro una fabbrica di componenti per droni.",
+   "cambiato": "La procura federale tedesca ha preso in mano il caso di due uomini fermati vicino a una fabbrica della difesa.",
    "fatto": [
-    "Due lettoni di 26 e 34 anni detenuti per un incendio preparato, secondo i procuratori.",
-    "Obiettivo una fabbrica di componenti per droni intercettori di NATO e Ucraina.",
-    "Ordine tramite intermediario per apparati russi, sempre secondo i procuratori."
+    "Due lettoni sono in carcere: preparavano un incendio, dicono i procuratori.",
+    "La fabbrica fa pezzi per droni intercettori di NATO e Ucraina.",
+    "Per i procuratori l'ordine veniva da apparati russi, tramite un intermediario."
    ],
-   "conta": "Le fabbriche europee che riforniscono Kiev sono un fronte.",
-   "analisi": "La procura federale ha preso il caso martedì per la sua importanza speciale e lo ha annunciato mercoledì. Il 20 dicembre i due avrebbero nascosto vicino all'azienda fumogeni, bottiglie, taniche di benzina e materiale per prolungare le fiamme. Nessun incendio è partito e vale la presunzione di innocenza. L'ambasciata russa non ha commentato subito e Mosca in passato ha negato coinvolgimenti. Secondo l'istituto IISS i sabotaggi sospetti russi in Europa sono saliti del 16 per cento nell'anno a settembre. L'azienda non è nominata dai procuratori e non va cercata per pubblicarla mentre l'indagine è aperta e i due uomini sono solo sospettati.",
+   "conta": "Le fabbriche europee che riforniscono Kiev sono diventate un bersaglio.",
+   "analisi": "Il 20 dicembre i due avrebbero nascosto vicino all'azienda fumogeni, bottiglie e taniche di benzina. L'incendio non è mai partito e vale la presunzione di innocenza. La procura federale interviene solo nei casi di importanza particolare, e questo dice quanto Berlino prende sul serio la pista russa. L'ambasciata russa non ha commentato subito; in passato Mosca ha sempre negato ogni coinvolgimento. Secondo l'istituto IISS i sabotaggi sospetti russi in Europa sono saliti del 16 per cento nell'anno chiuso a settembre.",
    "numeri": [
     "26 e 34 anni: età dei due lettoni detenuti",
     "20 dicembre 2026: arresti e materiale nascosto vicino all'azienda secondo i procuratori",
@@ -379,14 +521,14 @@
     "Controlli più duri nelle fabbriche europee della difesa."
    ],
    "guardare": {
-    "testo": "Guarda la risposta di Mosca e l'identità dell'intermediario.",
+    "testo": "Se i procuratori mostreranno il legame con Mosca.",
     "data": null
    },
    "sappiamo": "Due uomini sono detenuti e la procura federale indaga per sabotaggio e preparazione di un incendio.",
    "non_sappiamo": "Chi fosse l'intermediario, quando l'ordine sarebbe stato dato e se il legame con Mosca reggerà in tribunale.",
    "dettagli": [
-    "I sospetti sono preparazione di un reato terroristico, attività di agente per sabotaggio e accordo per un incendio doloso.",
-    "Più di metà dei casi registrati dall'istituto IISS riguarda infrastrutture militari, industriali e di trasporto."
+    "Il 20 dicembre i due avrebbero nascosto vicino all'azienda fumogeni, bottiglie e taniche di benzina. L'incendio non è mai partito e vale la presunzione di innocenza. La procura federale interviene solo nei casi di importanza particolare, e questo dice quanto Berlino prende sul serio la pista russa.",
+    "L'ambasciata russa non ha commentato subito; in passato Mosca ha sempre negato ogni coinvolgimento. Secondo l'istituto IISS i sabotaggi sospetti russi in Europa sono saliti del 16 per cento nell'anno chiuso a settembre."
    ],
    "fonti": [
     {
@@ -413,65 +555,112 @@
  ],
  "altre": [
   {
-   "filo": "bangladesh-hasina",
-   "nome": "Bangladesh",
-   "titolo": "Bangladesh, esercito in strada dopo il ritorno fallito",
+   "filo": "corea-nord-missili",
+   "nome": "Corea del Nord",
+   "titolo": "Corea del Nord, due nuove unità nucleari da gennaio",
    "stato": "Nuovo",
-   "tema": "Mondo",
-   "mattina": "eccezione",
-   "cambiato": "Un'operazione nazionale di esercito e polizia è partita dopo il tentativo fallito di Sheikh Hasina di rientrare dall'India.",
+   "tema": "Difesa",
+   "mattina": "deciso",
+   "cambiato": "Kim Jong Un dice che due nuove unità di missili intercontinentali entreranno in allerta da gennaio.",
    "fatto": [
-    "L'operazione congiunta è effettiva da martedì sera in tutto il Paese, secondo il ministro dell'Interno Salahuddin Ahmed.",
-    "Gli scontri di lunedì hanno ucciso almeno 17 persone e ferito quasi 200 secondo Reuters.",
-    "Hasina è stata respinta al valico di Benapole e riportata indietro dalle forze indiane."
+    "Le unità avranno missili intercontinentali, secondo i media di Stato nordcoreani.",
+    "Kim promette di allargare l'arsenale e rifiuta di rinunciarvi.",
+    "Cita l'attacco statunitense a Cuba come prova che le armi nucleari servono."
    ],
-   "conta": "Conta perché il Bangladesh è il secondo esportatore mondiale di abbigliamento dopo la Cina.",
-   "analisi": "Truppe sono schierate in cinque distretti, tra cui Gopalganj, e mercoledì circa 400 militari sono arrivati a Khulna secondo la stampa locale citata dall'agenzia PTI. Nessuna chiusura di fabbriche è confermata. Hasina è stata condannata a morte in contumacia nel novembre 2025 e nega di aver ordinato personalmente la repressione dei manifestanti. Se i disordini durano, a rischio sono fabbriche e consegne di vestiti.",
+   "conta": "Cuba è diventata l'argomento di chi allarga l'arsenale nucleare.",
+   "analisi": "Il discorso arriva dai media di Stato e nessuno ha potuto verificare gli schieramenti. Kim cita l'attacco a Cuba per dire che solo le armi nucleari proteggono un Paese. Dice anche di avere buoni sentimenti verso Trump, a patto che Washington accetti il suo status nucleare. Gli Stati Uniti offrono dialogo senza condizioni, ma continuano a chiedere il disarmo completo. Seul si rammarica della linea scelta.",
    "numeri": [
-    "Almeno 17 morti e quasi 200 feriti negli scontri di lunedì secondo Reuters",
-    "5 distretti con truppe schierate",
-    "Circa 400 militari schierati a Khulna mercoledì secondo la stampa locale"
+    "2 nuove unità strategiche in prontezza da gennaio 2027 secondo i media di Stato nordcoreani",
+    "Missili intercontinentali mobili e sotterranei schierati in tre direzioni nel 2026 secondo Kim"
    ],
-   "verifica": "Lo raccontano Reuters e l'agenzia indiana PTI con stampa locale. Il perimetro dei morti è quello degli scontri di lunedì",
-   "sappiamo": "L'operazione nazionale è partita e Hasina resta fuori dal Paese.",
-   "non_sappiamo": "Quanto durerà l'operazione e se le fabbriche di abbigliamento si fermeranno.",
+   "verifica": "Le parole di Kim arrivano dai media di Stato nordcoreani tramite Associated Press. Le reazioni di Seul arrivano dall'agenzia sudcoreana Yonhap",
+   "sappiamo": "Kim ha legato l'espansione nucleare a Cuba e ha respinto la denuclearizzazione come condizione.",
+   "non_sappiamo": "Dove siano le nuove unità, con quali missili, e se siano davvero pronte da gennaio.",
    "fonti": [
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/",
-     "orientamento": "Neutrale"
+     "nome": "Military.com",
+     "url": "https://www.military.com/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country",
+     "orientamento": "Neutrale",
+     "origine": "KCNA"
     },
     {
-     "nome": "Nagaland Post",
-     "url": "https://nagalandpost.com/bdesh-launches-nationwide-joint-operation-amid-unrest/",
+     "nome": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/31/kim-jong-un-keeps-warm-words-for-trump-while-shunning-seoul",
      "orientamento": null,
-     "origine": "PTI"
+     "origine": "Yonhap"
+    },
+    {
+     "nome": "Institute for the Study of War",
+     "url": "https://understandingwar.org/research/china-taiwan/korean-peninsula-update-december-30-2026/",
+     "orientamento": null
     }
    ],
    "grafica": {
     "tipo": "idea",
     "fondo": "nero",
-    "gesto": "mappa",
-    "idea": "Respinta al confine, esercito in strada.",
-    "descrizione": "Una mappa di India e Bangladesh con il valico di Benapole",
-    "tono": "sobrio",
-    "paesi": [
-     "Bangladesh",
-     "India"
-    ],
-    "punto": {
-     "nome": "Benapole",
-     "lon": 88.9,
-     "lat": 23.05
-    },
-    "numero": "17",
-    "testo": "morti lunedì"
+    "gesto": "pila",
+    "idea": "Due unità di missili si aggiungono alle altre.",
+    "descrizione": "Due razzi arancio in fila",
+    "chi": "razzo",
+    "n": 2,
+    "nuovi": 2,
+    "numero": "2",
+    "testo": "nuove unità da gennaio"
    }
+  },
+  {
+   "filo": "dazio-rame",
+   "nome": "Rame",
+   "titolo": "Trump mette un dazio del 15% sul rame",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "deciso",
+   "cambiato": "Trump ha firmato ieri sera un dazio sul rame raffinato che parte domani.",
+   "fatto": [
+    "Il dazio è del 15 per cento dal 1° gennaio 2027 e sale al 30 per cento un anno dopo.",
+    "A Londra il prezzo del rame è salito fino al 9 per cento, a Shanghai ha toccato il limite massimo.",
+    "Il Cile fornisce il 46 per cento del rame raffinato importato dagli Stati Uniti."
+   ],
+   "conta": "Il rame è in cavi, auto elettriche, case e centri di calcolo: se costa di più, costa di più quasi tutto.",
+   "analisi": "Gli Stati Uniti importano circa metà del rame che usano e hanno solo due fonderie attive. La Casa Bianca giustifica il dazio con la sicurezza nazionale, dopo un'indagine aperta a febbraio 2025. Il testo prevede anche trattative con i Paesi fornitori, quindi le aliquote possono cambiare.",
+   "numeri": [
+    "15 per cento dal 1° gennaio 2027, 30 per cento dal 1° gennaio 2028",
+    "46 per cento del rame raffinato importato dagli Stati Uniti viene dal Cile",
+    "Fino al 9 per cento: rialzo del prezzo a Londra"
+   ],
+   "verifica": "Lo raccontano Reuters e News Karnataka, dal testo pubblicato dalla Casa Bianca",
+   "fonti": [
+    {
+     "nome": "Investing.com",
+     "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "News Karnataka",
+     "url": "https://newskarnataka.com/business/trump-announces-30-copper-tariff-from-2028/31122026/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "cresce",
+    "idea": "Il dazio raddoppia in un anno.",
+    "descrizione": "Un tubo di rame piccolo con 15% e uno grande, arancio, con 30%",
+    "chi": "tubo",
+    "da": 15,
+    "a": 30,
+    "valori": true,
+    "unita": "%"
+   },
+   "sappiamo": "Il dazio parte domani e le date sono fissate.",
+   "non_sappiamo": "Quali Paesi otterranno sconti e quanto salirà il prezzo per chi compra in Europa."
   },
   {
    "filo": "mediterraneo-didon",
    "nome": "Mediterraneo",
-   "titolo": "Mediterraneo, più di 25 dispersi dopo lo scontro",
+   "titolo": "Mediterraneo, oltre 25 dispersi vicino alla Tunisia",
    "stato": "Da verificare",
    "tema": "Mondo",
    "mattina": "eccezione",
@@ -481,7 +670,7 @@
     "Più di 80 persone sono state recuperate dalla piattaforma petrolifera abbandonata Didon. Una è stata rianimata per più di due ore.",
     "Circa 230 persone sono a bordo dirette a Bari, a più di 1.100 chilometri, secondo Sea-Watch."
    ],
-   "conta": "Conta perché assegnare Bari significa quattro giorni di mare per circa 230 persone già provate.",
+   "conta": "Assegnare Bari significa quattro giorni di mare per circa 230 persone già provate.",
    "analisi": "Le persone viaggiavano su tre imbarcazioni e un gommone ha urtato la piattaforma, secondo i sopravvissuti. Tre persone sono state evacuate in elicottero verso Italia e Malta. Reuters cita stime dell'Organizzazione internazionale per le migrazioni di 1.210 morti o dispersi quest'anno nel Mediterraneo centrale. Il bilancio di questo naufragio resta basato sui racconti dei sopravvissuti e nessuna autorità lo ha confermato in modo indipendente.",
    "numeri": [
     "Più di 25 dispersi temuti morti secondo i sopravvissuti",
@@ -503,166 +692,53 @@
    ],
    "grafica": {
     "tipo": "idea",
-    "fondo": "carta",
+    "fondo": "nero",
     "gesto": "mappa",
     "idea": "Quattro giorni di mare per arrivare a Bari.",
-    "descrizione": "Una mappa tra Tunisia e Italia con Bari segnata",
+    "descrizione": "Mappa: il percorso dalla piattaforma al largo della Tunisia fino a Bari",
     "tono": "sobrio",
     "paesi": [
-     "Tunisia",
      "Italia"
+    ],
+    "vicini": [
+     "Tunisia"
+    ],
+    "muti": [
+     "Italia",
+     "Tunisia"
     ],
     "punto": {
      "nome": "Bari",
      "lon": 16.87,
      "lat": 41.12
     },
-    "numero": "230",
-    "testo": "persone a bordo"
-   }
-  },
-  {
-   "filo": "iran-scienziato",
-   "nome": "Iran",
-   "titolo": "Iran, uno scienziato ucciso: Teheran accusa Israele",
-   "stato": "Da verificare",
-   "tema": "Difesa",
-   "mattina": "deciso",
-   "cambiato": "L'agenzia semiufficiale Tasnim dice che lo scienziato morto il 20 dicembre è stato assassinato da Israele.",
-   "fatto": [
-    "Aliasghar Abhari è morto il 20 dicembre nell'esplosione di un camioncino a Safadasht, a ovest di Teheran. I morti sono stati 2.",
-    "Tasnim dice mercoledì che Abhari è stato assassinato da Israele. Nessuna conferma israeliana è stata trovata.",
-    "Abhari aveva 67 anni ed era un ingegnere chimico secondo Tasnim."
-   ],
-   "conta": "Conta perché, se l'accusa regge, è un omicidio mirato dentro l'Iran nella guerra ombra con Israele.",
-   "analisi": "Per ora parla solo Tasnim, agenzia semiufficiale iraniana, e le altre testate la riprendono senza una seconda origine indipendente. La seconda vittima sarebbe l'ingegnere Reza Shahrabi Farahani secondo Tasnim. Non è stato mostrato che cosa Abhari facesse di preciso oltre all'ingegneria chimica. Senza prove pubbliche o una risposta israeliana, la responsabilità resta un'accusa di Teheran.",
-   "numeri": [
-    "20 dicembre 2026: esplosione a Safadasht con 2 morti",
-    "67 anni: età di Aliasghar Abhari secondo Tasnim"
-   ],
-   "verifica": "Lo raccontano Reuters e Xinhua riprendendo Tasnim. È una sola origine e Israele non ha confermato",
-   "sappiamo": "Teheran accusa Israele per la morte di Abhari e dell'altro uomo nel camioncino.",
-   "non_sappiamo": "Se Israele sia responsabile e che cosa Abhari facesse nel suo lavoro.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/iranian-scientist-was-assassinated-by-israel-tasnim-news-agency-reports-2026-12-30/",
-     "orientamento": "Neutrale",
-     "origine": "Tasnim"
-    },
-    {
-     "nome": "People's Daily",
-     "url": "https://peoplesdaily.pdnews.cn/world/er/30053885313",
-     "orientamento": null,
-     "origine": "Tasnim"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "taglia",
-    "idea": "Un nome, un'accusa, nessuna prova mostrata.",
-    "descrizione": "Un legame spezzato tra Iran e Israele",
-    "tono": "sobrio",
-    "nome_chi": "Iran",
-    "nome_con": "Israele"
-   }
-  },
-  {
-   "filo": "chip-legge-usa",
-   "nome": "Chip",
-   "titolo": "Dal 1° gennaio i migliori chip USA non vanno in Cina",
-   "stato": "Nuovo",
-   "tema": "Tecnologia",
-   "mattina": "oggi",
-   "cambiato": "La legge statunitense sui controlli ai chip entra in vigore il 1° gennaio senza la firma di Trump.",
-   "fatto": [
-    "La legge vieta la vendita alla Cina dei chip Nvidia Blackwell più avanzati, secondo Associated Press.",
-    "I chip esportati dovranno includere una verifica della posizione per impedire diversioni improprie.",
-    "Pechino mercoledì ha accusato Taiwan di tradire i propri interessi e ha promesso contromisure se la legge sarà attuata."
-   ],
-   "conta": "Conta perché telefoni, server e intelligenza artificiale dipendono da chi può comprare i chip migliori.",
-   "analisi": "Trump ha detto domenica che non firmerà la legge perché la ritiene dannosa per i rapporti con la Cina, ma la lascerà diventare legge. Il Congresso l'ha approvata all'unanimità secondo Associated Press. La Cina dice che la misura perturberà l'industria globale dei semiconduttori e colpirà anche la catena taiwanese. Taipei definisce erronee le parole di Trump su Taiwan e Cina, ma ribadisce la partnership con Washington.",
-   "numeri": [
-    "1° gennaio 2027: entrata in vigore dei nuovi controlli statunitensi sui chip"
-   ],
-   "verifica": "Lo raccontano Associated Press e Reuters. Nessuna contromisura cinese precisa è stata nominata",
-   "sappiamo": "Dal 1° gennaio i chip più avanzati trovano un divieto verso la Cina e un controllo di posizione.",
-   "non_sappiamo": "Quali contromisure sceglierà Pechino e come Washington applicherà la verifica di posizione.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "WVLT",
-     "url": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
-     "orientamento": "Neutrale",
-     "origine": "Associated Press"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "muro",
-    "idea": "I chip migliori trovano chiuso verso la Cina.",
-    "descrizione": "Un chip che si ferma davanti a un muro con la scritta Cina",
-    "chi": "chip",
-    "nome_con": "Cina",
-    "numero": "1° gennaio",
-    "testo": "divieto in vigore"
-   }
-  },
-  {
-   "filo": "bollette-arera",
-   "nome": "Bollette",
-   "titolo": "Luce, per 3 milioni di vulnerabili bolletta giù del 7,6%",
-   "stato": "Nuovo",
-   "tema": "Economia",
-   "mattina": "deciso",
-   "cambiato": "L'autorità Arera ha fissato la tariffa del primo trimestre 2027 per i clienti vulnerabili in Maggior Tutela.",
-   "fatto": [
-    "Nel primo trimestre 2027 la bolletta elettrica del cliente tipo vulnerabile scende del 7,6 per cento sul trimestre precedente.",
-    "L'aggiornamento riguarda circa 3 milioni di clienti vulnerabili in Maggior Tutela.",
-    "Dal 1° gennaio il prezzo di riferimento è 40,12 centesimi per kilowattora, tasse incluse."
-   ],
-   "conta": "Conta perché il taglio trimestrale non ripaga il rincaro dell'anno per chi è in Maggior Tutela.",
-   "analisi": "La spesa annuale del cliente tipo è 731,42 euro dal 1° aprile 2026 al 1° marzo 2027, in salita del 23,8 per cento sui 590,73 euro del periodo precedente. Arera spiega il calo trimestrale con prezzi all'ingrosso attesi in discesa, gas in flessione, clima mite e molto vento per l'eolico. Chi non è vulnerabile in Maggior Tutela non riceve questo taglio automatico.",
-   "numeri": [
-    "7,6 per cento in meno nel primo trimestre 2027 sul trimestre precedente",
-    "Circa 3 milioni di clienti vulnerabili in Maggior Tutela",
-    "40,12 centesimi per kilowattora dal 1° gennaio 2027, tasse incluse",
-    "731,42 euro di spesa annuale dal 1° aprile 2026 al 1° marzo 2027",
-    "590,73 euro nel periodo precedente, con un aumento del 23,8 per cento"
-   ],
-   "verifica": "Lo raccontano Arera, fonte primaria, e Teleborsa tramite Borsa Italiana. Il taglio riguarda solo i vulnerabili in Maggior Tutela",
-   "sappiamo": "Il trimestre scende del 7,6 per cento, ma la spesa annuale del cliente tipo sale del 23,8 per cento.",
-   "non_sappiamo": "Se i prezzi all'ingrosso scenderanno davvero come Arera prevede per gennaio, febbraio e marzo.",
-   "fonti": [
-    {
-     "nome": "Arera",
-     "url": "https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-76-nel-i-trimestre-2027-per-i-clienti-vulnerabili",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Borsa Italiana",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/bolletta-luce-arera-76-nel-primo-trimestre-2027-per-i-vulnerabili-in-maggior-tutela-141_2026-12-30_TLB.html?lang=it",
-     "orientamento": null,
-     "origine": "Teleborsa"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "cresce",
-    "idea": "Il trimestre scende, la spesa dell'anno sale.",
-    "descrizione": "Una moneta che cresce da 590,73 a 731,42 euro",
-    "chi": "moneta",
-    "da": 590.73,
-    "a": 731.42,
-    "valori": true,
-    "unita": "euro"
+    "percorso": [
+     [
+      12,
+      33.9
+     ],
+     [
+      15.9,
+      35.9
+     ],
+     [
+      18.4,
+      38.2
+     ],
+     [
+      18.7,
+      40.2
+     ],
+     [
+      16.87,
+      41.12
+     ]
+    ],
+    "centro": [
+     14.6,
+     37.6
+    ],
+    "largo": 2300
    }
   }
  ],
@@ -670,7 +746,7 @@
   {
    "filo": "fed-verbali",
    "nome": "Mercati",
-   "titolo": "Wall Street scende, la Fed prepara altri rialzi",
+   "titolo": "La Fed prepara altri rialzi, Wall Street scende ancora",
    "tema": "Economia",
    "mattina": "deciso",
    "fatto": [
@@ -678,7 +754,7 @@
     "Il Dow Jones ha chiuso a 49.962,51 punti, in calo dello 0,98 per cento e sotto quota 50.000.",
     "I verbali della banca centrale statunitense dicono che quasi tutti i membri vedono probabili altri rialzi dei tassi."
    ],
-   "conta": "Conta perché se il denaro costa di più in America, mutui e debiti restano cari anche altrove.",
+   "conta": "Se il denaro costa di più in America, mutui e debiti restano cari anche altrove.",
    "analisi": "La banca centrale ha alzato i tassi a dicembre tra il 4,00 e il 4,25 per cento con voto unanime. La maggior parte dei membri dice che il progresso verso l'inflazione al 2 per cento si è fermato. Il rendimento del titolo statunitense a dieci anni ha chiuso al 5,055 per cento. La prossima riunione è il 26 e 27 gennaio 2027.",
    "numeri": [
     "S&P 500 chiusura 30 dicembre 7.331,44, meno 0,84 per cento",
@@ -687,9 +763,10 @@
     "Tassi statunitensi tra 4,00 e 4,25 per cento dopo il rialzo di dicembre",
     "Rendimento a dieci anni 5,055 per cento in chiusura il 30 dicembre",
     "Prossima riunione il 26 e 27 gennaio 2027",
-    "Soglia del 5 per cento superata dal rendimento a dieci anni"
+    "Soglia del 5 per cento superata dal rendimento a dieci anni",
+    "Dow Jones chiusura 29 dicembre 50.455,94"
    ],
-   "limiti": "Solo chiusure di mercoledì 30 dicembre. Le probabilità di un rialzo a gennaio sono lette in modo diverso dalle testate e qui non sono usate. Non è un consiglio di investimento.",
+   "limiti": "Dati di chiusura di mercoledì 30 dicembre. Non è un consiglio di investimento.",
    "verifica": "Le chiusure sono del Wall Street Journal. I verbali sono raccontati da Reuters",
    "fonti": [
     {
@@ -705,23 +782,69 @@
     }
    ],
    "grafica": {
-    "tipo": "idea",
+    "tipo": "scena",
     "fondo": "nero",
-    "gesto": "supera",
-    "idea": "Il rendimento resta sopra il 5 per cento.",
-    "descrizione": "Una moneta sopra la linea del 5 per cento",
-    "chi": "moneta",
-    "valore": 5.055,
-    "limite": 5,
-    "nome_limite": "5 per cento",
-    "numero": "5,055%",
-    "testo": "tasso a dieci anni"
+    "numero": "4,25%",
+    "testo": "dove arriva il tasso della Fed",
+    "idea": "I tassi sono saliti di un gradino e altri li aspettano.",
+    "descrizione": "Una moneta arancio sale una scala e davanti ha altri gradini",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 70,
+      "y": 240,
+      "largo": 100,
+      "alto": 80,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 170,
+      "y": 226,
+      "largo": 100,
+      "alto": 108,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 270,
+      "y": 212,
+      "largo": 100,
+      "alto": 136,
+      "colore": "buio3"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 370,
+      "y": 196,
+      "largo": 100,
+      "alto": 168,
+      "colore": "buio3"
+     },
+     {
+      "cosa": "moneta",
+      "x": 170,
+      "y": 138,
+      "misura": 66,
+      "colore": "arancio",
+      "interno": "nero",
+      "da": {
+       "x": 70,
+       "y": 166
+      },
+      "quando": [
+       0.1,
+       0.4
+      ],
+      "ritmo": "lento"
+     }
+    ]
    }
   }
  ],
  "blindspot": {
-  "filo": "sudan-etiopia",
-  "testo": "Sul confine tra Sudan ed Etiopia parlano governi, Londra, Nazioni Unite e portavoce ribelli. Manca la voce degli abitanti di Gallabat e Metema e dei rifugiati già nel Gedaref."
+  "filo": "turchia-s400",
+  "testo": "Sugli S-400 parla quasi solo Ankara. Nessuno ha mostrato dove siano finiti, e l'Indonesia nega di averli voluti."
  },
  "formula1": [
   {
@@ -736,8 +859,8 @@
     "Propone una indennità con limite, non un tetto chiamato controllo dei costi. Gli stipendi restano fuori dal tetto delle squadre.",
     "Vuole anche meno delle attuali 24 gare e una dodicesima squadra, possibilmente cinese."
    ],
-   "conta": "Conta perché gli stipendi sono la spesa grande che il tetto delle squadre non tocca.",
-   "analisi": "È una proposta detta in pubblico, non una regola decisa. Ben Sulayem cita anche 9 milioni di euro per un cambio e carburante sostenibile a quasi 500 euro al litro per alcune squadre, dato non verificato in modo indipendente secondo The Race. Il tetto di spesa delle squadre per il 2027 è 215 milioni di dollari secondo The Race. Senza cifra e procedura, il limite resta un annuncio.",
+   "conta": "Gli stipendi sono la spesa grande che il tetto delle squadre non tocca.",
+   "analisi": "È una proposta detta in pubblico, non una regola decisa. Ben Sulayem cita anche 9 milioni di euro per un cambio e carburante sostenibile a quasi 500 euro al litro per alcune squadre, cifre che The Race non ha potuto verificare. Il tetto di spesa delle squadre per il 2027 è 215 milioni di dollari secondo The Race. Senza cifra e procedura, il limite resta un annuncio.",
    "numeri": [
     "Oltre 110 milioni di dollari citati da Ben Sulayem senza nomi",
     "24 gare attuali e una dodicesima squadra auspicata",
@@ -784,8 +907,8 @@
     "Ha già corso le ultime quattro gare del 2026, con il 15° posto ad Abu Dhabi come miglior risultato.",
     "Dino Beganovic lascia anche lui l'academy e diventa pilota di sviluppo e riserva Ferrari."
    ],
-   "conta": "Conta perché un giovane dell'academy Ferrari entra in griglia con un'altra squadra.",
-   "analisi": "L'uscita non è una sorpresa di mercoledì: Ferrari l'aveva già annunciata il 16 ottobre nei programmi 2027 e mercoledì è arrivato il saluto formale. Il contratto pluriennale con Haas era già firmato prima dell'uscita anticipata di Esteban Ocon. Se Câmara resti legato alla Ferrari non è verificato dalla pagina primaria Ferrari, che dice solo che il suo percorso in academy è concluso.",
+   "conta": "Un giovane dell'academy Ferrari entra in griglia con un'altra squadra.",
+   "analisi": "L'uscita era già prevista: Ferrari l'aveva annunciata il 16 ottobre nei programmi 2027 e mercoledì è arrivato il saluto. Il contratto pluriennale con Haas era già firmato prima dell'uscita anticipata di Esteban Ocon. La Haas usa motori Ferrari, ma Maranello non dice se con Câmara resti un legame.",
    "numeri": [
     "5 anni di Câmara nella Ferrari Driver Academy",
     "15° posto ad Abu Dhabi, miglior risultato nelle ultime quattro gare del 2026",
@@ -827,7 +950,7 @@
     "Il campione Antonelli è secondo, Norris terzo e Hamilton quarto.",
     "Ogni capo ha votato i primi dieci in forma anonima, con punti come nei Gran Premi, da 25 al primo a 1 al decimo."
    ],
-   "conta": "Conta perché chi dirige le squadre giudica Verstappen il migliore anche senza il titolo.",
+   "conta": "Chi dirige le squadre giudica Verstappen il migliore anche senza il titolo.",
    "analisi": "Antonelli ha vinto il Mondiale con 10 vittorie. Nella seconda metà di stagione Verstappen ha ottenuto 5 vittorie e 10 podi in 11 gare secondo Formula1.com. Il voto non cambia classifica né contratti, ma dice come i capi leggono la stagione: il campione è secondo nel loro giudizio. Lawson è quinto, Russell sesto, Alonso settimo, Leclerc ottavo, Hadjar nono e Gasly decimo.",
    "numeri": [
     "9 capi squadra su 11 hanno votato",
@@ -866,29 +989,81 @@
  ],
  "seguiti": [
   {
-   "filo": "manovra",
-   "nome": "Manovra e conti di casa",
-   "punto": "La manovra è legge dal 30 dicembre e vale dal 1° gennaio. Cambiano bollo, imposta sul reddito e partite IVA secondo le misure già raccontate.",
-   "cambio": "Mattarella ha promulgato la legge il 30 dicembre e la Gazzetta Ufficiale l'ha pubblicata lo stesso giorno.",
+   "filo": "cuba",
+   "nome": "Cuba e Stati Uniti",
+   "punto": "Dopo il raid statunitense del 28 dicembre all'Avana le relazioni sono interrotte. Il divieto di volo americano sulla parte orientale dell'isola scade domani sera. Le compagnie europee restano ferme fino al 4 gennaio.",
    "fonti": [
     {
-     "nome": "Corriere delle Alpi",
-     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
-     "orientamento": null,
-     "origine": "ANSA"
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/",
+     "orientamento": "Neutrale"
     },
     {
-     "nome": "Quirinale",
-     "url": "https://www.quirinale.it/ricerca/atti",
-     "orientamento": "Fonte primaria"
+     "nome": "USA Today",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/30/cuba-us-strikes-trump-updates--live/93416125007/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "The Times",
+     "url": "https://www.thetimes.com/travel/advice/is-it-safe-travel-cuba-havana-caribbean-jamaica-florida-airspace-t05ndrlc6",
+     "orientamento": null
     }
-   ]
+   ],
+   "cambio": "Putin ha riferito a Trump le idee del presidente cubano per evitare un'escalation, dice il Cremlino."
+  },
+  {
+   "filo": "sudan",
+   "nome": "Sudan ed Etiopia",
+   "punto": "I ribelli sudanesi attaccano il Gedaref, al confine. Il Sudan dice che partono dall'Etiopia, che nega. Più di 10.000 persone sono in fuga dal 5 dicembre, secondo le Nazioni Unite.",
+   "fonti": [
+    {
+     "nome": "Netscape",
+     "url": "https://isp.netscape.com/news/world/story/0001/20261230/ab66da704291e699f00a6cb680a9f368",
+     "orientamento": null,
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Capital FM",
+     "url": "https://capitalfm.africa/un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-border-conflict/?utm_source=rss&utm_medium=feed&utm_campaign=feed-main",
+     "orientamento": "Neutrale",
+     "origine": "BBC"
+    },
+    {
+     "nome": "Addis Standard",
+     "url": "https://addisstandard.com/deeply-concerned-uk-says-rsf-offensive-into-sudans-gedaref-launched-from-ethiopian-territory/",
+     "orientamento": null
+    }
+   ],
+   "cambio": "Anche Londra accusa i ribelli di attaccare dal territorio etiope. Addis Abeba respinge l'accusa."
+  },
+  {
+   "filo": "iran-nucleare",
+   "nome": "Iran, Israele e Hormuz",
+   "punto": "Teheran rifiuta colloqui finché restano sanzioni e blocco navale. Intorno a Hormuz continuano gli attacchi alle navi, spesso senza rivendicazione.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/iranian-scientist-was-assassinated-by-israel-tasnim-news-agency-reports-2026-12-30/",
+     "orientamento": "Neutrale",
+     "origine": "Tasnim"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "cambio": "L'agenzia iraniana Tasnim accusa Israele di avere ucciso uno scienziato il 20 dicembre. Nessuna prova mostrata, nessuna conferma israeliana."
   },
   {
    "filo": "yemen-arabia",
    "nome": "Yemen e Mar Rosso",
-   "punto": "Raid sauditi e accuse Houthi continuano verso lo stretto di Bab el-Mandeb, rotta delle navi tra Mar Rosso e oceano Indiano.",
-   "cambio": "Mercoledì 12 morti in un veicolo ad Al Dalea secondo il ministero della Salute Houthi, senza conferma saudita.",
+   "punto": "La guerra tra Houthi e Arabia Saudita è ripresa a luglio e tocca porti e rotte del Mar Rosso. I bilanci sono dichiarati dalle parti e difficili da verificare.",
    "fonti": [
     {
      "nome": "Reuters",
@@ -901,31 +1076,13 @@
      "orientamento": "Neutrale",
      "origine": "Reuters"
     }
-   ]
-  },
-  {
-   "filo": "tim-gigafactory",
-   "nome": "Italia e gigafactory europea",
-   "punto": "L'Italia è in gara per una grande fabbrica europea di calcolo per intelligenza artificiale. La candidatura esiste secondo la Commissione europea.",
-   "cambio": "Domyn ha presentato la candidatura italiana secondo Reuters, dopo il passo indietro del consorzio TIM e Poste.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/30/il-flop-di-palazzo-chigi-poste-tim-rinuncia-alla-gara-europea-per-la-gigafactory-dellia/8615679/",
-     "orientamento": null
-    }
-   ]
+   ],
+   "cambio": "Mercoledì 12 morti in un veicolo ad Al Dalea secondo il ministero della Salute Houthi, senza conferma saudita."
   },
   {
    "filo": "gaza",
    "nome": "Gaza",
-   "punto": "I morti registrati a Gaza dal 7 ottobre 2023 sono oltre 75.000 secondo il ministero della Salute locale. Il conteggio non distingue civili e combattenti.",
-   "cambio": "Il bilancio citato il 30 dicembre è 75.004 morti e 176.828 feriti dal 7 ottobre 2023.",
+   "punto": "I morti registrati dal 7 ottobre 2023 sono oltre 75.000, secondo il ministero della Salute di Gaza. Il conteggio non distingue tra civili e combattenti.",
    "fonti": [
     {
      "nome": "TBS News",
@@ -942,46 +1099,28 @@
    ]
   },
   {
-   "filo": "iran-nucleare",
-   "nome": "Iran e stretto di Hormuz",
-   "punto": "Teheran sostiene che petroliere abbiano preso fuoco dentro e intorno allo stretto di Hormuz. Il totale non è confermato in modo indipendente.",
-   "cambio": "Marina e Guardiani della Rivoluzione parlano di sei petroliere in fiamme, senza conferma indipendente trovata.",
+   "filo": "chip-usa-cina",
+   "nome": "Chip tra Stati Uniti, Cina e Taiwan",
+   "punto": "Da domani una legge americana vieta di vendere alla Cina i chip Nvidia Blackwell più avanzati. Entra in vigore senza la firma di Trump, che la considera dannosa.",
    "fonti": [
     {
      "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
      "orientamento": "Neutrale"
     },
     {
-     "nome": "NRB",
-     "url": "https://nrb.bg/en/iran-claims-six-tankers-ablaze-in-unconfirmed-gulf-strikes/",
-     "orientamento": null
-    }
-   ]
-  },
-  {
-   "filo": "spagna",
-   "nome": "Spagna, governo da formare",
-   "punto": "Il re ha proposto Alberto Núñez Feijóo premier. Il Congresso discute l'investitura il 12 e 13 gennaio 2027.",
-   "cambio": "I seggi promessi sono 186 su 350, sopra la maggioranza assoluta di 176.",
-   "fonti": [
-    {
-     "nome": "WTBX",
-     "url": "https://wtbx.com/2026/12/29/spanish-king-nominates-conservative-feijoo-for-premiership-bid-2/",
+     "nome": "WVLT",
+     "url": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
      "orientamento": "Neutrale",
-     "origine": "Reuters"
-    },
-    {
-     "nome": "Infobae",
-     "url": "https://www.infobae.com/espana/2026/12/29/cayetana-alvarez-de-toledo-convoca-la-investidura-de-feijoo-para-los-dias-12-y-13-de-enero/",
-     "orientamento": null
+     "origine": "Associated Press"
     }
-   ]
+   ],
+   "cambio": "Pechino minaccia contromisure e accusa Taiwan di tradire i propri interessi."
   },
   {
    "filo": "finlandia-russia",
-   "nome": "Finlandia, Polonia e Russia",
-   "punto": "Varsavia e Helsinki accusano Mosca di violazioni e pressioni sul confine orientale della NATO. Mosca nega o ridimensiona.",
+   "nome": "Russia, Finlandia e Polonia",
+   "punto": "Mosca ha ammesso che il missile caduto in Finlandia era suo. Nega invece il drone in Polonia, che per gli investigatori polacchi è russo.",
    "fonti": [
     {
      "nome": "Reuters",
@@ -997,9 +1136,102 @@
    ]
   },
   {
+   "filo": "bangladesh",
+   "nome": "Bangladesh",
+   "punto": "L'ex premier Sheikh Hasina ha tentato di rientrare dall'India ed è stata respinta. Negli scontri di lunedì sono morte almeno 17 persone.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Nagaland Post",
+     "url": "https://nagalandpost.com/bdesh-launches-nationwide-joint-operation-amid-unrest/",
+     "orientamento": null,
+     "origine": "PTI"
+    }
+   ],
+   "cambio": "Esercito e polizia hanno avviato un'operazione in tutto il Paese."
+  },
+  {
+   "filo": "tim-gigafactory",
+   "nome": "Italia e gigafactory europea",
+   "punto": "TIM e Poste hanno rinunciato, ma l'Italia è comunque in gara per ospitare un grande centro europeo di calcolo per l'intelligenza artificiale.",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/30/il-flop-di-palazzo-chigi-poste-tim-rinuncia-alla-gara-europea-per-la-gigafactory-dellia/8615679/",
+     "orientamento": null
+    }
+   ],
+   "cambio": "La società italiana Domyn ha presentato la candidatura, scrive Reuters."
+  },
+  {
+   "filo": "bollette-2027",
+   "nome": "Bollette",
+   "punto": "Chi rinnova oggi a prezzo fisso paga più di un anno fa. Per i 3 milioni di clienti vulnerabili in Maggior Tutela decide l'Arera ogni tre mesi.",
+   "fonti": [
+    {
+     "nome": "Arera",
+     "url": "https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-76-nel-i-trimestre-2027-per-i-clienti-vulnerabili",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/bolletta-luce-arera-76-nel-primo-trimestre-2027-per-i-vulnerabili-in-maggior-tutela-141_2026-12-30_TLB.html?lang=it",
+     "orientamento": null,
+     "origine": "Teleborsa"
+    }
+   ],
+   "cambio": "Per i vulnerabili la luce scende del 7,6 per cento da domani, ma la spesa dell'anno resta più alta."
+  },
+  {
+   "filo": "manovra",
+   "nome": "Manovra",
+   "punto": "È legge e vale da domani: niente bollo fino a 80 kW, Irpef più leggera tra 50.000 e 55.000 euro, forfettario fino a 100.000 euro.",
+   "fonti": [
+    {
+     "nome": "Corriere delle Alpi",
+     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
+     "orientamento": null,
+     "origine": "ANSA"
+    },
+    {
+     "nome": "Quirinale",
+     "url": "https://www.quirinale.it/ricerca/atti",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "cambio": "Mattarella l'ha promulgata ieri."
+  },
+  {
+   "filo": "spagna",
+   "nome": "Spagna",
+   "punto": "Il re ha proposto Alberto Núñez Feijóo come premier. Ha 186 seggi promessi su 350. Il Congresso vota a partire dal 13 gennaio.",
+   "fonti": [
+    {
+     "nome": "WTBX",
+     "url": "https://wtbx.com/2026/12/29/spanish-king-nominates-conservative-feijoo-for-premiership-bid-2/",
+     "orientamento": "Neutrale",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/29/cayetana-alvarez-de-toledo-convoca-la-investidura-de-feijoo-para-los-dias-12-y-13-de-enero/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
    "filo": "serbia",
-   "nome": "Serbia dopo il voto",
-   "punto": "La Serbia ha un nuovo presidente secondo i risultati preliminari. Resta da vedere che governo nascerà e con quali alleati.",
+   "nome": "Serbia",
+   "punto": "Saičić ha vinto le presidenziali con circa l'85 per cento, ma ha votato una persona su tre. Il governo Šoškić dovrebbe insediarsi entro metà gennaio.",
    "fonti": [
     {
      "nome": "Reuters",
