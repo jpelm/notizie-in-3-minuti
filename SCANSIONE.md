@@ -40,6 +40,22 @@ Documenti ufficiali, riviste scientifiche, agenzie internazionali, grandi testat
 
 Il 31 dicembre 2026 nessuno di noi aveva visto che l'ONU restava senza segretario generale il giorno dopo.
 
+### La frontiera: tecnologia, difesa, spazio, IA, biotech, capitale
+
+Regola di Jacopo, 31 dicembre 2026: **questa parte non può essere scarna.** Ogni edizione copre almeno cinque di queste sette aree: difesa, spazio, IA, biotech e medicina, venture capital, tecnologia e robotica, scienza. Sotto cinque il controllo si ferma. Per queste aree vale una finestra di **tre settimane**: conta la portata, non l'ora.
+
+| Area, e `tema` | Dove si guarda ogni mattina | Che cosa entra | Che cosa resta fuori |
+|---|---|---|---|
+| Difesa, `Difesa` | Breaking Defense, Defense News, DefenseScoop, Defense One, Janes, IISS, RUSI | Dottrina, comandi, bilanci, armi nuove, export | Il singolo contratto |
+| Spazio, `Spazio` | SpaceNews, Air and Space Forces Magazine, NASA, ESA, SpacePolicyOnline | Armi e regole in orbita, accesso allo spazio, costellazioni, Luna | Il lancio di routine, la foto |
+| IA di frontiera, `IA` | Blog e documenti dei laboratori, The Information, MIT Technology Review, Quanta, Axios, Semafor | Capacità nuove dimostrate, accesso, sicurezza, energia, calcolo | L'aggiornamento di un prodotto, la classifica |
+| Biotech e medtech, `Biotech` | STAT, Endpoints News, Nature Medicine, The Lancet, NEJM, FDA, EMA | Approvazioni che aprono una categoria, studi decisivi, sicurezza | La designazione, il primo paziente, il comunicato |
+| Venture capital, `Investimenti` | Crunchbase News, PitchBook, Sifted, Financial Times, The Information | Dove si sposta il capitale in deep tech, IA, robotica, difesa, biotech, spazio. Un round solo se cambia un settore | Il round della settimana, il software d'ufficio |
+| Robotica e tecnologia, `Tecnologia` | IEEE Spectrum, The Robot Report, EE Times, Ars Technica, Physics World | Chip, quantistica, fusione, materiali, robot al lavoro davvero | La dimostrazione in video |
+| Scoperte, `Scienza` | Nature, Science, PNAS, Quanta, Scientific American | Ciò che cambia un modello | La curiosità |
+
+**Un laboratorio o un'azienda che parla di sé è fonte primaria, non prova.** Si cerca chi ha verificato e si scrive che cosa manca. Vale per tutti, comprese le aziende che producono gli strumenti con cui lavoriamo: Claude è di Anthropic, quindi le notizie su Anthropic chiedono sempre una fonte esterna.
+
 ## 1. Il filtro del mattino
 
 L'edizione si legge alle 8, ma deve reggere fino a cena. Per ogni notizia: **"Se la leggo alle 20, è ancora giusta e mi serve?"** Se no, resta fuori o si racconta la sua parte stabile.
@@ -119,14 +135,14 @@ Risponde a tre domande: **che cosa si è mosso, perché secondo le fonti, che ef
 | Lettura | Che cosa contiene | Quante |
 |---|---|---|
 | **3 minuti** | Il quadro del mondo: da 3 a 4 tra politica estera, guerra e difesa, poi economia, e sempre almeno una di scienza o clima | 7 `storie` |
-| **Ho tempo** | Le 7 storie con l'analisi intera, più quelle della stessa levatura | Circa 12 in totale, mai oltre 14 |
+| **Ho tempo** | Le 7 storie con l'analisi intera, più quelle della stessa levatura | Da 16 a 19 in totale, mai oltre 20 |
 
 **Per entrare nei 3 minuti** una notizia supera due prove:
 
 1. **Impatto:** cambia qualcosa per molte persone, per l'Italia o l'Europa, oppure per un intero settore. Curiosa non basta.
 2. **Fonti:** almeno **3 indipendenti**, oppure 2 se una è la fonte primaria. Articoli con la stessa `origine` contano come uno. Se non ci arriva va in `altre`, per quanto sia bella.
 
-**Ogni notizia ha un `tema`**, uno solo, scelto per quello che conta di più al lettore: `Italia`, `Europa`, `Mondo`, `Conflitti`, `Difesa`, `Economia`, `Investimenti` (venture capital e private equity), `Tecnologia`, `Scienza`. L'app mette vicine le notizie dello stesso tema.
+**Ogni notizia ha un `tema`**, uno solo, scelto per quello che conta di più al lettore: `Italia`, `Europa`, `Mondo`, `Conflitti`, `Difesa`, `Economia`, `Investimenti` (venture capital e private equity), `Tecnologia`, `IA`, `Spazio`, `Biotech`, `Scienza`. L'app mette vicine le notizie dello stesso tema.
 
 ### L'apertura è il mondo
 
@@ -149,7 +165,7 @@ Regola di Jacopo: **si apre con politica estera, guerre, difesa e intelligence.*
 
 **Con l'intelligence la cautela è doppia.** Un servizio segreto che parla ha uno scopo. Si scrive sempre "secondo", si dice quale governo parla e che cosa non mostra, e lo stato è `Da verificare` se manca una conferma indipendente. Mai pubblicare posizioni di truppe o dettagli utili a colpire qualcuno.
 
-**"Ho tempo" si compone così:** 7 `storie`, 4 o 5 `altre` complete, 1 `approfondimento` (2 solo se servono). Niente brevi, niente quote per area o per tema. Se le notizie forti sono 9, l'edizione ne ha 9.
+**"Ho tempo" si compone così:** 7 `storie`, da 7 a 10 `altre` complete, da 2 a 3 `approfondimenti`. Niente brevi, niente quote per area o per tema. Se le notizie forti sono 9, l'edizione ne ha 9.
 
 ### La prova del lettore
 
@@ -206,7 +222,7 @@ Massimo 14. Le altre storie, se sono ferme da 7 giorni, escono. Un `filo` sta in
 - più di una notizia di Formula 1 già uscita ieri
 - appunti di lavoro nei testi
 - più di 2 grafiche con solo una cifra
-- meno di 8 o più di 14 notizie
+- meno di 8 o più di 20 notizie, o meno di cinque aree di frontiera su sette
 - una storia con un `filo` che somiglia a uno già uscito, senza il campo `distinta`: una frase che spiega perché è davvero un'altra storia. Il lettore non la vede
 
 Un blocco non si aggira cambiando nome al `filo` o una parola al titolo: si cambia notizia. Se alle 7:30 il controllo è ancora fermo, scrivi a Jacopo quali errori restano.
@@ -232,10 +248,10 @@ Se un tema non dà niente di nuovo, lo scrivi. Una storia vecchia non riempie il
 
 ### Prima si sceglie, poi si scrive
 
-1. **Entro le 23:00** manda a Jacopo **20 titoli**, uno per riga, in ordine di forza: titolo, perché conta in una frase, fonti trovate.
-2. Jacopo taglia e risponde. **Se non risponde entro mezzanotte**, tieni i 12 più forti secondo la prova del lettore e scrivilo nella conferma.
+1. **Entro le 23:00** manda a Jacopo **30 titoli**, almeno 12 di frontiera, uno per riga, in ordine di forza: titolo, perché conta in una frase, fonti trovate.
+2. Jacopo taglia e risponde. **Se non risponde entro mezzanotte**, tieni i 18 più forti secondo la prova del lettore e scrivilo nella conferma.
 3. Scrivi solo quelli scelti. Il tempo risparmiato va in fonti e scene.
-4. **Alle 6:00** controlla che cosa è successo nella notte: una notizia grande può sostituire la dodicesima, o cambiare una storia già scritta.
+4. **Alle 6:00** controlla che cosa è successo nella notte: una notizia grande può sostituire la più debole, o cambiare una storia già scritta.
 
 Esempio da seguire: l'edizione del 30 dicembre 2026 in `prova/edizioni/`, scesa da 19 a 12 notizie.
 

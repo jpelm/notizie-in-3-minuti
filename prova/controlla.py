@@ -8,7 +8,7 @@ OBBL = {'autore': ['elementi', 'idea'], 'idea': ['gesto', 'idea'], 'scena': ['el
         'nave': ['numero', 'luogo'], 'stop': ['numero'], 'giorni': ['numero', 'giorni'], 'curva': ['valori', 'unita'], 'confronto': ['voci', 'unita']}
 ORIENT = {None, 'Neutrale', 'Sinistra', 'Destra', 'Fonte primaria'}
 OGGETTI = set(re.findall(r'^ (\w+):\(c', (DIR.parent / 'grafiche.js').read_text('utf-8'), re.M))
-TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Difesa', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza')
+TEMI = ('Italia', 'Europa', 'Mondo', 'Conflitti', 'Difesa', 'Economia', 'Investimenti', 'Tecnologia', 'Scienza', 'IA', 'Spazio', 'Biotech')
 # account ufficiali di Formula 1 da cui si puo' citare un post (vedi SCANSIONE.md)
 X_UFFICIALI = {x.lower() for x in 'F1 fia ScuderiaFerrari redbullracing MercedesAMGF1 McLarenF1 AstonMartinF1 HaasF1Team LewisHamilton Charles_Leclerc Max33Verstappen LandoNorris GeorgeRussell63'.split()}
 MATTINA = ('oggi', 'deciso', 'notte', 'spiega', 'eccezione')
@@ -47,6 +47,11 @@ defensenews.com janes.com breakingdefense.com navalnews.com military.com tass.co
 understandingwar.org iiss.org csis.org cfr.org chathamhouse.org rand.org sipri.org crisisgroup.org securitycouncilreport.org ispionline.it carnegieendowment.org brookings.edu bruegel.org
 nature.com science.org cell.com thelancet.com nejm.org pnas.org arxiv.org eurekalert.org esa.int nasa.gov cern.ch eso.org noirlab.edu mpg.de mpia.de
 un.org wmo.int who.int imf.org worldbank.org oecd.org iea.org iaea.org nato.int europa.eu copernicus.eu ecb.europa.eu bis.org federalreserve.gov bancaditalia.it istat.it sec.gov
+airandspaceforces.com defensescoop.com defenseone.com militarytimes.com twz.com spacenews.com spacepolicyonline.com nasaspaceflight.com
+quantamagazine.org scientificamerican.com sciencenews.org newscientist.com technologyreview.com ieee.org physicsworld.com aps.org arstechnica.com wired.com theinformation.com semafor.com therobotreport.com eetimes.com
+statnews.com endpoints.news endpts.com biopharmadive.com medtechdive.com fiercebiotech.com
+crunchbase.com pitchbook.com sifted.eu techcrunch.com dealroom.co privateequityinternational.com
+openai.com anthropic.com deepmind.google claymath.org
 quirinale.it governo.it arera.it gazzettaufficiale.it'''.split())
 UFFICIALI = re.compile(r'(\.|^)(gov|mil|edu|int)$|\.gov\.[a-z]{2}$|(^|\.)gov\.uk$|(^|\.)gouv\.fr$|(^|\.)uni-[a-z]+\.de$')
 def primo(url):
@@ -58,6 +63,7 @@ def livello(e, err):
         for s in e.get(gruppo) or []:
             for f in s.get('fonti') or []:
                 if f.get('nome') in ('Reuters', 'Associated Press', 'AFP') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
+                if re.match(r'https://github\.com/(openai|google-deepmind|anthropics)/', f.get('url') or ''): continue   # archivio ufficiale di chi pubblica
                 if not primo(f.get('url')): err(f'{s.get("filo")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
 
 def tutto(s):
@@ -283,7 +289,7 @@ def controlla(p):
     if p.stem > '2026-12-26':
         nuovo = p.stem >= '2026-12-30'
         if nuovo and tot < 8: err(f'l\'edizione ha {tot} notizie: il minimo e\' 8')
-        elif nuovo and tot > 14: err(f'l\'edizione ha {tot} notizie: massimo 14, meglio 10-12. Taglia le piu\' deboli')
+        elif nuovo and tot > (20 if p.stem >= '2026-12-31' else 14): err(f'l\'edizione ha {tot} notizie: massimo 20, meglio 16-19. Taglia le piu\' deboli')
         elif not nuovo and tot < 15: err(f'"Ho tempo" ha {tot} notizie: il minimo e\' 15')
         elif tot > 40: err(f'"Ho tempo" ha {tot} notizie: il massimo e\' 40')
     if not 1 <= len(e.get('approfondimenti') or []) <= 3: err('servono da 1 a 3 approfondimenti')
@@ -343,6 +349,10 @@ def controlla(p):
         if 'Scienza' not in {s.get('tema') for s in st}: err('nessuna notizia di Scienza nel percorso principale: il lettore vuole un quadro del mondo, non solo guerre')
         if not T & {'Economia', 'Investimenti'}: err('nessuna notizia di economia')
         if not e.get('trama') or not 30 <= parole(e['trama']) <= 80: err('"trama": da 30 a 80 parole su che cosa lega i fatti del giorno. E\' una lettura, non un fatto: si presenta come tale')
+        FRONTIERA = {'difesa': {'Difesa'}, 'spazio': {'Spazio'}, 'intelligenza artificiale': {'IA'}, 'biotech e medicina': {'Biotech'}, 'capitale di rischio': {'Investimenti'}, 'tecnologia': {'Tecnologia'}, 'scienza': {'Scienza'}}
+        vuoti = [k for k, v in FRONTIERA.items() if not T & v]
+        if len(vuoti) > 2: err(f'frontiera scarna: mancano {", ".join(vuoti)}. Al massimo due aree vuote, vedi SCANSIONE.md')
+        elif vuoti: avv(f'frontiera: niente su {", ".join(vuoti)}. Dillo nella conferma')
         dif = sum(s.get('tema') in ('Conflitti', 'Difesa') for s in st)
         if dif > 4: err(f'{dif} storie su {len(st)} sono guerra e difesa: massimo 4')
     b = e.get('blindspot')
