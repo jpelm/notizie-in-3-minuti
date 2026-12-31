@@ -33,6 +33,8 @@ def per_te(o):
     v = o.get('per_te') or ''; v = ' '.join(v) if isinstance(v, list) else v
     return re.sub(r'^Per te (.)', lambda m: m[1].upper(), v)   # l'etichetta lo dice gia'
 
+def contesto(o): return 'Come ci si arriva: ' + ' '.join(o['forze']) + '\n' if o.get('forze') else ''
+
 def fonti(o):
     r = []
     for f in o['fonti'][:5]:
@@ -89,7 +91,7 @@ def crea(e):
 {corpo}</table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>
 '''
     T = [f'NOTIZIE IN 3 MINUTI\n{quando(d)}\n\n{oggetto}', *e['da_raccontare']]
-    for i, o in enumerate(st): T.append(f'{len(st) - i}. {o["titolo"].upper()}{" (da verificare)" if o.get("stato") == "Da verificare" else ""}\nCosa è cambiato: {o["cambiato"]}\n{" ".join(o["fatto"])}\nPerché conta: {o["conta"]}\nPer te: {per_te(o)}\nFonti: {", ".join(f["nome"] for f in o["fonti"])}\n{lk(o["filo"])}')
+    for i, o in enumerate(st): T.append(f'{len(st) - i}. {o["titolo"].upper()}{" (da verificare)" if o.get("stato") == "Da verificare" else ""}\nCosa è cambiato: {o["cambiato"]}\n{" ".join(o["fatto"])}\n{contesto(o)}Perché conta: {o["conta"]}\n{"Per te: " + per_te(o) + chr(10) if per_te(o) else ""}Fonti: {", ".join(f["nome"] for f in o["fonti"])}\n{lk(o["filo"])}')
     T.append(f'LE ALTRE {len(al)}\n' + '\n'.join(f'- {o["titolo"]}{" (da verificare)" if o.get("stato") == "Da verificare" else ""}. {o["conta"]}' for o in al)); T.append('PER CHI HA TEMPO\n' + '\n'.join(f'- {o["titolo"]}. {o["conta"]}' for o in ap))
     if f1: T.append('FORMULA 1\n' + '\n'.join(f'- {o["titolo"]}. {o["conta"]}' for o in f1))
     T.append(f'0. HAI FINITO.\nEdizione completa: {lk()}\nTelegram: {TELEGRAM}\n\nAnnulla l\'iscrizione: {DISISCRIZIONE}\n{MITTENTE}')
