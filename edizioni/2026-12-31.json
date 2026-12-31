@@ -8,7 +8,7 @@
   ]
  },
  "da_raccontare": [
-  "Da domani l'ONU ha una reggente: Stati Uniti e Russia, a quanto risulta, bloccano la candidata più votata.",
+  "Da domani l'ONU ha una reggente: Stati Uniti e Russia respingono la favorita e sostengono la stessa candidata, che Londra blocca.",
   "La Fed torna ad alzare i tassi e mette l'intelligenza artificiale tra le cause dell'inflazione.",
   "Un'intelligenza artificiale ha dimostrato una congettura aperta dagli anni Sessanta: il computer conferma i passaggi, i matematici devono ancora capirla."
  ],
@@ -17,29 +17,30 @@
   {
    "filo": "onu-segretario",
    "nome": "ONU",
-   "titolo": "L'ONU entra nel 2027 senza un segretario eletto",
+   "titolo": "ONU senza guida, veti incrociati sui due nomi",
    "stato": "Nuovo",
    "tema": "Mondo",
    "mattina": "oggi",
    "cambiato": "Oggi finisce il mandato di António Guterres. Da domani guida l'ONU una reggente, per due mesi.",
    "fatto": [
-    "Catherine Pollard, funzionaria della Guyana, resta in carica fino al 28 febbraio.",
-    "Undici votazioni in Consiglio di sicurezza non hanno prodotto un nome."
+    "Catherine Pollard, della Guyana, resta fino al 28 febbraio.",
+    "Undici votazioni in Consiglio di sicurezza, nessun nome."
    ],
    "forze": [
-    "Secondo le ricostruzioni, Stati Uniti e Russia bloccano la favorita, Rebeca Grynspan, e Londra la seconda, Lana Nusseibeh."
+    "Secondo la stampa, Washington e Mosca fermano Rebeca Grynspan e sostengono l'emiratina Lana Nusseibeh. Londra blocca lei, per il Sudan."
    ],
-   "conta": "Le potenze non concordano più nemmeno su chi debba mediare tra loro.",
-   "analisi": "Il segretario generale lo raccomanda il Consiglio e lo nomina l'Assemblea: basta un veto per fermare tutto. Il 16 dicembre Grynspan ha ottenuto dieci voti a favore e cinque contrari, due dei quali di membri permanenti. Il dato politico è chi li ha espressi: secondo il Council on Foreign Relations, Washington e Mosca, senza spiegarne la ragione. Il blocco arriva in un anno in cui il Consiglio ha approvato soltanto 35 risoluzioni. Una reggente a termine, esclusa per risoluzione dalla corsa, difficilmente potrà avviare riforme o esporsi in una mediazione. Il vuoto si apre proprio mentre scade la missione in Libano e si cerca un formato per l'Ucraina.",
+   "conta": "La frattura passa dentro l'Occidente.",
+   "analisi": "I due veti contro Grynspan hanno ragioni diverse. A Washington, scrive Politico, i repubblicani la giudicano troppo critica con Israele e morbida con la Cina, e il governo cerca qualcuno che scuota l'organizzazione, non una figura d'apparato. A Mosca, secondo la stampa internazionale, pesa il suo ruolo nell'accordo sul grano del 2022, insieme alle critiche per la sospensione decisa dalla Russia. Il risultato è una convergenza rara: secondo EUobserver, Stati Uniti, Russia e Francia sostengono Nusseibeh. Resta contro Londra, sotto pressione per le accuse agli Emirati di alimentare la guerra in Sudan, che la candidata respinge. La nostra lettura: una reggente per due mesi conviene a chi non ha fretta, e a Londra resistere da sola costerà di più a ogni votazione.",
    "numeri": [
     "11 votazioni informali da luglio, nessuna decisiva",
     "10 voti a favore e 5 contrari per Grynspan il 16 dicembre, 2 dei quali di membri permanenti",
+    "8 voti a favore per Nusseibeh",
     "35 risoluzioni approvate nel 2026",
     "46 giorni senza segretario generale nel 1961"
    ],
    "sappiamo": "Pollard è stata nominata dall'Assemblea il 23 dicembre e resta fino al 28 febbraio.",
-   "non_sappiamo": "Perché Washington e Mosca si oppongano a Grynspan, e se esista un nome accettabile per tutti e cinque.",
-   "verifica": "La nomina è un atto delle Nazioni Unite. I voti sono informali e filtrati: li ricostruiscono Security Council Report e il Council on Foreign Relations",
+   "non_sappiamo": "Se Londra manterrà il veto. Washington non commenta le proprie scelte: le ragioni dei due veti arrivano dalla stampa e da fonti anonime.",
+   "verifica": "La nomina è un atto delle Nazioni Unite. I voti sono informali e segreti: posizioni e ragioni sono ricostruite dalla stampa, non dichiarate da Washington e Mosca",
    "fonti": [
     {
      "nome": "ONU",
@@ -54,6 +55,26 @@
     {
      "nome": "Security Council Report",
      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php",
+     "orientamento": null
+    },
+    {
+     "nome": "Politico",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-administration-opposes-options-un-012627173.html",
+     "orientamento": null
+    },
+    {
+     "nome": "EUobserver",
+     "url": "https://euobserver.com/260502/why-trump-benefits-from-the-un-deadlock-even-if-his-candidate-loses/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Jewish Chronicle",
+     "url": "https://www.thejc.com/news/world/jewish-frontrunner-un-secretary-general-veto-security-council-kisi3zm0",
+     "orientamento": null
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/policy/international/6276116-un-secretary-general-deadlock/",
      "orientamento": null
     }
    ],
@@ -269,7 +290,7 @@
     "A gennaio cambia anche il Consiglio: entrano Austria, Kirghizistan, Portogallo, Trinidad e Tobago e Zimbabwe. I voti a favore possono spostarsi, i veti no. Pollard è la prima donna a guidare l'organizzazione."
    ],
    "guardare": {
-    "testo": "La scadenza della reggenza.",
+    "testo": "Se Londra resta sola contro Nusseibeh.",
     "data": "2027-02-28"
    }
   },
@@ -3204,8 +3225,8 @@
    "id": "onu-guida",
    "nome": "Chi guiderà l'ONU",
    "domanda": "Le grandi potenze vogliono ancora un mediatore?",
-   "punto": "Catherine Pollard guida l'organizzazione per due mesi. Nessun candidato supera i veti incrociati, e la risoluzione la esclude dalla scelta definitiva.",
-   "decide": "Un nome che Washington e Mosca accettino entrambe, oppure un secondo rinvio a fine febbraio.",
+   "punto": "Catherine Pollard guida l'organizzazione per due mesi. Secondo la stampa, Stati Uniti e Russia fermano Rebeca Grynspan e sostengono, con la Francia, l'emiratina Lana Nusseibeh. Londra si oppone per il Sudan.",
+   "decide": "Il voto di Londra su Nusseibeh, oppure un terzo nome accettato da tutti e cinque.",
    "mosso": "2026-12-31",
    "cambio": "Finisce oggi il mandato di António Guterres.",
    "tappe": [
@@ -3234,6 +3255,16 @@
     {
      "nome": "Council on Foreign Relations",
      "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock",
+     "orientamento": null
+    },
+    {
+     "nome": "EUobserver",
+     "url": "https://euobserver.com/260502/why-trump-benefits-from-the-un-deadlock-even-if-his-candidate-loses/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/policy/international/6276116-un-secretary-general-deadlock/",
      "orientamento": null
     }
    ]
