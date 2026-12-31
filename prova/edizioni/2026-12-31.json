@@ -3195,106 +3195,83 @@
    }
   }
  ],
- "seguiti": [
+ "blindspot": {
+  "filo": "turchia-s400",
+  "testo": "Sugli S-400 parla quasi solo Ankara. Nessuna fonte consultata indica dove siano i sistemi, e l'Indonesia nega di averli voluti."
+ },
+ "dossier": [
   {
-   "filo": "cuba",
-   "nome": "Cuba e Stati Uniti",
-   "punto": "Dopo il raid statunitense del 28 dicembre all'Avana le relazioni sono interrotte. Il divieto di volo americano sulla parte orientale dell'isola scade domani sera. Le compagnie europee restano ferme fino al 4 gennaio.",
-   "fonti": [
+   "id": "onu-guida",
+   "nome": "Chi guiderà l'ONU",
+   "domanda": "Le grandi potenze vogliono ancora un mediatore?",
+   "punto": "Catherine Pollard guida l'organizzazione per due mesi. Nessun candidato supera i veti incrociati, e la risoluzione la esclude dalla scelta definitiva.",
+   "decide": "Un nome che Washington e Mosca accettino entrambe, oppure un secondo rinvio a fine febbraio.",
+   "mosso": "2026-12-31",
+   "cambio": "Finisce oggi il mandato di António Guterres.",
+   "tappe": [
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/",
-     "orientamento": "Neutrale"
+     "data": "2026-12-16",
+     "testo": "Undicesima votazione informale, di nuovo senza esito"
     },
     {
-     "nome": "USA Today",
-     "url": "https://www.usatoday.com/story/news/world/2026/12/30/cuba-us-strikes-trump-updates--live/93416125007/",
-     "orientamento": "Neutrale"
+     "data": "2026-12-23",
+     "testo": "L'Assemblea nomina Catherine Pollard reggente"
+    },
+    {
+     "data": "2026-12-31",
+     "testo": "Scade il mandato di Guterres"
     }
    ],
-   "cambio": "Putin ha riferito a Trump le idee del presidente cubano per evitare un'escalation, dice il Cremlino."
-  },
-  {
-   "filo": "sudan",
-   "nome": "Sudan ed Etiopia",
-   "punto": "I ribelli sudanesi attaccano il Gedaref, al confine. Il Sudan, e ora anche Londra, dicono che partono dall'Etiopia, che nega. Il rischio è che una guerra civile diventi un conflitto tra Stati.",
+   "fili": [
+    "onu-segretario"
+   ],
    "fonti": [
     {
-     "nome": "GOV.UK",
-     "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+     "nome": "ONU",
+     "url": "https://news.un.org/en/story/2026/12/1169065",
      "orientamento": "Fonte primaria"
     },
     {
-     "nome": "Addis Standard",
-     "url": "https://addisstandard.com/deeply-concerned-uk-says-rsf-offensive-into-sudans-gedaref-launched-from-ethiopian-territory/",
+     "nome": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock",
      "orientamento": null
-    }
-   ],
-   "cambio": "Anche Londra accusa i ribelli di attaccare dal territorio etiope. Addis Abeba respinge l'accusa."
-  },
-  {
-   "filo": "iran-nucleare",
-   "nome": "Iran, Israele e Hormuz",
-   "punto": "Teheran rifiuta colloqui finché restano sanzioni e blocco navale. Intorno a Hormuz continuano gli attacchi alle navi, spesso senza rivendicazione.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/iranian-scientist-was-assassinated-by-israel-tasnim-news-agency-reports-2026-12-30/",
-     "orientamento": "Neutrale",
-     "origine": "Tasnim"
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
-     "orientamento": "Neutrale"
-    }
-   ],
-   "cambio": "L'agenzia iraniana Tasnim accusa Israele di avere ucciso uno scienziato il 20 dicembre. Nessuna prova mostrata, nessuna conferma israeliana."
-  },
-  {
-   "filo": "yemen-arabia",
-   "nome": "Yemen e Mar Rosso",
-   "punto": "La guerra tra Houthi e Arabia Saudita è ripresa a luglio e tocca porti e rotte del Mar Rosso. I bilanci sono dichiarati dalle parti e difficili da verificare.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
-     "orientamento": "Neutrale"
-    }
-   ],
-   "cambio": "Mercoledì 12 morti in un veicolo ad Al Dalea secondo il ministero della Salute Houthi, senza conferma saudita."
-  },
-  {
-   "filo": "gaza",
-   "nome": "Gaza",
-   "punto": "I morti registrati dal 7 ottobre 2023 sono oltre 75.000, secondo il ministero della Salute di Gaza. Il conteggio non distingue tra civili e combattenti.",
-   "fonti": [
-    {
-     "nome": "El País",
-     "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
-     "orientamento": null,
-     "origine": "EFE"
     }
    ]
   },
   {
-   "filo": "chip-usa-cina",
-   "nome": "Chip tra Stati Uniti, Cina e Taiwan",
-   "punto": "Da domani una legge americana vieta di vendere alla Cina i chip Nvidia Blackwell più avanzati. Entra in vigore senza la firma di Trump, che la considera dannosa.",
+   "id": "russia-nato",
+   "nome": "Russia, Ucraina e NATO",
+   "domanda": "La guerra si chiude con un accordo o si allarga ai confini europei?",
+   "punto": "Le tregue brevi reggono gli scambi di prigionieri, non una trattativa su territorio e garanzie. Intanto Mosca ammette che un suo missile è caduto in Finlandia e nega il drone in Polonia.",
+   "decide": "L'agenda dei colloqui di gennaio ad Abu Dhabi, e la risposta della NATO al prossimo sconfinamento.",
+   "mosso": "2026-12-31",
+   "cambio": "È in vigore la seconda tregua di 48 ore.",
+   "tappe": [
+    {
+     "data": "2026-12-23",
+     "testo": "Comincia la prima delle tre tregue"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "Resa pubblica l'ammissione russa sul missile in Finlandia"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Scambio di 350 prigionieri per parte"
+    }
+   ],
+   "fili": [
+    "ucraina-missili",
+    "finlandia-russia",
+    "kyiv",
+    "decreto-ucraina"
+   ],
    "fonti": [
     {
      "nome": "Reuters",
-     "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+     "url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/",
      "orientamento": "Neutrale"
-    }
-   ],
-   "cambio": "Pechino minaccia contromisure e accusa Taiwan di tradire i propri interessi."
-  },
-  {
-   "filo": "finlandia-russia",
-   "nome": "Russia, Finlandia e Polonia",
-   "punto": "Mosca ha ammesso che il missile caduto in Finlandia era suo. Nega invece il drone in Polonia, che per gli investigatori polacchi è russo.",
-   "fonti": [
+    },
     {
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
@@ -3309,33 +3286,251 @@
    ]
   },
   {
-   "filo": "bangladesh",
-   "nome": "Bangladesh",
-   "punto": "L'ex premier Sheikh Hasina ha tentato di rientrare dall'India ed è stata respinta. Negli scontri di lunedì sono morte almeno 17 persone.",
-   "fonti": [
+   "id": "medio-oriente",
+   "nome": "Gaza, Libano e Yemen",
+   "domanda": "Chi garantisce i confini quando se ne vanno gli osservatori?",
+   "punto": "Il Libano perde i caschi blu con truppe israeliane ancora sul suo territorio. A Gaza i morti registrati superano i 75.000, secondo il ministero della Salute locale. In Yemen Houthi e Arabia Saudita si combattono di nuovo.",
+   "decide": "Una forza che sostituisca l'ONU in Libano, e un canale tra Riad e gli Houthi.",
+   "mosso": "2026-12-31",
+   "cambio": "Scade oggi il mandato dei caschi blu in Libano.",
+   "tappe": [
     {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/",
-     "orientamento": "Neutrale"
+     "data": "2026-12-18",
+     "testo": "L'ONU definisce il ritiro dal Libano: Cina e Russia si astengono"
+    },
+    {
+     "data": "2026-12-28",
+     "testo": "A Gaza superati i 75.000 morti registrati"
+    },
+    {
+     "data": "2026-12-31",
+     "testo": "Finisce il mandato in Libano"
     }
    ],
-   "cambio": "Esercito e polizia hanno avviato un'operazione in tutto il Paese."
-  },
-  {
-   "filo": "serbia",
-   "nome": "Serbia",
-   "punto": "Saičić ha vinto le presidenziali con circa l'85 per cento, ma ha votato una persona su tre. Il governo Šoškić dovrebbe insediarsi entro metà gennaio.",
+   "fili": [
+    "libano",
+    "gaza",
+    "yemen-arabia"
+   ],
    "fonti": [
     {
+     "nome": "ONU",
+     "url": "https://news.un.org/en/story/2026/12/1169034",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
+     "orientamento": null,
+     "origine": "EFE"
+    },
+    {
      "nome": "Reuters",
-     "url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/",
+     "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
      "orientamento": "Neutrale"
     }
    ]
+  },
+  {
+   "id": "iran-hormuz",
+   "nome": "Iran e stretto di Hormuz",
+   "domanda": "Si torna a trattare o a combattere?",
+   "punto": "Washington ha proposto colloqui diretti e aspetta risposta. Teheran chiede prima prove di serietà. Trump sostiene di controllare lo stretto, ma gli attacchi alle navi continuano.",
+   "decide": "La risposta di Teheran al messaggio americano, e la decisione di Trump su nuove operazioni militari.",
+   "mosso": "2026-12-30",
+   "cambio": "Stati Uniti e Israele discutono le prossime mosse mentre altre navi vengono colpite.",
+   "tappe": [
+    {
+     "data": "2026-12-10",
+     "testo": "Arriva a Teheran la proposta americana di colloqui diretti, secondo CBS News"
+    },
+    {
+     "data": "2026-12-28",
+     "testo": "Trump dichiara il controllo totale dello stretto"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "I Pasdaran parlano di tre petroliere finite su mine"
+    }
+   ],
+   "fili": [
+    "iran-nucleare"
+   ],
+   "fonti": [
+    {
+     "nome": "CNBC",
+     "url": "https://cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Quartz",
+     "url": "https://qz.com/things-to-know-about-the-strait-of-hormuz",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "orientamento": "Neutrale"
+    }
+   ]
+  },
+  {
+   "id": "usa-cina",
+   "nome": "Stati Uniti, Cina e Taiwan",
+   "domanda": "Chi avrà il vantaggio tecnologico quando si deciderà di Taiwan?",
+   "punto": "Da domani una legge americana vieta alla Cina i chip più avanzati di Nvidia, senza la firma di Trump. Pechino minaccia contromisure. Il Pentagono vede crescere le opzioni militari cinesi, ma non al ritmo temuto sul nucleare.",
+   "decide": "Le contromisure cinesi, a partire dalle materie prime, e la posizione di Trump su Taiwan.",
+   "mosso": "2026-12-30",
+   "cambio": "Pechino accusa Taiwan di tradire i propri interessi sostenendo la legge.",
+   "tappe": [
+    {
+     "data": "2026-12-28",
+     "testo": "La legge sui chip passa senza la firma di Trump"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Esce il rapporto annuale del Pentagono sulla Cina"
+    },
+    {
+     "data": "2027-01-01",
+     "testo": "Entra in vigore il divieto sui chip"
+    }
+   ],
+   "fili": [
+    "chip-usa-cina",
+    "cina-pentagono"
+   ],
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "PBS",
+     "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+     "orientamento": null,
+     "origine": "Associated Press"
+    }
+   ]
+  },
+  {
+   "id": "cuba-forza",
+   "nome": "Cuba e la forza americana",
+   "domanda": "Fin dove arriva la nuova dottrina americana nei Caraibi?",
+   "punto": "Dopo il raid del 28 dicembre i rapporti sono interrotti. Trump parla di ottimi colloqui, L'Avana nega trattative formali. L'ONU considera l'attacco contrario al diritto internazionale.",
+   "decide": "Un secondo attacco oppure un negoziato riconosciuto da entrambi. Conta anche il Congresso, che chiede voce.",
+   "mosso": "2026-12-30",
+   "cambio": "Trump avverte che la pazienza con Cuba non è illimitata.",
+   "tappe": [
+    {
+     "data": "2026-12-28",
+     "testo": "Gli Stati Uniti colpiscono installazioni militari vicino all'Avana"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "Guterres condanna il raid in Consiglio di sicurezza"
+    }
+   ],
+   "fili": [
+    "cuba"
+   ],
+   "fonti": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "orientamento": null
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "orientamento": "Sinistra"
+    }
+   ]
+  },
+  {
+   "id": "sudan-etiopia",
+   "nome": "Sudan ed Etiopia",
+   "domanda": "Una guerra civile sta diventando una guerra tra Stati?",
+   "punto": "I ribelli sudanesi attaccano il Gedaref. Il Sudan, e ora anche Londra, dicono che partono dall'Etiopia, che nega.",
+   "decide": "Prove indipendenti sul passaggio dal territorio etiope, e una risposta militare di Khartoum oltre confine.",
+   "mosso": "2026-12-30",
+   "cambio": "Londra accusa i ribelli di attaccare dal territorio etiope.",
+   "tappe": [
+    {
+     "data": "2026-12-28",
+     "testo": "Khartoum dichiara l'Etiopia Stato aggressore"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "Riunione a porte chiuse all'ONU"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Dichiarazione del governo britannico"
+    }
+   ],
+   "fili": [
+    "sudan"
+   ],
+   "fonti": [
+    {
+     "nome": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Addis Standard",
+     "url": "https://addisstandard.com/deeply-concerned-uk-says-rsf-offensive-into-sudans-gedaref-launched-from-ethiopian-territory/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "id": "conto-ia",
+   "nome": "Il conto dell'IA",
+   "domanda": "Chi pagherà se i rendimenti non arrivano?",
+   "punto": "Il debito in bilancio dei sette maggiori gruppi dell'IA dovrebbe superare gli 800 miliardi di dollari a fine anno, secondo la Federal Reserve. Crescono i prestiti tra fornitori e clienti.",
+   "decide": "I primi bilanci del 2027, e la prima grande ristrutturazione di un prestito garantito da chip.",
+   "mosso": "2026-12-30",
+   "cambio": "Un prestito da 15,7 miliardi a Oracle verrebbe da un suo fornitore, Broadcom.",
+   "tappe": [
+    {
+     "data": "2026-11-16",
+     "testo": "La Fed segnala i rischi del debito e dei finanziamenti circolari"
+    },
+    {
+     "data": "2026-12-15",
+     "testo": "Oracle rivela il prestito di un fornitore senza nominarlo"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "I verbali della Fed citano gli investimenti in IA tra le spinte sui prezzi"
+    }
+   ],
+   "fili": [
+    "ia-credito",
+    "fed-verbali"
+   ],
+   "fonti": [
+    {
+     "nome": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/speech/files/barr20261116a.pdf",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "orientamento": null,
+     "origine": "The Information"
+    },
+    {
+     "nome": "Quartz",
+     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+     "orientamento": null,
+     "origine": "Oracle"
+    }
+   ]
   }
- ],
- "blindspot": {
-  "filo": "turchia-s400",
-  "testo": "Sugli S-400 parla quasi solo Ankara. Nessuna fonte consultata indica dove siano i sistemi, e l'Indonesia nega di averli voluti."
- }
+ ]
 }

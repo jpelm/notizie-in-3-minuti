@@ -93,7 +93,7 @@ Chi guida gruppi internazionali, consiglia governi, scrive analisi. Vedi la sezi
 | `storie` | 7 storie (ammesse da 5 a 7), dalla più importante. Solo impatto alto e almeno 3 fonti indipendenti, o 2 se una è primaria |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
 | `altre` | **Obbligatorio.** da 7 a 10 altre notizie complete, in ordine di importanza: stessi campi delle storie, compreso `stato`, con `forze`, senza `guardare` e `dettagli`. `grafica` è facoltativa |
-| `seguiti` | Le storie già aperte senza novità decisive: `filo`, `nome`, `punto`, `cambio` facoltativo, `fonti`. Regole in `SCANSIONE.md` |
+| `dossier` | Da 4 a 8 grandi questioni aperte: `id`, `nome`, `domanda`, `punto`, `decide`, `mosso`, `cambio`, `tappe`, `fili`, `fonti`. Regole in `SCANSIONE.md` |
 | `approfondimenti` | **Obbligatorio.** Da 1 a 3, da fonte primaria: scienza, tecnologia o capitali, mercati. Come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
 | `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
 

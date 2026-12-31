@@ -27,7 +27,7 @@ Un episodio non è piccolo perché le persone contino poco. È che da solo non f
 
 ### Fonti: solo primo livello
 
-Documenti ufficiali, riviste scientifiche, agenzie internazionali, grandi testate, centri studi riconosciuti. L'elenco è `PRIMO` in `prova/controlla.py`, e **il controllo si ferma** se un link porta altrove, anche nei `seguiti`. Conta il sito, non il nome: una copia di Reuters su un portale minore non passa. Se una fonte autorevole manca dall'elenco, chiedila a Jacopo. Per uno studio serve la rivista, non chi lo riassume.
+Documenti ufficiali, riviste scientifiche, agenzie internazionali, grandi testate, centri studi riconosciuti. L'elenco è `PRIMO` in `prova/controlla.py`, e **il controllo si ferma** se un link porta altrove, anche nei `dossier`. Conta il sito, non il nome: una copia di Reuters su un portale minore non passa. Se una fonte autorevole manca dall'elenco, chiedila a Jacopo. Per uno studio serve la rivista, non chi lo riassume.
 
 ### Ogni mattina cerca anche
 
@@ -174,43 +174,36 @@ Regola di Jacopo: **si apre con politica estera, guerre, difesa e intelligence.*
 - **Titoli precisi, mai a effetto.** "Ankara rimuove gli S-400 e riapre la partita degli F-35", non "si libera dei missili".
 - **Lingua colta e limpida.** Niente gergo, ma nemmeno spiegazioni scolastiche. Il nome dell'istituzione, della legge, della clausola si scrive.
 - **Di rilievo e fresca, tutte e due.** Per scienza e clima vale una finestra di due settimane.
-- **Una storia già uscita** sta in `seguiti`, salvo un fatto eclatante: vedi sotto.
+- **Una storia già uscita** non torna, salvo un fatto eclatante: vedi sotto.
 - **Guarda dentro le notizie:** se il fatto più forte è una riga di un'altra notizia, diventa una notizia sua.
 - **Controllo finale:** Financial Times, Economist, Foreign Affairs, Le Monde. Se una grande questione è lì e da noi manca, spiega perché.
 
-### Le storie già aperte: `seguiti`
+### I grandi dossier: `dossier`
 
-L'edizione è per le notizie nuove. L'evoluzione delle altre sta in fondo, in "Le storie che seguiamo", per chi la vuole: punto di oggi e titoli dei giorni passati, che l'app aggiunge da sola.
+Regola di Jacopo, 31 dicembre 2026: **non si perde tempo a seguire filoni sotto il nostro livello.** Il campo `seguiti` non esiste più. Al suo posto ci sono da 4 a 8 questioni aperte, con la stessa domanda dell'edizione: tra un anno conterà ancora?
 
-**Regola: una storia aperta NON va in edizione.** Altrimenti sembrano le notizie di ieri. Ha la sua sezione, e lì si aggiorna.
-
-**Rientra solo per un fatto eclatante**, di quelli che il lettore ricorderà tra un mese:
-
-- una guerra comincia, finisce o si allarga a un altro Paese
-- una tregua o un accordo viene firmato o crolla
-- un capo di Stato o di governo cade, muore o viene arrestato
-- un attacco di scala mai vista, o l'uso di un'arma nuova
-- una legge o una sentenza definitiva cambia le regole per tutti
-
-**Non sono eclatanti:** un altro raid, un bilancio che sale, una dichiarazione, una riunione senza decisioni, un rinvio, un'indiscrezione, una data che si avvicina. Vanno in `cambio`, dentro la sezione.
-
-**In caso di dubbio resta nella sezione.** Al massimo 2 rientri per edizione. Molti giorni saranno zero, ed è normale.
-
-**L'apertura sul mondo si fa con fatti nuovi**, non con la puntata di oggi delle solite guerre: una decisione, un'operazione, un'alleanza, un caso di spionaggio, una crisi che nasce.
+**Si aggiorna solo quando qualcosa si muove.** Nei giorni fermi il dossier si copia dall'edizione di ieri senza toccarlo, togliendo `cambio`. Il tempo risparmiato va alla frontiera.
 
 | Campo | Contenuto |
 |---|---|
-| `filo` | Lo stesso delle edizioni passate, mai cambiarlo |
-| `nome` | Come lo chiamerebbe il lettore: "Iran e stretto di Hormuz" |
-| `punto` | A che punto è oggi, massimo 45 parole, comprensibile anche a chi arriva adesso |
-| `cambio` | Facoltativo: che cosa si è mosso nelle ultime 24 ore, una frase, massimo 25 parole. L'app mette in cima chi ce l'ha |
-| `fonti` | Almeno una, aggiornata |
+| `id`, `nome` | Stabili nel tempo. Il nome ha al massimo 6 parole |
+| `domanda` | La questione ancora aperta, con il punto interrogativo. Se non riesci a scriverla, non è un dossier |
+| `punto` | A che punto siamo, massimo 45 parole |
+| `decide` | Che cosa la deciderebbe: un fatto osservabile, non "gli sviluppi" |
+| `mosso` | Data dell'ultimo cambiamento vero. Non la data di oggi per abitudine |
+| `cambio` | Solo se si è mosso oggi o ieri: una frase |
+| `tappe` | Da 1 a 8 passaggi che contano davvero, con data. Non i titoli dei giorni passati |
+| `fili` | I `filo` delle notizie collegate: l'app mostra da sola quelle di oggi |
+| `fonti` | Solo primo livello, come il resto |
 
-**Se una storia uscita negli ultimi 7 giorni rientra in edizione, scrivi il campo `rientra`:** una frase con il fatto eclatante. Il lettore non lo vede. Senza, il controllo si ferma.
+- **Entra** una questione che riguarda equilibri di potere, energia, tecnologia, economia, clima o istituzioni. Mai solo guerre.
+- **Esce** se è ferma da 30 giorni o se la domanda ha avuto risposta. Oltre gli 8, per una che entra ne esce una.
+- **La scelta dei dossier è di Jacopo.** Tu proponi entrate e uscite nella conferma.
+- **Non fanno muovere un dossier:** un altro raid, un bilancio che sale, una dichiarazione, un rinvio.
 
-**Ogni focolaio aperto ci sta sempre**, se oggi non è in edizione: Ucraina e Russia, Israele, Gaza e Libano, Iran e Golfo, Yemen e Mar Rosso, Cina, Taiwan e Giappone, Sudan, Cuba e Caraibi. A Jacopo questa sezione interessa: va curata come l'edizione, con il `punto` riscritto ogni giorno e non copiato.
+**Una storia già uscita non torna in edizione.** Rientra solo per un fatto eclatante, al massimo 2 volte per edizione, con il campo `rientra`: una guerra comincia, finisce o si allarga; un accordo viene firmato o crolla; un leader cade; si usa un'arma nuova; una decisione definitiva cambia le regole per tutti.
 
-Massimo 14. Le altre storie, se sono ferme da 7 giorni, escono. Un `filo` sta in edizione o nei `seguiti`, mai in tutti e due.
+**L'apertura sul mondo si fa con fatti nuovi**, non con la puntata di oggi delle solite guerre.
 
 ### Che cosa blocca la consegna
 

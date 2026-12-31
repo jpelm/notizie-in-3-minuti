@@ -59,12 +59,12 @@ def primo(url):
     return bool(UFFICIALI.search(h)) or any('.'.join(h.split('.')[i:]) in PRIMO for i in range(h.count('.')))
 
 def livello(e, err):
-    for gruppo in ('storie', 'altre', 'approfondimenti', 'seguiti'):
+    for gruppo in ('storie', 'altre', 'approfondimenti', 'dossier'):
         for s in e.get(gruppo) or []:
             for f in s.get('fonti') or []:
                 if f.get('nome') in ('Reuters', 'Associated Press', 'AFP') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
                 if re.match(r'https://github\.com/(openai|google-deepmind|anthropics)/', f.get('url') or ''): continue   # archivio ufficiale di chi pubblica
-                if not primo(f.get('url')): err(f'{s.get("filo")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
+                if not primo(f.get('url')): err(f'{s.get("filo") or s.get("id")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
 
 def tutto(s):
     return ' '.join(str(s.get(k) or '') if not isinstance(s.get(k), list) else ' '.join(map(str, s[k])) for k in ('titolo', 'fatto', 'forze', 'cambiato', 'conta', 'analisi', 'numeri', 'dettagli', 'sappiamo', 'non_sappiamo', 'limiti'))
@@ -333,7 +333,9 @@ def controlla(p):
         if st and not any(s.get('mattina') == 'oggi' for s in st): avv('nessuna storia dice che cosa succede oggi: controlla l\'agenda')
     seg = e.get('seguiti') or []
     if len(seg) > 14: err(f'"seguiti" ha {len(seg)} storie: massimo 14')
-    if p.stem > '2026-12-30' and len(seg) < 5: avv(f'"seguiti" ha {len(seg)} storie: ogni focolaio aperto che non e\' in edizione deve starci')
+    if p.stem > '2026-12-30':
+        if seg: err('"seguiti" non si usa piu\': le questioni aperte stanno in "dossier", al massimo 8. Vedi SCANSIONE.md')
+        dossier(p, e, err, avv)
     for s in seg:
         q = f'seguiti ({s.get("filo")}): '
         if not re.fullmatch(r'[a-z0-9-]{2,40}', s.get('filo') or ''): err(q + '"filo" non valido')
@@ -360,6 +362,30 @@ def controlla(p):
 
 APPUNTI = re.compile(r"fonti secondarie|va(?:nno)? attribuit|va(?:nno)? tenut[aei] separat|va(?:nno)? scritt[oaei]|va(?:nno)? lett[oaei] con i fusi|finch[eé] non arriva una (?:conferma|fonte)|cronache aperte|fonti aperte|non va cercat|qui non (?:sono|e') usat|da confermare con|vedi SCANSIONE|limite tecnico|da ricontrollare", re.I)
 
+def dossier(p, e, err, avv):
+    """Poche questioni aperte, non una lista di notizie vecchie."""
+    L = e.get('dossier') or []
+    if not 4 <= len(L) <= 8: err(f'"dossier": da 4 a 8 questioni, ora {len(L)}. Per farne entrare una nuova ne esce un\'altra')
+    ids = [d.get('id') for d in L]
+    if len(ids) != len(set(ids)): err('dossier: "id" ripetuto')
+    oggi = dt.date.fromisoformat(p.stem)
+    for d in L:
+        q = f'dossier ({d.get("id")}): '
+        for k, m in (('nome', 6), ('domanda', 16), ('punto', 45), ('decide', 30)):
+            if not isinstance(d.get(k), str) or not d[k].strip(): err(q + f'manca "{k}"')
+            elif parole(d[k]) > m: err(q + f'"{k}" di {parole(d[k])} parole: massimo {m}')
+        if not str(d.get('domanda') or '').endswith('?'): err(q + '"domanda" e\' una domanda aperta. Se non riesci a scriverla, non e\' un dossier')
+        if not frasi(d.get('fili')): err(q + 'servono i "fili" delle notizie collegate')
+        if not data_ok(d.get('mosso')) or dt.date.fromisoformat(d['mosso']) > oggi: err(q + '"mosso" e\' la data dell\'ultimo cambiamento vero'); continue
+        fermo = (oggi - dt.date.fromisoformat(d['mosso'])).days
+        if fermo > 30: err(q + f'fermo da {fermo} giorni: esce')
+        if d.get('cambio') and fermo > 1: err(q + '"cambio" vale solo se si e\' mosso oggi o ieri: toglilo')
+        if parole(d.get('cambio') or '') > 22: err(q + '"cambio": massimo 22 parole')
+        t = d.get('tappe') or []
+        if not 1 <= len(t) <= 8 or not all(data_ok(x.get('data')) and x.get('testo') for x in t): err(q + '"tappe": da 1 a 8, ognuna con "data" e "testo"')
+        if not d.get('fonti'): err(q + 'serve almeno una fonte')
+    if L and not any(re.search(r'\b(ia|clima|debito|energia|scienza|onu)\b', (d.get('nome') or '').lower().replace("'", ' ')) for d in L): avv('dossier: sono tutte guerre. Servono anche economia, tecnologia, clima o istituzioni')
+
 def scelta(p, e, err, avv):
     """Gli errori del 30 dicembre 2026, resi impossibili: storie di ieri, Formula 1 uguale, appunti nei testi."""
     fuori = [s.get('filo') for s in (e.get('storie') or [])[:3] if s.get('tema') not in ('Conflitti', 'Mondo', 'Difesa')]
@@ -371,13 +397,13 @@ def scelta(p, e, err, avv):
     prima = {s['filo'] for d in vecchie for s in prende(d, 'storie', 'altre', 'approfondimenti', 'formula1')}
     oggi = prende(e, 'storie', 'altre', 'approfondimenti')
     torna = [s for s in oggi if s.get('filo') in prima]
-    if len(torna) > 2: err(f'{len(torna)} notizie sono storie gia\' uscite negli ultimi giorni ({", ".join(s["filo"] for s in torna)}): massimo 2, e solo per fatti eclatanti. Le altre stanno in "seguiti"')
+    if len(torna) > 2: err(f'{len(torna)} notizie sono storie gia\' uscite negli ultimi giorni ({", ".join(s["filo"] for s in torna)}): massimo 2, e solo per fatti eclatanti. Le altre aggiornano un dossier, se ne fanno parte')
     for s in oggi + prende(e, 'formula1'):
         f = s.get('filo') or ''
-        if f in prima and parole(s.get('rientra') or '') < 5: err(f'{f}: e\' una storia gia\' uscita. Va in "seguiti". Rientra solo per un fatto eclatante, da scrivere in "rientra"')
+        if f in prima and parole(s.get('rientra') or '') < 5: err(f'{f}: e\' una storia gia\' uscita. Aggiorna il suo dossier, se c\'e\'. Rientra solo per un fatto eclatante, da scrivere in "rientra"')
         if f in ieri and s.get('titolo') == ieri[f].get('titolo'): err(f'{f}: stesso titolo di ieri, quindi non c\'e\' una notizia nuova')
         simili = sorted(x for x in prima if x != f and x.split('-')[0] == f.split('-')[0])
-        if f not in prima and simili and parole(s.get('distinta') or '') < 6: err(f'{f}: somiglia a {", ".join(simili)}. Se e\' la stessa storia usa lo stesso "filo" e mettila in "seguiti". Se e\' davvero un\'altra, spiega perche\' in "distinta"')
+        if f not in prima and simili and parole(s.get('distinta') or '') < 6: err(f'{f}: somiglia a {", ".join(simili)}. Se e\' la stessa storia usa lo stesso "filo" e aggiorna il suo dossier. Se e\' davvero un\'altra, spiega perche\' in "distinta"')
         for k, v in s.items():
             if k in ('fonti', 'grafica', 'rientra', 'distinta'): continue
             m = APPUNTI.search(json.dumps(v, ensure_ascii=False))
@@ -411,7 +437,7 @@ for p in ed[-30:]:
     e = json.loads(p.read_text('utf-8'))
     for s in (e.get('storie') or []) + (e.get('altre') or []) + (e.get('formula1') or []):
         if s.get('grafica') and s['grafica'].get('tipo') != 'foto': storia.setdefault(s['filo'], []).append({'data': p.stem, 'titolo': s['titolo'], 'grafica': s['grafica']})
-seguite = {s['filo'] for s in json.loads(ed[-1].read_text('utf-8')).get('seguiti') or []}
+seguite = {s['filo'] for s in json.loads(ed[-1].read_text('utf-8')).get('seguiti') or []} | {f for d in json.loads(ed[-1].read_text('utf-8')).get('dossier') or [] for f in d.get('fili') or []}
 storia = {k: v[-7:] for k, v in storia.items() if len(v) > 1 or k in seguite}
 (DIR / 'storia.json').write_text(json.dumps(storia, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
 # sigla di versione: se il motore cambia, il browser lo riscarica invece di usare quello vecchio in memoria
