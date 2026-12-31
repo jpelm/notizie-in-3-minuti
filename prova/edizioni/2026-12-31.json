@@ -4,15 +4,15 @@
   "titolo": "L'ONU resta senza guida, le potenze trattano da sole",
   "frasi": [
    "Il mandato di Guterres finisce oggi, senza un successore.",
-   "Poi Ankara, Taiwan, il costo del denaro, il clima e una galassia delle origini."
+   "Poi Ankara, Taiwan, il costo del denaro, il clima e un'IA alle prese con un problema del millennio."
   ]
  },
  "da_raccontare": [
   "Da domani l'ONU ha una reggente: Stati Uniti e Russia, a quanto risulta, bloccano la candidata più votata.",
   "La Fed torna ad alzare i tassi e mette l'intelligenza artificiale tra le cause dell'inflazione.",
-  "Per passare da un grado a un grado e mezzo ci sono voluti 26 anni, per arrivare a due ne sono bastati 10."
+  "Un'intelligenza artificiale ha dimostrato una congettura aperta dagli anni Sessanta: il computer conferma i passaggi, i matematici devono ancora capirla."
  ],
- "trama": "Una nostra lettura. L'anno finisce con meno arbitri: l'ONU senza guida, il Libano senza osservatori, l'Ucraina trattata fuori dall'Europa. Dove mancano regole comuni contano i mezzi: missili, rame, credito. Kim lo dice apertamente, gli altri lo praticano. Il clima è il problema che meno si presta a questa logica, ed è quello che accelera.",
+ "trama": "Una nostra lettura. L'anno finisce con meno arbitri: l'ONU senza guida, il Libano senza caschi blu, armi in orbita senza regole. Al loro posto contano i mezzi: missili, rame, capitale, modelli di intelligenza artificiale che poche aziende decidono a chi dare. Anche la conoscenza accelera, fino a produrre prove che nessuno ha ancora capito. Il potere si sposta verso chi controlla gli strumenti, prima che verso chi scrive le regole.",
  "storie": [
   {
    "filo": "onu-segretario",
@@ -1091,278 +1091,473 @@
    }
   },
   {
-   "filo": "galassia-primordiale",
-   "nome": "Origini",
-   "titolo": "Una galassia rimasta com'era subito dopo il Big Bang",
+   "filo": "ia-matematica",
+   "nome": "IA e scienza",
+   "titolo": "Un'IA dimostra un problema del millennio, manca il sì umano",
    "stato": "Nuovo",
-   "tema": "Scienza",
+   "tema": "IA",
    "mattina": "spiega",
-   "cambiato": "Un gruppo guidato dal Max Planck ha trovato la galassia chimicamente più pura mai osservata.",
+   "cambiato": "OpenAI ha pubblicato la dimostrazione di una congettura aperta dagli anni Sessanta, scritta da un suo modello.",
    "fatto": [
-    "È fatta quasi solo di idrogeno ed elio. Ha undicimila volte meno carbonio del Sole.",
-    "La vediamo com'era 1,1 miliardi di anni dopo il Big Bang."
+    "Un matematico del MIT ne ha confermato la versione verificabile al computer.",
+    "Nessuno ha ancora studiato a fondo le 896 pagine."
    ],
    "forze": [
-    "Si pensava che le prime stelle avessero già disperso ovunque gli elementi pesanti. Qui non è accaduto."
+    "Le dimostrazioni si possono ormai scrivere in un linguaggio che una macchina controlla riga per riga."
    ],
-   "conta": "Permette di studiare come nacquero le stelle prima che esistesse la materia di cui siamo fatti.",
-   "analisi": "Carbonio, ossigeno e ferro si formano dentro le stelle. Le primissime dovettero accendersi senza, in condizioni che nessuno ha mai visto. UMP-DLA-1 non è una di quelle, ma ne conserva l'ambiente un miliardo di anni più tardi, quando i modelli lo ritenevano scomparso. Alcuni di quei modelli, secondo gli autori, sono da scartare. Il metodo vale quanto il risultato: la galassia ha forse meno di diecimila stelle, troppo deboli per qualunque telescopio. È stata scoperta per caso, in controluce, perché il suo gas ha assorbito parte della luce di un quasar lontanissimo. Suggerisce che le origini si possano cercare anche in piccoli sistemi rimasti isolati, non solo guardando sempre più lontano.",
+   "conta": "La conoscenza comincia a essere prodotta più in fretta di quanto si riesca a capirla.",
+   "analisi": "La congettura di Birch e Swinnerton-Dyer riguarda le soluzioni di una famiglia di equazioni, le curve ellittiche, ed è uno dei sette problemi da un milione di dollari del Clay Institute. La novità non è solo il risultato: il modello ha usato una tecnica che gli esperti definiscono nuova. Un matematico citato da Quanta parla della scoperta più profonda nella teoria dei numeri da molti anni, un altro ammette di non capirla del tutto. Qui sta la questione. Il controllo formale dice che i passaggi sono corretti, non spiega perché. A Natale OpenAI ha annunciato anche la versione completa della congettura, che nessun esterno risulta aver verificato. Il modello non è pubblico, quindi il procedimento non è riproducibile da altri.",
    "numeri": [
-    "11.000 volte meno carbonio del Sole",
-    "1,1 miliardi di anni dopo il Big Bang",
-    "Meno di 10.000 stelle, contro centinaia di miliardi nella Via Lattea",
-    "63 quasar esaminati dopo, nessun oggetto simile"
+    "896 pagine di dimostrazione",
+    "2,1 milioni di righe di verifica formale",
+    "1 milione di dollari: premio del Clay Institute",
+    "19 dicembre 2026: primo annuncio",
+    "7 problemi del millennio"
    ],
-   "sappiamo": "Il gas della galassia è quasi privo di elementi pesanti.",
-   "non_sappiamo": "Quante galassie simili esistano, e quali stelle contenga davvero.",
-   "verifica": "Lo studio è uscito su Nature il 16 dicembre. I dettagli vengono dai comunicati del Max Planck e dell'osservatorio Gemini, che ne sono gli autori",
+   "sappiamo": "La versione formale della prima dimostrazione è stata verificata da un esterno.",
+   "non_sappiamo": "Se la comunità matematica la accetterà, e se regge anche la versione completa.",
+   "verifica": "L'annuncio è di OpenAI, che ha interesse a darlo. Quanta Magazine e Scientific American riportano la verifica indipendente e i giudizi degli esperti",
    "fonti": [
     {
-     "nome": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11349-y",
-     "orientamento": "Fonte primaria"
+     "nome": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+     "orientamento": null
     },
     {
-     "nome": "Max Planck Institute for Astronomy",
-     "url": "https://www.eurekalert.org/news-releases/1156023",
-     "orientamento": "Fonte primaria"
+     "nome": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+     "orientamento": null
     },
     {
-     "nome": "NOIRLab",
-     "url": "https://www.eurekalert.org/news-releases/1156074",
+     "nome": "OpenAI",
+     "url": "https://github.com/openai/math",
      "orientamento": "Fonte primaria"
     }
    ],
    "grafica": {
-    "tipo": "autore",
+    "tipo": "scena",
     "fondo": "nero",
-    "idea": "La luce di un quasar attraversa la galassia e ne porta con sé l'impronta.",
-    "descrizione": "Da sinistra: un quasar luminoso, il suo raggio attraversa una nube arancio e arriva più debole a un telescopio",
+    "idea": "La macchina ha controllato la dimostrazione, gli uomini devono ancora capirla.",
+    "descrizione": "Una dimostrazione di 896 pagine arriva a due verifiche: quella del computer è superata, quella dei matematici è ancora aperta",
     "elementi": [
      {
-      "cosa": "cerchio",
-      "x": 46,
-      "y": 34,
-      "misura": 3,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 96,
-      "y": 62,
-      "misura": 4,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 150,
-      "y": 26,
-      "misura": 5,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 212,
-      "y": 48,
-      "misura": 3,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 268,
-      "y": 24,
-      "misura": 4,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 322,
-      "y": 52,
-      "misura": 5,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 372,
-      "y": 30,
-      "misura": 3,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 60,
-      "y": 190,
-      "misura": 4,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 130,
-      "y": 204,
-      "misura": 5,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 232,
-      "y": 196,
-      "misura": 3,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 300,
-      "y": 206,
-      "misura": 4,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "cerchio",
-      "x": 352,
-      "y": 186,
-      "misura": 5,
-      "colore": "grigio",
-      "piano": 0.1
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        62,
-        112
-       ],
-       [
-        196,
-        112
-       ]
-      ],
-      "spessore": 9,
-      "colore": "carta",
-      "piano": 0.5
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        196,
-        112
-       ],
-       [
-        336,
-        112
-       ]
-      ],
-      "spessore": 3,
-      "colore": "carta",
-      "piano": 0.5,
-      "traccia": 1,
-      "da": {
-       "traccia": 0
-      },
-      "quando": [
-       0.24,
-       0.42
-      ]
-     },
-     {
-      "cosa": "cerchio",
-      "x": 52,
-      "y": 112,
-      "misura": 44,
-      "colore": "carta",
-      "piano": 0.3
-     },
-     {
-      "cosa": "cerchio",
-      "x": 196,
-      "y": 112,
-      "misura": 74,
-      "colore": "arancio",
-      "opaco": 0.8,
-      "piano": 0.8,
-      "da": {
-       "misura": 10,
-       "opaco": 0
-      },
-      "quando": [
-       0.06,
-       0.26
-      ]
-     },
-     {
-      "cosa": "cerchio",
-      "x": 182,
+      "cosa": "documento",
+      "x": 74,
       "y": 100,
-      "misura": 30,
+      "misura": 96,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "896 pagine",
+      "x": 74,
+      "y": 172,
+      "misura": 17,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        130,
+        88
+       ],
+       [
+        196,
+        62
+       ]
+      ],
+      "spessore": 5,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        130,
+        112
+       ],
+       [
+        196,
+        142
+       ]
+      ],
+      "spessore": 5,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Il computer",
+      "x": 222,
+      "y": 58,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "passaggi corretti",
+      "x": 222,
+      "y": 80,
+      "misura": 14,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "spunta",
+      "x": 370,
+      "y": 62,
+      "misura": 40,
       "colore": "arancio",
-      "piano": 0.8,
       "da": {
        "misura": 0
       },
       "quando": [
-       0.14,
+       0.12,
        0.3
       ]
      },
      {
-      "cosa": "antenna",
-      "x": 350,
-      "y": 124,
-      "misura": 64,
-      "colore": "carta",
-      "piano": 1
+      "cosa": "testo",
+      "testo": "I matematici",
+      "x": 222,
+      "y": 138,
+      "misura": 20,
+      "colore": "grigio",
+      "allinea": "sinistra"
      },
      {
       "cosa": "testo",
-      "testo": "Quasar",
-      "x": 52,
-      "y": 166,
-      "misura": 16,
-      "colore": "carta",
-      "piano": 0.3
+      "testo": "la stanno studiando",
+      "x": 222,
+      "y": 160,
+      "misura": 14,
+      "colore": "grigio",
+      "allinea": "sinistra"
      },
      {
       "cosa": "testo",
-      "testo": "Galassia",
-      "x": 196,
-      "y": 176,
-      "misura": 18,
-      "colore": "arancio",
-      "piano": 0.8
-     },
-     {
-      "cosa": "testo",
-      "testo": "Telescopio",
-      "x": 344,
-      "y": 182,
-      "misura": 16,
-      "colore": "carta",
-      "piano": 1
+      "testo": "?",
+      "x": 372,
+      "y": 160,
+      "misura": 44,
+      "colore": "grigio"
      }
     ]
    },
+   "distinta": "Riguarda la ricerca matematica fatta da un modello, non le norme o i finanziamenti dell'IA.",
    "dettagli": [
-    "Senza carbonio e ossigeno il gas si raffredda male e non si frammenta in stelle piccole. In una galassia così dovrebbero nascere soprattutto stelle enormi e di vita breve. È l'ipotesi da verificare: oggi la luce di quelle stelle non è osservabile.",
-    "È un solo oggetto, e una ricerca successiva su 63 quasar simili non ne ha trovati altri. Il Very Large Telescope misurerà ferro, alluminio e magnesio. Per vedere direttamente la formazione delle stelle potrebbe servire l'Extremely Large Telescope, in costruzione in Cile."
+    "Il linguaggio si chiama Lean. Qui servono circa 2,1 milioni di righe: ogni passaggio logico è esplicito, quindi il computer può respingere un errore. Resta agli uomini controllare che l'enunciato formale sia davvero quello del problema.",
+    "Per scienza e industria la conseguenza potrebbe essere più ampia della matematica. Dove un risultato si può verificare in automatico, come in parte dell'informatica e della progettazione di chip, il limite diventa la capacità di porre le domande giuste."
    ],
    "guardare": {
-    "testo": "Le misure di ferro e magnesio con il Very Large Telescope.",
+    "testo": "Il giudizio del Clay Institute e della comunità matematica.",
     "data": null
    }
   }
  ],
  "altre": [
+  {
+   "filo": "armi-orbita",
+   "nome": "Armi in orbita",
+   "titolo": "Lo spazio diventa un campo di battaglia dichiarato",
+   "stato": "Nuovo",
+   "tema": "Spazio",
+   "mattina": "spiega",
+   "cambiato": "Dopo il test cinese di ottobre, gli Stati Uniti puntano a provare i propri intercettori in orbita nel 2027.",
+   "fatto": [
+    "Un satellite cinese ha lanciato un proiettile contro un missile in volo: non risultano precedenti.",
+    "La Cina chiude l'anno con 99 lanci, il suo primato."
+   ],
+   "forze": [
+    "Per decenni Washington ha evitato di ammettere armi in orbita. Lo ha fatto a settembre, poche settimane prima del test di Pechino."
+   ],
+   "conta": "Un'arma che ferma un missile dallo spazio può colpire anche un satellite.",
+   "analisi": "Il test di Pechino viene descritto come difesa antimissile, la stessa funzione degli intercettori americani del programma Golden Dome. L'ambiguità è il problema: la tecnica che trova e colpisce un missile serve anche contro i satelliti da cui dipendono comunicazioni, navigazione e finanza. Il calendario americano dipende dai fondi del Congresso, e dodici aziende sono ancora in gara. Non è chiaro se il colpo cinese sia andato a segno. Potrebbe aprirsi una corsa senza regole condivise.",
+   "numeri": [
+    "99 lanci cinesi nel 2026, 66 dei quali commerciali",
+    "12 aziende in gara per gli intercettori americani"
+   ],
+   "sappiamo": "Gli Stati Uniti confermano il test cinese e il proprio programma.",
+   "non_sappiamo": "Se l'intercettazione cinese sia riuscita e quali armi abbiano già gli americani in orbita.",
+   "verifica": "La conferma è di responsabili del Pentagono, raccolta da Air and Space Forces Magazine e Breaking Defense. I lanci sono dichiarati dai media di Stato cinesi",
+   "fonti": [
+    {
+     "nome": "Air and Space Forces Magazine",
+     "url": "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose/",
+     "orientamento": null
+    },
+    {
+     "nome": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://tech.yahoo.com/science/articles/china-reports-record-99-space-083056332.html",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Un satellite colpisce dall'alto un missile che sale.",
+    "descrizione": "Dall'orbita un satellite lancia un proiettile arancio verso un missile che sale dalla Terra",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 200,
+      "y": 560,
+      "misura": 760,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "satellite",
+      "x": 86,
+      "y": 48,
+      "misura": 64,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        116,
+        64
+       ],
+       [
+        258,
+        112
+       ]
+      ],
+      "spessore": 6,
+      "colore": "arancio",
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.12,
+       0.34
+      ]
+     },
+     {
+      "cosa": "razzo",
+      "x": 290,
+      "y": 126,
+      "misura": 52,
+      "colore": "carta",
+      "da": {
+       "y": 190
+      },
+      "quando": [
+       0.02,
+       0.3
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "In orbita",
+      "x": 86,
+      "y": 102,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Intercettore",
+      "x": 206,
+      "y": 68,
+      "misura": 17,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Missile in volo",
+      "x": 336,
+      "y": 86,
+      "misura": 15,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Terra",
+      "x": 200,
+      "y": 206,
+      "misura": 17,
+      "colore": "nero"
+     }
+    ]
+   }
+  },
+  {
+   "filo": "comando-droni",
+   "nome": "Guerra autonoma",
+   "titolo": "Il Pentagono crea un comando per la guerra autonoma",
+   "stato": "Nuovo",
+   "tema": "Difesa",
+   "mattina": "spiega",
+   "cambiato": "Dal prossimo ottobre un comando unificato, a quattro stelle, dovrebbe guidare droni e robot militari americani.",
+   "fatto": [
+    "Otto linee di prodotto, per circa 11,7 miliardi di dollari richiesti.",
+    "La voce più grande non attacca: difende dai droni altrui."
+   ],
+   "forze": [
+    "Le forze armate comprano droni ciascuna per conto proprio. L'Ucraina ha mostrato quanto contino quantità e velocità."
+   ],
+   "conta": "L'autonomia smette di essere un programma e diventa una struttura di comando.",
+   "analisi": "Un comando unificato ha un capo, un bilancio e requisiti propri, quindi sopravvive a chi lo ha creato. Il dettaglio che pesa è la distribuzione del denaro: 4,9 miliardi vanno alla difesa dai droni, più del triplo di quelli a lungo raggio. Significa che il Pentagono si sente esposto. I fondi però non sono approvati: il Congresso lavora con un bilancio provvisorio. Per l'Europa la domanda è se seguire il modello o continuare con acquisti nazionali separati.",
+   "numeri": [
+    "8 linee di prodotto, 11,7 miliardi di dollari in tutto",
+    "4,9 miliardi per la difesa dai droni",
+    "1,5 miliardi per i droni a lungo raggio",
+    "1° ottobre 2027: data prevista"
+   ],
+   "sappiamo": "Le otto linee e gli importi richiesti sono pubblici.",
+   "non_sappiamo": "Quanto approverà il Congresso, e chi risponderà delle decisioni prese in autonomia.",
+   "verifica": "Annuncio del segretario alla Difesa, seguito sul posto da DefenseScoop e Breaking Defense",
+   "fonti": [
+    {
+     "nome": "DefenseScoop",
+     "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+     "orientamento": null
+    },
+    {
+     "nome": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "La spesa maggiore serve a fermare i droni degli altri.",
+    "descrizione": "Barre dei fondi richiesti in miliardi: difesa dai droni 4,9 in arancio, lungo raggio 1,5, subacquei 1,4, navali 1,2",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Miliardi richiesti",
+      "x": 24,
+      "y": 28,
+      "misura": 16,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Fermare i droni altrui",
+      "x": 24,
+      "y": 54,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 180.8,
+      "y": 68,
+      "largo": 313.6,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "4,9",
+      "x": 347.6,
+      "y": 75,
+      "misura": 20,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Droni a lungo raggio",
+      "x": 24,
+      "y": 97,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 72.0,
+      "y": 111,
+      "largo": 96.0,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "1,5",
+      "x": 130.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Droni subacquei",
+      "x": 24,
+      "y": 140,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 68.8,
+      "y": 154,
+      "largo": 89.6,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "1,4",
+      "x": 123.6,
+      "y": 161,
+      "misura": 20,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Droni navali",
+      "x": 24,
+      "y": 183,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 62.4,
+      "y": 197,
+      "largo": 76.8,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "1,2",
+      "x": 110.8,
+      "y": 204,
+      "misura": 20,
+      "colore": "nero",
+      "allinea": "sinistra"
+     }
+    ]
+   }
+  },
   {
    "filo": "corea-nord-missili",
    "nome": "Corea del Nord",
@@ -1595,6 +1790,180 @@
     "largo": 620
    },
    "rientra": "Dopo 48 anni finisce il mandato dei caschi blu nel sud del Libano, senza un successore."
+  },
+  {
+   "filo": "ia-accesso",
+   "nome": "Accesso all'IA",
+   "titolo": "I modelli più potenti non sono più per tutti",
+   "stato": "Nuovo",
+   "tema": "IA",
+   "mattina": "spiega",
+   "cambiato": "OpenAI e Google riservano i sistemi più capaci a partner scelti. Lo fa anche Anthropic.",
+   "fatto": [
+    "OpenAI concede GPT-Ada solo su invito.",
+    "Google limita Gemini Titanium a chi difende infrastrutture critiche e governi alleati."
+   ],
+   "forze": [
+    "Le aziende citano il rischio informatico. Secondo Axios si discutono anche contratti da oltre cento milioni di dollari."
+   ],
+   "conta": "Chi resta fuori può accumulare un ritardo che non vede nemmeno.",
+   "analisi": "Due motivi si sovrappongono. Il primo è la sicurezza: questi modelli trovano falle nei sistemi informatici. Il secondo è commerciale: secondo Axios alcune imprese giudicano le offerte coercitive, perché rifiutare significa lasciare il vantaggio ai concorrenti. Per un governo la questione è di sovranità: l'accesso lo decide un'azienda, in base a regole proprie e alla geografia delle alleanze. L'Europa rischia di regolare sistemi che non ha potuto esaminare.",
+   "numeri": [
+    "100 milioni di dollari o più: valore di alcune trattative secondo Axios",
+    "21 dicembre 2026: lancio del programma di OpenAI"
+   ],
+   "sappiamo": "Le limitazioni di accesso sono dichiarate dalle aziende.",
+   "non_sappiamo": "Prezzi, criteri di scelta e quanto i modelli riservati superino quelli pubblici.",
+   "verifica": "I programmi sono confermati dalle aziende. Le trattative economiche arrivano da fonti anonime di Axios",
+   "fonti": [
+    {
+     "nome": "Axios",
+     "url": "https://axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+     "orientamento": null
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "Più il modello è potente, meno sono quelli che possono usarlo.",
+    "descrizione": "Tre gradini: in basso tanti utenti con i modelli pubblici, in alto pochi partner con quelli riservati, in arancio",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 80,
+      "y": 196,
+      "largo": 120,
+      "alto": 40,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 166,
+      "largo": 120,
+      "alto": 100,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 320,
+      "y": 136,
+      "largo": 120,
+      "alto": 160,
+      "colore": "arancio",
+      "da": {
+       "alto": 0,
+       "y": 216
+      },
+      "quando": [
+       0.08,
+       0.32
+      ]
+     },
+     {
+      "cosa": "persona",
+      "x": 36,
+      "y": 156,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 58,
+      "y": 156,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 80,
+      "y": 156,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 102,
+      "y": 156,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 124,
+      "y": 156,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 178,
+      "y": 96,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 200,
+      "y": 96,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 222,
+      "y": 96,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "persona",
+      "x": 320,
+      "y": 36,
+      "misura": 34,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Tutti",
+      "x": 80,
+      "y": 202,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Aziende",
+      "x": 200,
+      "y": 176,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Pochi scelti",
+      "x": 320,
+      "y": 140,
+      "misura": 18,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Potenza del modello",
+      "x": 24,
+      "y": 34,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "distinta": "Riguarda chi può usare i modelli più avanzati, non le norme sull'intelligenza artificiale."
   },
   {
    "filo": "dazio-rame",
@@ -1882,9 +2251,676 @@
     ]
    },
    "distinta": "Riguarda come si finanziano i centri di calcolo, non le regole sull'intelligenza artificiale."
+  },
+  {
+   "filo": "test-tumori",
+   "nome": "Biotech",
+   "titolo": "Primo esame del sangue per molti tumori, con un grande se",
+   "stato": "Nuovo",
+   "tema": "Biotech",
+   "mattina": "spiega",
+   "cambiato": "L'agenzia americana del farmaco ha approvato il primo test che cerca molti tipi di tumore con un prelievo.",
+   "fatto": [
+    "È destinato a chi ha almeno 50 anni e nessun sospetto.",
+    "Ha trovato circa un tumore su tre, con falsi allarmi rari."
+   ],
+   "forze": [
+    "Negli Stati Uniti più di metà delle morti per tumore viene da forme per cui non esiste uno screening raccomandato."
+   ],
+   "conta": "Apre un mercato enorme prima di aver dimostrato che salva vite.",
+   "analisi": "L'approvazione poggia sulla capacità di trovare i tumori, non di ridurre la mortalità. Nel grande studio britannico, con oltre 140.000 adulti, il risultato principale è mancato: i tumori scoperti in fase avanzata non sono diminuiti in modo significativo. La sensibilità è anche più bassa nelle fasi iniziali, proprio dove servirebbe di più. Un esito negativo quindi non esclude la malattia e non sostituisce gli screening esistenti. Per i sistemi sanitari la domanda è chi paga gli accertamenti che ne seguono.",
+   "numeri": [
+    "35 per cento dei tumori individuati nello studio americano, 31,6 per cento in quello britannico",
+    "0,15 e 0,26 per cento di falsi positivi",
+    "140.000 adulti nello studio britannico",
+    "58 per cento delle morti per tumore da forme senza screening raccomandato"
+   ],
+   "sappiamo": "Il test individua circa un tumore su tre ed è approvato negli Stati Uniti.",
+   "non_sappiamo": "Se usarlo su larga scala riduca davvero le morti.",
+   "verifica": "I dati sono dell'agenzia FDA. Il risultato mancato dello studio britannico è riportato da Fierce Biotech e Science News",
+   "fonti": [
+    {
+     "nome": "FDA",
+     "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Science News",
+     "url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test?mi=721",
+     "orientamento": null
+    },
+    {
+     "nome": "Fierce Biotech",
+     "url": "https://www.fiercebiotech.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "gesto": "quota",
+    "chi": "goccia",
+    "idea": "Su cento tumori il test ne trova trentacinque.",
+    "descrizione": "Cento quadrati, trentacinque pieni: i tumori individuati dal test",
+    "n": 35,
+    "su": 100,
+    "numero": "35 su 100",
+    "testo": "tumori trovati dal test"
+   }
+  },
+  {
+   "filo": "galassia-primordiale",
+   "nome": "Origini",
+   "titolo": "Una galassia rimasta com'era subito dopo il Big Bang",
+   "stato": "Nuovo",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "cambiato": "Un gruppo guidato dal Max Planck ha trovato la galassia chimicamente più pura mai osservata.",
+   "fatto": [
+    "È fatta quasi solo di idrogeno ed elio. Ha undicimila volte meno carbonio del Sole.",
+    "La vediamo com'era 1,1 miliardi di anni dopo il Big Bang."
+   ],
+   "forze": [
+    "Si pensava che le prime stelle avessero già disperso ovunque gli elementi pesanti. Qui non è accaduto."
+   ],
+   "conta": "Permette di studiare come nacquero le stelle prima che esistesse la materia di cui siamo fatti.",
+   "analisi": "Carbonio, ossigeno e ferro si formano dentro le stelle. Le primissime dovettero accendersi senza, in condizioni che nessuno ha mai visto. UMP-DLA-1 non è una di quelle, ma ne conserva l'ambiente un miliardo di anni più tardi, quando i modelli lo ritenevano scomparso. Alcuni di quei modelli, secondo gli autori, sono da scartare. Il metodo vale quanto il risultato: la galassia ha forse meno di diecimila stelle, troppo deboli per qualunque telescopio. È stata scoperta per caso, in controluce, perché il suo gas ha assorbito parte della luce di un quasar lontanissimo. Suggerisce che le origini si possano cercare anche in piccoli sistemi rimasti isolati, non solo guardando sempre più lontano.",
+   "numeri": [
+    "11.000 volte meno carbonio del Sole",
+    "1,1 miliardi di anni dopo il Big Bang",
+    "Meno di 10.000 stelle, contro centinaia di miliardi nella Via Lattea",
+    "63 quasar esaminati dopo, nessun oggetto simile"
+   ],
+   "sappiamo": "Il gas della galassia è quasi privo di elementi pesanti.",
+   "non_sappiamo": "Quante galassie simili esistano, e quali stelle contenga davvero.",
+   "verifica": "Lo studio è uscito su Nature il 16 dicembre. I dettagli vengono dai comunicati del Max Planck e dell'osservatorio Gemini, che ne sono gli autori",
+   "fonti": [
+    {
+     "nome": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11349-y",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Max Planck Institute for Astronomy",
+     "url": "https://www.eurekalert.org/news-releases/1156023",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "NOIRLab",
+     "url": "https://www.eurekalert.org/news-releases/1156074",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "autore",
+    "fondo": "nero",
+    "idea": "La luce di un quasar attraversa la galassia e ne porta con sé l'impronta.",
+    "descrizione": "Da sinistra: un quasar luminoso, il suo raggio attraversa una nube arancio e arriva più debole a un telescopio",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 46,
+      "y": 34,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 96,
+      "y": 62,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 150,
+      "y": 26,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 212,
+      "y": 48,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 268,
+      "y": 24,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 322,
+      "y": 52,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 372,
+      "y": 30,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 60,
+      "y": 190,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 130,
+      "y": 204,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 232,
+      "y": 196,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 300,
+      "y": 206,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 352,
+      "y": 186,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        62,
+        112
+       ],
+       [
+        196,
+        112
+       ]
+      ],
+      "spessore": 9,
+      "colore": "carta",
+      "piano": 0.5
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        196,
+        112
+       ],
+       [
+        336,
+        112
+       ]
+      ],
+      "spessore": 3,
+      "colore": "carta",
+      "piano": 0.5,
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.24,
+       0.42
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 52,
+      "y": 112,
+      "misura": 44,
+      "colore": "carta",
+      "piano": 0.3
+     },
+     {
+      "cosa": "cerchio",
+      "x": 196,
+      "y": 112,
+      "misura": 74,
+      "colore": "arancio",
+      "opaco": 0.8,
+      "piano": 0.8,
+      "da": {
+       "misura": 10,
+       "opaco": 0
+      },
+      "quando": [
+       0.06,
+       0.26
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 182,
+      "y": 100,
+      "misura": 30,
+      "colore": "arancio",
+      "piano": 0.8,
+      "da": {
+       "misura": 0
+      },
+      "quando": [
+       0.14,
+       0.3
+      ]
+     },
+     {
+      "cosa": "antenna",
+      "x": 350,
+      "y": 124,
+      "misura": 64,
+      "colore": "carta",
+      "piano": 1
+     },
+     {
+      "cosa": "testo",
+      "testo": "Quasar",
+      "x": 52,
+      "y": 166,
+      "misura": 16,
+      "colore": "carta",
+      "piano": 0.3
+     },
+     {
+      "cosa": "testo",
+      "testo": "Galassia",
+      "x": 196,
+      "y": 176,
+      "misura": 18,
+      "colore": "arancio",
+      "piano": 0.8
+     },
+     {
+      "cosa": "testo",
+      "testo": "Telescopio",
+      "x": 344,
+      "y": 182,
+      "misura": 16,
+      "colore": "carta",
+      "piano": 1
+     }
+    ]
+   },
+   "dettagli": [
+    "Senza carbonio e ossigeno il gas si raffredda male e non si frammenta in stelle piccole. In una galassia così dovrebbero nascere soprattutto stelle enormi e di vita breve. È l'ipotesi da verificare: oggi la luce di quelle stelle non è osservabile.",
+    "È un solo oggetto, e una ricerca successiva su 63 quasar simili non ne ha trovati altri. Il Very Large Telescope misurerà ferro, alluminio e magnesio. Per vedere direttamente la formazione delle stelle potrebbe servire l'Extremely Large Telescope, in costruzione in Cile."
+   ]
   }
  ],
  "approfondimenti": [
+  {
+   "filo": "capitale-frontiera",
+   "nome": "Venture capital",
+   "titolo": "Il capitale di rischio punta su IA e difesa",
+   "tema": "Investimenti",
+   "mattina": "spiega",
+   "fatto": [
+    "Nel 2026 le startup hanno raccolto oltre 800 miliardi di dollari, il massimo di sempre.",
+    "Più di 600 sono andati ad aziende di intelligenza artificiale.",
+    "La difesa ha superato i 39 miliardi, più del triplo dell'anno prima."
+   ],
+   "forze": [
+    "L'IA richiede fabbriche di calcolo, la difesa ha di nuovo clienti pubblici disposti a comprare in fretta."
+   ],
+   "conta": "Il venture capital finanzia ormai infrastrutture strategiche, non solo software.",
+   "analisi": "La concentrazione è il dato da guardare: tre dollari su quattro vanno a un solo settore, e un solo round, quello di OpenAI, vale 122 miliardi. In Europa i segnali sono pochi ma pesanti: Isomorphic Labs ha raccolto 5 miliardi a Londra per progettare farmaci con l'IA, Mistral 3,5 a Parigi. Se le attese sull'IA si raffreddassero, la correzione colpirebbe tutto il mercato e non un comparto.",
+   "numeri": [
+    "Oltre 800 miliardi di dollari raccolti nel 2026",
+    "Oltre 600 miliardi all'IA",
+    "Oltre 39 miliardi alla difesa",
+    "122 miliardi: round di OpenAI a marzo",
+    "5 miliardi a Isomorphic Labs, 3,5 a Mistral"
+   ],
+   "limiti": "Sono stime di Crunchbase e le categorie si sovrappongono: un'azienda di droni con IA può contare in entrambe. Non è un consiglio di investimento.",
+   "verifica": "I dati sono di Crunchbase, che li raccoglie da annunci e documenti pubblici",
+   "fonti": [
+    {
+     "nome": "Crunchbase News",
+     "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "L'intelligenza artificiale prende tre quarti del capitale.",
+    "descrizione": "Una barra lunga per il capitale totale, una arancio per l'intelligenza artificiale, una molto piccola per la difesa",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Miliardi di dollari",
+      "x": 24,
+      "y": 34,
+      "misura": 17,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Tutte le startup",
+      "x": 24,
+      "y": 66,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 160.0,
+      "y": 83,
+      "largo": 272.0,
+      "alto": 18,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "oltre 800",
+      "x": 306.0,
+      "y": 90,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Intelligenza artificiale",
+      "x": 24,
+      "y": 118,
+      "misura": 16,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 126.00000000000001,
+      "y": 135,
+      "largo": 204.00000000000003,
+      "alto": 18,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "oltre 600",
+      "x": 238.00000000000003,
+      "y": 142,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Difesa",
+      "x": 24,
+      "y": 170,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 30.630000000000003,
+      "y": 187,
+      "largo": 13.260000000000002,
+      "alto": 18,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "oltre 39",
+      "x": 47.260000000000005,
+      "y": 194,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     }
+    ]
+   }
+  },
+  {
+   "filo": "umanoidi-ruote",
+   "nome": "Robotica",
+   "titolo": "I robot umanoidi rinunciano alle gambe",
+   "tema": "Tecnologia",
+   "mattina": "spiega",
+   "fatto": [
+    "Diversi costruttori montano il busto umano su una base a ruote.",
+    "Nessun umanoide lavora ancora su larga scala, scrive IEEE Spectrum."
+   ],
+   "forze": [
+    "Un robot su due gambe consuma energia anche da fermo e, se cade, può ferire chi gli sta vicino."
+   ],
+   "conta": "Il robot che entrerà in fabbrica sarà quello più affidabile, non quello più simile a noi.",
+   "analisi": "La scelta è industriale prima che tecnica. Le fabbriche hanno già regole di sicurezza per i robot su ruote, mentre la norma internazionale per quelli che si bilanciano da soli è attesa solo nel 2028. Toyota ha fatto nascere Walden Robotics su questa idea, con produzione in crescita dal 2027. Le gambe restano utili per scale e terreni irregolari, e gli stessi progettisti le considerano il traguardo di lungo periodo.",
+   "numeri": [
+    "2028: data probabile della norma ISO per i robot che si bilanciano",
+    "2027: aumento della produzione annunciato da Walden Robotics"
+   ],
+   "limiti": "È l'analisi di una sola rivista, autorevole nel settore. I costruttori parlano dei propri prodotti.",
+   "verifica": "IEEE Spectrum è la rivista dell'associazione mondiale degli ingegneri elettronici",
+   "fonti": [
+    {
+     "nome": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "Da fermo, chi ha le ruote non consuma e non cade.",
+    "descrizione": "Due robot fermi: quello con le gambe deve bilanciarsi, quello con le ruote in arancio resta stabile",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 110,
+      "y": 38,
+      "misura": 30,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 110,
+      "y": 82,
+      "largo": 48,
+      "alto": 54,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 76,
+      "y": 84,
+      "largo": 10,
+      "alto": 50,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 144,
+      "y": 84,
+      "largo": 10,
+      "alto": 50,
+      "colore": "nero"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 290,
+      "y": 38,
+      "misura": 30,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 290,
+      "y": 82,
+      "largo": 48,
+      "alto": 54,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 256,
+      "y": 84,
+      "largo": 10,
+      "alto": 50,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 324,
+      "y": 84,
+      "largo": 10,
+      "alto": 50,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 98,
+      "y": 136,
+      "largo": 12,
+      "alto": 54,
+      "colore": "nero",
+      "gira": 6
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 122,
+      "y": 136,
+      "largo": 12,
+      "alto": 54,
+      "colore": "nero",
+      "gira": -6
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 290,
+      "y": 128,
+      "largo": 60,
+      "alto": 38,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.08,
+       0.2
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 268,
+      "y": 154,
+      "misura": 24,
+      "colore": "arancio",
+      "da": {
+       "x": 200
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 312,
+      "y": 154,
+      "misura": 24,
+      "colore": "arancio",
+      "da": {
+       "x": 244
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        30,
+        167
+       ],
+       [
+        370,
+        167
+       ]
+      ],
+      "spessore": 4,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Fermo: consuma",
+      "x": 110,
+      "y": 190,
+      "misura": 16,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "e può cadere",
+      "x": 110,
+      "y": 210,
+      "misura": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Fermo: non consuma",
+      "x": 290,
+      "y": 190,
+      "misura": 16,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "e resta stabile",
+      "x": 290,
+      "y": 210,
+      "misura": 15,
+      "colore": "nero"
+     }
+    ]
+   }
+  },
   {
    "filo": "nuvole-tropicali",
    "nome": "Nuvole",
