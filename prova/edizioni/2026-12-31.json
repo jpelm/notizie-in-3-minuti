@@ -1,39 +1,305 @@
 {
  "data": "2026-12-31",
  "apertura": {
-  "titolo": "La Turchia lascia i missili russi",
+  "titolo": "L'ONU resta senza guida, le potenze trattano da sole",
   "frasi": [
-   "Il mondo in sei storie, poi rame e mercati.",
-   "Dieci notizie: Taiwan, la tregua in Ucraina, il Libano senza caschi blu e gli hacker con l'IA."
+   "Il mandato di Guterres finisce oggi, senza un successore.",
+   "Poi Ankara, Taiwan, il costo del denaro, il clima e una galassia delle origini."
   ]
  },
  "da_raccontare": [
-  "La Turchia ha mandato via i missili russi S-400 e ora può tornare a chiedere gli F-35 americani.",
-  "Per il Pentagono la Cina è più pronta a usare la forza su Taiwan, ma il suo arsenale nucleare rallenta.",
-  "Il Wyoming ha mobilitato la Guardia nazionale contro hacker aiutati dall'intelligenza artificiale."
+  "Da domani l'ONU ha una reggente: Stati Uniti e Russia, a quanto risulta, bloccano la candidata più votata.",
+  "La Fed torna ad alzare i tassi e mette l'intelligenza artificiale tra le cause dell'inflazione.",
+  "Per passare da un grado a un grado e mezzo ci sono voluti 26 anni, per arrivare a due ne sono bastati 10."
  ],
+ "trama": "Una nostra lettura. L'anno finisce con meno arbitri: l'ONU senza guida, il Libano senza osservatori, l'Ucraina trattata fuori dall'Europa. Dove mancano regole comuni contano i mezzi: missili, rame, credito. Kim lo dice apertamente, gli altri lo praticano. Il clima è il problema che meno si presta a questa logica, ed è quello che accelera.",
  "storie": [
+  {
+   "filo": "onu-segretario",
+   "nome": "ONU",
+   "titolo": "L'ONU entra nel 2027 senza un segretario eletto",
+   "stato": "Nuovo",
+   "tema": "Mondo",
+   "mattina": "oggi",
+   "cambiato": "Oggi finisce il mandato di António Guterres. Da domani guida l'ONU una reggente, per due mesi.",
+   "fatto": [
+    "Catherine Pollard, funzionaria della Guyana, resta in carica fino al 28 febbraio.",
+    "Undici votazioni in Consiglio di sicurezza non hanno prodotto un nome."
+   ],
+   "forze": [
+    "Secondo le ricostruzioni, Stati Uniti e Russia bloccano la favorita, Rebeca Grynspan, e Londra la seconda, Lana Nusseibeh."
+   ],
+   "conta": "Le potenze non concordano più nemmeno su chi debba mediare tra loro.",
+   "analisi": "Il segretario generale lo raccomanda il Consiglio e lo nomina l'Assemblea: basta un veto per fermare tutto. Il 16 dicembre Grynspan ha ottenuto dieci voti a favore e cinque contrari, due dei quali di membri permanenti. Il dato politico è chi li ha espressi: secondo il Council on Foreign Relations, Washington e Mosca, senza spiegarne la ragione. Il blocco arriva in un anno in cui il Consiglio ha approvato soltanto 35 risoluzioni. Una reggente a termine, esclusa per risoluzione dalla corsa, difficilmente potrà avviare riforme o esporsi in una mediazione. Il vuoto si apre proprio mentre scade la missione in Libano e si cerca un formato per l'Ucraina.",
+   "numeri": [
+    "11 votazioni informali da luglio, nessuna decisiva",
+    "10 voti a favore e 5 contrari per Grynspan il 16 dicembre, 2 dei quali di membri permanenti",
+    "35 risoluzioni approvate nel 2026",
+    "46 giorni senza segretario generale nel 1961"
+   ],
+   "sappiamo": "Pollard è stata nominata dall'Assemblea il 23 dicembre e resta fino al 28 febbraio.",
+   "non_sappiamo": "Perché Washington e Mosca si oppongano a Grynspan, e se esista un nome accettabile per tutti e cinque.",
+   "verifica": "La nomina è un atto delle Nazioni Unite. I voti sono informali e filtrati: li ricostruiscono Security Council Report e il Council on Foreign Relations",
+   "fonti": [
+    {
+     "nome": "ONU",
+     "url": "https://news.un.org/en/story/2026/12/1169065",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock",
+     "orientamento": null
+    },
+    {
+     "nome": "Security Council Report",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Dieci voti a favore non bastano se due contrari hanno il veto.",
+    "descrizione": "Quindici cerchi, uno per ogni Paese del Consiglio di sicurezza: dieci a favore, cinque contrari, due dei quali con diritto di veto in arancio",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 38.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 62.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 87.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 111.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 136.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 160.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 185.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 209.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 234.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 258.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 283.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 307.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 332.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 356.5,
+      "y": 118,
+      "misura": 20,
+      "colore": "arancio",
+      "da": {
+       "y": 20,
+       "opaco": 0
+      },
+      "quando": [
+       0.12,
+       0.3
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 381.0,
+      "y": 118,
+      "misura": 20,
+      "colore": "arancio",
+      "da": {
+       "y": 20,
+       "opaco": 0
+      },
+      "quando": [
+       0.16999999999999998,
+       0.35
+      ]
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        28,
+        142
+       ],
+       [
+        269,
+        142
+       ]
+      ],
+      "spessore": 4,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "10 a favore",
+      "x": 148,
+      "y": 168,
+      "misura": 17,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        273,
+        142
+       ],
+       [
+        340,
+        142
+       ]
+      ],
+      "spessore": 4,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "3 contrari",
+      "x": 302,
+      "y": 168,
+      "misura": 15,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        347,
+        142
+       ],
+       [
+        391,
+        142
+       ]
+      ],
+      "spessore": 4,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "2 veti",
+      "x": 368,
+      "y": 168,
+      "misura": 17,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Voto su Grynspan",
+      "x": 28,
+      "y": 60,
+      "misura": 22,
+      "colore": "carta",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "dettagli": [
+    "Il precedente è del 1961. Dopo la morte di Dag Hammarskjöld l'ONU restò 46 giorni senza guida, poi il Consiglio si accordò su U Thant come reggente. Fu confermato a pieno titolo nel 1962: allora la soluzione provvisoria divenne definitiva. Stavolta la risoluzione lo esclude.",
+    "A gennaio cambia anche il Consiglio: entrano Austria, Kirghizistan, Portogallo, Trinidad e Tobago e Zimbabwe. I voti a favore possono spostarsi, i veti no. Pollard è la prima donna a guidare l'organizzazione."
+   ],
+   "guardare": {
+    "testo": "La scadenza della reggenza.",
+    "data": "2027-02-28"
+   }
+  },
   {
    "filo": "turchia-s400",
    "nome": "Turchia",
-   "titolo": "La Turchia si libera dei missili russi S-400",
+   "titolo": "Ankara rimuove gli S-400 e riapre la partita degli F-35",
    "stato": "Nuovo",
    "tema": "Difesa",
    "mattina": "deciso",
-   "cambiato": "Ankara ha annunciato ieri che i sistemi antiaerei comprati da Mosca hanno lasciato il Paese.",
+   "cambiato": "La Turchia dichiara che i sistemi antiaerei russi hanno lasciato il Paese e lo notifica al Pentagono.",
    "fatto": [
-    "Il ministro della Difesa ha informato per lettera il Pentagono.",
-    "Per quei missili gli Stati Uniti avevano escluso la Turchia dai caccia F-35 nel 2019.",
-    "Ankara non dice dove sono finiti."
+    "Cade la ragione per cui Washington l'aveva esclusa dagli F-35 nel 2019.",
+    "Ankara non dice dove siano finiti."
    ],
-   "conta": "Un grande esercito della NATO si allontana dalle armi russe e si riavvicina a Washington.",
-   "analisi": "Gli S-400 erano il simbolo dell'intesa tra Erdogan e Putin: comprati nel 2017, avevano portato alla Turchia l'esclusione dagli F-35 e le sanzioni americane del 2020. La legge statunitense vieta di darle i caccia finché tiene quel sistema, perché potrebbe raccogliere dati sull'aereo. La lettera serve a dimostrare che l'ostacolo è caduto. Trump aveva detto il 15 dicembre che i missili andavano a un Paese terzo, senza nominarlo. Erdogan ha parlato di contatti con l'Indonesia, che però nega di volerli. Il rientro nel programma F-35 non è ancora deciso.",
+   "forze": [
+    "Dal ritorno di Trump i due governi trattano. La legge americana vieta gli F-35 ad Ankara finché possiede quei sistemi."
+   ],
+   "conta": "Il secondo tentativo di equilibrio tra Mosca e la NATO si chiude a favore dell'Alleanza.",
+   "analisi": "La rimozione apre una procedura, non una consegna. L'amministrazione deve certificare che la Turchia non possiede più i sistemi, poi decorrono 90 giorni prima che i divieti possano essere tolti. Il Congresso deve comunque approvare ogni vendita. I funzionari parlano di uno schema 40-40-40: quaranta F-35, quaranta F-16 nuovi e quaranta Eurofighter britannici. Se si realizzasse, potrebbe cambiare il rapporto di forze nel Mediterraneo orientale. La lettura opposta è che si tratti di una mossa negoziale: la destinazione dei sistemi è taciuta e l'Indonesia, indicata da Erdogan, smentisce di volerli. Senza sapere chi li possiede, la certificazione resta il punto debole.",
    "numeri": [
-    "2017: la Turchia compra gli S-400 dalla Russia",
-    "2019: esclusione dal programma F-35",
-    "2020: sanzioni statunitensi"
+    "2,5 miliardi di dollari: valore del contratto del 2017",
+    "2019: esclusione dagli F-35. 2020: sanzioni",
+    "90 giorni di attesa dopo la certificazione",
+    "40 F-35, 40 F-16 e 40 Eurofighter nello schema in discussione",
+    "6 F-35 pagati e mai consegnati"
    ],
-   "verifica": "Lo raccontano Associated Press, Defense News e TASS, dall'annuncio del ministero turco. Manca una verifica pubblica degli Stati Uniti",
+   "sappiamo": "Ankara ha dichiarato la rimozione e l'ha notificata per lettera a Washington.",
+   "non_sappiamo": "Dove siano i sistemi, chi li possieda e se il Pentagono lo certificherà.",
+   "verifica": "L'annuncio è del ministero turco. Associated Press e Reuters riportano la procedura americana. Manca una conferma indipendente",
    "fonti": [
     {
      "nome": "The Washington Post",
@@ -47,214 +313,88 @@
      "orientamento": null
     },
     {
+     "nome": "The Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-919856",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
      "nome": "TASS",
      "url": "https://tass.com/world/2243259",
      "orientamento": null
     }
    ],
    "grafica": {
-    "tipo": "autore",
+    "tipo": "idea",
     "fondo": "giallo",
-    "elementi": [
-     {
-      "cosa": "rettangolo",
-      "x": 200,
-      "y": 336,
-      "largo": 1400,
-      "alto": 300,
-      "colore": "nero"
-     },
-     {
-      "cosa": "caccia",
-      "x": 88,
-      "y": 112,
-      "misura": 96,
-      "colore": "grigio",
-      "opaco": 0.8,
-      "piano": 0.2
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 272,
-      "y": 163,
-      "largo": 190,
-      "alto": 12,
-      "colore": "nero",
-      "piano": 0.5,
-      "da": {
-       "x": 102
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 352,
-      "y": 144,
-      "largo": 34,
-      "alto": 40,
-      "colore": "nero",
-      "piano": 0.5,
-      "da": {
-       "x": 182
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 256,
-      "y": 146,
-      "largo": 150,
-      "alto": 17,
-      "colore": "arancio",
-      "piano": 0.5,
-      "da": {
-       "x": 86
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 256,
-      "y": 127,
-      "largo": 150,
-      "alto": 17,
-      "colore": "arancio",
-      "piano": 0.5,
-      "da": {
-       "x": 86
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 196,
-      "y": 176,
-      "misura": 22,
-      "colore": "nero",
-      "piano": 0.5,
-      "da": {
-       "x": 26
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 226,
-      "y": 176,
-      "misura": 22,
-      "colore": "nero",
-      "piano": 0.5,
-      "da": {
-       "x": 56
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 300,
-      "y": 176,
-      "misura": 22,
-      "colore": "nero",
-      "piano": 0.5,
-      "da": {
-       "x": 130
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 352,
-      "y": 176,
-      "misura": 22,
-      "colore": "nero",
-      "piano": 0.5,
-      "da": {
-       "x": 182
-      },
-      "quando": [
-       0.05,
-       0.55
-      ],
-      "ritmo": "lento"
-     }
+    "gesto": "mappa",
+    "idea": "La Turchia sta tra la Russia, il Medio Oriente e il fianco sud della NATO.",
+    "descrizione": "Mappa con la Turchia in evidenza tra Russia, Ucraina, Grecia, Siria e Israele",
+    "paesi": [
+     "Turchia"
     ],
-    "idea": "I missili russi se ne vanno, l'F-35 aspetta.",
-    "descrizione": "Un camion porta via due lanciamissili arancio, mentre un caccia grigio resta sullo sfondo"
-   },
-   "sappiamo": "La Turchia dichiara che gli S-400 sono usciti dal Paese e lo ha scritto a Washington.",
-   "non_sappiamo": "Dove siano adesso e se gli Stati Uniti venderanno gli F-35 ad Ankara.",
-   "per_te": [
-    "Cambia l'equilibrio militare nel Mediterraneo orientale."
-   ],
-   "guardare": {
-    "testo": "La risposta del Pentagono e del Congresso.",
-    "data": null
+    "vicini": [
+     "Russia",
+     "Ucraina",
+     "Grecia",
+     "Siria",
+     "Israele"
+    ],
+    "punto": {
+     "nome": "Ankara",
+     "lon": 32.86,
+     "lat": 39.93
+    },
+    "centro": [
+     35,
+     40.5
+    ],
+    "largo": 3600
    },
    "dettagli": [
-    "Gli S-400 erano il simbolo dell'intesa tra Erdogan e Putin: comprati nel 2017, avevano portato alla Turchia l'esclusione dagli F-35 e le sanzioni americane del 2020. La legge statunitense vieta di darle i caccia finché tiene quel sistema, perché potrebbe raccogliere dati sull'aereo. La lettera serve a dimostrare che l'ostacolo è caduto.",
-    "Trump aveva detto il 15 dicembre che i missili andavano a un Paese terzo, senza nominarlo. Erdogan ha parlato di contatti con l'Indonesia, che però nega di volerli. Il rientro nel programma F-35 non è ancora deciso."
-   ]
+    "Il contratto del 2017 valeva circa 2,5 miliardi di dollari. Le consegne cominciarono nel luglio 2019 e l'esclusione dal programma fu immediata. Nel 2020 arrivarono le sanzioni previste dalla legge americana contro chi compra armi russe. Sei F-35 già pagati dalla Turchia non sono mai stati consegnati.",
+    "Il precedente invita alla cautela: nel 2024 il Congresso approvò la vendita degli F-16, poi rallentata da divergenze sul prezzo. Il via libera politico e l'arrivo degli aerei sono due cose diverse."
+   ],
+   "guardare": {
+    "testo": "La certificazione del Pentagono al Congresso.",
+    "data": null
+   }
   },
   {
    "filo": "cina-pentagono",
-   "distinta": "Riguarda le forze armate cinesi e Taiwan, non le regole sull'intelligenza artificiale dei giorni scorsi.",
    "nome": "Cina",
-   "titolo": "Pentagono: la Cina è più pronta a prendere Taiwan",
+   "titolo": "Taiwan, Pechino costruisce opzioni ma frena sull'atomo",
    "stato": "Nuovo",
    "tema": "Difesa",
    "mattina": "spiega",
-   "cambiato": "Il rapporto annuale del Pentagono dice che nel 2025 Pechino ha migliorato le opzioni per usare la forza.",
+   "cambiato": "Il rapporto annuale del Pentagono vede progressi verso l'uso della forza e un arsenale nucleare che cresce meno del previsto.",
    "fatto": [
-    "Le esercitazioni hanno provato blocco navale, sbarco e attacchi a navi e basi.",
-    "L'arsenale nucleare resta tra 600 e 700 testate e cresce più lentamente.",
-    "Le purghe hanno tolto di mezzo quasi tutti i vertici militari."
+    "Nel 2025 la Cina ha simulato elementi di un blocco navale e lanciato missili vicino all'isola, come non faceva dal 1996."
    ],
-   "conta": "Da Taiwan arrivano i chip più avanzati: una crisi lì fermerebbe fabbriche in tutto il mondo.",
-   "analisi": "Il rapporto non dice che un attacco è vicino. Dice che la Cina vuole poter scegliere quando agire, tenendo lontani gli Stati Uniti. Nel 2025 ha sparato missili vicino a Taiwan, a una distanza mai vista dal 1996. C'è però un segnale opposto: la produzione di testate ha rallentato e la stima di mille entro il 2030 è ora in dubbio. Per il Pentagono le purghe creano problemi oggi e un esercito più controllato domani. Il giornale di Stato Global Times parla di mentalità egemonica americana. È una valutazione di parte.",
+   "forze": [
+    "Pechino vuole decidere i tempi e tenere lontani gli americani. Le purghe però hanno rimosso quasi tutti i vertici militari."
+   ],
+   "conta": "Più capacità e meno comandanti: il rischio cresce anche per errore.",
+   "analisi": "Il rapporto contiene due notizie che tirano in direzioni opposte. Le testate restano tra 600 e 700 e il ritmo di produzione cala dal 2024, tanto che la stima di oltre mille entro il 2030 ora vacilla: il Pentagono non sa spiegare perché. Intanto le opzioni convenzionali su Taiwan migliorano. Il 2027 è l'anno in cui Pechino vuole poter ottenere una vittoria decisiva a costi accettabili, anche con gli americani in campo. L'incognita è la catena di comando: le epurazioni hanno toccato quasi tutti i vertici. Per il Pentagono creano problemi oggi e un esercito più controllato domani. Potrebbe anche significare che chi consiglia Xi ha meno voglia di contraddirlo.",
    "numeri": [
     "Tra 600 e 700 testate nucleari cinesi",
-    "Mille testate entro il 2030: stima ora in dubbio",
-    "1996: ultima volta di missili così vicini a Taiwan"
+    "Oltre 1.000 testate entro il 2030: stima ora in dubbio",
+    "1996: ultimi lanci così vicini a Taiwan",
+    "2027: scadenza che Pechino si è data per le capacità decisive"
    ],
-   "verifica": "Lo raccontano Associated Press, The Japan Times e The Washington Times dal rapporto del Pentagono, che è di parte",
+   "sappiamo": "Le testate restano tra 600 e 700 e le esercitazioni provano blocco e sbarco.",
+   "non_sappiamo": "Perché la produzione di testate rallenti, e se le purghe rendano un attacco più o meno probabile.",
+   "verifica": "Tutto deriva da un documento del Pentagono, letto da Associated Press e The Japan Times. È la valutazione di un rivale",
    "fonti": [
     {
-     "nome": "ABC News",
-     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
-     "orientamento": "Sinistra",
+     "nome": "PBS",
+     "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+     "orientamento": null,
      "origine": "Associated Press"
     },
     {
      "nome": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
      "orientamento": null
     },
     {
@@ -269,79 +409,207 @@
     }
    ],
    "grafica": {
-    "tipo": "idea",
+    "tipo": "scena",
     "fondo": "nero",
-    "gesto": "mappa",
-    "idea": "Un braccio di mare separa la Cina da Taiwan.",
-    "descrizione": "Mappa dello stretto di Taiwan, con Taiwan in evidenza accanto alla Cina",
-    "paesi": [
-     "Taiwan"
-    ],
-    "vicini": [
-     "Cina"
-    ],
-    "punto": {
-     "nome": "Taiwan",
-     "lon": 121,
-     "lat": 23.8
-    },
-    "centro": [
-     119.8,
-     24.3
-    ],
-    "largo": 1500
+    "idea": "Sei centinaia di testate ci sono, le altre quattro sono in dubbio.",
+    "descrizione": "Dieci missili, ognuno vale cento testate: sei chiari già in servizio, quattro arancio in dubbio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "1 missile = 100 testate",
+      "x": 28,
+      "y": 52,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "razzo",
+      "x": 34,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "razzo",
+      "x": 71,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "razzo",
+      "x": 108,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "razzo",
+      "x": 145,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "razzo",
+      "x": 182,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "razzo",
+      "x": 219,
+      "y": 128,
+      "misura": 62,
+      "colore": "carta"
+     },
+     {
+      "cosa": "razzo",
+      "x": 256,
+      "y": 128,
+      "misura": 62,
+      "colore": "arancio",
+      "opaco": 0.55,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.1,
+       0.24
+      ]
+     },
+     {
+      "cosa": "razzo",
+      "x": 293,
+      "y": 128,
+      "misura": 62,
+      "colore": "arancio",
+      "opaco": 0.55,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.14,
+       0.27999999999999997
+      ]
+     },
+     {
+      "cosa": "razzo",
+      "x": 330,
+      "y": 128,
+      "misura": 62,
+      "colore": "arancio",
+      "opaco": 0.55,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.18,
+       0.32
+      ]
+     },
+     {
+      "cosa": "razzo",
+      "x": 367,
+      "y": 128,
+      "misura": 62,
+      "colore": "arancio",
+      "opaco": 0.55,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.22,
+       0.36
+      ]
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        18,
+        172
+       ],
+       [
+        236,
+        172
+       ]
+      ],
+      "spessore": 4,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Oggi: 600-700",
+      "x": 127,
+      "y": 198,
+      "misura": 17,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        242,
+        172
+       ],
+       [
+        384,
+        172
+       ]
+      ],
+      "spessore": 4,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Entro il 2030?",
+      "x": 313,
+      "y": 198,
+      "misura": 17,
+      "colore": "arancio"
+     }
+    ]
    },
-   "sappiamo": "La Cina si esercita su blocco e sbarco, e le sue testate restano tra 600 e 700.",
-   "non_sappiamo": "Se e quando Pechino deciderebbe di usare la forza.",
-   "per_te": [
-    "Telefoni, auto e computer dipendono in parte dai chip di Taiwan."
+   "distinta": "Riguarda le forze armate cinesi e Taiwan, non le regole sull'intelligenza artificiale dei giorni scorsi.",
+   "dettagli": [
+    "La valutazione americana è di parte: serve anche a sostenere il bilancio della difesa. Il giornale di Stato Global Times la definisce frutto di una mentalità egemonica. Il testo stesso, secondo il Washington Times, usa toni più morbidi rispetto agli anni passati.",
+    "Pesa anche il contesto politico. Trump ha suggerito di recente che Taiwan faccia parte della Cina, mentre la legge obbliga Washington ad aiutare l'isola a difendersi. La deterrenza dipende dai mezzi, ma anche da quanto l'avversario crede che saranno usati."
    ],
    "guardare": {
-    "testo": "Le esercitazioni cinesi intorno a Taiwan nelle prossime settimane.",
+    "testo": "Chi sostituirà i vertici militari rimossi.",
     "data": null
-   },
-   "dettagli": [
-    "Il rapporto non dice che un attacco è vicino. Dice che la Cina vuole poter scegliere quando agire, tenendo lontani gli Stati Uniti. Nel 2025 ha sparato missili vicino a Taiwan, a una distanza mai vista dal 1996. C'è però un segnale opposto: la produzione di testate ha rallentato e la stima di mille entro il 2030 è ora in dubbio.",
-    "Per il Pentagono le purghe creano problemi oggi e un esercito più controllato domani. Il giornale di Stato Global Times parla di mentalità egemonica americana. È una valutazione di parte."
-   ]
+   }
   },
   {
    "filo": "ucraina-missili",
    "nome": "Ucraina",
-   "titolo": "Ucraina, tregua iniziata e colloqui a gennaio",
+   "titolo": "Ucraina, tre tregue brevi al posto di un negoziato",
    "stato": "Aggiornamento",
    "tema": "Conflitti",
    "mattina": "oggi",
-   "rientra": "La tregua è entrata in vigore e Trump e Putin hanno concordato di riaprire i negoziati a gennaio.",
-   "cambiato": "Le armi dovrebbero tacere da ieri sera. Trump e Putin puntano a riaprire i negoziati a gennaio.",
+   "cambiato": "Una pausa di 48 ore è in vigore da stanotte, la seconda di tre concordate con la mediazione americana.",
    "fatto": [
-    "La tregua dura 48 ore, fino alla sera del 1° gennaio.",
-    "Ieri scambio di 350 prigionieri per parte. Oggi ne sono attesi altrettanti.",
-    "Zelensky non crede che Putin voglia la pace."
+    "Ieri scambiati 350 prigionieri per parte, oggi un secondo gruppo.",
+    "Poche ore prima, 420.000 famiglie ucraine senza luce e 10 morti a Lgov, in Russia."
    ],
-   "conta": "È il primo segnale di negoziato dopo l'incontro senza risultati di novembre.",
-   "analisi": "Trump e Putin si sono parlati ieri per circa 40 minuti. Secondo il Cremlino gli inviati americani Witkoff e Kushner preparano un nuovo incontro ad Abu Dhabi già a gennaio. Il primo, a novembre, non aveva prodotto risultati. Per Zelensky gli attacchi alla rete elettrica dicono il contrario: a mezzogiorno di ieri più di 420.000 famiglie erano senza luce. Prima della pausa le autorità ucraine hanno contato 8 morti e almeno 56 feriti in un giorno. Mosca dice di colpire obiettivi militari.",
+   "forze": [
+    "Sui prigionieri le parti si accordano. Su territorio e garanzie non c'è alcun avanzamento."
+   ],
+   "conta": "Si costruisce fiducia sui dettagli per capire se il resto è negoziabile.",
+   "analisi": "Le tregue sono tre, tutte di due giorni: Natale, Capodanno e Natale ortodosso. Sono troppo brevi per cambiare la guerra, ma permettono di verificare chi le rispetta. Dopo una telefonata con Putin, Trump dice di credere che voglia finire la guerra. Il Cremlino annuncia un nuovo incontro a gennaio ad Abu Dhabi, dopo quello senza risultati di novembre. Zelensky legge i fatti in modo opposto: circa 350 droni e 55 missili lanciati alla vigilia della pausa. La domanda utile non è se la tregua reggerà due giorni, ma se a gennaio si discuterà di confini e garanzie o ancora soltanto di scambi.",
    "numeri": [
-    "48 ore di tregua, fino alla sera del 1° gennaio",
-    "350 prigionieri per parte mercoledì e altri 350 per parte attesi oggi",
-    "Circa 55 missili e quasi 350 droni prima della tregua secondo Zelensky",
-    "Più di 420.000 famiglie senza luce a mezzogiorno del 30 dicembre secondo Zelensky",
-    "8 morti e almeno 56 feriti in un giorno secondo le autorità regionali ucraine"
+    "3 tregue da 48 ore",
+    "350 prigionieri per parte il 30 dicembre, oltre 3.400 in totale a dicembre",
+    "420.000 famiglie senza luce secondo Zelensky",
+    "350 droni e 55 missili secondo Zelensky",
+    "10 morti e 27 feriti a Lgov secondo il governatore russo"
    ],
-   "verifica": "Lo raccontano Reuters, AAP e The Kyiv Independent. I colloqui di gennaio sono annunciati dal Cremlino",
-   "per_te": [
-    "Se la tregua regge, i colloqui di gennaio diventano più credibili."
-   ],
-   "guardare": {
-    "testo": "Il secondo scambio di oggi e le violazioni della tregua.",
-    "data": "2026-12-31"
-   },
-   "sappiamo": "La tregua è iniziata e la prima parte dello scambio è avvenuta.",
-   "non_sappiamo": "Se la tregua reggerà e se Kiev andrà ad Abu Dhabi a gennaio.",
-   "dettagli": [
-    "Trump e Putin si sono parlati ieri per circa 40 minuti. Secondo il Cremlino gli inviati americani Witkoff e Kushner preparano un nuovo incontro ad Abu Dhabi già a gennaio. Il primo, a novembre, non aveva prodotto risultati. Per Zelensky gli attacchi alla rete elettrica dicono il contrario: a mezzogiorno di ieri più di 420.000 famiglie erano senza luce.",
-    "Prima della pausa le autorità ucraine hanno contato 8 morti e almeno 56 feriti in un giorno. Mosca dice di colpire obiettivi militari."
-   ],
+   "sappiamo": "La tregua è iniziata e il primo scambio è avvenuto.",
+   "non_sappiamo": "Se Kiev parteciperà ai colloqui di gennaio e su quale agenda.",
+   "verifica": "Tregua e scambi sono confermati dalle due parti. I bilanci degli attacchi arrivano da ciascuna, i colloqui di gennaio dal Cremlino",
    "fonti": [
     {
      "nome": "Reuters",
@@ -349,9 +617,10 @@
      "orientamento": "Neutrale"
     },
     {
-     "nome": "AAP",
-     "url": "https://aapnews.aap.com.au/news/russia-ukraine-begin-final-stage-of-prisoner-swap",
-     "orientamento": null
+     "nome": "PBS",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+     "orientamento": null,
+     "origine": "Associated Press"
     },
     {
      "nome": "The Kyiv Independent",
@@ -360,420 +629,141 @@
     }
    ],
    "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "spegne",
-    "idea": "La luce se ne va prima della tregua.",
-    "descrizione": "Una città quasi al buio, con poche finestre accese",
-    "tono": "sobrio",
-    "resta": 0.2,
-    "numero": "420.000",
-    "testo": "famiglie senza luce"
-   }
-  },
-  {
-   "filo": "libano",
-   "nome": "Libano",
-   "titolo": "Libano, oggi finisce la missione ONU dopo quasi 50 anni",
-   "stato": "Aggiornamento",
-   "tema": "Conflitti",
-   "mattina": "oggi",
-   "cambiato": "Il mandato dei caschi blu nel sud del Libano scade oggi, 31 dicembre, senza un successore concordato.",
-   "fatto": [
-    "Il mandato scade oggi, dopo quasi 50 anni.",
-    "Non è stato deciso chi vigilerà al loro posto.",
-    "Ieri un drone israeliano ha colpito un autobus vicino a Tripoli, nel nord."
-   ],
-   "conta": "Da domani i caschi blu non hanno più il compito di vigilare sul confine con Israele.",
-   "analisi": "Le Nazioni Unite restano in Libano con 25 agenzie e un ufficio politico, ma senza la missione militare che dal 1978 vigilava sulla linea di confine. Il suo capo temporaneo, Jean Arnault, ammette che manca una visione chiara di che cosa viene dopo. Il colpo vicino a Tripoli mostra che la tensione non riguarda solo il sud. Israele dice che l'autobus portava armi per Hezbollah, che nega. Una prima ispezione dell'esercito libanese non ne ha trovate. Due uomini siriani a bordo sono stati fermati per essere interrogati.",
-   "numeri": [
-    "31 dicembre 2026: scadenza del mandato nel sud del Libano",
-    "Dal 1978: presenza dei caschi blu, quasi 50 anni",
-    "25 agenzie, fondi e programmi delle Nazioni Unite restano in Libano"
-   ],
-   "verifica": "Il mandato è raccontato dalle Nazioni Unite. Sul colpo a Tripoli parlano Reuters, l'esercito israeliano, Hezbollah e l'esercito libanese con versioni opposte",
-   "per_te": [
-    "Nella missione hanno servito a lungo anche soldati italiani."
-   ],
-   "guardare": {
-    "testo": "Chi prenderà il posto dei caschi blu.",
-    "data": null
-   },
-   "sappiamo": "Il mandato scade oggi e il contenuto dell'autobus colpito a Tripoli è contestato.",
-   "non_sappiamo": "Chi vigilerà sul confine dal 1° gennaio e se sull'autobus ci fossero armi.",
-   "dettagli": [
-    "Le Nazioni Unite restano in Libano con 25 agenzie e un ufficio politico, ma senza la missione militare che dal 1978 vigilava sulla linea di confine. Il suo capo temporaneo, Jean Arnault, ammette che manca una visione chiara di che cosa viene dopo. Il colpo vicino a Tripoli mostra che la tensione non riguarda solo il sud.",
-    "Israele dice che l'autobus portava armi per Hezbollah, che nega. Una prima ispezione dell'esercito libanese non ne ha trovate. Due uomini siriani a bordo sono stati fermati per essere interrogati."
-   ],
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah-2026-12-30/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "ONU",
-     "url": "https://news.un.org/en/story/2026/12/1169088",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Sawti",
-     "url": "https://sawti.eu/en/news/israeyl-tqsf-haflh-qrb-mrfa-trabls-wtqwl-inha-kant-tnql-aslhh-lhzb-allh",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "giallo",
-    "gesto": "calendario",
-    "idea": "Il mandato scade il 31 dicembre e il confine resta.",
-    "descrizione": "Un calendario fermo sul 31 dicembre",
-    "tono": "sobrio",
-    "data": "2026-12-31",
-    "nome_chi": "UNIFIL"
-   },
-   "rientra": "Dopo quasi 50 anni finisce il mandato dei caschi blu nel sud del Libano, senza un successore."
-  },
-  {
-   "filo": "wyoming-attacchi",
-   "nome": "Wyoming",
-   "titolo": "Hacker con l'IA, uno Stato USA chiama i militari",
-   "stato": "Nuovo",
-   "tema": "Difesa",
-   "mattina": "spiega",
-   "cambiato": "Il Wyoming ha dichiarato lo stato di emergenza e mobilitato la Guardia nazionale contro attacchi informatici.",
-   "fatto": [
-    "Rubati dati personali di cittadini e dipendenti pubblici il giorno di Natale.",
-    "Alcuni attacchi sono stati aiutati dall'intelligenza artificiale, dicono i tecnici dello Stato.",
-    "Fuori uso siti del governo, registro delle imprese e servizi sanitari online."
-   ],
-   "conta": "L'intelligenza artificiale rende gli attacchi più veloci, e un'amministrazione piccola non riesce a stare al passo.",
-   "analisi": "Gli attacchi sono arrivati a ondate tra l'8 e il 25 dicembre e hanno toccato anche gli stipendi pubblici. I tecnici deducono l'uso dell'intelligenza artificiale da velocità e precisione: è una valutazione, non una prova pubblica. Le autorità parlano di episodi coordinati contro uffici pubblici in più di 25 Stati. Anche Kansas e Maryland hanno dichiarato l'emergenza questo mese. Nessuno ha detto chi c'è dietro. I servizi vengono ricostruiti da zero e riaperti uno alla volta, solo dopo un controllo di sicurezza.",
-   "numeri": [
-    "Più di 25 Stati americani coinvolti, secondo le autorità del Wyoming",
-    "Dall'8 al 25 dicembre: le ondate di attacchi",
-    "Oltre 30 uffici dello Stato sotto verifica"
-   ],
-   "verifica": "Lo raccontano ABC News, BleepingComputer e The Washington Post, dalle dichiarazioni dello Stato",
-   "fonti": [
-    {
-     "nome": "ABC News",
-     "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
-     "orientamento": "Sinistra"
-    },
-    {
-     "nome": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-     "orientamento": null
-    },
-    {
-     "nome": "The Washington Post",
-     "url": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/",
-     "orientamento": "Sinistra"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "rete",
-    "idea": "L'attacco passa da un computer all'altro.",
-    "descrizione": "Server collegati in rete, un gruppo acceso in arancio",
-    "chi": "server",
-    "numero": "25",
-    "testo": "Stati e più coinvolti"
-   },
-   "sappiamo": "Sono stati rubati dati personali e la Guardia nazionale è mobilitata.",
-   "non_sappiamo": "Chi ha attaccato e quante persone sono coinvolte.",
-   "per_te": [
-    "La stessa password su più siti è il primo varco: cambiarla dove si ripete aiuta."
-   ],
-   "guardare": {
-    "testo": "Se Washington attribuirà gli attacchi a qualcuno.",
-    "data": null
-   },
-   "dettagli": [
-    "Gli attacchi sono arrivati a ondate tra l'8 e il 25 dicembre e hanno toccato anche gli stipendi pubblici. I tecnici deducono l'uso dell'intelligenza artificiale da velocità e precisione: è una valutazione, non una prova pubblica. Le autorità parlano di episodi coordinati contro uffici pubblici in più di 25 Stati.",
-    "Anche Kansas e Maryland hanno dichiarato l'emergenza questo mese. Nessuno ha detto chi c'è dietro. I servizi vengono ricostruiti da zero e riaperti uno alla volta, solo dopo un controllo di sicurezza."
-   ]
-  },
-  {
-   "filo": "germania-sabotaggio",
-   "nome": "Germania",
-   "titolo": "Germania, incendio sventato: sospetti su Mosca",
-   "stato": "Nuovo",
-   "tema": "Difesa",
-   "mattina": "deciso",
-   "cambiato": "La procura federale tedesca ha preso in mano il caso di due uomini fermati vicino a una fabbrica della difesa.",
-   "fatto": [
-    "Due lettoni sono in carcere: preparavano un incendio, dicono i procuratori.",
-    "La fabbrica fa pezzi per droni intercettori di NATO e Ucraina.",
-    "Per i procuratori l'ordine veniva da apparati russi, tramite un intermediario."
-   ],
-   "conta": "Le fabbriche europee che riforniscono Kiev sono diventate un bersaglio.",
-   "analisi": "Il 20 dicembre i due avrebbero nascosto vicino all'azienda fumogeni, bottiglie e taniche di benzina. L'incendio non è mai partito e vale la presunzione di innocenza. La procura federale interviene solo nei casi di importanza particolare, e questo dice quanto Berlino prende sul serio la pista russa. L'ambasciata russa non ha commentato subito; in passato Mosca ha sempre negato ogni coinvolgimento. Secondo l'istituto IISS i sabotaggi sospetti russi in Europa sono saliti del 16 per cento nell'anno chiuso a settembre.",
-   "numeri": [
-    "26 e 34 anni: età dei due lettoni detenuti",
-    "20 dicembre 2026: arresti e materiale nascosto vicino all'azienda secondo i procuratori",
-    "16 per cento in più di sabotaggi sospetti russi in Europa nell'anno a settembre secondo l'istituto IISS"
-   ],
-   "verifica": "Lo raccontano la procura federale tedesca e Reuters. L'ordine russo è un sospetto dei procuratori, non un fatto accertato",
-   "per_te": [
-    "Controlli più duri nelle fabbriche europee della difesa."
-   ],
-   "guardare": {
-    "testo": "Se i procuratori mostreranno il legame con Mosca.",
-    "data": null
-   },
-   "sappiamo": "Due uomini sono detenuti e la procura federale indaga per sabotaggio e preparazione di un incendio.",
-   "non_sappiamo": "Chi fosse l'intermediario, quando l'ordine sarebbe stato dato e se il legame con Mosca reggerà in tribunale.",
-   "dettagli": [
-    "Il 20 dicembre i due avrebbero nascosto vicino all'azienda fumogeni, bottiglie e taniche di benzina. L'incendio non è mai partito e vale la presunzione di innocenza. La procura federale interviene solo nei casi di importanza particolare, e questo dice quanto Berlino prende sul serio la pista russa.",
-    "L'ambasciata russa non ha commentato subito; in passato Mosca ha sempre negato ogni coinvolgimento. Secondo l'istituto IISS i sabotaggi sospetti russi in Europa sono saliti del 16 per cento nell'anno chiuso a settembre."
-   ],
-   "fonti": [
-    {
-     "nome": "Procura federale tedesca",
-     "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-30-12-2026.html",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/business/aerospace-defense/german-prosecutors-intensify-probe-into-suspected-russia-led-arson-plot-2026-12-30/",
-     "orientamento": "Neutrale"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
+    "tipo": "scena",
     "fondo": "carta",
-    "gesto": "muro",
-    "idea": "Il fuoco non è partito, l'ordine sì, dicono i procuratori.",
-    "descrizione": "Una fiamma che si ferma davanti alla fabbrica di droni",
-    "nome_con": "Fabbrica droni",
-    "chi": "fiamma"
-   }
-  }
- ],
- "altre": [
-  {
-   "filo": "corea-nord-missili",
-   "nome": "Corea del Nord",
-   "titolo": "Corea del Nord, due nuove unità nucleari da gennaio",
-   "stato": "Nuovo",
-   "tema": "Difesa",
-   "mattina": "deciso",
-   "cambiato": "Kim Jong Un dice che due nuove unità di missili intercontinentali entreranno in allerta da gennaio.",
-   "fatto": [
-    "Le unità avranno missili intercontinentali, secondo i media di Stato nordcoreani.",
-    "Kim promette di allargare l'arsenale e rifiuta di rinunciarvi.",
-    "Cita l'attacco statunitense a Cuba come prova che le armi nucleari servono."
-   ],
-   "conta": "Cuba è diventata l'argomento di chi allarga l'arsenale nucleare.",
-   "analisi": "Il discorso arriva dai media di Stato e nessuno ha potuto verificare gli schieramenti. Kim cita l'attacco a Cuba per dire che solo le armi nucleari proteggono un Paese. Dice anche di avere buoni sentimenti verso Trump, a patto che Washington accetti il suo status nucleare. Gli Stati Uniti offrono dialogo senza condizioni, ma continuano a chiedere il disarmo completo. Seul si rammarica della linea scelta.",
-   "numeri": [
-    "2 nuove unità strategiche in prontezza da gennaio 2027 secondo i media di Stato nordcoreani",
-    "Missili intercontinentali mobili e sotterranei schierati in tre direzioni nel 2026 secondo Kim"
-   ],
-   "verifica": "Le parole di Kim arrivano dai media di Stato nordcoreani tramite Associated Press. Le reazioni di Seul arrivano dall'agenzia sudcoreana Yonhap",
-   "sappiamo": "Kim ha legato l'espansione nucleare a Cuba e ha respinto la denuclearizzazione come condizione.",
-   "non_sappiamo": "Dove siano le nuove unità, con quali missili, e se siano davvero pronte da gennaio.",
-   "fonti": [
-    {
-     "nome": "Military.com",
-     "url": "https://www.military.com/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country",
-     "orientamento": "Neutrale",
-     "origine": "KCNA"
-    },
-    {
-     "nome": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/world/2026/12/31/kim-jong-un-keeps-warm-words-for-trump-while-shunning-seoul",
-     "orientamento": null,
-     "origine": "Yonhap"
-    },
-    {
-     "nome": "Institute for the Study of War",
-     "url": "https://understandingwar.org/research/china-taiwan/korean-peninsula-update-december-30-2026/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "pila",
-    "idea": "Due unità di missili si aggiungono alle altre.",
-    "descrizione": "Due razzi arancio in fila",
-    "chi": "razzo",
-    "n": 2,
-    "nuovi": 2,
-    "numero": "2",
-    "testo": "nuove unità da gennaio"
-   }
-  },
-  {
-   "filo": "dazio-rame",
-   "nome": "Rame",
-   "titolo": "Trump mette un dazio del 15% sul rame",
-   "stato": "Nuovo",
-   "tema": "Economia",
-   "mattina": "deciso",
-   "cambiato": "Trump ha firmato ieri sera un dazio sul rame raffinato che parte domani.",
-   "fatto": [
-    "Il dazio è del 15 per cento dal 1° gennaio 2027 e sale al 30 per cento un anno dopo.",
-    "A Londra il prezzo del rame è salito fino al 9 per cento, a Shanghai ha toccato il limite massimo.",
-    "Il Cile fornisce il 46 per cento del rame raffinato importato dagli Stati Uniti."
-   ],
-   "conta": "Il rame è in cavi, auto elettriche, case e centri di calcolo: se costa di più, costa di più quasi tutto.",
-   "analisi": "Gli Stati Uniti importano circa metà del rame che usano e hanno solo due fonderie attive. La Casa Bianca giustifica il dazio con la sicurezza nazionale, dopo un'indagine aperta a febbraio 2025. Il testo prevede anche trattative con i Paesi fornitori, quindi le aliquote possono cambiare.",
-   "numeri": [
-    "15 per cento dal 1° gennaio 2027, 30 per cento dal 1° gennaio 2028",
-    "46 per cento del rame raffinato importato dagli Stati Uniti viene dal Cile",
-    "Fino al 9 per cento: rialzo del prezzo a Londra"
-   ],
-   "verifica": "Lo raccontano Reuters e News Karnataka, dal testo pubblicato dalla Casa Bianca",
-   "fonti": [
-    {
-     "nome": "Investing.com",
-     "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879",
-     "orientamento": "Neutrale",
-     "origine": "Reuters"
-    },
-    {
-     "nome": "News Karnataka",
-     "url": "https://newskarnataka.com/business/trump-announces-30-copper-tariff-from-2028/31122026/",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "cresce",
-    "idea": "Il dazio raddoppia in un anno.",
-    "descrizione": "Un tubo di rame piccolo con 15% e uno grande, arancio, con 30%",
-    "chi": "tubo",
-    "da": 15,
-    "a": 30,
-    "valori": true,
-    "unita": "%"
-   },
-   "sappiamo": "Il dazio parte domani e le date sono fissate.",
-   "non_sappiamo": "Quali Paesi otterranno sconti e quanto salirà il prezzo per chi compra in Europa."
-  },
-  {
-   "filo": "mediterraneo-didon",
-   "nome": "Mediterraneo",
-   "titolo": "Mediterraneo, oltre 25 dispersi vicino alla Tunisia",
-   "stato": "Da verificare",
-   "tema": "Mondo",
-   "mattina": "eccezione",
-   "cambiato": "Una nave di soccorso ha recuperato più di 80 persone da una piattaforma abbandonata al largo della Tunisia.",
-   "fatto": [
-    "Più di 25 persone sono disperse e temute morte, inclusi bambini, secondo i sopravvissuti citati dall'organizzazione Sea-Watch.",
-    "Più di 80 persone sono state recuperate dalla piattaforma petrolifera abbandonata Didon. Una è stata rianimata per più di due ore.",
-    "Circa 230 persone sono a bordo dirette a Bari, a più di 1.100 chilometri, secondo Sea-Watch."
-   ],
-   "conta": "Assegnare Bari significa quattro giorni di mare per circa 230 persone già provate.",
-   "analisi": "Le persone viaggiavano su tre imbarcazioni e un gommone ha urtato la piattaforma, secondo i sopravvissuti. Tre persone sono state evacuate in elicottero verso Italia e Malta. Reuters cita stime dell'Organizzazione internazionale per le migrazioni di 1.210 morti o dispersi quest'anno nel Mediterraneo centrale. Il bilancio di questo naufragio resta basato sui racconti dei sopravvissuti e nessuna autorità lo ha confermato in modo indipendente.",
-   "numeri": [
-    "Più di 25 dispersi temuti morti secondo i sopravvissuti",
-    "Più di 80 persone recuperate dalla piattaforma Didon",
-    "Circa 230 persone a bordo dirette a Bari",
-    "Più di 1.100 chilometri fino a Bari e 4 giorni di navigazione stimati da Sea-Watch",
-    "1.210 morti o dispersi quest'anno nel Mediterraneo centrale secondo stime citate da Reuters"
-   ],
-   "verifica": "Lo racconta Reuters con l'origine Sea-Watch e i racconti dei sopravvissuti. Manca una conferma indipendente delle autorità",
-   "sappiamo": "Più di 80 persone sono state recuperate e circa 230 sono a bordo verso Bari secondo Sea-Watch.",
-   "non_sappiamo": "Quanti dispersi ci siano davvero e se le autorità italiane confermeranno Bari come porto.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/more-than-25-feared-dead-after-mediterranean-migrant-shipwreck-charity-says-2026-12-30/",
-     "orientamento": "Neutrale",
-     "origine": "Sea-Watch"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "nero",
-    "gesto": "mappa",
-    "idea": "Quattro giorni di mare per arrivare a Bari.",
-    "descrizione": "Mappa: il percorso dalla piattaforma al largo della Tunisia fino a Bari",
     "tono": "sobrio",
-    "paesi": [
-     "Italia"
-    ],
-    "vicini": [
-     "Tunisia"
-    ],
-    "muti": [
-     "Italia",
-     "Tunisia"
-    ],
-    "punto": {
-     "nome": "Bari",
-     "lon": 16.87,
-     "lat": 41.12
-    },
-    "percorso": [
-     [
-      12,
-      33.9
-     ],
-     [
-      15.9,
-      35.9
-     ],
-     [
-      18.4,
-      38.2
-     ],
-     [
-      18.7,
-      40.2
-     ],
-     [
-      16.87,
-      41.12
-     ]
-    ],
-    "centro": [
-     14.6,
-     37.6
-    ],
-    "largo": 2300
+    "idea": "La guerra continua, con tre interruzioni di due giorni.",
+    "descrizione": "Una lunga barra nera, la guerra, interrotta da tre spazi brevi: quello di Capodanno è arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "La guerra, e tre pause",
+      "x": 28,
+      "y": 52,
+      "misura": 22,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 118,
+      "largo": 400,
+      "alto": 46,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 84,
+      "y": 118,
+      "largo": 26,
+      "alto": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 200,
+      "y": 118,
+      "largo": 26,
+      "alto": 46,
+      "colore": "arancio",
+      "da": {
+       "alto": 0
+      },
+      "quando": [
+       0.1,
+       0.3
+      ]
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 316,
+      "y": 118,
+      "largo": 26,
+      "alto": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Natale",
+      "x": 84,
+      "y": 166,
+      "misura": 16,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Capodanno",
+      "x": 200,
+      "y": 166,
+      "misura": 18,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Ortodosso",
+      "x": 316,
+      "y": 166,
+      "misura": 16,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "48 ore ciascuna",
+      "x": 200,
+      "y": 196,
+      "misura": 15,
+      "colore": "nero"
+     }
+    ]
+   },
+   "rientra": "La tregua è entrata in vigore e Trump e Putin hanno concordato di riaprire i negoziati a gennaio.",
+   "dettagli": [
+    "Lo scambio in corso porterà a oltre 3.400 i prigionieri restituiti a dicembre, con la mediazione di Stati Uniti ed Emirati. È il canale che continua a funzionare, forse perché non tocca le questioni di fondo.",
+    "Il ruolo degli Emirati segnala dove si è spostata la mediazione: fuori dall'Europa e fuori dalle Nazioni Unite. Per gli europei il rischio è conoscere un accordo sulla propria sicurezza quando altri lo hanno già scritto."
+   ],
+   "guardare": {
+    "testo": "Se i colloqui di gennaio avranno il territorio in agenda.",
+    "data": null
    }
-  }
- ],
- "approfondimenti": [
+  },
   {
    "filo": "fed-verbali",
-   "nome": "Mercati",
-   "titolo": "La Fed prepara altri rialzi, Wall Street scende ancora",
+   "nome": "Tassi",
+   "titolo": "La Fed prepara altri rialzi e nel conto mette anche l'IA",
+   "stato": "Nuovo",
    "tema": "Economia",
    "mattina": "deciso",
+   "cambiato": "I verbali di dicembre mostrano che quasi tutti i membri vogliono altri rialzi nel 2027.",
    "fatto": [
-    "Mercoledì 30 dicembre l'indice S&P 500 ha chiuso a 7.331,44 punti, in calo dello 0,84 per cento.",
-    "Il Dow Jones ha chiuso a 49.962,51 punti, in calo dello 0,98 per cento e sotto quota 50.000.",
-    "I verbali della banca centrale statunitense dicono che quasi tutti i membri vedono probabili altri rialzi dei tassi."
+    "L'inflazione è al 3,8 per cento, quasi il doppio dell'obiettivo.",
+    "Il titolo decennale americano rende più del 5 per cento."
    ],
-   "conta": "Se il denaro costa di più in America, mutui e debiti restano cari anche altrove.",
-   "analisi": "La banca centrale ha alzato i tassi a dicembre tra il 4,00 e il 4,25 per cento con voto unanime. La maggior parte dei membri dice che il progresso verso l'inflazione al 2 per cento si è fermato. Il rendimento del titolo statunitense a dieci anni ha chiuso al 5,055 per cento. La prossima riunione è il 26 e 27 gennaio 2027.",
+   "forze": [
+    "Spingono i prezzi i dazi, l'energia rincarata dalle guerre e la costruzione dei centri di calcolo."
+   ],
+   "conta": "Finisce il denaro a buon mercato proprio quando Stati e tecnologia ne chiedono di più.",
+   "analisi": "Un anno fa la Fed tagliava. Ora il tasso è tra 4 e 4,25 per cento, con voto unanime, e alcuni membri considerano rialzi più ampi del solito. Il punto è la diagnosi: l'investimento in intelligenza artificiale compare tra le cause dell'inflazione e insieme tra i rischi, perché una revisione delle aspettative colpirebbe la crescita. È un equilibrio scomodo. Alzare i tassi raffredda la domanda ma non riapre lo stretto di Hormuz né toglie i dazi. Con il decennale oltre il 5 per cento, il conto passa ai governi che devono rifinanziare il debito e alle imprese che costruiscono a credito. Potrebbe pesare anche sull'Europa, attraverso il cambio e i rendimenti.",
    "numeri": [
-    "S&P 500 chiusura 30 dicembre 7.331,44, meno 0,84 per cento",
-    "Dow Jones chiusura 30 dicembre 49.962,51, meno 0,98 per cento",
-    "Nasdaq Composite chiusura 30 dicembre 24.729,82, meno 0,83 per cento",
-    "Tassi statunitensi tra 4,00 e 4,25 per cento dopo il rialzo di dicembre",
-    "Rendimento a dieci anni 5,055 per cento in chiusura il 30 dicembre",
-    "Prossima riunione il 26 e 27 gennaio 2027",
-    "Soglia del 5 per cento superata dal rendimento a dieci anni",
-    "Dow Jones chiusura 29 dicembre 50.455,94"
+    "Inflazione PCE al 3,8 per cento a ottobre, 3,3 per cento senza energia e alimentari",
+    "Obiettivo della Fed: 2 per cento",
+    "Tasso tra 4 e 4,25 per cento dal 10 dicembre",
+    "Rendimento a dieci anni 5,055 per cento il 30 dicembre",
+    "Voto unanime, 12 a 0"
    ],
-   "limiti": "Dati di chiusura di mercoledì 30 dicembre. Non è un consiglio di investimento.",
-   "verifica": "Le chiusure sono del Wall Street Journal. I verbali sono raccontati da Reuters",
+   "sappiamo": "La Fed prevede altri rialzi e cita l'IA tra le cause dei prezzi alti.",
+   "non_sappiamo": "Quanti rialzi serviranno, e se freneranno prima l'inflazione o gli investimenti.",
+   "verifica": "I dati vengono dai verbali della Federal Reserve. I rendimenti sono chiusure di mercato",
    "fonti": [
     {
-     "nome": "97.9 WEVE",
-     "url": "https://979weve.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/",
-     "orientamento": null,
-     "origine": "Reuters"
+     "nome": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+     "orientamento": null
     },
     {
      "nome": "Wall Street Journal",
@@ -784,68 +774,1250 @@
    "grafica": {
     "tipo": "scena",
     "fondo": "nero",
-    "numero": "4,25%",
-    "testo": "dove arriva il tasso della Fed",
-    "idea": "I tassi sono saliti di un gradino e altri li aspettano.",
-    "descrizione": "Una moneta arancio sale una scala e davanti ha altri gradini",
+    "idea": "Il tasso della Fed sale, ma l'inflazione resta quasi doppia dell'obiettivo.",
+    "descrizione": "Quattro barre: inflazione voluta 2 per cento, inflazione reale 3,8, tasso della Fed 4,25 in arancio, titolo a dieci anni oltre 5",
     "elementi": [
      {
+      "cosa": "testo",
+      "testo": "Inflazione voluta",
+      "x": 24,
+      "y": 32,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
       "cosa": "rettangolo",
-      "x": 70,
-      "y": 240,
-      "largo": 100,
-      "alto": 80,
+      "x": 78,
+      "y": 49,
+      "largo": 108,
+      "alto": 18,
       "colore": "carta"
      },
      {
+      "cosa": "testo",
+      "testo": "2%",
+      "x": 142,
+      "y": 56,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Inflazione reale",
+      "x": 24,
+      "y": 80,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
       "cosa": "rettangolo",
-      "x": 170,
-      "y": 226,
-      "largo": 100,
-      "alto": 108,
+      "x": 126.6,
+      "y": 97,
+      "largo": 205.2,
+      "alto": 18,
       "colore": "carta"
      },
      {
-      "cosa": "rettangolo",
-      "x": 270,
-      "y": 212,
-      "largo": 100,
-      "alto": 136,
-      "colore": "buio3"
+      "cosa": "testo",
+      "testo": "3,8%",
+      "x": 239.2,
+      "y": 104,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
      },
      {
-      "cosa": "rettangolo",
-      "x": 370,
-      "y": 196,
-      "largo": 100,
-      "alto": 168,
-      "colore": "buio3"
-     },
-     {
-      "cosa": "moneta",
-      "x": 170,
-      "y": 138,
-      "misura": 66,
+      "cosa": "testo",
+      "testo": "Tasso della Fed",
+      "x": 24,
+      "y": 128,
+      "misura": 16,
       "colore": "arancio",
-      "interno": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 138.75,
+      "y": 145,
+      "largo": 229.5,
+      "alto": 18,
+      "colore": "arancio",
       "da": {
-       "x": 70,
-       "y": 166
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "4,25%",
+      "x": 263.5,
+      "y": 152,
+      "misura": 20,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Titolo a 10 anni",
+      "x": 24,
+      "y": 176,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 160.48499999999999,
+      "y": 193,
+      "largo": 272.96999999999997,
+      "alto": 18,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "oltre 5%",
+      "x": 306.96999999999997,
+      "y": 200,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "dettagli": [
+    "Il voto è stato di dodici a zero, con Warsh e Powell dalla stessa parte. Le divisioni riguardano il ritmo: un paio di membri vedeva qualche merito in un aumento doppio già a dicembre. La prossima decisione è il 27 gennaio.",
+    "Le perdite di Borsa si concentrano nella tecnologia: grandi piattaforme, semiconduttori, centri di calcolo. I verbali segnalano anche il credito privato, con risultati relativamente deboli. È lì che una parte dell'infrastruttura dell'intelligenza artificiale viene finanziata, lontano dagli occhi del mercato pubblico."
+   ],
+   "guardare": {
+    "testo": "La decisione sui tassi di fine gennaio.",
+    "data": "2027-01-27"
+   }
+  },
+  {
+   "filo": "clima-due-gradi",
+   "nome": "Clima",
+   "titolo": "Il 2026 si chiude con il primo mese oltre i due gradi",
+   "stato": "Nuovo",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "cambiato": "Novembre ha superato di 2,05 gradi la media preindustriale: non era mai accaduto in un mese.",
+   "fatto": [
+    "Il 2026 potrebbe eguagliare o battere il 2024, l'anno più caldo misurato.",
+    "L'Organizzazione meteorologica mondiale si aspetta un 2027 ancora più caldo."
+   ],
+   "forze": [
+    "El Niño, il più forte dal 1950, si somma a un riscaldamento di fondo che continua ad accelerare, secondo molti climatologi."
+   ],
+   "conta": "Tempi pensati per gli anni Trenta sono già qui, anche se per ora a tratti.",
+   "analisi": "Il primo mese oltre un grado fu nel 1990. Per arrivare a un grado e mezzo ne servirono 26 anni, per i due gradi altri 10. Un solo mese non significa aver superato la soglia di Parigi, che si misura su decenni: quando El Niño si esaurirà, le temperature scenderanno. Ma scenderanno verso una base più alta. Una rassegna di 45 modelli fatta circa sette anni fa collocava i due gradi intorno al 2034. La conseguenza pratica riguarda chi progetta: reti elettriche, raccolti, assicurazioni e infrastrutture si dimensionano sugli estremi, non sulle medie. Copernicus dà oltre il 70 per cento di probabilità a un 2026 almeno pari al 2024.",
+   "numeri": [
+    "2,05 gradi sopra la media 1850-1900 a novembre",
+    "1990: primo mese oltre 1 grado. Poi 26 anni fino a 1,5 e altri 10 fino a 2",
+    "Oltre 70 per cento: probabilità che il 2026 eguagli o superi il 2024",
+    "20,92 gradi: temperatura media del mare a novembre",
+    "45 modelli indicavano i 2 gradi intorno al 2034"
+   ],
+   "sappiamo": "Novembre ha superato i due gradi e il 2026 finirà sopra 1,5.",
+   "non_sappiamo": "Quanta parte dell'accelerazione resterà quando El Niño sarà finito.",
+   "verifica": "I dati sono di Copernicus e dell'Organizzazione meteorologica mondiale. Il confronto storico è ricostruito da Associated Press sui dati Copernicus",
+   "fonti": [
+    {
+     "nome": "Copernicus",
+     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "WMO",
+     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Associated Press",
+     "url": "https://english.ahram.org.eg/News/584977.aspx",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "Il secondo gradino è arrivato molto prima del primo.",
+    "descrizione": "Una scala nel tempo: ventisei anni per passare da più uno a più uno e mezzo, dieci per arrivare a più due",
+    "elementi": [
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        40,
+        176
+       ],
+       [
+        271,
+        176
+       ],
+       [
+        271,
+        122
+       ],
+       [
+        360,
+        122
+       ]
+      ],
+      "spessore": 8,
+      "colore": "nero"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        360,
+        126
+       ],
+       [
+        360,
+        66
+       ]
+      ],
+      "spessore": 10,
+      "colore": "arancio",
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.12,
+       0.34
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 360,
+      "y": 62,
+      "misura": 24,
+      "colore": "arancio",
+      "da": {
+       "misura": 0
+      },
+      "quando": [
+       0.3,
+       0.4
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "+1°",
+      "x": 40,
+      "y": 158,
+      "misura": 20,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "+1,5°",
+      "x": 262,
+      "y": 104,
+      "misura": 20,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "+2°",
+      "x": 316,
+      "y": 60,
+      "misura": 28,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "26 anni",
+      "x": 155,
+      "y": 162,
+      "misura": 19,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "10 anni",
+      "x": 316,
+      "y": 146,
+      "misura": 17,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "1990",
+      "x": 40,
+      "y": 204,
+      "misura": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "2016",
+      "x": 271,
+      "y": 204,
+      "misura": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "2026",
+      "x": 360,
+      "y": 204,
+      "misura": 15,
+      "colore": "nero"
+     }
+    ]
+   },
+   "dettagli": [
+    "Un El Niño tipico aggiunge circa 0,2 gradi, questo forse il doppio. Il resto viene dai gas serra. Per questo i climatologi distinguono tra il picco, che passerà, e la tendenza, che resta. Il massimo del fenomeno è atteso in gennaio.",
+    "Gli oceani raccontano la stessa storia: a novembre la superficie era in media a 20,92 gradi, con lo scarto più ampio mai misurato in un mese. Il mare restituisce calore lentamente, e questo prolunga gli effetti ben oltre la fine di El Niño."
+   ],
+   "guardare": {
+    "testo": "I dati definitivi sul 2026.",
+    "data": "2027-01-14"
+   }
+  },
+  {
+   "filo": "galassia-primordiale",
+   "nome": "Origini",
+   "titolo": "Una galassia rimasta com'era subito dopo il Big Bang",
+   "stato": "Nuovo",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "cambiato": "Un gruppo guidato dal Max Planck ha trovato la galassia chimicamente più pura mai osservata.",
+   "fatto": [
+    "È fatta quasi solo di idrogeno ed elio. Ha undicimila volte meno carbonio del Sole.",
+    "La vediamo com'era 1,1 miliardi di anni dopo il Big Bang."
+   ],
+   "forze": [
+    "Si pensava che le prime stelle avessero già disperso ovunque gli elementi pesanti. Qui non è accaduto."
+   ],
+   "conta": "Permette di studiare come nacquero le stelle prima che esistesse la materia di cui siamo fatti.",
+   "analisi": "Carbonio, ossigeno e ferro si formano dentro le stelle. Le primissime dovettero accendersi senza, in condizioni che nessuno ha mai visto. UMP-DLA-1 non è una di quelle, ma ne conserva l'ambiente un miliardo di anni più tardi, quando i modelli lo ritenevano scomparso. Alcuni di quei modelli, secondo gli autori, sono da scartare. Il metodo vale quanto il risultato: la galassia ha forse meno di diecimila stelle, troppo deboli per qualunque telescopio. È stata scoperta per caso, in controluce, perché il suo gas ha assorbito parte della luce di un quasar lontanissimo. Suggerisce che le origini si possano cercare anche in piccoli sistemi rimasti isolati, non solo guardando sempre più lontano.",
+   "numeri": [
+    "11.000 volte meno carbonio del Sole",
+    "1,1 miliardi di anni dopo il Big Bang",
+    "Meno di 10.000 stelle, contro centinaia di miliardi nella Via Lattea",
+    "63 quasar esaminati dopo, nessun oggetto simile"
+   ],
+   "sappiamo": "Il gas della galassia è quasi privo di elementi pesanti.",
+   "non_sappiamo": "Quante galassie simili esistano, e quali stelle contenga davvero.",
+   "verifica": "Lo studio è uscito su Nature il 16 dicembre. I dettagli vengono dai comunicati del Max Planck e dell'osservatorio Gemini, che ne sono gli autori",
+   "fonti": [
+    {
+     "nome": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11349-y",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Max Planck Institute for Astronomy",
+     "url": "https://www.eurekalert.org/news-releases/1156023",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "NOIRLab",
+     "url": "https://www.eurekalert.org/news-releases/1156074",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "autore",
+    "fondo": "nero",
+    "idea": "La luce di un quasar attraversa la galassia e ne porta con sé l'impronta.",
+    "descrizione": "Da sinistra: un quasar luminoso, il suo raggio attraversa una nube arancio e arriva più debole a un telescopio",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 46,
+      "y": 34,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 96,
+      "y": 62,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 150,
+      "y": 26,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 212,
+      "y": 48,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 268,
+      "y": 24,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 322,
+      "y": 52,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 372,
+      "y": 30,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 60,
+      "y": 190,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 130,
+      "y": 204,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 232,
+      "y": 196,
+      "misura": 3,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 300,
+      "y": 206,
+      "misura": 4,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "cerchio",
+      "x": 352,
+      "y": 186,
+      "misura": 5,
+      "colore": "grigio",
+      "piano": 0.1
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        62,
+        112
+       ],
+       [
+        196,
+        112
+       ]
+      ],
+      "spessore": 9,
+      "colore": "carta",
+      "piano": 0.5
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        196,
+        112
+       ],
+       [
+        336,
+        112
+       ]
+      ],
+      "spessore": 3,
+      "colore": "carta",
+      "piano": 0.5,
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.24,
+       0.42
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 52,
+      "y": 112,
+      "misura": 44,
+      "colore": "carta",
+      "piano": 0.3
+     },
+     {
+      "cosa": "cerchio",
+      "x": 196,
+      "y": 112,
+      "misura": 74,
+      "colore": "arancio",
+      "opaco": 0.8,
+      "piano": 0.8,
+      "da": {
+       "misura": 10,
+       "opaco": 0
+      },
+      "quando": [
+       0.06,
+       0.26
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 182,
+      "y": 100,
+      "misura": 30,
+      "colore": "arancio",
+      "piano": 0.8,
+      "da": {
+       "misura": 0
+      },
+      "quando": [
+       0.14,
+       0.3
+      ]
+     },
+     {
+      "cosa": "antenna",
+      "x": 350,
+      "y": 124,
+      "misura": 64,
+      "colore": "carta",
+      "piano": 1
+     },
+     {
+      "cosa": "testo",
+      "testo": "Quasar",
+      "x": 52,
+      "y": 166,
+      "misura": 16,
+      "colore": "carta",
+      "piano": 0.3
+     },
+     {
+      "cosa": "testo",
+      "testo": "Galassia",
+      "x": 196,
+      "y": 176,
+      "misura": 18,
+      "colore": "arancio",
+      "piano": 0.8
+     },
+     {
+      "cosa": "testo",
+      "testo": "Telescopio",
+      "x": 344,
+      "y": 182,
+      "misura": 16,
+      "colore": "carta",
+      "piano": 1
+     }
+    ]
+   },
+   "dettagli": [
+    "Senza carbonio e ossigeno il gas si raffredda male e non si frammenta in stelle piccole. In una galassia così dovrebbero nascere soprattutto stelle enormi e di vita breve. È l'ipotesi da verificare: oggi la luce di quelle stelle non è osservabile.",
+    "È un solo oggetto, e una ricerca successiva su 63 quasar simili non ne ha trovati altri. Il Very Large Telescope misurerà ferro, alluminio e magnesio. Per vedere direttamente la formazione delle stelle potrebbe servire l'Extremely Large Telescope, in costruzione in Cile."
+   ],
+   "guardare": {
+    "testo": "Le misure di ferro e magnesio con il Very Large Telescope.",
+    "data": null
+   }
+  }
+ ],
+ "altre": [
+  {
+   "filo": "corea-nord-missili",
+   "nome": "Corea del Nord",
+   "titolo": "Kim usa Cuba per giustificare più armi nucleari",
+   "stato": "Nuovo",
+   "tema": "Difesa",
+   "mattina": "deciso",
+   "cambiato": "Due nuove unità con missili intercontinentali entreranno in servizio a gennaio, annuncia Pyongyang.",
+   "fatto": [
+    "Kim cita gli attacchi americani: chi non può rispondere, sostiene, viene colpito.",
+    "Mette la Cina al primo posto della politica estera nel 2027."
+   ],
+   "forze": [
+    "Venezuela, Iran e Cuba sono stati colpiti senza avere l'atomica: per Pyongyang è la prova che aveva ragione."
+   ],
+   "conta": "Ogni attacco a un Paese senza atomica rende più difficile convincere gli altri a rinunciarvi.",
+   "analisi": "Il discorso chiude a disarmo e congelamento, ma lascia uno spiraglio personale con Trump, che vuole incontrarlo nel 2027. La condizione è che Washington accetti lo status nucleare. La priorità data a Pechino, dopo due vertici con Xi in un anno, riduce il bisogno di un accordo con gli americani. Il danno maggiore potrebbe essere altrove: la lezione che Kim trae da Cuba è disponibile per chiunque.",
+   "numeri": [
+    "2 nuove unità da gennaio 2027 secondo i media di Stato",
+    "2 vertici con Xi Jinping nel 2026"
+   ],
+   "sappiamo": "Kim rifiuta il disarmo e annuncia due nuove unità.",
+   "non_sappiamo": "Se le unità siano davvero operative: nessuno ha potuto verificarlo.",
+   "verifica": "Le parole di Kim arrivano dai media di Stato nordcoreani, attraverso Associated Press e Reuters",
+   "fonti": [
+    {
+     "nome": "Military.com",
+     "url": "https://www.military.com/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country",
+     "orientamento": "Neutrale",
+     "origine": "Associated Press"
+    },
+    {
+     "nome": "The Standard",
+     "url": "https://www.thestandard.com.hk/world/article/352738/N-Koreas-Kim-vows-to-prioritize-China-ties-and-expand-nuclear-forces-in-2027",
+     "orientamento": null,
+     "origine": "Reuters"
+    },
+    {
+     "nome": "Institute for the Study of War",
+     "url": "https://understandingwar.org/research/china-taiwan/korean-peninsula-update-december-30-2026/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "tono": "sobrio",
+    "idea": "Tre Paesi colpiti senza atomica, il quarto mostra i missili.",
+    "descrizione": "Quattro colonne: Venezuela, Iran e Cuba barrati, Corea del Nord con due missili arancio",
+    "elementi": [
+     {
+      "cosa": "croce",
+      "x": 56,
+      "y": 106,
+      "misura": 44,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "croce",
+      "x": 140,
+      "y": 106,
+      "misura": 44,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "croce",
+      "x": 224,
+      "y": 106,
+      "misura": 44,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Venezuela",
+      "x": 56,
+      "y": 164,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Iran",
+      "x": 140,
+      "y": 164,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Cuba",
+      "x": 224,
+      "y": 164,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        272,
+        60
+       ],
+       [
+        272,
+        186
+       ]
+      ],
+      "spessore": 3,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "razzo",
+      "x": 316,
+      "y": 104,
+      "misura": 76,
+      "colore": "arancio",
+      "da": {
+       "y": 150,
+       "opaco": 0
       },
       "quando": [
        0.1,
-       0.4
+       0.3
+      ]
+     },
+     {
+      "cosa": "razzo",
+      "x": 352,
+      "y": 104,
+      "misura": 76,
+      "colore": "arancio",
+      "da": {
+       "y": 150,
+       "opaco": 0
+      },
+      "quando": [
+       0.16,
+       0.36
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "Corea del Nord",
+      "x": 334,
+      "y": 164,
+      "misura": 16,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Colpiti, senza atomica",
+      "x": 140,
+      "y": 48,
+      "misura": 16,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Con atomica",
+      "x": 334,
+      "y": 48,
+      "misura": 16,
+      "colore": "carta"
+     }
+    ]
+   }
+  },
+  {
+   "filo": "libano",
+   "nome": "Libano",
+   "titolo": "I caschi blu lasciano il Libano senza eredi",
+   "stato": "Aggiornamento",
+   "tema": "Conflitti",
+   "mattina": "oggi",
+   "cambiato": "Scade oggi, dopo 48 anni, il mandato della missione ONU nel sud del Libano.",
+   "fatto": [
+    "Circa 7.500 militari si ritireranno entro la fine del 2027.",
+    "Truppe israeliane restano in territorio libanese."
+   ],
+   "forze": [
+    "Stati Uniti e Israele hanno voluto la chiusura. Beirut chiede una presenza internazionale finché il suo esercito non sarà pronto."
+   ],
+   "conta": "Scompare il principale osservatore internazionale su uno dei confini più instabili al mondo.",
+   "analisi": "La missione nacque nel 1978 per verificare il ritiro israeliano e finisce con gli israeliani di nuovo oltre confine. Nel testo del 18 dicembre i compiti di controllo della tregua sono stati indeboliti: Cina e Russia si sono astenute, la prima avrebbe preferito una proroga. Restano sminamento, assistenza alla marina e collegamento tra i due eserciti. L'ONU deciderà entro il 31 marzo 2027 su un sostegno futuro. Se Beirut cercasse una forza europea, la domanda arriverebbe anche a Roma.",
+   "numeri": [
+    "7.500 militari ancora in servizio",
+    "13 voti a favore, 2 astenuti il 18 dicembre",
+    "300.000 persone ancora sfollate",
+    "31 marzo 2027: decisione sul sostegno futuro"
+   ],
+   "sappiamo": "Il mandato finisce oggi e il ritiro durerà un anno.",
+   "non_sappiamo": "Chi controllerà il confine, e se una forza europea sia davvero possibile.",
+   "verifica": "Voto e scadenze sono atti delle Nazioni Unite. NBC News e Al Jazeera ricostruiscono le pressioni",
+   "fonti": [
+    {
+     "nome": "ONU",
+     "url": "https://news.un.org/en/story/2026/12/1169034",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/world/middle-east/unifil-peacekeepers-leaving-southern-lebanon-rcna611586",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "tono": "sobrio",
+    "gesto": "mappa",
+    "idea": "Il Libano sta tra Israele e la Siria, e i caschi blu se ne vanno.",
+    "descrizione": "Mappa del Libano in evidenza tra Israele e Siria",
+    "paesi": [
+     "Libano"
+    ],
+    "vicini": [
+     "Israele",
+     "Siria",
+     "Cipro"
+    ],
+    "centro": [
+     35.4,
+     33.7
+    ],
+    "largo": 620
+   },
+   "rientra": "Dopo 48 anni finisce il mandato dei caschi blu nel sud del Libano, senza un successore."
+  },
+  {
+   "filo": "dazio-rame",
+   "nome": "Rame",
+   "titolo": "Il rame diventa una questione di sicurezza nazionale",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "deciso",
+   "cambiato": "Da domani gli Stati Uniti tassano al 15 per cento il rame raffinato, al 30 per cento dal 2028.",
+   "fatto": [
+    "Londra ha reagito con un rialzo fino al 9 per cento.",
+    "Le scorte americane valgono già circa un anno di consumi."
+   ],
+   "forze": [
+    "La Cina domina la raffinazione. Gli Stati Uniti importano metà del rame che usano e hanno due sole fonderie attive."
+   ],
+   "conta": "Chi elettrifica fuori dagli Stati Uniti pagherà di più un metallo che Washington ha già accumulato.",
+   "analisi": "Il dazio in due tempi è costruito per attirare altro metallo: secondo un analista di CRU, la prospettiva del 30 per cento terrà alto l'afflusso per tutto il 2027, lasciando corti gli altri mercati. Il Cile, che fornisce il 46 per cento del rame raffinato importato, cercherà un'esenzione. Per l'Europa potrebbe essere un costo indiretto su reti, veicoli e centri di calcolo. Aprire nuove fonderie richiede anni, e il dazio non le costruisce.",
+   "numeri": [
+    "15 per cento dal 1° gennaio 2027, 30 per cento dal 2028",
+    "1,7 milioni di tonnellate di scorte, circa un anno di consumi",
+    "46 per cento del rame raffinato importato viene dal Cile",
+    "9 per cento: rialzo massimo a Londra"
+   ],
+   "sappiamo": "Le aliquote sono fissate e partono domani.",
+   "non_sappiamo": "Quali Paesi otterranno esenzioni.",
+   "verifica": "Il provvedimento è della Casa Bianca. Scorte e quote sono riportate da Reuters, che cita CRU",
+   "fonti": [
+    {
+     "nome": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "quota",
+    "idea": "Quasi metà del rame importato viene da un solo Paese.",
+    "descrizione": "Cento quadrati, quarantasei arancio: la quota del Cile",
+    "n": 46,
+    "su": 100,
+    "numero": "46%",
+    "testo": "viene dal Cile"
+   }
+  },
+  {
+   "filo": "ia-credito",
+   "nome": "IA e debito",
+   "titolo": "Chi vende i chip presta il denaro per comprarli",
+   "stato": "Da verificare",
+   "tema": "Tecnologia",
+   "mattina": "spiega",
+   "cambiato": "Broadcom presterebbe a Oracle fino a 15,7 miliardi di dollari per comprare i chip che ha progettato con OpenAI.",
+   "fatto": [
+    "Oracle diventerebbe proprietaria dei chip e li affitterebbe a OpenAI.",
+    "Il tasso è del 5,5 per cento, le macchine fanno da garanzia."
+   ],
+   "forze": [
+    "La spesa per i centri di calcolo supera la cassa disponibile. I fornitori affiancano le banche, e gli investitori diventano più selettivi."
+   ],
+   "conta": "Se il credito gira tra gli stessi soggetti, il fallimento di uno arriva a tutti.",
+   "analisi": "I bilanci di Oracle e Broadcom riportano condizioni identiche senza nominarsi: il collegamento lo fa The Information, con due fonti anonime. Il 15 dicembre Semafor aveva indicato Nvidia. La garanzia sono gli stessi processori, che perdono valore con ogni nuova generazione. Finché la domanda di calcolo cresce, tutti guadagnano. Se rallenta, chi ha venduto resta anche creditore.",
+   "numeri": [
+    "15,7 miliardi di dollari, tasso fisso del 5,5 per cento",
+    "Prelievi possibili fino al 29 marzo 2029, rimborso in cinque anni"
+   ],
+   "sappiamo": "Il prestito esiste, per importo e condizioni, nei documenti depositati.",
+   "non_sappiamo": "Se il fornitore sia davvero Broadcom: le aziende non lo hanno confermato.",
+   "verifica": "Le condizioni sono nei documenti societari. I nomi arrivano da The Information, ripresa da CNBC e Quartz",
+   "fonti": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "orientamento": null,
+     "origine": "The Information"
+    },
+    {
+     "nome": "Quartz",
+     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+     "orientamento": null,
+     "origine": "Oracle"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "Il denaro esce da Broadcom e torna a Broadcom.",
+    "descrizione": "Broadcom presta a Oracle, Oracle paga i chip e li affitta a OpenAI",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 76,
+      "y": 112,
+      "largo": 116,
+      "alto": 48,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Broadcom",
+      "x": 76,
+      "y": 118,
+      "misura": 18,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 300,
+      "y": 56,
+      "largo": 104,
+      "alto": 44,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Oracle",
+      "x": 300,
+      "y": 62,
+      "misura": 18,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 300,
+      "y": 176,
+      "largo": 104,
+      "alto": 44,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "OpenAI",
+      "x": 300,
+      "y": 182,
+      "misura": 18,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        104,
+        86
+       ],
+       [
+        150,
+        48
+       ],
+       [
+        244,
+        44
+       ]
       ],
-      "ritmo": "lento"
+      "spessore": 7,
+      "colore": "arancio",
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.06,
+       0.24
+      ]
+     },
+     {
+      "cosa": "freccia",
+      "x": 246,
+      "y": 44,
+      "misura": 24,
+      "colore": "arancio",
+      "opaco": 1,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.2,
+       0.26
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "presta",
+      "x": 150,
+      "y": 34,
+      "misura": 17,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        250,
+        72
+       ],
+       [
+        184,
+        92
+       ],
+       [
+        138,
+        104
+       ]
+      ],
+      "spessore": 7,
+      "colore": "arancio",
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.24,
+       0.42
+      ]
+     },
+     {
+      "cosa": "freccia",
+      "x": 140,
+      "y": 103,
+      "misura": 24,
+      "gira": 164,
+      "colore": "arancio",
+      "opaco": 1,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.38,
+       0.44
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "paga i chip",
+      "x": 214,
+      "y": 112,
+      "misura": 16,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        300,
+        80
+       ],
+       [
+        300,
+        142
+       ]
+      ],
+      "spessore": 5,
+      "colore": "nero"
+     },
+     {
+      "cosa": "freccia",
+      "x": 300,
+      "y": 144,
+      "misura": 22,
+      "gira": 90,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "affitta",
+      "x": 340,
+      "y": 122,
+      "misura": 16,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Fino a 15,7 miliardi",
+      "x": 20,
+      "y": 204,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "distinta": "Riguarda come si finanziano i centri di calcolo, non le regole sull'intelligenza artificiale."
+  }
+ ],
+ "approfondimenti": [
+  {
+   "filo": "nuvole-tropicali",
+   "nome": "Nuvole",
+   "titolo": "Le nuvole tropicali si spostano nella notte e scaldano",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "fatto": [
+    "Uno studio su 25 anni di dati satellitari mostra che le nuvole alte e dense dei tropici compaiono più spesso di notte e meno di giorno.",
+    "Di giorno riflettono la luce del Sole. Di notte trattengono soltanto calore."
+   ],
+   "forze": [
+    "I modelli climatici usano celle di circa 100 chilometri: troppo grandi per vedere nuvole che ne misurano da 5 a 15."
+   ],
+   "conta": "È un effetto che amplifica il riscaldamento e che le stime precedenti non contavano.",
+   "analisi": "Il comportamento delle nuvole è la maggiore fonte di incertezza nelle previsioni sul clima. Gli autori calcolano un contributo di 0,11 watt per metro quadrato per ogni grado di riscaldamento: poco in assoluto, ma paragonabile agli altri effetti noti delle nuvole. Se confermato, il pianeta potrebbe essere più sensibile ai gas serra di quanto si stimasse. È un indizio, non ancora una revisione delle previsioni.",
+   "numeri": [
+    "0,11 watt per metro quadrato per ogni grado",
+    "25 anni di dati, dal 2000 al 2024",
+    "Celle da 100 chilometri, nuvole da 5 a 15"
+   ],
+   "limiti": "I satelliti che misurano bene le nuvole hanno serie brevi. Il segnale è stato ricavato da dati più vecchi con l'apprendimento automatico e va confermato.",
+   "verifica": "Lo studio è pubblicato su Nature Geoscience. La spiegazione è dell'Università di Amburgo, che lo ha guidato",
+   "fonti": [
+    {
+     "nome": "Nature Geoscience",
+     "url": "https://www.nature.com/articles/s41561-026-02153-4",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Università di Amburgo",
+     "url": "https://www.uni-hamburg.de/newsroom/presse/2026/pm54.html",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "Le nuvole passano dal giorno alla notte.",
+    "descrizione": "A sinistra il giorno con una nuvola e il Sole che scalda, a destra la notte con tre nuvole, due arancio appena arrivate",
+    "elementi": [
+     {
+      "cosa": "rettangolo",
+      "x": 400,
+      "y": 110,
+      "largo": 400,
+      "alto": 440,
+      "colore": "nero"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 54,
+      "y": 54,
+      "misura": 50,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Giorno",
+      "x": 100,
+      "y": 200,
+      "misura": 20,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Notte",
+      "x": 300,
+      "y": 200,
+      "misura": 20,
+      "colore": "carta"
+     },
+     {
+      "cosa": "nuvola",
+      "x": 126,
+      "y": 116,
+      "misura": 72,
+      "colore": "nero"
+     },
+     {
+      "cosa": "nuvola",
+      "x": 300,
+      "y": 58,
+      "misura": 72,
+      "colore": "carta"
+     },
+     {
+      "cosa": "nuvola",
+      "x": 250,
+      "y": 126,
+      "misura": 72,
+      "colore": "arancio",
+      "da": {
+       "x": 60
+      },
+      "quando": [
+       0.08,
+       0.36
+      ]
+     },
+     {
+      "cosa": "nuvola",
+      "x": 344,
+      "y": 134,
+      "misura": 72,
+      "colore": "arancio",
+      "da": {
+       "x": 130
+      },
+      "quando": [
+       0.12,
+       0.4
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "meno ombra",
+      "x": 100,
+      "y": 172,
+      "misura": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "più calore trattenuto",
+      "x": 300,
+      "y": 176,
+      "misura": 15,
+      "colore": "carta"
      }
     ]
    }
   }
  ],
- "blindspot": {
-  "filo": "turchia-s400",
-  "testo": "Sugli S-400 parla quasi solo Ankara. Nessuno ha mostrato dove siano finiti, e l'Indonesia nega di averli voluti."
- },
  "formula1": [
   {
    "filo": "tetto-stipendi-piloti",
@@ -1002,11 +2174,6 @@
      "nome": "USA Today",
      "url": "https://www.usatoday.com/story/news/world/2026/12/30/cuba-us-strikes-trump-updates--live/93416125007/",
      "orientamento": "Neutrale"
-    },
-    {
-     "nome": "The Times",
-     "url": "https://www.thetimes.com/travel/advice/is-it-safe-travel-cuba-havana-caribbean-jamaica-florida-airspace-t05ndrlc6",
-     "orientamento": null
     }
    ],
    "cambio": "Putin ha riferito a Trump le idee del presidente cubano per evitare un'escalation, dice il Cremlino."
@@ -1014,24 +2181,12 @@
   {
    "filo": "sudan",
    "nome": "Sudan ed Etiopia",
-   "punto": "I ribelli sudanesi attaccano il Gedaref, al confine. Il Sudan dice che partono dall'Etiopia, che nega. Più di 10.000 persone sono in fuga dal 5 dicembre, secondo le Nazioni Unite.",
+   "punto": "I ribelli sudanesi attaccano il Gedaref, al confine. Il Sudan, e ora anche Londra, dicono che partono dall'Etiopia, che nega. Il rischio è che una guerra civile diventi un conflitto tra Stati.",
    "fonti": [
-    {
-     "nome": "Netscape",
-     "url": "https://isp.netscape.com/news/world/story/0001/20261230/ab66da704291e699f00a6cb680a9f368",
-     "orientamento": null,
-     "origine": "Associated Press"
-    },
     {
      "nome": "GOV.UK",
      "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
      "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Capital FM",
-     "url": "https://capitalfm.africa/un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-border-conflict/?utm_source=rss&utm_medium=feed&utm_campaign=feed-main",
-     "orientamento": "Neutrale",
-     "origine": "BBC"
     },
     {
      "nome": "Addis Standard",
@@ -1069,12 +2224,6 @@
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
      "orientamento": "Neutrale"
-    },
-    {
-     "nome": "Cyprus Mail",
-     "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold",
-     "orientamento": "Neutrale",
-     "origine": "Reuters"
     }
    ],
    "cambio": "Mercoledì 12 morti in un veicolo ad Al Dalea secondo il ministero della Salute Houthi, senza conferma saudita."
@@ -1084,12 +2233,6 @@
    "nome": "Gaza",
    "punto": "I morti registrati dal 7 ottobre 2023 sono oltre 75.000, secondo il ministero della Salute di Gaza. Il conteggio non distingue tra civili e combattenti.",
    "fonti": [
-    {
-     "nome": "TBS News",
-     "url": "https://www.tbsnews.net/worldbiz/middle-east/gaza-war-death-toll-reaches-75000-health-ministry-1645796",
-     "orientamento": "Neutrale",
-     "origine": "AFP"
-    },
     {
      "nome": "El País",
      "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
@@ -1107,12 +2250,6 @@
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
      "orientamento": "Neutrale"
-    },
-    {
-     "nome": "WVLT",
-     "url": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
-     "orientamento": "Neutrale",
-     "origine": "Associated Press"
     }
    ],
    "cambio": "Pechino minaccia contromisure e accusa Taiwan di tradire i propri interessi."
@@ -1144,89 +2281,9 @@
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/",
      "orientamento": "Neutrale"
-    },
-    {
-     "nome": "Nagaland Post",
-     "url": "https://nagalandpost.com/bdesh-launches-nationwide-joint-operation-amid-unrest/",
-     "orientamento": null,
-     "origine": "PTI"
     }
    ],
    "cambio": "Esercito e polizia hanno avviato un'operazione in tutto il Paese."
-  },
-  {
-   "filo": "tim-gigafactory",
-   "nome": "Italia e gigafactory europea",
-   "punto": "TIM e Poste hanno rinunciato, ma l'Italia è comunque in gara per ospitare un grande centro europeo di calcolo per l'intelligenza artificiale.",
-   "fonti": [
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/30/il-flop-di-palazzo-chigi-poste-tim-rinuncia-alla-gara-europea-per-la-gigafactory-dellia/8615679/",
-     "orientamento": null
-    }
-   ],
-   "cambio": "La società italiana Domyn ha presentato la candidatura, scrive Reuters."
-  },
-  {
-   "filo": "bollette-2027",
-   "nome": "Bollette",
-   "punto": "Chi rinnova oggi a prezzo fisso paga più di un anno fa. Per i 3 milioni di clienti vulnerabili in Maggior Tutela decide l'Arera ogni tre mesi.",
-   "fonti": [
-    {
-     "nome": "Arera",
-     "url": "https://www.arera.it/comunicati-stampa/dettaglio/elettricita-maggior-tutela-76-nel-i-trimestre-2027-per-i-clienti-vulnerabili",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Borsa Italiana",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/bolletta-luce-arera-76-nel-primo-trimestre-2027-per-i-vulnerabili-in-maggior-tutela-141_2026-12-30_TLB.html?lang=it",
-     "orientamento": null,
-     "origine": "Teleborsa"
-    }
-   ],
-   "cambio": "Per i vulnerabili la luce scende del 7,6 per cento da domani, ma la spesa dell'anno resta più alta."
-  },
-  {
-   "filo": "manovra",
-   "nome": "Manovra",
-   "punto": "È legge e vale da domani: niente bollo fino a 80 kW, Irpef più leggera tra 50.000 e 55.000 euro, forfettario fino a 100.000 euro.",
-   "fonti": [
-    {
-     "nome": "Corriere delle Alpi",
-     "url": "https://www.corrierealpi.it/italia/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge-r6786q1t",
-     "orientamento": null,
-     "origine": "ANSA"
-    },
-    {
-     "nome": "Quirinale",
-     "url": "https://www.quirinale.it/ricerca/atti",
-     "orientamento": "Fonte primaria"
-    }
-   ],
-   "cambio": "Mattarella l'ha promulgata ieri."
-  },
-  {
-   "filo": "spagna",
-   "nome": "Spagna",
-   "punto": "Il re ha proposto Alberto Núñez Feijóo come premier. Ha 186 seggi promessi su 350. Il Congresso vota a partire dal 13 gennaio.",
-   "fonti": [
-    {
-     "nome": "WTBX",
-     "url": "https://wtbx.com/2026/12/29/spanish-king-nominates-conservative-feijoo-for-premiership-bid-2/",
-     "orientamento": "Neutrale",
-     "origine": "Reuters"
-    },
-    {
-     "nome": "Infobae",
-     "url": "https://www.infobae.com/espana/2026/12/29/cayetana-alvarez-de-toledo-convoca-la-investidura-de-feijoo-para-los-dias-12-y-13-de-enero/",
-     "orientamento": null
-    }
-   ]
   },
   {
    "filo": "serbia",
@@ -1237,13 +2294,12 @@
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/",
      "orientamento": "Neutrale"
-    },
-    {
-     "nome": "SeeNews",
-     "url": "https://seenews.com/news/student-backed-candidate-wins-serbias-presidential-vote-prelim-results-1307432",
-     "orientamento": null
     }
    ]
   }
- ]
+ ],
+ "blindspot": {
+  "filo": "turchia-s400",
+  "testo": "Sugli S-400 parla quasi solo Ankara. Nessuna fonte consultata indica dove siano i sistemi, e l'Indonesia nega di averli voluti."
+ }
 }

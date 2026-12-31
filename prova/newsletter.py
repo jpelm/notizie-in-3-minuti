@@ -54,7 +54,7 @@ def storia(o, n, base, link):
     s += riga('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>'
         f'<td width="62" valign="top" style="width:62px;{F};font-size:72px;line-height:62px;font-weight:900;letter-spacing:-3px;color:{"#b5afa3" if grave else O}">{n}</td>'
         f'<td valign="top"><h2 style="margin:0;{F};font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-0.7px;color:{K}">{t}</h2>{ver}</td></tr></table>'
-        + par(f'{tag("Cosa è cambiato")} {e_(o["cambiato"])}', m='20px 0 0') + par(e_(' '.join(o['fatto'])), m='12px 0 0')
+        + par(f'{tag("Cosa è cambiato")} {e_(o["cambiato"])}', m='20px 0 0') + par(e_(' '.join(o['fatto'])), m='12px 0 0') + (par(f'{tag("Come ci si arriva")} {e_(" ".join(o["forze"]))}', m='12px 0 0') if o.get('forze') else '')
         + par(f'{tag("Perché conta")} {e_(o["conta"])}', m='12px 0 0') + (par(f'{tag("Per te")} {e_(per_te(o))}', m='12px 0 0') if per_te(o) else '')
         + fonti(o) + par(f'<a href="{link}" style="color:{K};font-weight:800">Leggi l\'analisi</a>', 16, m='14px 0 0'), pad='26px 32px 44px')
     return s

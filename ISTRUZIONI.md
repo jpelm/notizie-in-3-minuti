@@ -75,14 +75,12 @@ Si riduce il numero delle notizie, mai i passaggi. Se tutta l'edizione è pronta
 ## Le tre letture
 
 - **30 secondi:** le 3 frasi di `da_raccontare`.
-- **3 minuti:** l'apertura e le 6 `storie`.
-- **Ho tempo:** da 10 a 12 notizie, senza timer: 6 `storie`, 4 o 5 `altre` complete, 1 `approfondimento`. Come si compone sta in `SCANSIONE.md`. Il tetto non è un obiettivo: se la giornata ne offre 18 che meritano, sono 18.
-
-Varia temi e aree del mondo. Una notizia minore ma verificata vale più di una grande con una sola fonte debole.
+- **3 minuti:** l'apertura e le 7 `storie`: `cambiato`, `fatto`, `forze`, `conta`.
+- **Ho tempo:** circa 12 notizie, senza timer, con l'`analisi` intera: 7 `storie`, 4 `altre`, 1 `approfondimento`.
 
 ## Per chi si scrive
 
-Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole capire le conseguenze. Non è un analista: niente gergo, sigle spiegate, frasi brevi.
+Chi guida gruppi internazionali, consiglia governi, scrive analisi. Vedi la sezione 0 di `SCANSIONE.md`: viene prima di tutto. Non gli si spiega la notizia, gli si dà il dettaglio che decide e la connessione che non aveva visto.
 
 ## Struttura
 
@@ -91,9 +89,10 @@ Una persona che lavora con tecnologia e impresa in Italia, ha 3 minuti e vuole c
 | `data` | Uguale al nome del file |
 | `apertura.titolo` | La cosa più importante di oggi, in una frase |
 | `apertura.frasi` | Due frasi brevi: conferma e anticipo delle altre storie |
-| `storie` | 6 storie (ammesse da 5 a 7), dalla più importante. Solo impatto alto e almeno 3 fonti indipendenti, o 2 se una è primaria |
+| `trama` | **Obbligatorio.** Da 30 a 80 parole: che cosa lega i fatti del giorno. Comincia con "Una nostra lettura" |
+| `storie` | 7 storie (ammesse da 5 a 7), dalla più importante. Solo impatto alto e almeno 3 fonti indipendenti, o 2 se una è primaria |
 | `da_raccontare` | Esattamente 3 frasi da ripetere a cena, comprensibili da sole |
-| `altre` | **Obbligatorio.** 4 o 5 altre notizie complete, in ordine di importanza: stessi campi delle storie, compreso `stato`, senza `per_te`, `guardare` e `dettagli`. `grafica` è facoltativa |
+| `altre` | **Obbligatorio.** 4 o 5 altre notizie complete, in ordine di importanza: stessi campi delle storie, compreso `stato`, con `forze`, senza `guardare` e `dettagli`. `grafica` è facoltativa |
 | `seguiti` | Le storie già aperte senza novità decisive: `filo`, `nome`, `punto`, `cambio` facoltativo, `fonti`. Regole in `SCANSIONE.md` |
 | `approfondimenti` | **Obbligatorio.** Da 1 a 3, da fonte primaria: scienza, tecnologia o capitali, mercati. Come `altre`, con `limiti` al posto di `sappiamo` e `non_sappiamo`. Senza `stato` e `cambiato`: non sono notizie del giorno |
 | `blindspot` | `filo` della storia con la copertura più sbilanciata, e `testo` che dice quale voce manca. Si omette solo se nessuna copertura è davvero sbilanciata |
@@ -116,7 +115,7 @@ Per ogni storia:
 | `analisi` | Perché conta, per esteso: conseguenze, attori, scenari. Solo nell'approfondimento |
 | `numeri` | Elenco dei dati chiave |
 | `verifica` | Quanto sono solide e indipendenti le fonti. La legge il lettore: niente note di lavoro. Senza punto finale |
-| `per_te` | Conseguenza concreta. Se non cambia nulla, scrivilo. Niente consigli di investimento |
+| `forze` | Elenco di una o due frasi: che cosa ha prodotto il fatto, chi spinge e chi frena. Nell'app è "Come ci si arriva". Ha preso il posto di `per_te`, che non si usa più |
 | `guardare.testo` | Un solo segnale da tenere d'occhio, comprensibile anche fuori dalla storia |
 | `guardare.data` | Data del segnale (`AAAA-MM-GG`), oppure `null` se non esiste |
 | `sappiamo`, `non_sappiamo` | Una o due frasi ciascuno |
@@ -124,11 +123,11 @@ Per ogni storia:
 | `fonti` | `nome`, `url` dell'articolo esatto, `origine` se il fatto viene da un'altra agenzia, testata o nota, `orientamento`: `Neutrale`, `Sinistra`, `Destra`, `Fonte primaria` o `null` |
 | `grafica` | Un modello tra quelli qui sotto |
 
-`fatto`, `conta`, `per_te` e `guardare.testo` insieme: circa 70 parole, massimo 85.
+`cambiato`, `fatto`, `forze` e `conta` insieme: circa 70 parole, massimo 85. `guardare.testo` compare nell'approfondimento.
 
 ## L'analisi: qui serve sostanza
 
-`analisi`: da 80 a 120 parole nelle storie, da 40 a 70 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 60 parole ciascuno. Nell'edizione del 26 dicembre i modelli da seguire sono `nexi`, `manovra`, `dazi-usa-cina` ed `ebola-congo`. Le altre analisi sono più corte del dovuto.
+`analisi`: da 80 a 160 parole nelle storie, da 40 a 90 in `altre` e `approfondimenti`. `dettagli`: 2 o 3 paragrafi, massimo 60 parole ciascuno, con storia, precedenti o tesi contraria: **mai le stesse frasi dell'analisi**. Modello da seguire: `prova/edizioni/2026-12-31.json`.
 
 Una buona analisi risponde ad almeno tre di queste domande:
 
@@ -142,6 +141,8 @@ Una buona analisi risponde ad almeno tre di queste domande:
 Ogni passaggio poggia su una fonte elencata. Le deduzioni si presentano come tali: "potrebbe", "secondo". Se le fonti non bastano per arrivare a 80 parole, meglio un'analisi più corta che una riempita.
 
 ## Grafiche: un'idea per ogni notizia
+
+**Ogni grafica aggiunge qualcosa che il testo da solo non fa capire.** Regola di Jacopo, 31 dicembre 2026. Prima di disegnare completa la frase: "guardandola il lettore vede che...". Se la risposta è già nel titolo, la grafica non serve. Le forme che funzionano: una proporzione (dieci voti contro due veti), una distanza nel tempo (26 anni, poi 10), un confronto (inflazione voluta e reale), un meccanismo (chi presta a chi), una posizione su una carta. Un camion che porta via dei missili è un'illustrazione, non una spiegazione. Modelli: le `scena` dell'edizione del 31 dicembre 2026.
 
 L'immagine deve far capire la notizia **senza leggere il titolo**. Non si illustra l'argomento, si mostra **cosa cambia**. Gli argomenti sono infiniti, i modi in cui le cose cambiano no.
 
@@ -240,7 +241,7 @@ Regole che valgono per tutte:
 - Lo stesso gesto al massimo 3 volte, `mappa` al massimo 6.
 - Se una storia continua, la scena può tornare e andare avanti: il calendario di ieri perde un foglio.
 - La scena `autore` la prepara Claude durante la revisione, una al giorno. Tu segnala nella conferma quale notizia la merita.
-- Modello da copiare: `prova/edizioni/2026-12-30.json`.
+- Modello da copiare: `prova/edizioni/2026-12-31.json`.
 
 - `chi` e `con`: un oggetto del catalogo, oppure `{"d": "..."}`, un tracciato disegnato per quella notizia in un riquadro 100 x 100 centrato su 0,0. Forma piena, riconoscibile dalla sagoma.
 - `numero` e `testo`: il dato grande in alto, facoltativi. `nome_chi` e `nome_con`: etichette, massimo 18 caratteri.

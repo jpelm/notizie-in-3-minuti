@@ -2,6 +2,44 @@
 
 **Si guarda largo, si sceglie stretto.** Ogni mattina si passano tutte le aree qui sotto. Nell'edizione entra solo ciò che serve per capire la giornata.
 
+## 0. Il lettore, e la domanda che decide
+
+Regola di Jacopo, 31 dicembre 2026. **Viene prima di ogni altra regola di questo file.**
+
+Chi legge guida gruppi internazionali, consiglia governi, scrive a sua volta analisi ed editoriali. Ha già visto i titoli. Vuole **un quadro del mondo, dalla politica estera alla scienza**, e vuole capire qualcosa che ieri non aveva capito.
+
+**La domanda: tra un anno conterà ancora?** Se no, resta fuori.
+
+| Entra | Resta fuori |
+|---|---|
+| Chi guida, blocca o lascia un'istituzione mondiale | L'episodio singolo: un naufragio, un incendio, un arresto, un raid tra tanti |
+| Uno spostamento di alleanze, armi, tecnologia, capitali, materie prime | Bollo, bollette, bonus, scioperi, scadenze pratiche |
+| Una decisione di una banca centrale e la sua diagnosi | La seduta di Borsa, il prezzo del giorno |
+| Un risultato scientifico che cambia un modello o una previsione | La curiosità, il primato, lo studio che non cambia niente |
+| Un fenomeno quando cambia direzione: migrazioni, clima, demografia | L'ultimo caso del fenomeno |
+| Politica italiana quando sposta Europa, conti pubblici o alleanze | La cronaca parlamentare |
+
+Un episodio non è piccolo perché le persone contino poco. È che da solo non fa capire il mondo: si racconta il fenomeno, quando si muove.
+
+**Ogni notizia ha quattro passaggi:** il fatto (`cambiato`, `fatto`), le forze che l'hanno prodotto (`forze`), che cosa sposta (`conta`), e nell'`analisi` anche la tesi contraria più solida. Chi scrive analisi di mestiere cerca il dettaglio che decide: la procedura, il voto, la clausola, la data.
+
+**`trama`**, obbligatoria, da 30 a 80 parole: che cosa lega i fatti del giorno. Comincia con "Una nostra lettura", perché è un'interpretazione.
+
+### Fonti: solo primo livello
+
+Documenti ufficiali, riviste scientifiche, agenzie internazionali, grandi testate, centri studi riconosciuti. L'elenco è `PRIMO` in `prova/controlla.py`, e **il controllo si ferma** se un link porta altrove, anche nei `seguiti`. Conta il sito, non il nome: una copia di Reuters su un portale minore non passa. Se una fonte autorevole manca dall'elenco, chiedila a Jacopo. Per uno studio serve la rivista, non chi lo riassume.
+
+### Ogni mattina cerca anche
+
+1. Nazioni Unite, G7, G20, NATO, Unione europea: chi decide, chi blocca, che cosa scade oggi
+2. Federal Reserve, BCE, Banca del Giappone, Fondo monetario: documenti, non commenti
+3. Nature, Science, The Lancet, PNAS delle ultime due settimane
+4. Copernicus, Organizzazione meteorologica mondiale, Agenzia internazionale dell'energia
+5. Materie prime, chip, credito all'intelligenza artificiale
+6. Che cosa finisce o comincia oggi e domani: mandati, trattati, leggi
+
+Il 31 dicembre 2026 nessuno di noi aveva visto che l'ONU restava senza segretario generale il giorno dopo.
+
 ## 1. Il filtro del mattino
 
 L'edizione si legge alle 8, ma deve reggere fino a cena. Per ogni notizia: **"Se la leggo alle 20, è ancora giusta e mi serve?"** Se no, resta fuori o si racconta la sua parte stabile.
@@ -16,7 +54,7 @@ Ogni notizia porta il campo `mattina`:
 | `spiega` | Fa capire perché una cosa cambia, anche se il fatto è di ieri | Come funziona la tregua di Capodanno |
 | `eccezione` | Si muove ancora, ma è troppo grande per lasciarla fuori | Un raid che rompe le relazioni tra due Paesi |
 
-**Nelle 6 storie:** due `oggi`, due `deciso`, una `notte`, una `spiega`. È un punto di partenza: se un tipo manca non si riempie a forza. Al massimo una `eccezione`.
+Al massimo una `eccezione` nelle storie.
 
 **Restano fuori:** bilanci che salgono di ora in ora, prezzi in movimento, dichiarazioni di risposta ad altre dichiarazioni, indiscrezioni attese in giornata.
 
@@ -80,8 +118,8 @@ Risponde a tre domande: **che cosa si è mosso, perché secondo le fonti, che ef
 
 | Lettura | Che cosa contiene | Quante |
 |---|---|---|
-| **3 minuti** | Solo le notizie con più impatto e le fonti più solide | 6 `storie` |
-| **Ho tempo** | Le 6 storie, più quelle che meritano davvero | Da 10 a 12 in totale, mai oltre 14 |
+| **3 minuti** | Il quadro del mondo: da 3 a 4 tra politica estera, guerra e difesa, poi economia, e sempre almeno una di scienza o clima | 7 `storie` |
+| **Ho tempo** | Le 7 storie con l'analisi intera, più quelle della stessa levatura | Circa 12 in totale, mai oltre 14 |
 
 **Per entrare nei 3 minuti** una notizia supera due prove:
 
@@ -96,7 +134,7 @@ Regola di Jacopo: **si apre con politica estera, guerre, difesa e intelligence.*
 
 - **Le prime 3 storie** hanno tema `Conflitti`, `Mondo` o `Difesa`. Il controllo si ferma se non è così. Anche il titolo dell'apertura e la prima frase da raccontare vengono da lì.
 - **La quarta** di solito resta sul mondo, se la giornata lo offre.
-- **Le ultime 2** sono libere: economia, tecnologia, Italia. Qui sta la notizia pratica.
+- **Le ultime 3:** economia, tecnologia, scienza, clima. Almeno una di `Scienza`, almeno una di economia in tutta l'edizione. Guerra e difesa sono al massimo 4 su 7.
 - **Da guardare ogni mattina, tutti:** Stati Uniti, Cina, Giappone, Russia, Iran, Israele, più ogni focolaio della sezione 2. Guardare tutti non vuol dire pubblicare tutti: apre chi ha il fatto più importante.
 - **Più storie di conflitto vanno bene**, se sono fatti diversi. Due notizie sulla stessa guerra diventano una.
 
@@ -111,19 +149,18 @@ Regola di Jacopo: **si apre con politica estera, guerre, difesa e intelligence.*
 
 **Con l'intelligence la cautela è doppia.** Un servizio segreto che parla ha uno scopo. Si scrive sempre "secondo", si dice quale governo parla e che cosa non mostra, e lo stato è `Da verificare` se manca una conferma indipendente. Mai pubblicare posizioni di truppe o dettagli utili a colpire qualcuno.
 
-**"Ho tempo" si compone così:** 6 `storie`, 4 o 5 `altre` complete, 1 `approfondimento` (2 solo se servono). Niente brevi, niente quote per area o per tema. Se le notizie forti sono 9, l'edizione ne ha 9.
+**"Ho tempo" si compone così:** 7 `storie`, 4 o 5 `altre` complete, 1 `approfondimento` (2 solo se servono). Niente brevi, niente quote per area o per tema. Se le notizie forti sono 9, l'edizione ne ha 9.
 
-### La prova della colazione
+### La prova del lettore
 
-Per ogni notizia: **"La racconterei a mio padre a colazione? Che cosa mi chiederebbe subito dopo?"** Se la risposta alla prima è no, resta fuori. Se non sai rispondere alla seconda, la notizia non è pronta.
+**"Che cosa capisce, dopo, che prima non sapeva?"** Se la risposta è un'informazione e non una comprensione, la notizia non è pronta.
 
-- **Prima il lettore, poi l'istituzione.** Non "la manovra passa con 107 sì" ma "niente bollo fino a 80 kW". Il voto va nei `numeri`.
-- **Fuori i comunicati aziendali.** Un round, un'acquisizione, un chip annunciato entrano solo se cambiano qualcosa per chi non lavora in quel settore.
-- **Di rilievo e fresca, tutte e due.** Di rilievo: cambia qualcosa per molte persone o fa capire dove va il mondo. Fresca: il fatto è successo o è stato deciso nelle ultime 24 ore, o succede oggi.
-- **Una storia già uscita non è fresca.** Sta in `seguiti`, non in edizione. Rientra solo per un fatto eclatante: vedi sotto.
-- **Guarda dentro le notizie:** se un fatto forte è una riga di un'altra notizia (il furto a Google dentro i mercati), diventa una notizia sua.
-- **Almeno una notizia pratica** (soldi, bollette, salute, lavoro, viaggi) e **almeno una che si legge con piacere** (scienza, spazio, cultura), se ci sono davvero.
-- **Controllo finale sulle prime pagine:** apri la rassegna di Sky TG24, Il Post ed Euronews. Se una notizia è su tutte e da noi manca, spiega perché.
+- **Titoli precisi, mai a effetto.** "Ankara rimuove gli S-400 e riapre la partita degli F-35", non "si libera dei missili".
+- **Lingua colta e limpida.** Niente gergo, ma nemmeno spiegazioni scolastiche. Il nome dell'istituzione, della legge, della clausola si scrive.
+- **Di rilievo e fresca, tutte e due.** Per scienza e clima vale una finestra di due settimane.
+- **Una storia già uscita** sta in `seguiti`, salvo un fatto eclatante: vedi sotto.
+- **Guarda dentro le notizie:** se il fatto più forte è una riga di un'altra notizia, diventa una notizia sua.
+- **Controllo finale:** Financial Times, Economist, Foreign Affairs, Le Monde. Se una grande questione è lì e da noi manca, spiega perché.
 
 ### Le storie già aperte: `seguiti`
 
@@ -178,7 +215,7 @@ Un blocco non si aggira cambiando nome al `filo` o una parola al titolo: si camb
 
 ### Prima di dire "non c'è altro di nuovo"
 
-Il 31 dicembre 2026 l'edizione aveva sei storie vecchie con un nome nuovo, e mancavano la Turchia che rimanda via gli S-400, il rapporto del Pentagono sulla Cina, il dazio sul rame e il Wyoming in emergenza per attacchi informatici. Erano tutte su Associated Press o Reuters da ore.
+Il 31 dicembre 2026 l'edizione aveva sei storie vecchie con un nome nuovo, e mancavano la Turchia che rimanda via gli S-400, il rapporto del Pentagono sulla Cina, il dazio sul rame e l'ONU senza un segretario generale. Erano tutte su Associated Press o Reuters da ore.
 
 Ogni sera e ogni mattina, **prima di scegliere**, fai queste ricerche con la data del giorno e annota il primo risultato davvero nuovo di ognuna:
 
@@ -196,7 +233,7 @@ Se un tema non dà niente di nuovo, lo scrivi. Una storia vecchia non riempie il
 ### Prima si sceglie, poi si scrive
 
 1. **Entro le 23:00** manda a Jacopo **20 titoli**, uno per riga, in ordine di forza: titolo, perché conta in una frase, fonti trovate.
-2. Jacopo taglia e risponde. **Se non risponde entro mezzanotte**, tieni i 12 più forti secondo la prova della colazione e scrivilo nella conferma.
+2. Jacopo taglia e risponde. **Se non risponde entro mezzanotte**, tieni i 12 più forti secondo la prova del lettore e scrivilo nella conferma.
 3. Scrivi solo quelli scelti. Il tempo risparmiato va in fonti e scene.
 4. **Alle 6:00** controlla che cosa è successo nella notte: una notizia grande può sostituire la dodicesima, o cambiare una storia già scritta.
 
@@ -211,7 +248,7 @@ Le notizie scelte, le tre escluse più a fatica e perché. Le aree si guardano t
 Jacopo, 30 dicembre 2026.
 
 1. Per ogni notizia scrivi in una frase che cosa il lettore capisce o può fare dopo averla letta. Se la frase è generica, scartala, anche se serve a una quota.
-2. Non esistono quote da riempire. Conta solo la prova della colazione.
+2. Non esistono quote da riempire. Conta solo la prova del lettore.
 3. Le guerre si contano per argomento, non per sezione.
 4. Le fonti sono indipendenti solo se l'origine è diversa: due testate che riprendono Reuters valgono una.
 5. Nei titoli usa soglie stabili, non totali giornalieri.
