@@ -51,7 +51,7 @@ airandspaceforces.com defensescoop.com defenseone.com militarytimes.com twz.com 
 quantamagazine.org scientificamerican.com sciencenews.org newscientist.com technologyreview.com ieee.org physicsworld.com aps.org arstechnica.com wired.com theinformation.com semafor.com therobotreport.com eetimes.com
 statnews.com endpoints.news endpts.com biopharmadive.com medtechdive.com fiercebiotech.com
 crunchbase.com pitchbook.com sifted.eu techcrunch.com dealroom.co privateequityinternational.com
-openai.com anthropic.com deepmind.google claymath.org
+openai.com anthropic.com deepmind.google claymath.org metr.org bostondynamics.com usni.org jamanetwork.com
 quirinale.it governo.it arera.it gazzettaufficiale.it'''.split())
 UFFICIALI = re.compile(r'(\.|^)(gov|mil|edu|int)$|\.gov\.[a-z]{2}$|(^|\.)gov\.uk$|(^|\.)gouv\.fr$|(^|\.)uni-[a-z]+\.de$')
 def primo(url):
