@@ -52,6 +52,7 @@ quantamagazine.org scientificamerican.com sciencenews.org newscientist.com techn
 statnews.com endpoints.news endpts.com biopharmadive.com medtechdive.com fiercebiotech.com
 crunchbase.com pitchbook.com sifted.eu techcrunch.com dealroom.co privateequityinternational.com
 openai.com anthropic.com deepmind.google claymath.org metr.org bostondynamics.com usni.org jamanetwork.com
+rte.ie focustaiwan.tw agi.it
 quirinale.it governo.it arera.it gazzettaufficiale.it'''.split())
 UFFICIALI = re.compile(r'(\.|^)(gov|mil|edu|int)$|\.gov\.[a-z]{2}$|(^|\.)gov\.uk$|(^|\.)gouv\.fr$|(^|\.)uni-[a-z]+\.de$')
 def primo(url):
@@ -62,7 +63,7 @@ def livello(e, err):
     for gruppo in ('storie', 'altre', 'approfondimenti', 'dossier'):
         for s in e.get(gruppo) or []:
             for f in s.get('fonti') or []:
-                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP', 'Politico') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
+                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP', 'Politico') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com|aol\.com|live\.euronext\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
                 if re.match(r'https://github\.com/(openai|google-deepmind|anthropics)/', f.get('url') or ''): continue   # archivio ufficiale di chi pubblica
                 if not primo(f.get('url')): err(f'{s.get("filo") or s.get("id")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
 
