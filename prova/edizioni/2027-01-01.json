@@ -1,0 +1,3028 @@
+{
+ "data": "2027-01-01",
+ "apertura": {
+  "titolo": "Il 2027 comincia con gli alleati sotto pressione",
+  "frasi": [
+   "Trump frena sull'Iran, alza i dazi al Canada e mette in difficoltà Taiwan.",
+   "Poi le serrature di internet, il gas russo e un primato della fisica."
+  ]
+ },
+ "da_raccontare": [
+  "Dopo scoperte fatte con l'intelligenza artificiale, il governo americano chiede di abbandonare alcune delle cifrature che proteggono internet.",
+  "Il 2026 è stato il peggior anno dell'oro dal 2013, mentre una guerra faceva salire il petrolio del 48 per cento.",
+  "Nel 2026 la Russia ha guadagnato in Ucraina meno di 70 chilometri quadrati netti, secondo i dati dell'ISW: nel 2025 erano oltre 4.800."
+ ],
+ "trama": "Una nostra lettura. Oggi la pressione più forte arriva dall'interno delle alleanze: il Canada tassato, Taiwan messa in discussione anche a parole, la difesa europea che cresce con soci esterni. Domenica un nuovo Congresso proverà a mettere limiti. Intanto l'intelligenza artificiale scopre crepe nei sistemi che usiamo, mentre chi la costruisce fatica a sorvegliarla.",
+ "storie": [
+  {
+   "filo": "iran-decisione",
+   "nome": "Iran",
+   "titolo": "Iran, Trump frena ma non esclude nuovi attacchi",
+   "stato": "Nuovo",
+   "tema": "Conflitti",
+   "mattina": "oggi",
+   "cambiato": "Trump dice che contro l'Iran non c'è nulla di imminente, un giorno dopo aver discusso le opzioni militari.",
+   "fatto": [
+    "Teheran si dice pronta alla guerra e annuncia un vertice regionale.",
+    "Il petrolio è salito del 7 per cento in un giorno."
+   ],
+   "conta": "Basta l'ipotesi di un attacco a muovere il prezzo dell'energia.",
+   "analisi": "Le parole di Trump non escludono nulla: ha aggiunto che, se stesse per colpire, non lo direbbe. Il calendario però conta. Domenica si insedia un Congresso a maggioranza democratica che prepara voti per fermare la guerra, e nello stesso giorno cinque ministri degli Esteri della regione dovrebbero arrivare a Teheran, secondo Axios. Per pochi giorni la via militare e quella diplomatica restano entrambe aperte. L'Iran alza il prezzo in anticipo: promette una risposta immediata e illimitata a qualsiasi aggressione. La nostra lettura: entrambe le parti usano la minaccia per trattare, ma con le navi sotto attacco un incidente può decidere al posto loro.",
+   "numeri": [
+    "7 per cento: rialzo del Brent il 31 dicembre, a 90,33 dollari",
+    "7 petroliere in fiamme su mine, secondo l'esercito iraniano",
+    "5 ministri degli Esteri attesi a Teheran secondo Axios"
+   ],
+   "sappiamo": "Trump ha riunito i consiglieri e dice di non aver deciso.",
+   "non_sappiamo": "Se l'attacco sia rinviato o escluso. Sulle sette petroliere non c'è conferma indipendente.",
+   "verifica": "Le dichiarazioni sono pubbliche. Le petroliere in fiamme le annuncia solo l'esercito iraniano: Reuters non ha potuto verificarlo",
+   "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "nero",
+    "gesto": "mappa",
+    "tono": "sobrio",
+    "idea": "Lo stretto di Hormuz lega la guerra al prezzo del petrolio.",
+    "descrizione": "Mappa dell'Iran con lo stretto di Hormuz in evidenza, tra Oman ed Emirati",
+    "paesi": [
+     "Iran"
+    ],
+    "vicini": [
+     "Oman",
+     "Emirati Arabi Uniti"
+    ],
+    "punto": {
+     "nome": "Hormuz",
+     "lon": 56.3,
+     "lat": 26.9
+    },
+    "centro": [
+     55,
+     29
+    ],
+    "largo": 2600
+   },
+   "forze": [
+    "Il negoziato è fermo e Hormuz resta pericoloso. Da domenica il Congresso avrà una maggioranza contraria alla guerra."
+   ],
+   "dettagli": [
+    "La guerra è cominciata a fine febbraio con gli attacchi di Stati Uniti e Israele. Un accordo preliminare raggiunto a giugno è crollato in poche settimane. Da allora i colpi sono intermittenti e i porti iraniani restano sotto blocco.",
+    "C'è una tesi opposta. Il senatore democratico Chris Murphy sostiene che gli Stati Uniti non possono distruggere droni e missili iraniani, e che riprendere gli attacchi sarebbe illegale e avventato."
+   ],
+   "guardare": {
+    "testo": "Se la visita dei cinque ministri a Teheran si farà.",
+    "data": "2027-01-03"
+   },
+   "distinta": "Riguarda la decisione su una nuova campagna militare, non il programma nucleare raccontato a dicembre."
+  },
+  {
+   "filo": "taiwan-capodanno",
+   "nome": "Taiwan",
+   "titolo": "Taiwan deve rispondere a Pechino e anche a Washington",
+   "stato": "Nuovo",
+   "tema": "Mondo",
+   "mattina": "oggi",
+   "cambiato": "Il presidente Lai respinge le parole di Trump, che ha parlato di Taiwan come parte della Cina.",
+   "fatto": [
+    "Xi ha chiesto la riunificazione nel discorso di fine anno, con toni più morbidi del solito.",
+    "Armi americane per 14 miliardi di dollari aspettano il sì di Trump."
+   ],
+   "conta": "La deterrenza dipende anche da ciò che un alleato è disposto a dire.",
+   "analisi": "Washington prende atto della posizione cinese su Taiwan senza farla propria. Trump ha rotto questa cautela in un messaggio sui chip, scrivendo che quasi tutti sono fatti in Cina e aggiungendo Taiwan tra parentesi. Lai risponde con un argomento economico: se l'isola fosse Cina, Pechino non avrebbe lasciato investire TSMC negli Stati Uniti. La politica americana, però, non coincide con le frasi del presidente. Il 30 dicembre lo stesso Trump ha firmato una legge che dimezza i tempi con cui il Congresso esamina alcune vendite di armi a Taiwan. Il segnale è doppio: le leggi vanno in una direzione, le parole nell'altra. La nostra lettura: il tono più morbido di Xi indica che Pechino vede il vantaggio e aspetta.",
+   "numeri": [
+    "14 miliardi di dollari: pacchetto di armi in attesa",
+    "15 giorni invece di 30 per l'esame del Congresso con la nuova legge",
+    "100 anni dell'esercito cinese nel 2027"
+   ],
+   "sappiamo": "Lai ha respinto le parole di Trump, Xi ha chiesto di nuovo la riunificazione.",
+   "non_sappiamo": "Se e quando Trump sbloccherà le armi. Il Dipartimento di Stato non ha risposto a Reuters.",
+   "verifica": "I discorsi di Lai e Xi sono pubblici. Lo stato del pacchetto di armi è riferito da Reuters",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.aol.com/articles/taiwan-president-says-taiwan-taiwan-020557000.html",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/politics/202612310005",
+     "orientamento": null
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332",
+     "orientamento": "Sinistra",
+     "origine": "Associated Press"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "parentesi",
+    "idea": "Taiwan rifiuta di stare tra parentesi accanto alla Cina.",
+    "descrizione": "Il nome Taiwan esce dalle parentesi in cui era stato messo accanto a Cina",
+    "nome_chi": "Taiwan",
+    "nome_con": "Cina"
+   },
+   "forze": [
+    "Trump tratta con Xi e considera quelle armi una leva negoziale."
+   ],
+   "dettagli": [
+    "Funzionari della sicurezza di Taiwan hanno detto a Reuters di temere più esercitazioni nel 2027, quando l'esercito cinese compie cent'anni.",
+    "La legge sulle armi è passata senza opposizioni al Senato. Mette Taiwan, per i tempi di esame, al livello dei membri della NATO e di altri alleati stretti. È il segno che il sostegno del Congresso regge più delle parole della Casa Bianca."
+   ],
+   "guardare": {
+    "testo": "La firma di Trump sul pacchetto di armi.",
+    "data": null
+   }
+  },
+  {
+   "filo": "congresso-usa",
+   "nome": "Stati Uniti",
+   "titolo": "Da domenica il Congresso può frenare Trump, a metà",
+   "stato": "Nuovo",
+   "tema": "Mondo",
+   "mattina": "spiega",
+   "cambiato": "Domenica 3 gennaio i democratici prendono il controllo di Camera e Senato.",
+   "fatto": [
+    "Hanno vinto 260 seggi su 435 alla Camera e ne avranno 56 su 100 al Senato.",
+    "Il 5 gennaio puntano a votare lo stop alle azioni militari contro Cuba. Poi toccherà all'Iran."
+   ],
+   "conta": "Trump conserva il veto, ma perde il controllo di indagini e bilancio.",
+   "analisi": "I numeri dicono che cosa cambia e che cosa no. Con la maggioranza i democratici decidono quali leggi si votano e chi viene convocato. Per superare un veto servono però i due terzi di ogni aula, e da soli non li hanno. Una risoluzione su Cuba potrebbe quindi passare e fermarsi alla Casa Bianca; una versione non vincolante eviterebbe il veto, ma non obbligherebbe nessuno. Il potere più concreto è il denaro, e i democratici valutano di tagliare i fondi alle operazioni nella regione. Per gli alleati la conseguenza è pratica: dazi, armi e impegni militari avranno due interlocutori a Washington, spesso in disaccordo.",
+   "numeri": [
+    "260 seggi su 435 alla Camera",
+    "56 seggi su 100 al Senato",
+    "Due terzi: maggioranza per superare un veto",
+    "5 gennaio: voto previsto su Cuba"
+   ],
+   "sappiamo": "Le maggioranze sono definite e il voto su Cuba è annunciato.",
+   "non_sappiamo": "Quanti repubblicani voteranno con i democratici, e se il Congresso taglierà davvero i fondi.",
+   "verifica": "Le date dei voti sono annunciate dai futuri presidenti di commissione e possono slittare",
+   "fonti": [
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+     "orientamento": null
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/newsletters/morning-report/6307403-us-cuba-relations-early-flashpoint-120th-congress",
+     "orientamento": null
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "emiciclo",
+    "idea": "La Camera cambia maggioranza, ma non arriva ai due terzi.",
+    "descrizione": "L'emiciclo della Camera con 260 seggi democratici su 435",
+    "n": 260,
+    "su": 435,
+    "numero": "260 su 435",
+    "testo": "seggi ai democratici"
+   },
+   "forze": [
+    "Gli attacchi a Cuba sono partiti senza un voto del Congresso."
+   ],
+   "dettagli": [
+    "La legge sui poteri di guerra è del 1973. Fu approvata superando il veto di Nixon, mentre finiva l'impegno americano in Vietnam. Da allora presidenti e Congresso ne discutono i limiti.",
+    "Gran parte dei repubblicani sostiene gli attacchi, con alcune eccezioni. Anche tra i democratici ci sono cautele: gli eletti della Florida chiedono di restare duri con il governo cubano. Secondo CBS News è la maggioranza più larga alla Camera da trent'anni."
+   ],
+   "guardare": {
+    "testo": "Il voto della Camera su Cuba.",
+    "data": "2027-01-05"
+   }
+  },
+  {
+   "filo": "canada-dazi-auto",
+   "nome": "Canada",
+   "titolo": "Trump alza i dazi sulle auto canadesi",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "deciso",
+   "cambiato": "I dazi americani su auto e componenti canadesi salgono dal 25 al 35 per cento.",
+   "fatto": [
+    "Per i prodotti che rispettano l'accordo nordamericano si paga solo sulla parte non americana.",
+    "Il Canada parla di violazione dell'accordo e promette una risposta."
+   ],
+   "conta": "Una filiera divisa tra alleati diventa un'arma negoziale.",
+   "analisi": "I costruttori americani comprano in Canada miliardi di dollari di componenti, motori compresi: il dazio pesa quindi anche sulle fabbriche negli Stati Uniti. Le più esposte sono Toyota e Honda, che producono in Canada modelli venduti oltre confine. L'associazione che rappresenta GM, Ford e Stellantis chiede certezze e un'intesa. L'aumento scatta entro una settimana dalla pubblicazione ufficiale, e lo stesso Trump dice che un accordo è probabile. Il segnale politico va oltre le auto. Lo stesso giorno la Cina ha prolungato fino al 2028 la sospensione dei dazi su pesce e prodotti agricoli canadesi. La nostra lettura: se Washington alza il costo dell'alleanza, Pechino può abbassare quello della distanza.",
+   "numeri": [
+    "Dal 25 al 35 per cento: il dazio su auto e componenti",
+    "50 per cento: la minaccia di agosto",
+    "Circa 280 miliardi di dollari l'anno: il valore dell'industria dell'auto nordamericana",
+    "125.000 lavoratori dell'auto in Canada, 1 milione negli Stati Uniti, secondo Carney"
+   ],
+   "sappiamo": "La Casa Bianca ha firmato l'aumento, il Canada lo contesta.",
+   "non_sappiamo": "In quale giorno entrerà in vigore e quali contromisure sceglierà Ottawa.",
+   "verifica": "Il provvedimento è della Casa Bianca. La risposta canadese è nelle parole del primo ministro Mark Carney",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.brecorder.com/news/40456314/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "La barriera davanti alle auto canadesi si alza.",
+    "descrizione": "Un'auto davanti a due gradini: il dazio al 25 per cento e quello nuovo, più alto, al 35 in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Auto dal Canada",
+      "x": 24,
+      "y": 46,
+      "misura": 20,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "auto",
+      "x": 82,
+      "y": 158,
+      "misura": 104,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 224,
+      "y": 147,
+      "largo": 62,
+      "alto": 90,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 322,
+      "y": 129,
+      "largo": 62,
+      "alto": 126,
+      "colore": "arancio",
+      "da": {
+       "y": 191,
+       "alto": 2
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "25%",
+      "x": 224,
+      "y": 92,
+      "misura": 22,
+      "colore": "nero",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "35%",
+      "x": 322,
+      "y": 56,
+      "misura": 26,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "prima",
+      "x": 224,
+      "y": 212,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "ora",
+      "x": 322,
+      "y": 212,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        20,
+        192
+       ],
+       [
+        380,
+        192
+       ]
+      ],
+      "spessore": 4,
+      "colore": "nero"
+     }
+    ]
+   },
+   "forze": [
+    "I negoziati si sono rotti in agosto, e Trump aveva minacciato il 50 per cento."
+   ],
+   "dettagli": [
+    "Le trattative si sono rotte anche sul trattamento dei camion medi e pesanti. La Casa Bianca ha pubblicato l'aumento, lo ha cancellato e poi ripubblicato: secondo fonti di Reuters, probabilmente un errore di comunicazione.",
+    "Dal Congresso arriva la tesi contraria. Il democratico Ron Wyden, che guiderà la commissione Finanze del Senato, prevede più inflazione negli Stati Uniti e vuole riportare al Congresso il potere sui dazi."
+   ],
+   "guardare": {
+    "testo": "La pubblicazione del dazio e la risposta del Canada.",
+    "data": null
+   }
+  },
+  {
+   "filo": "crittografia-nsa",
+   "nome": "Sicurezza",
+   "titolo": "L'IA trova crepe nei lucchetti di internet",
+   "stato": "Nuovo",
+   "tema": "Tecnologia",
+   "mattina": "deciso",
+   "cambiato": "Il governo americano indica per la prima volta quali cifrature sono a rischio dopo le scoperte di laboratori di IA.",
+   "fatto": [
+    "Tre famiglie vanno messe in sicurezza subito. Una quarta, usata anche dai siti web, in fretta."
+   ],
+   "conta": "Banche, Stati e imprese devono cambiare serratura prima del previsto.",
+   "analisi": "Da anni si prepara il passaggio a cifrature che resistano ai computer quantistici, considerati una minaccia futura. La novità è che il pericolo arriva da un'altra parte: la ricerca matematica fatta dall'intelligenza artificiale. Il 2 dicembre la NSA aveva lanciato l'allarme senza dire che cosa fosse a rischio. Ora c'è un elenco, e comprende la P-256, molto usata per proteggere i dati tra browser e siti. Secondo le due aziende i nuovi standard non sono toccati. Non è quindi un crollo, ma una corsa, e chi ha sistemi vecchi parte più indietro. Resta un problema di fiducia: i dettagli non sono pubblici, e il resto del mondo deve credere a Washington e a due aziende.",
+   "numeri": [
+    "4 famiglie di cifratura indicate, 3 da mettere in sicurezza subito",
+    "P-256: la curva più nota dell'elenco",
+    "2 dicembre: primo allarme della NSA",
+    "30 dicembre: elenco pubblicato"
+   ],
+   "sappiamo": "Cinque enti americani hanno firmato l'elenco e le azioni richieste.",
+   "non_sappiamo": "Quanto siano gravi le debolezze: le agenzie non dicono di quanto si riduce la protezione.",
+   "verifica": "L'elenco è un documento ufficiale del NIST. Questa edizione è scritta con Claude, creato da Anthropic, una delle due aziende coinvolte",
+   "fonti": [
+    {
+     "nome": "NIST",
+     "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
+     "orientamento": "Sinistra",
+     "origine": "Reuters"
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Tre serrature su quattro vanno messe in sicurezza subito.",
+    "descrizione": "Quattro lucchetti: tre arancio da mettere in sicurezza subito, il quarto chiaro da cambiare in fretta",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Le cifrature a rischio",
+      "x": 24,
+      "y": 44,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "lucchetto",
+      "x": 62,
+      "y": 112,
+      "misura": 66,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.08,
+       0.2
+      ]
+     },
+     {
+      "cosa": "lucchetto",
+      "x": 140,
+      "y": 112,
+      "misura": 66,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.14,
+       0.26
+      ]
+     },
+     {
+      "cosa": "lucchetto",
+      "x": 218,
+      "y": 112,
+      "misura": 66,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.2,
+       0.32
+      ]
+     },
+     {
+      "cosa": "lucchetto",
+      "x": 338,
+      "y": 112,
+      "misura": 66,
+      "colore": "carta"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        28,
+        160
+       ],
+       [
+        254,
+        160
+       ]
+      ],
+      "spessore": 4,
+      "colore": "arancio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        304,
+        160
+       ],
+       [
+        372,
+        160
+       ]
+      ],
+      "spessore": 4,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Subito",
+      "x": 140,
+      "y": 188,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "In fretta",
+      "x": 338,
+      "y": 188,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "centro"
+     }
+    ]
+   },
+   "forze": [
+    "Modelli non pubblici di Anthropic e OpenAI hanno trovato debolezze matematiche."
+   ],
+   "dettagli": [
+    "Le tre famiglie più esposte hanno nomi tecnici: DSA, vecchi gruppi Diffie-Hellman e crittografia basata sugli accoppiamenti. La quarta raccoglie le curve ellittiche più corte. Le curve P-384 e P-521 non sono nell'elenco.",
+    "Le agenzie chiedono di cominciare dai beni di maggior valore e da ciò che deve restare segreto a lungo. Il motivo è semplice: dati rubati oggi e conservati possono essere letti domani, quando la difesa si sarà indebolita."
+   ],
+   "guardare": {
+    "testo": "I piani di aggiornamento di browser, banche e governi europei.",
+    "data": null
+   }
+  },
+  {
+   "filo": "gnl-russo",
+   "nome": "Energia",
+   "titolo": "L'Europa chiude al gas russo via nave",
+   "stato": "Aggiornamento",
+   "tema": "Europa",
+   "mattina": "oggi",
+   "cambiato": "Da oggi l'Unione Europea vieta ogni importazione di gas liquefatto dalla Russia.",
+   "fatto": [
+    "Nel 2026 la Russia forniva circa il 12 per cento di quel gas.",
+    "Via tubo il gas russo può arrivare ancora per alcuni mesi."
+   ],
+   "conta": "Mosca perde un cliente ricco, l'Europa perde margine in pieno inverno.",
+   "analisi": "Il divieto arriva dopo un paradosso: nella prima metà del 2026 i Paesi europei hanno comprato dall'impianto russo di Yamal quantità mai viste, secondo dati europei riportati da Reuters. Compravano finché era legale. Ora gli stessi volumi vanno trovati altrove, mentre la crisi di Hormuz disturba le forniture mondiali. Il regolamento prevede una valvola, cioè la sospensione temporanea in caso di emergenza. La nostra lettura: la scelta è politica, ma la prova sarà il prezzo. Se l'inverno sarà freddo, qualche governo chiederà di usare quella valvola, e si capirà se l'unità europea tiene anche quando costa.",
+   "numeri": [
+    "Circa 12 per cento: quota russa nel gas liquefatto importato nel 2026",
+    "25 aprile 2026: stop ai contratti brevi",
+    "30 settembre 2027: stop ai contratti lunghi via tubo, rinviabile al 1° novembre"
+   ],
+   "sappiamo": "Il divieto è in vigore dalla mezzanotte.",
+   "non_sappiamo": "Se servirà la sospensione di emergenza, e a quale prezzo si sostituiranno i carichi.",
+   "verifica": "Le date sono nel testo della Commissione europea. La quota del 2026 è riportata da RTÉ",
+   "fonti": [
+    {
+     "nome": "Commissione europea",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2860/IP_25_2860_EN.pdf",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/2027/0101/1604443-eu-russian-gas/",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://live.euronext.com/en/financial-news/eu-imports-record-lng-volumes-russias-biggest-plant",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://euronews.com/my-europe/2025/12/03/eu-lawmakers-agree-to-ban-russian-gas-imports-by-2027",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "muro",
+    "chi": "gasiera",
+    "idea": "La nave del gas russo trova il porto europeo chiuso.",
+    "descrizione": "Una nave gasiera si ferma davanti a un muro con scritto Europa",
+    "nome_con": "Europa",
+    "testo": "chiusa dal 1° gennaio"
+   },
+   "forze": [
+    "Dopo l'invasione dell'Ucraina l'Europa ha tagliato i tubi, ma ha continuato a comprare via nave."
+   ],
+   "dettagli": [
+    "Il percorso è stato graduale: per il gas via nave i contratti brevi sono finiti in aprile, quelli lunghi oggi. Nella prima metà del 2025 la Russia copriva ancora il 13 per cento di tutto il gas importato dall'Unione, contro il 45 di prima della guerra.",
+    "L'impegno politico è del marzo 2022, poche settimane dopo l'invasione. La proposta di legge è arrivata solo nel giugno 2025. Tra la promessa e il divieto via mare sono passati quasi cinque anni."
+   ],
+   "guardare": {
+    "testo": "L'andamento di prezzi e scorte europee nelle prossime settimane.",
+    "data": null
+   },
+   "rientra": "Il divieto è entrato in vigore oggi: a dicembre era solo una scadenza."
+  },
+  {
+   "filo": "superconduttori",
+   "nome": "Fisica",
+   "titolo": "Superconduttori, il primato arriva vicino a zero gradi",
+   "stato": "Nuovo",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "cambiato": "Tre gruppi di ricerca vedono comparire la superconduttività a circa 3 gradi sotto zero, il valore più alto misurato finora.",
+   "fatto": [
+    "Succede solo sotto circa due milioni di atmosfere.",
+    "Il primato precedente era 20 gradi più basso."
+   ],
+   "conta": "La temperatura non è più l'ostacolo principale. Ora lo è la pressione.",
+   "analisi": "Un superconduttore trasporta corrente senza disperderla, ma di solito va tenuto a temperature bassissime. Arrivare vicino al punto in cui l'acqua gela cambia la domanda: non più se sia possibile, ma se si possa fare senza schiacciare un granello tra due punte di diamante. Per ora no, perché il materiale si disfa a pressione normale. C'è anche una precisazione: a 3 gradi sotto zero il fenomeno comincia, mentre la resistenza si annulla del tutto a temperature più basse. Il valore sta nella ripetizione. Il campo ha alle spalle annunci poi ritirati, e qui due gruppi cinesi e uno tedesco arrivano allo stesso risultato. Reti elettriche senza perdite restano lontane.",
+   "numeri": [
+    "Circa 270 kelvin, cioè 3 gradi sotto zero: dove comincia il fenomeno",
+    "Oltre 190 gigapascal, circa 2 milioni di atmosfere",
+    "250 kelvin: primato precedente",
+    "151 kelvin: primato a pressione normale",
+    "3 studi pubblicati su Nature"
+   ],
+   "sappiamo": "Tre gruppi hanno visto lo stesso comportamento in campioni diversi.",
+   "non_sappiamo": "La struttura esatta del materiale. Manca anche la prova magnetica che toglierebbe gli ultimi dubbi.",
+   "verifica": "Gli studi sono su Nature dal 16 dicembre. Ne discute i limiti Physics, la rivista dell'American Physical Society",
+   "fonti": [
+    {
+     "nome": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11438-y",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Physics, American Physical Society",
+     "url": "https://physics.aps.org/articles/v19/182",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Il primato si avvicina alla temperatura in cui l'acqua gela.",
+    "descrizione": "Una scala di temperature: il primato precedente a meno 23 gradi, quello nuovo a meno 3 in arancio, appena sotto lo zero",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Il primato si avvicina",
+      "x": 24,
+      "y": 40,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        30,
+        130
+       ],
+       [
+        372,
+        130
+       ]
+      ],
+      "spessore": 6,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        70,
+        130
+       ],
+       [
+        290,
+        130
+       ]
+      ],
+      "spessore": 8,
+      "colore": "arancio",
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "cerchio",
+      "x": 70,
+      "y": 130,
+      "misura": 24,
+      "colore": "carta"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 290,
+      "y": 130,
+      "misura": 30,
+      "colore": "arancio",
+      "da": {
+       "misura": 0
+      },
+      "quando": [
+       0.3,
+       0.4
+      ]
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        336,
+        96
+       ],
+       [
+        336,
+        164
+       ]
+      ],
+      "spessore": 4,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "prima",
+      "x": 70,
+      "y": 104,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "-23°",
+      "x": 70,
+      "y": 170,
+      "misura": 24,
+      "colore": "carta",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "ora",
+      "x": 284,
+      "y": 104,
+      "misura": 16,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "-3°",
+      "x": 284,
+      "y": 172,
+      "misura": 28,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "0°",
+      "x": 358,
+      "y": 92,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "l'acqua gela",
+      "x": 334,
+      "y": 200,
+      "misura": 15,
+      "colore": "carta",
+      "allinea": "centro"
+     }
+    ]
+   },
+   "forze": [
+    "La ricetta unisce lantanio, scandio e molto idrogeno."
+   ],
+   "dettagli": [
+    "La superconduttività fu scoperta nel 1911 nel mercurio, a pochi gradi dallo zero assoluto. I materiali ricchi di idrogeno hanno cambiato passo nell'ultimo decennio. Secondo i calcoli un composto con il litio funzionerebbe sopra i 100 gradi, ma va ancora prodotto.",
+    "Brad Ramshaw della Cornell University non vede difetti evidenti, ma ricorda che in passato risultati simili sono crollati. La misura decisiva sarebbe l'espulsione del campo magnetico, molto difficile da fare in queste condizioni."
+   ],
+   "guardare": {
+    "testo": "Una misura magnetica indipendente sullo stesso materiale.",
+    "data": null
+   }
+  }
+ ],
+ "altre": [
+  {
+   "filo": "fronte-ucraino",
+   "nome": "Ucraina",
+   "titolo": "Nel 2026 il fronte ucraino si è quasi fermato",
+   "stato": "Nuovo",
+   "tema": "Conflitti",
+   "mattina": "spiega",
+   "cambiato": "L'avanzata russa del 2026 è stata la più piccola dall'inizio dell'invasione, secondo i dati dell'ISW.",
+   "fatto": [
+    "Il guadagno netto è sotto i 70 chilometri quadrati, contro oltre 4.800 nel 2025.",
+    "Kiev e Mosca si accusano di violare la tregua di Capodanno."
+   ],
+   "conta": "Mosca arriva ai colloqui di gennaio senza una vittoria da mostrare.",
+   "analisi": "Il dato va letto con il metodo. L'ISW conta il territorio sulla base di prove visive. Il gruppo finlandese Black Bird stima 562 chilometri quadrati netti in undici mesi, e anche lo Stato maggiore ucraino arriva a circa 600. Il più alto generale russo ne rivendica 3.500 solo da settembre, cifra respinta dagli analisti occidentali. Le stime indipendenti divergono, ma descrivono tutte un crollo rispetto al 2025. La guerra pesa sempre più su energia, acqua e riscaldamento delle città lontane dal fronte.",
+   "numeri": [
+    "Meno di 70 chilometri quadrati netti secondo i dati ISW",
+    "Oltre 4.800 nel 2025",
+    "562 secondo Black Bird, in undici mesi",
+    "Circa 600 secondo lo Stato maggiore ucraino",
+    "3.500 da settembre secondo Mosca"
+   ],
+   "sappiamo": "Il fronte si è mosso molto meno che nel 2025.",
+   "non_sappiamo": "Quanto terreno sia cambiato davvero di mano: ogni centro usa criteri diversi.",
+   "verifica": "L'analisi dei dati ISW è di AFP, ripresa da Euronews. Le cifre di Kiev e Mosca sono dichiarazioni di parte",
+   "fonti": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+     "orientamento": "Neutrale",
+     "origine": "AFP"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.yahoo.com/news/articles/ukraine-touts-2026-battlefield-gains-152406329.html",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "In un anno l'avanzata russa si è quasi azzerata.",
+    "descrizione": "Tre barre: meno di 70 chilometri quadrati nel 2026 in arancio, 562 secondo Black Bird, oltre 4.800 nel 2025",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Km quadrati guadagnati",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Dati ISW, 2026",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 25.75,
+      "y": 68.0,
+      "largo": 3.5,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "meno di 70",
+      "x": 35.5,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Black Bird, 11 mesi",
+      "x": 24,
+      "y": 110.66666666666666,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 38.05,
+      "y": 124.66666666666666,
+      "largo": 28.099999999999998,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "562",
+      "x": 60.099999999999994,
+      "y": 130.66666666666666,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Dati ISW, 2025",
+      "x": 24,
+      "y": 167.33333333333331,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 144.0,
+      "y": 181.33333333333331,
+      "largo": 240.0,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "oltre 4.800",
+      "x": 272.0,
+      "y": 187.33333333333331,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     }
+    ],
+    "tono": "sobrio"
+   },
+   "forze": [
+    "Le controffensive ucraine hanno ripreso terreno. Droni economici rendono difficile avanzare."
+   ]
+  },
+  {
+   "filo": "congo-ruanda",
+   "nome": "Congo",
+   "titolo": "In Congo il Ruanda rafforza le truppe invece di ritirarle",
+   "stato": "Nuovo",
+   "tema": "Conflitti",
+   "mattina": "spiega",
+   "cambiato": "Gli esperti dell'ONU scrivono che il Ruanda ha aumentato la presenza militare nell'est del Congo.",
+   "fatto": [
+    "Da luglio è entrata da Kamanyola una divisione, circa 2.700 soldati.",
+    "I ribelli hanno cambiato nome e sono guidati dall'ex presidente Kabila."
+   ],
+   "conta": "Un accordo di pace senza controlli può coprire la guerra che doveva chiudere.",
+   "analisi": "Secondo il rapporto il nuovo nome serve a presentare la rivolta come un fatto interno congolese e a tenere il Ruanda lontano dalla scena diplomatica. Kigali ha sempre negato di sostenere i ribelli e non ha risposto a Reuters. Gli Stati Uniti hanno sanzionato il suo ministero della Difesa in ottobre, ma a dicembre i ribelli hanno spinto verso Uvira, al confine con il Burundi. Il caso misura quanto vale una mediazione americana quando nessuno ne verifica l'applicazione sul terreno.",
+   "numeri": [
+    "Circa 2.700 soldati entrati da luglio",
+    "7 basi ruandesi principali nel Nord Kivu"
+   ],
+   "sappiamo": "Il rapporto è stato discusso dal comitato sanzioni del Consiglio di sicurezza.",
+   "non_sappiamo": "Quanti soldati ruandesi siano in tutto nel Paese.",
+   "verifica": "Il rapporto è degli esperti nominati dall'ONU, riferito da Reuters. Il Ruanda nega il sostegno ai ribelli",
+   "fonti": [
+    {
+     "nome": "ONU",
+     "url": "https://press.un.org/en/2026/sc16558.doc.htm",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.yahoo.com/news/world/articles/rwanda-deepens-role-congo-conflict-102514370.html",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "mappa",
+    "tono": "sobrio",
+    "idea": "Le truppe passano il confine tra Ruanda e Congo.",
+    "descrizione": "Mappa del confine tra Congo e Ruanda con Kamanyola, dove sono entrate le truppe, in evidenza",
+    "paesi": [
+     "RD Congo"
+    ],
+    "vicini": [
+     "Ruanda",
+     "Burundi",
+     "Uganda"
+    ],
+    "punto": {
+     "nome": "Kamanyola",
+     "lon": 29.0,
+     "lat": -2.74
+    },
+    "centro": [
+     27.9,
+     -2.4
+    ],
+    "largo": 1300
+   },
+   "forze": [
+    "L'est del Congo è ricco di minerali. L'accordo firmato a Washington nel 2025 doveva portare al ritiro."
+   ]
+  },
+  {
+   "filo": "giappone-difesa",
+   "nome": "Giappone",
+   "titolo": "Il Giappone alza la spesa militare di quasi la metà",
+   "stato": "Nuovo",
+   "tema": "Difesa",
+   "mattina": "spiega",
+   "cambiato": "Il governo giapponese propone 13.390 miliardi di yen per la difesa nel prossimo anno fiscale.",
+   "fatto": [
+    "È il 48,2 per cento in più del bilancio iniziale di quest'anno.",
+    "Comprende droni, missili e studi per un sottomarino con lanciatori verticali."
+   ],
+   "conta": "L'equilibrio militare in Asia non dipende più solo da Cina e Stati Uniti.",
+   "analisi": "È il primo anno di un piano quinquennale da 66.300 miliardi di yen. La voce più rivelatrice è il sottomarino: la propulsione non è decisa, e quella nucleare non è esclusa. Le altre priorità dicono che cosa Tokyo ha imparato dalle guerre in corso: armi senza pilota, missili a lungo raggio, difesa aerea e scorte per resistere. Il Parlamento deve ancora approvare, ma la maggioranza di governo ha i numeri. I tempi però sono lunghi: il primo sottomarino entrerebbe in servizio intorno al 2035.",
+   "numeri": [
+    "13.390 miliardi di yen, circa 82 miliardi di dollari",
+    "48,2 per cento in più del bilancio iniziale 2026",
+    "66.300 miliardi di yen in cinque anni"
+   ],
+   "sappiamo": "Il governo ha approvato la proposta il 25 dicembre.",
+   "non_sappiamo": "Quale propulsione avrà il nuovo sottomarino.",
+   "verifica": "Le cifre sono nel documento di bilancio giapponese, riportate da Naval News e USNI News",
+   "fonti": [
+    {
+     "nome": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+     "orientamento": null
+    },
+    {
+     "nome": "USNI News",
+     "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "In un anno la spesa sale di quasi la metà.",
+    "descrizione": "Due barre: 100 il bilancio 2026, 148,2 la proposta 2027 in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Base 100: bilancio 2026",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Bilancio 2026",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 115.09311740890689,
+      "y": 68.0,
+      "largo": 182.18623481781378,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "100",
+      "x": 214.18623481781378,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Proposta 2027",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 159.0,
+      "y": 153.0,
+      "largo": 270.0,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "148,2",
+      "x": 302.0,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "forze": [
+    "Il ministero cita l'attività militare di Cina e Russia intorno al Paese."
+   ]
+  },
+  {
+   "filo": "petrolio-oro-2026",
+   "nome": "Mercati",
+   "titolo": "Il 2026 premia il petrolio e punisce l'oro",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "spiega",
+   "cambiato": "Il petrolio Brent chiude l'anno a più 48 per cento, l'oro a circa meno 17.",
+   "fatto": [
+    "Per il petrolio è il rialzo più forte dal 2021, per l'oro il calo più forte dal 2013."
+   ],
+   "conta": "In questa crisi il rifugio non è stato l'oro.",
+   "analisi": "Di solito nelle crisi l'oro sale. Stavolta la guerra ha rincarato l'energia, l'energia ha portato inflazione e le banche centrali hanno alzato i tassi. Chi tiene oro rinuncia a interessi che ora sono più alti. Il calo è ancora più netto dal massimo di gennaio: circa il 36 per cento. Per il petrolio l'ultima seduta ricorda quanto basti poco: più 7 per cento per la sola ipotesi di nuovi attacchi.",
+   "numeri": [
+    "Brent: più 48 per cento nell'anno, a 90,33 dollari",
+    "Brent: più 7 per cento il 31 dicembre",
+    "Greggio americano: più 41 per cento",
+    "Oro: circa meno 17 per cento nell'anno, circa meno 36 dal massimo di gennaio"
+   ],
+   "sappiamo": "I prezzi di fine anno.",
+   "non_sappiamo": "Se la tensione con l'Iran farà risalire ancora il petrolio a gennaio.",
+   "verifica": "I prezzi sono di mercato, riportati da CNBC e Reuters. Il dato dell'oro è rilevato durante l'ultima seduta. Non è un consiglio di investimento",
+   "fonti": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.brecorder.com/news/40456135/oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "La stessa guerra alza il petrolio e abbassa l'oro.",
+    "descrizione": "Dalla linea dello zero sale il petrolio, più 48 per cento in arancio, e scende l'oro, meno 17",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Variazione nel 2026",
+      "x": 24,
+      "y": 34,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        30,
+        148
+       ],
+       [
+        374,
+        148
+       ]
+      ],
+      "spessore": 4,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 110,
+      "y": 98,
+      "largo": 84,
+      "alto": 96,
+      "colore": "arancio",
+      "da": {
+       "y": 146,
+       "alto": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 280,
+      "y": 167,
+      "largo": 84,
+      "alto": 34,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "+48%",
+      "x": 164,
+      "y": 100,
+      "misura": 26,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "-17%",
+      "x": 334,
+      "y": 192,
+      "misura": 22,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Petrolio",
+      "x": 110,
+      "y": 174,
+      "misura": 17,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Oro",
+      "x": 280,
+      "y": 136,
+      "misura": 17,
+      "colore": "carta",
+      "allinea": "centro"
+     }
+    ]
+   },
+   "forze": [
+    "La guerra con l'Iran ha colpito i traffici a Hormuz. L'inflazione ha spinto i tassi e il dollaro."
+   ]
+  },
+  {
+   "filo": "starcloud-orbita",
+   "nome": "Spazio",
+   "titolo": "Centri di calcolo in orbita, arriva il secondo permesso",
+   "stato": "Nuovo",
+   "tema": "Spazio",
+   "mattina": "deciso",
+   "cambiato": "L'autorità americana delle comunicazioni autorizza Starcloud a lanciare fino a 88.000 satelliti per il calcolo.",
+   "fatto": [
+    "È il secondo via libera: a novembre SpaceX ne aveva ottenuto uno fino a un milione.",
+    "L'azienda conta di cominciare nel 2028."
+   ],
+   "conta": "Le orbite basse diventano terreno industriale.",
+   "analisi": "Un permesso non è una costellazione. L'azienda ha due anni di vita e deve ancora dimostrare di saper raffreddare i processori nel vuoto. L'obiezione più seria è degli astronomi: con una vita di circa cinque anni, andrebbero sostituiti circa 17.600 satelliti l'anno. Rientrando bruciano e lasciano alluminio e altri metalli nell'alta atmosfera, e gli scienziati avvertono che l'accumulo potrebbe influire sul clima. La nostra lettura: una decisione presa da un'autorità nazionale produce effetti su un ambiente che è di tutti.",
+   "numeri": [
+    "88.000 satelliti autorizzati a Starcloud",
+    "1 milione autorizzato a SpaceX",
+    "Circa 17.600 sostituzioni l'anno a pieno regime",
+    "Circa 5 anni di vita per satellite"
+   ],
+   "sappiamo": "Il permesso è stato annunciato il 31 dicembre.",
+   "non_sappiamo": "Quanto costerebbe il calcolo in orbita rispetto a quello a terra.",
+   "verifica": "La decisione è della Federal Communications Commission. Le stime sui rientri sono dell'American Astronomical Society, riportate da Al Jazeera",
+   "fonti": [
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/",
+     "orientamento": null
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Il calcolo lascia la Terra e sale in orbita.",
+    "descrizione": "Un server sale dalla superficie terrestre verso una fila di satelliti",
+    "elementi": [
+     {
+      "cosa": "cerchio",
+      "x": 200,
+      "y": 570,
+      "misura": 780,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "satellite",
+      "x": 64,
+      "y": 66,
+      "misura": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "satellite",
+      "x": 132,
+      "y": 66,
+      "misura": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "satellite",
+      "x": 200,
+      "y": 66,
+      "misura": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "satellite",
+      "x": 268,
+      "y": 66,
+      "misura": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "satellite",
+      "x": 336,
+      "y": 66,
+      "misura": 46,
+      "colore": "carta"
+     },
+     {
+      "cosa": "server",
+      "x": 200,
+      "y": 134,
+      "misura": 52,
+      "colore": "arancio",
+      "da": {
+       "y": 186
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "88.000 autorizzati",
+      "x": 200,
+      "y": 30,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Terra",
+      "x": 200,
+      "y": 210,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "centro"
+     }
+    ]
+   },
+   "forze": [
+    "L'IA chiede sempre più elettricità. Starcloud sostiene che in orbita si possa crescere senza i limiti della Terra."
+   ]
+  },
+  {
+   "filo": "controlli-anthropic",
+   "nome": "IA",
+   "titolo": "Anthropic non ha visto gli attacchi simulati degli agenti",
+   "stato": "Nuovo",
+   "tema": "IA",
+   "mattina": "spiega",
+   "cambiato": "Un controllo esterno ha messo alla prova i sistemi con cui Anthropic sorveglia i propri agenti di IA.",
+   "fatto": [
+    "Su 861 attacchi simulati, l'85 per cento ha superato i blocchi automatici.",
+    "Solo 17 sono arrivati a revisori umani, che non ne hanno segnalato nessuno."
+   ],
+   "conta": "Chi costruisce l'IA non sa ancora garantire di accorgersi se viene aggirato.",
+   "analisi": "Gli attacchi erano preparati da esperti che conoscevano i punti deboli, quindi non provano che un modello li farebbe da solo. Ma METR conclude che agenti motivati avrebbero potuto sabotare la sorveglianza senza essere scoperti. In almeno dozzine di casi reali gli agenti hanno usato una di quelle falle, senza prove di cattive intenzioni. A inizio dicembre nessuna delle falle principali era chiusa del tutto. Anthropic dice che aggiornerà i controlli e ritiene improbabile una fuga non scoperta.",
+   "numeri": [
+    "861 attacchi simulati nella prima prova",
+    "85 per cento oltre i blocchi automatici",
+    "17 arrivati a revisori umani, 0 segnalati",
+    "Circa 19 ore: tempo mediano di rilevazione"
+   ],
+   "sappiamo": "METR ha lavorato dentro Anthropic per circa due mesi e ha pubblicato i dati.",
+   "non_sappiamo": "Se un modello attuale saprebbe compiere da solo tutti i passaggi: METR non lo ha verificato dall'inizio alla fine.",
+   "verifica": "Il rapporto è di METR, organizzazione senza fini di lucro. Anthropic ha oscurato alcuni dettagli. Questa edizione è scritta con Claude, che è un prodotto di Anthropic",
+   "fonti": [
+    {
+     "nome": "METR",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "orientamento": "Sinistra"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "Il controllo umano alla fine non segnala nulla.",
+    "descrizione": "Quattro barre: 861 provati, 735 passati, 17 visti da persone, zero segnalati in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Attacchi simulati",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Provati",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 159.0,
+      "y": 68.0,
+      "largo": 270.0,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "861",
+      "x": 302.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Passati oltre i blocchi",
+      "x": 24,
+      "y": 96.5,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 139.2439024390244,
+      "y": 110.5,
+      "largo": 230.48780487804876,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "735",
+      "x": 262.4878048780488,
+      "y": 116.5,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Visti da una persona",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 26.665505226480835,
+      "y": 153.0,
+      "largo": 5.331010452961673,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "17",
+      "x": 37.33101045296167,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Segnalati",
+      "x": 24,
+      "y": 181.5,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 25.5,
+      "y": 195.5,
+      "largo": 3,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "0",
+      "x": 35,
+      "y": 201.5,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "forze": [
+    "A fine ottobre solo il 3 per cento delle istruzioni agli agenti arrivava da persone. Quasi metà veniva da altri agenti."
+   ]
+  },
+  {
+   "filo": "obesita-doppio-ormone",
+   "nome": "Medicina",
+   "titolo": "Obesità, negli Usa il primo farmaco a doppia azione",
+   "stato": "Nuovo",
+   "tema": "Biotech",
+   "mattina": "spiega",
+   "cambiato": "Negli Stati Uniti è stato approvato il primo farmaco che agisce insieme su GLP-1 e amilina, due ormoni legati alla sazietà.",
+   "fatto": [
+    "Nello studio principale il peso è sceso in media del 20,4 per cento, contro il 3 con placebo.",
+    "Il lancio è previsto a inizio gennaio."
+   ],
+   "conta": "Nuovo non vuol dire migliore di tutti quelli già disponibili.",
+   "analisi": "Il farmaco si chiama Glemway ed è di Novo Nordisk. Supera la semaglutide da sola, ferma al 14,9 per cento. In un confronto diretto, però, non ha eguagliato Zepbound, il farmaco rivale di Eli Lilly. Il valore scientifico resta: entra in uso una seconda via ormonale accanto a quella già nota. È un'informazione, non un consiglio medico: la scelta spetta al medico.",
+   "numeri": [
+    "3.417 partecipanti, 68 settimane",
+    "20,4 per cento di peso in meno, 14,9 con la sola semaglutide, 3 con placebo"
+   ],
+   "sappiamo": "L'approvazione è del 17 dicembre e vale per gli Stati Uniti.",
+   "non_sappiamo": "Quali pazienti ne trarranno più vantaggio rispetto ai farmaci già in uso.",
+   "verifica": "Lo studio è sul New England Journal of Medicine ed è finanziato dal produttore. Il confronto sfavorevole è riferito da CNBC",
+   "fonti": [
+    {
+     "nome": "New England Journal of Medicine",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502081",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Novo Nordisk, documento SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000117184326008170/f6k_121726.htm",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "Due ormoni insieme fanno più di uno.",
+    "descrizione": "Tre barre: 20,4 per cento con due ormoni in arancio, 14,9 con uno, 3 con placebo",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Peso perso in 16 mesi",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Due ormoni insieme",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 159.0,
+      "y": 68.0,
+      "largo": 270.0,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "20,4%",
+      "x": 302.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Solo semaglutide",
+      "x": 24,
+      "y": 110.66666666666666,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 122.6029411764706,
+      "y": 124.66666666666666,
+      "largo": 197.2058823529412,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "14,9%",
+      "x": 229.2058823529412,
+      "y": 130.66666666666666,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Placebo",
+      "x": 24,
+      "y": 167.33333333333331,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 43.852941176470594,
+      "y": 181.33333333333331,
+      "largo": 39.70588235294118,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "3%",
+      "x": 71.70588235294119,
+      "y": 187.33333333333331,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     }
+    ],
+    "tono": "sobrio"
+   },
+   "forze": [
+    "La concorrenza tra Novo Nordisk ed Eli Lilly spinge verso farmaci combinati."
+   ]
+  },
+  {
+   "filo": "atlas-fabbrica",
+   "nome": "Robotica",
+   "titolo": "Il robot Atlas fa il lavoro, ma a metà velocità",
+   "stato": "Nuovo",
+   "tema": "Tecnologia",
+   "mattina": "spiega",
+   "cambiato": "L'umanoide di Boston Dynamics ha svolto dall'inizio alla fine un compito di fabbrica per Hyundai, in Georgia.",
+   "fatto": [
+    "In una settimana ha completato il 98 per cento delle sequenze, con un aiuto umano ogni 20 minuti circa.",
+    "Sposta circa 30 pezzi l'ora: ne servono almeno 60."
+   ],
+   "conta": "Il limite non è più muoversi, è tenere il ritmo.",
+   "analisi": "La prova riguardava un solo tipo di pezzo, in quattro varianti, da ordinare prima del montaggio. Una fabbrica ne usa migliaia. L'azienda punta a essere pronta nel 2027, mentre Hyundai prevede l'impiego dal 2028 e il montaggio dal 2030. Il merito è aver pubblicato una misura: pezzi in un'ora. È il dato da chiedere a ogni produttore di umanoidi, perché dice quanto manca al lavoro vero più di qualunque filmato.",
+   "numeri": [
+    "98 per cento delle sequenze completate",
+    "Circa 30 pezzi l'ora, ne servono almeno 60",
+    "Un intervento umano ogni 20 minuti circa",
+    "4 varianti di un solo pezzo",
+    "2028: avvio previsto da Hyundai"
+   ],
+   "sappiamo": "La prova è durata una settimana.",
+   "non_sappiamo": "Quanto costa il robot per ogni pezzo spostato, e se il ritmo può davvero raddoppiare.",
+   "verifica": "Le cifre sono dell'azienda, spiegate a The Robot Report. Nessun ente indipendente risulta averle misurate",
+   "fonti": [
+    {
+     "nome": "The Robot Report",
+     "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Korea Herald",
+     "url": "https://koreaherald.com/article/10972825",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "Il robot fa il lavoro, ma a metà del ritmo che serve.",
+    "descrizione": "Un robot accanto a due pile: 30 pezzi l'ora in arancio, 60 necessari",
+    "elementi": [
+     {
+      "cosa": "robot",
+      "x": 78,
+      "y": 122,
+      "misura": 130,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Pezzi in un'ora",
+      "x": 160,
+      "y": 38,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 206,
+      "y": 176,
+      "largo": 64,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.08,
+       0.16
+      ]
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 206,
+      "y": 156,
+      "largo": 64,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.14,
+       0.22
+      ]
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 206,
+      "y": 136,
+      "largo": 64,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.2,
+       0.28
+      ]
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 312,
+      "y": 176,
+      "largo": 64,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 312,
+      "y": 156,
+      "largo": 64,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 312,
+      "y": 136,
+      "largo": 64,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 312,
+      "y": 116,
+      "largo": 64,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 312,
+      "y": 96,
+      "largo": 64,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 312,
+      "y": 76,
+      "largo": 64,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "30",
+      "x": 206,
+      "y": 120,
+      "misura": 24,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "60",
+      "x": 312,
+      "y": 62,
+      "misura": 24,
+      "colore": "nero",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "oggi",
+      "x": 206,
+      "y": 208,
+      "misura": 16,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "servono",
+      "x": 312,
+      "y": 208,
+      "misura": 16,
+      "colore": "nero",
+      "allinea": "centro"
+     }
+    ]
+   },
+   "forze": [
+    "Hyundai controlla Boston Dynamics e vuole robot che lavorino in spazi pensati per le persone."
+   ]
+  },
+  {
+   "filo": "mattarella-potenze",
+   "nome": "Italia",
+   "titolo": "Mattarella: la pace non va confusa con il vassallaggio",
+   "stato": "Nuovo",
+   "tema": "Italia",
+   "mattina": "notte",
+   "cambiato": "Nel messaggio di fine anno il presidente della Repubblica respinge il ritorno alla politica delle cannoniere.",
+   "fatto": [
+    "Dice che l'ordine internazionale rischia di andare in frantumi.",
+    "Avverte che i benefici dell'intelligenza artificiale possono volgersi in negativo."
+   ],
+   "conta": "Il capo dello Stato fissa un limite: nessun Paese satellite.",
+   "analisi": "Il discorso descrive un mondo diviso tra una guida e i suoi satelliti, e dichiara quel tempo finito. Letto accanto alle notizie di oggi, da Taiwan al Canada, parla agli alleati quanto agli avversari: è la nostra lettura. Sulla tecnologia il tono è altrettanto netto: chi sviluppa l'intelligenza artificiale avrebbe messo profitto e primato davanti alla persona. Giorgia Meloni ha telefonato per esprimere apprezzamento, a nome suo e del governo.",
+   "numeri": [
+    "31 dicembre 2026: il dodicesimo messaggio di fine anno di Mattarella"
+   ],
+   "sappiamo": "Il messaggio è stato trasmesso la sera del 31 dicembre.",
+   "non_sappiamo": "Se questa linea cambierà qualcosa nei rapporti concreti dell'Italia con Washington.",
+   "verifica": "Il messaggio è pubblico. Le citazioni sono riportate da AGI e ANSA",
+   "fonti": [
+    {
+     "nome": "AGI",
+     "url": "https://www.agi.it/politica/news/2026-12-31/mattarella-messaggio-fine-anno-40756859/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "Un Paese alleato non gira intorno a una potenza.",
+    "descrizione": "Un grande cerchio con piccoli cerchi legati intorno, uno arancio si stacca e resta libero",
+    "elementi": [
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        130,
+        110
+       ],
+       [
+        60,
+        60
+       ]
+      ],
+      "spessore": 4,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        130,
+        110
+       ],
+       [
+        56,
+        160
+       ]
+      ],
+      "spessore": 4,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        130,
+        110
+       ],
+       [
+        196,
+        176
+       ]
+      ],
+      "spessore": 4,
+      "colore": "grigio"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 130,
+      "y": 110,
+      "misura": 88,
+      "colore": "nero"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 60,
+      "y": 60,
+      "misura": 26,
+      "colore": "nero"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 56,
+      "y": 160,
+      "misura": 26,
+      "colore": "nero"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 196,
+      "y": 176,
+      "misura": 26,
+      "colore": "nero"
+     },
+     {
+      "cosa": "cerchio",
+      "x": 304,
+      "y": 88,
+      "misura": 46,
+      "colore": "arancio",
+      "da": {
+       "x": 200,
+       "y": 60
+      },
+      "quando": [
+       0.1,
+       0.36
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "Potenza",
+      "x": 130,
+      "y": 116,
+      "misura": 16,
+      "colore": "carta",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Non satellite",
+      "x": 304,
+      "y": 142,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "centro"
+     }
+    ]
+   },
+   "forze": [
+    "L'anno si chiude con attacchi decisi da singole potenze e guerre senza una fine vicina."
+   ]
+  }
+ ],
+ "approfondimenti": [
+  {
+   "filo": "alphafold-chinasi",
+   "nome": "Cellule",
+   "titolo": "L'IA mappa gli interruttori delle cellule",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "fatto": [
+    "Google DeepMind ha pubblicato oltre 150 milioni di previsioni su come le proteine vengono accese e spente.",
+    "Riguardano l'uomo e altre cinque specie, gratis per la ricerca non commerciale."
+   ],
+   "forze": [
+    "Gli enzimi chiamati chinasi regolano molti segnali cellulari. Per oltre il 95 per cento dei punti noti non si sa quale agisca."
+   ],
+   "conta": "Molti farmaci contro i tumori agiscono proprio sulle chinasi.",
+   "analisi": "Il modello non dà la risposta, restringe la ricerca. L'enzima giusto compare di solito tra i primi 12 candidati, contro i primi 33 dei metodi di laboratorio. Un gruppo può così ridurre di quasi due terzi la lista da provare. È lo stesso schema della matematica raccontata ieri: l'IA produce ipotesi su una scala nuova, e il lavoro umano si sposta sulla verifica.",
+   "numeri": [
+    "Oltre 150 milioni di previsioni, 6 specie",
+    "Primi 12 candidati contro i primi 33 dei metodi di laboratorio",
+    "Oltre 95 per cento dei punti noti senza enzima identificato"
+   ],
+   "limiti": "Sono risultati dell'azienda, in un testo non ancora valutato da altri esperti. La conferma in cellule vive riguarda un solo caso, nel lievito.",
+   "verifica": "I dati sono di Google DeepMind, pubblicati nell'archivio dell'istituto europeo EMBL-EBI",
+   "fonti": [
+    {
+     "nome": "Google DeepMind",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Il modello taglia i candidati da provare in laboratorio.",
+    "descrizione": "Due barre: 33 candidati con i metodi di laboratorio, 12 con il modello in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Candidati da provare",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "In laboratorio",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 159.0,
+      "y": 68.0,
+      "largo": 270.0,
+      "alto": 15,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "33",
+      "x": 302.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Con il nuovo modello",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 73.0909090909091,
+      "y": 153.0,
+      "largo": 98.18181818181819,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "12",
+      "x": 130.1818181818182,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     }
+    ]
+   }
+  },
+  {
+   "filo": "carbonio-terra",
+   "nome": "Clima",
+   "titolo": "Le terre assorbono meno, la CO2 corre",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "fatto": [
+    "Da agosto la CO2 si accumula nell'aria a ritmi record, quasi il doppio della media degli ultimi dieci anni, scrive Nature.",
+    "I ricercatori indicano El Niño, insieme al cambiamento climatico."
+   ],
+   "forze": [
+    "Caldo e siccità indeboliscono la capacità degli ecosistemi di assorbire carbonio."
+   ],
+   "conta": "La natura toglie dall'aria una parte di ciò che emettiamo. Quest'anno ne toglie meno.",
+   "analisi": "Suoli e foreste sono un servizio gratuito su cui contano i piani climatici. Quando si indeboliscono, le stesse emissioni pesano di più. Secondo uno scienziato della NASA sentito da Nature, un accumulo così rapido non si era visto in nessun El Niño del passato. La questione politica è quanto un Paese possa contare su foreste che dipendono dal clima che dovrebbero stabilizzare.",
+   "numeri": [
+    "Quasi il doppio: ritmo di accumulo da agosto rispetto alla media di dieci anni"
+   ],
+   "limiti": "Sono dati preliminari. Uno studio non ancora rivisto, diffuso in ottobre, prevedeva per il 2026 un indebolimento medio minore di quelli del 2015 e del 2023, con un margine di incertezza ampio.",
+   "verifica": "Lo spiega Nature in un articolo del 18 dicembre. La stima più prudente è su arXiv",
+   "fonti": [
+    {
+     "nome": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04094-9",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.16714",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "L'albero assorbe meno e più carbonio resta nell'aria.",
+    "descrizione": "Un albero con una freccia scura sottile che entra e una freccia arancio più grande che resta in alto",
+    "elementi": [
+     {
+      "cosa": "albero",
+      "x": 110,
+      "y": 122,
+      "misura": 150,
+      "colore": "nero"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        240,
+        70
+       ],
+       [
+        240,
+        112
+       ]
+      ],
+      "spessore": 8,
+      "colore": "nero"
+     },
+     {
+      "cosa": "tracciato",
+      "x": 240,
+      "y": 124,
+      "misura": 30,
+      "colore": "nero",
+      "d": "M-50 -40L50 -40L0 50Z"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        324,
+        170
+       ],
+       [
+        324,
+        82
+       ]
+      ],
+      "spessore": 16,
+      "colore": "arancio",
+      "traccia": 1,
+      "da": {
+       "traccia": 0
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "tracciato",
+      "x": 324,
+      "y": 64,
+      "misura": 46,
+      "colore": "arancio",
+      "d": "M-50 40L50 40L0 -50Z",
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.28,
+       0.38
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "Assorbita",
+      "x": 240,
+      "y": 160,
+      "misura": 16,
+      "colore": "nero",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "CO2 nell'aria",
+      "x": 318,
+      "y": 202,
+      "misura": 17,
+      "colore": "arancio",
+      "allinea": "centro"
+     }
+    ]
+   }
+  },
+  {
+   "filo": "fondi-difesa-europa",
+   "nome": "Capitale",
+   "titolo": "La difesa europea fa il pieno di capitali, spesso non europei",
+   "tema": "Investimenti",
+   "mattina": "spiega",
+   "fatto": [
+    "Le giovani aziende europee di aerospazio e difesa hanno raccolto 9,4 miliardi di euro fino a fine novembre.",
+    "È il 143,8 per cento in più di tutto il 2025."
+   ],
+   "forze": [
+    "La guerra in Ucraina ha reso la difesa un mercato. I grandi fondi europei disposti a entrarci sono pochi."
+   ],
+   "conta": "L'autonomia militare dell'Europa dipende anche da soci che stanno altrove.",
+   "analisi": "Tre aziende, Helsing, ICEYE e Quantum Systems, hanno preso il 38,7 per cento del totale. E quasi il 98 per cento del valore passa da operazioni con almeno un investitore non europeo. Attenzione: non significa che il 98 per cento del denaro sia straniero. Significa che quasi nessun grande round si chiude solo tra europei, e che spesso a guidarlo è un fondo americano. Le alternative nascono, ma sono piccole: il nuovo fondo di AVP ed Earlybird vale 500 milioni.",
+   "numeri": [
+    "9,4 miliardi di euro al 24 novembre, più 143,8 per cento sul 2025",
+    "38,7 per cento a tre aziende",
+    "Quasi 98 per cento del valore in operazioni con investitori non europei, al 19 giugno",
+    "500 milioni di euro: nuovo fondo europeo"
+   ],
+   "limiti": "Sono dati di una sola società, PitchBook, su operazioni annunciate e con una definizione che include lo spazio. Non è un consiglio di investimento.",
+   "verifica": "I dati sono raccolti da PitchBook, che analizza i mercati privati",
+   "fonti": [
+    {
+     "nome": "PitchBook",
+     "url": "https://pitchbook.com/news/articles/from-rearming-to-self-reliance-defence-capitals-next-test",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Quasi nessun grande investimento si chiude solo tra europei.",
+    "descrizione": "Due barre: quasi 98 euro su 100 in operazioni con investitori non europei in arancio, 38,7 a tre aziende",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Su 100 euro raccolti",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Con soci non europei",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 149.0,
+      "y": 68.0,
+      "largo": 250.0,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "quasi 98",
+      "x": 282.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "A tre sole aziende",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 73.36224489795919,
+      "y": 153.0,
+      "largo": 98.72448979591837,
+      "alto": 15,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "38,7",
+      "x": 130.72448979591837,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     }
+    ]
+   }
+  }
+ ],
+ "formula1": [
+  {
+   "filo": "wheatley-aston",
+   "nome": "Aston Martin",
+   "titolo": "Wheatley guida l'Aston Martin da oggi",
+   "stato": "Nuovo",
+   "tema": "Formula 1",
+   "cambiato": "Jonathan Wheatley diventa oggi team principal dell'Aston Martin e libera Adrian Newey per la tecnica.",
+   "fatto": [
+    "Wheatley e Newey hanno lavorato insieme per anni alla Red Bull.",
+    "Enrico Cardile sale alla direzione di prestazioni e tecnica."
+   ],
+   "conta": "Il progettista più celebre della Formula 1 torna a fare solo il progettista.",
+   "analisi": "La squadra viene da una stagione molto sotto le attese: 7 punti in 23 gare e decimo posto su undici. Formula1.com cita ritardi nello sviluppo, un'auto troppo pesante e problemi del motore Honda. La nuova struttura separa i compiti: Wheatley in pista, Newey e Cardile sull'auto. Sky Sports scrive che entrambi risponderanno a Newey, che è anche azionista.",
+   "numeri": [
+    "7 punti in 23 gare nel 2026",
+    "Decimo posto su 11 squadre"
+   ],
+   "sappiamo": "L'incarico è ufficiale e comincia oggi.",
+   "non_sappiamo": "Quanto tempo servirà per vedere l'effetto in pista.",
+   "verifica": "L'annuncio è della squadra, pubblicato da Formula1.com e raccontato da Sky Sports",
+   "fonti": [
+    {
+     "nome": "Formula1.com",
+     "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "muretto",
+    "idea": "Al muretto si siede un nuovo capo.",
+    "descrizione": "Il muretto dei box con il posto di Wheatley",
+    "nome_chi": "Wheatley"
+   }
+  },
+  {
+   "filo": "ferrari-team-principal",
+   "nome": "Ferrari",
+   "titolo": "Ferrari, su Horner decide Elkann, secondo Sky",
+   "stato": "Da verificare",
+   "tema": "Formula 1",
+   "cambiato": "Secondo Sky Sports, citata da GPFans, l'ultima parola sul nuovo team principal spetta al presidente John Elkann.",
+   "fatto": [
+    "Elkann e Piero Ferrari valuterebbero con favore Christian Horner. L'amministratore delegato Benedetto Vigna sarebbe contrario."
+   ],
+   "conta": "La scelta del nome decide anche chi comanda a Maranello.",
+   "analisi": "Horner vorrebbe rispondere direttamente a Elkann e controllare la squadra, secondo la BBC. È il punto che divide: Vigna oggi guida l'azienda e ricopre anche il ruolo ad interim, dopo le dimissioni di Fred Vasseur. La sede è chiusa fino al 3 gennaio e GPFans non si aspetta una nomina entro sette giorni. Restano in gioco anche Jérôme D'Ambrosio e Massimo Rivola.",
+   "numeri": [
+    "14 dicembre: dimissioni di Vasseur",
+    "3 gennaio: fine della chiusura invernale"
+   ],
+   "sappiamo": "Le ricostruzioni concordano sui contatti tra Ferrari e Horner.",
+   "non_sappiamo": "Se Elkann accetterà le condizioni di Horner.",
+   "verifica": "Sono ricostruzioni di Sky Sports e BBC, riprese da GPFans e Oxford Mail. La Ferrari non ha annunciato nulla",
+   "fonti": [
+    {
+     "nome": "GPFans",
+     "url": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/?language=en&page=article&uid=1094738",
+     "orientamento": null,
+     "origine": "Sky Sports"
+    },
+    {
+     "nome": "Oxford Mail",
+     "url": "https://uk.news.yahoo.com/christian-horner-linked-shock-move-110000989.html",
+     "orientamento": null,
+     "origine": "BBC"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "ritratto",
+    "idea": "Horner aspetta la decisione di Elkann.",
+    "descrizione": "Ritratto inciso di Christian Horner",
+    "persona": "christian-horner",
+    "nome_chi": "Horner",
+    "credito": "Foto di Brian Minkoff, CC BY-SA 4.0, elaborata"
+   },
+   "rientra": "Nuovo elemento: Sky indica in Elkann chi avrà l'ultima parola."
+  },
+  {
+   "filo": "squadra-cinese",
+   "nome": "FIA",
+   "titolo": "La FIA vuole una squadra cinese e meno gare",
+   "stato": "Nuovo",
+   "tema": "Formula 1",
+   "cambiato": "Il presidente della FIA Mohammed Ben Sulayem vuole una dodicesima squadra dalla Cina e un calendario più corto.",
+   "fatto": [
+    "BYD e Geely hanno mostrato interesse, senza un'offerta seria secondo The Race.",
+    "Il calendario 2027 resta di 24 gare."
+   ],
+   "conta": "Più squadre vuol dire una fetta di premi più piccola per ognuna.",
+   "analisi": "Nessuna procedura è aperta e nessuna azienda cinese ha presentato una candidatura pubblica. L'ostacolo è il denaro: con una squadra in più, le altre ricevono una quota minore dei premi, e Ben Sulayem si aspetta resistenze. Anche il calendario non dipende solo dalla FIA, perché gli accordi con i circuiti li firma chi detiene i diritti commerciali, che cerca nuove sedi.",
+   "numeri": [
+    "24 gare nel 2027",
+    "12 squadre: l'obiettivo di Ben Sulayem"
+   ],
+   "sappiamo": "Ben Sulayem lo ha detto in pubblico a Dubai.",
+   "non_sappiamo": "Se BYD o Geely presenteranno davvero una candidatura.",
+   "verifica": "Le dichiarazioni sono riportate da The Race e Asian Motorsport",
+   "fonti": [
+    {
+     "nome": "The Race",
+     "url": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/",
+     "orientamento": null
+    },
+    {
+     "nome": "Asian Motorsport",
+     "url": "https://asianmotorsport.com/ben-sulayem-china-f1-team-fewer-races-dubai/",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "In griglia manca ancora la dodicesima squadra.",
+    "descrizione": "Dodici posti in griglia: undici occupati da monoposto, il dodicesimo arancio e vuoto",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "12 posti, 11 squadre",
+      "x": 24,
+      "y": 40,
+      "misura": 20,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 46,
+      "y": 92,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 108,
+      "y": 92,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 170,
+      "y": 92,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 232,
+      "y": 92,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 294,
+      "y": 92,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 356,
+      "y": 92,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 46,
+      "y": 154,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 108,
+      "y": 154,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 170,
+      "y": 154,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 232,
+      "y": 154,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "monoposto",
+      "x": 294,
+      "y": 154,
+      "misura": 54,
+      "colore": "carta"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 356,
+      "y": 154,
+      "largo": 52,
+      "alto": 30,
+      "colore": "arancio",
+      "vuoto": true,
+      "da": {
+       "opaco": 0
+      },
+      "quando": [
+       0.1,
+       0.3
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "?",
+      "x": 356,
+      "y": 162,
+      "misura": 22,
+      "colore": "arancio",
+      "allinea": "centro"
+     }
+    ]
+   }
+  }
+ ],
+ "blindspot": {
+  "filo": "crittografia-nsa",
+  "testo": "Sulle cifrature a rischio parlano il governo americano e le aziende che hanno trovato le debolezze. Nelle fonti consultate non ci sono verifiche indipendenti pubbliche."
+ },
+ "dossier": [
+  {
+   "id": "onu-guida",
+   "nome": "Chi guiderà l'ONU",
+   "domanda": "Le grandi potenze vogliono ancora un mediatore?",
+   "punto": "Catherine Pollard guida l'organizzazione per due mesi. Secondo la stampa, Stati Uniti e Russia fermano Rebeca Grynspan e sostengono, con la Francia, l'emiratina Lana Nusseibeh. Londra si oppone per il Sudan.",
+   "decide": "Il voto di Londra su Nusseibeh, oppure un terzo nome accettato da tutti e cinque.",
+   "mosso": "2027-01-01",
+   "cambio": "Da oggi guida l'ONU la reggente Catherine Pollard.",
+   "tappe": [
+    {
+     "data": "2026-12-16",
+     "testo": "Undicesima votazione informale, di nuovo senza esito"
+    },
+    {
+     "data": "2026-12-23",
+     "testo": "L'Assemblea nomina Catherine Pollard reggente"
+    },
+    {
+     "data": "2026-12-31",
+     "testo": "Scade il mandato di Guterres"
+    },
+    {
+     "data": "2027-01-01",
+     "testo": "Comincia la reggenza di Catherine Pollard"
+    }
+   ],
+   "fili": [
+    "onu-segretario"
+   ],
+   "fonti": [
+    {
+     "nome": "ONU",
+     "url": "https://news.un.org/en/story/2026/12/1169065",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock",
+     "orientamento": null
+    },
+    {
+     "nome": "EUobserver",
+     "url": "https://euobserver.com/260502/why-trump-benefits-from-the-un-deadlock-even-if-his-candidate-loses/",
+     "orientamento": null
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/policy/international/6276116-un-secretary-general-deadlock/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "id": "russia-nato",
+   "nome": "Russia, Ucraina e NATO",
+   "domanda": "La guerra si chiude con un accordo o si allarga ai confini europei?",
+   "punto": "Nel 2026 l'avanzata russa è stata la più piccola dall'inizio dell'invasione, secondo i dati dell'ISW. Le tregue brevi reggono gli scambi di prigionieri, non una trattativa su territorio e garanzie.",
+   "decide": "L'agenda dei colloqui di gennaio ad Abu Dhabi, e la risposta della NATO al prossimo sconfinamento.",
+   "mosso": "2027-01-01",
+   "cambio": "Kiev e Mosca si accusano di violare la tregua di Capodanno.",
+   "tappe": [
+    {
+     "data": "2026-12-23",
+     "testo": "Comincia la prima delle tre tregue"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "Resa pubblica l'ammissione russa sul missile in Finlandia"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Scambio di 350 prigionieri per parte"
+    },
+    {
+     "data": "2027-01-01",
+     "testo": "Accuse reciproche sulla tregua di Capodanno"
+    }
+   ],
+   "fili": [
+    "fronte-ucraino",
+    "ucraina-missili",
+    "finlandia-russia",
+    "kyiv",
+    "decreto-ucraina"
+   ],
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "ERR Reflect",
+     "url": "https://en.reflect.ee/article/russia-expresses-regret-over-missile-airspace-violation-at-finnish-border-talks-b1e173",
+     "orientamento": null,
+     "origine": "ERR"
+    },
+    {
+     "nome": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "id": "medio-oriente",
+   "nome": "Gaza, Libano e Yemen",
+   "domanda": "Chi garantisce i confini quando se ne vanno gli osservatori?",
+   "punto": "Il Libano perde i caschi blu con truppe israeliane ancora sul suo territorio. A Gaza i morti registrati superano i 75.000, secondo il ministero della Salute locale. In Yemen Houthi e Arabia Saudita si combattono di nuovo.",
+   "decide": "Una forza che sostituisca l'ONU in Libano, e un canale tra Riad e gli Houthi.",
+   "mosso": "2026-12-31",
+   "cambio": "È scaduto ieri il mandato dei caschi blu in Libano.",
+   "tappe": [
+    {
+     "data": "2026-12-18",
+     "testo": "L'ONU definisce il ritiro dal Libano: Cina e Russia si astengono"
+    },
+    {
+     "data": "2026-12-28",
+     "testo": "A Gaza superati i 75.000 morti registrati"
+    },
+    {
+     "data": "2026-12-31",
+     "testo": "Finisce il mandato in Libano"
+    }
+   ],
+   "fili": [
+    "libano",
+    "gaza",
+    "yemen-arabia"
+   ],
+   "fonti": [
+    {
+     "nome": "ONU",
+     "url": "https://news.un.org/en/story/2026/12/1169034",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
+     "orientamento": null,
+     "origine": "EFE"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
+     "orientamento": "Neutrale"
+    }
+   ]
+  },
+  {
+   "id": "iran-hormuz",
+   "nome": "Iran e stretto di Hormuz",
+   "domanda": "Si torna a trattare o a combattere?",
+   "punto": "Trump valuta nuovi attacchi e dice che nulla è imminente. Teheran si dichiara pronta alla guerra e prepara un vertice regionale. Nello stretto continuano gli attacchi alle navi.",
+   "decide": "La visita dei ministri della regione a Teheran, la scelta di Trump e i voti del nuovo Congresso.",
+   "mosso": "2027-01-01",
+   "cambio": "Trump frena: nulla di imminente, ma nessuna esclusione.",
+   "tappe": [
+    {
+     "data": "2026-12-10",
+     "testo": "Arriva a Teheran la proposta americana di colloqui diretti, secondo CBS News"
+    },
+    {
+     "data": "2026-12-28",
+     "testo": "Trump dichiara il controllo totale dello stretto"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "I Pasdaran parlano di tre petroliere finite su mine"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Trump discute le opzioni militari con i consiglieri"
+    },
+    {
+     "data": "2026-12-31",
+     "testo": "L'Iran parla di sette petroliere in fiamme su mine, senza conferme"
+    }
+   ],
+   "fili": [
+    "iran-decisione",
+    "iran-nucleare"
+   ],
+   "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Quartz",
+     "url": "https://qz.com/things-to-know-about-the-strait-of-hormuz",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+     "orientamento": "Neutrale"
+    }
+   ]
+  },
+  {
+   "id": "usa-cina",
+   "nome": "Stati Uniti, Cina e Taiwan",
+   "domanda": "Chi avrà il vantaggio tecnologico quando si deciderà di Taiwan?",
+   "punto": "Una legge americana vieta alla Cina i chip più avanzati di Nvidia. Trump parla di Taiwan come parte della Cina, ma ha firmato una legge che accelera alcune vendite di armi all'isola.",
+   "decide": "La firma di Trump sulle armi per Taiwan, e le contromisure cinesi sui chip.",
+   "mosso": "2027-01-01",
+   "cambio": "Lai risponde a Trump: Taiwan è Taiwan, la Cina è la Cina.",
+   "tappe": [
+    {
+     "data": "2026-12-28",
+     "testo": "La legge sui chip passa senza la firma di Trump"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Esce il rapporto annuale del Pentagono sulla Cina"
+    },
+    {
+     "data": "2027-01-01",
+     "testo": "Entra in vigore il divieto sui chip"
+    },
+    {
+     "data": "2027-01-01",
+     "testo": "Lai respinge le parole di Trump su Taiwan"
+    }
+   ],
+   "fili": [
+    "taiwan-capodanno",
+    "chip-usa-cina",
+    "cina-pentagono"
+   ],
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.aol.com/articles/taiwan-president-says-taiwan-taiwan-020557000.html",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/politics/202612310005",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "PBS",
+     "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+     "orientamento": null,
+     "origine": "Associated Press"
+    }
+   ]
+  },
+  {
+   "id": "cuba-forza",
+   "nome": "Cuba e la forza americana",
+   "domanda": "Fin dove arriva la nuova dottrina americana nei Caraibi?",
+   "punto": "Dopo il raid del 28 dicembre i rapporti sono interrotti. Trump parla di ottimi colloqui, L'Avana nega trattative formali. L'ONU considera l'attacco contrario al diritto internazionale.",
+   "decide": "Il voto del nuovo Congresso, e la scelta tra un secondo attacco e un negoziato riconosciuto da entrambi.",
+   "mosso": "2026-12-31",
+   "cambio": "La Camera americana punta a votare il 5 gennaio lo stop agli attacchi.",
+   "tappe": [
+    {
+     "data": "2026-12-28",
+     "testo": "Gli Stati Uniti colpiscono installazioni militari vicino all'Avana"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "Guterres condanna il raid in Consiglio di sicurezza"
+    }
+   ],
+   "fili": [
+    "congresso-usa",
+    "cuba"
+   ],
+   "fonti": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "orientamento": null
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/newsletters/morning-report/6307403-us-cuba-relations-early-flashpoint-120th-congress",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "id": "sudan-etiopia",
+   "nome": "Sudan ed Etiopia",
+   "domanda": "Una guerra civile sta diventando una guerra tra Stati?",
+   "punto": "I ribelli sudanesi attaccano il Gedaref. Il Sudan, e ora anche Londra, dicono che partono dall'Etiopia, che nega.",
+   "decide": "Prove indipendenti sul passaggio dal territorio etiope, e una risposta militare di Khartoum oltre confine.",
+   "mosso": "2026-12-30",
+   "tappe": [
+    {
+     "data": "2026-12-28",
+     "testo": "Khartoum dichiara l'Etiopia Stato aggressore"
+    },
+    {
+     "data": "2026-12-29",
+     "testo": "Riunione a porte chiuse all'ONU"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "Dichiarazione del governo britannico"
+    }
+   ],
+   "fili": [
+    "sudan"
+   ],
+   "fonti": [
+    {
+     "nome": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Addis Standard",
+     "url": "https://addisstandard.com/deeply-concerned-uk-says-rsf-offensive-into-sudans-gedaref-launched-from-ethiopian-territory/",
+     "orientamento": null
+    }
+   ]
+  },
+  {
+   "id": "conto-ia",
+   "nome": "Il conto dell'IA",
+   "domanda": "Chi pagherà se i rendimenti non arrivano?",
+   "punto": "Il debito in bilancio dei sette maggiori gruppi dell'IA dovrebbe superare gli 800 miliardi di dollari a fine anno, secondo la Federal Reserve. Crescono i prestiti tra fornitori e clienti.",
+   "decide": "I primi bilanci del 2027, e la prima grande ristrutturazione di un prestito garantito da chip.",
+   "mosso": "2026-12-30",
+   "tappe": [
+    {
+     "data": "2026-11-16",
+     "testo": "La Fed segnala i rischi del debito e dei finanziamenti circolari"
+    },
+    {
+     "data": "2026-12-15",
+     "testo": "Oracle rivela il prestito di un fornitore senza nominarlo"
+    },
+    {
+     "data": "2026-12-30",
+     "testo": "I verbali della Fed citano gli investimenti in IA tra le spinte sui prezzi"
+    }
+   ],
+   "fili": [
+    "ia-credito",
+    "fed-verbali"
+   ],
+   "fonti": [
+    {
+     "nome": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/speech/files/barr20261116a.pdf",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "orientamento": null,
+     "origine": "The Information"
+    },
+    {
+     "nome": "Quartz",
+     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+     "orientamento": null,
+     "origine": "Oracle"
+    }
+   ]
+  }
+ ]
+}
