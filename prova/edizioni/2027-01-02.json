@@ -1324,11 +1324,16 @@
    ],
    "sappiamo": "I dati sono del ministero del Commercio sudcoreano.",
    "non_sappiamo": "Quanto della crescita venga dai prezzi e quanto dai volumi.",
-   "verifica": "I dati del 2026 sono riferiti da Reuters, quelli di dicembre 2025 da The Korea Herald. Non è un consiglio di investimento",
+   "verifica": "I dati del ministero sono riferiti da Reuters ed Euronews, quelli di dicembre 2025 da The Korea Herald. Non è un consiglio di investimento",
    "fonti": [
     {
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years",
      "orientamento": "Neutrale"
     },
     {
@@ -1588,8 +1593,14 @@
    ],
    "sappiamo": "Il governo ha approvato la proposta il 25 dicembre.",
    "non_sappiamo": "Quale propulsione avrà il nuovo sottomarino.",
-   "verifica": "Le cifre sono nel documento di bilancio giapponese, riportate da Naval News e USNI News",
+   "verifica": "Le cifre sono nel documento di bilancio giapponese, riferite da Associated Press, USNI News e Naval News",
    "fonti": [
+    {
+     "nome": "PBS",
+     "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+     "orientamento": null,
+     "origine": "Associated Press"
+    },
     {
      "nome": "Naval News",
      "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
@@ -1706,6 +1717,11 @@
    "non_sappiamo": "Quanto costerebbe il calcolo in orbita rispetto a quello a terra.",
    "verifica": "La decisione è della Federal Communications Commission. Le stime sui rientri sono dell'American Astronomical Society, riportate da Al Jazeera",
    "fonti": [
+    {
+     "nome": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+     "orientamento": null
+    },
     {
      "nome": "SpaceNews",
      "url": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/",
@@ -2121,27 +2137,32 @@
    "filo": "domyn-gigafactory",
    "nome": "Italia",
    "titolo": "Domyn guida la corsa italiana alla fabbrica europea di IA",
-   "stato": "Da verificare",
+   "stato": "Nuovo",
    "tema": "Italia",
    "mattina": "spiega",
-   "cambiato": "È l'azienda italiana Domyn ad aver presentato la candidatura per una delle sette gigafactory europee, secondo una fonte di Reuters.",
+   "cambiato": "È l'azienda italiana Domyn a guidare la candidatura per una delle gigafactory europee, secondo Reuters e Il Sole 24 Ore.",
    "fatto": [
-    "La Commissione ha ricevuto cinque candidature, tra cui quella italiana.",
+    "La Commissione ha ricevuto cinque candidature: due tedesche, una italiana, una spagnola e una portoghese.",
     "Telecom Italia, attesa alla guida, si è fermata per dubbi sui rendimenti."
    ],
    "conta": "Senza privati convinti, la sovranità tecnologica resta un capitolo di spesa.",
    "analisi": "Il segnale più utile non è chi si candida, ma chi si ritira. Il piano conta sul denaro privato per almeno due terzi: se un grande operatore non vede un ritorno, il rischio si sposta sul pubblico. Domyn sviluppa modelli per settori regolati come la finanza, e per il 2027 ha promesso un modello del tutto aperto. Deve ancora dire con quali soci, dove e con quanta energia costruirebbe l'impianto.",
    "numeri": [
     "Oltre 30 miliardi di euro da mobilitare, almeno 20 dai privati",
-    "7 gigafactory previste, 5 candidature"
+    "Fino a 7 gigafactory previste, 5 candidature"
    ],
    "sappiamo": "La Commissione ha confermato le cinque candidature.",
    "non_sappiamo": "I soci, il luogo e il costo del progetto italiano.",
-   "verifica": "Il ruolo di Domyn e il ritiro di Telecom Italia vengono da fonti anonime di Reuters",
+   "verifica": "Le cinque candidature sono confermate dalla Commissione. Il ruolo di Domyn e il ritiro di Telecom Italia vengono da fonti non nominate",
    "fonti": [
     {
      "nome": "Reuters",
      "url": "https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/l-italia-invia-candidatura-la-gara-ue-grandi-gigafactory-dell-ia-AJ3gmE1C",
      "orientamento": "Neutrale"
     }
    ],
@@ -2229,113 +2250,6 @@
  ],
  "approfondimenti": [
   {
-   "filo": "alphafold-chinasi",
-   "nome": "Cellule",
-   "titolo": "L'IA mappa gli interruttori delle cellule",
-   "tema": "Scienza",
-   "mattina": "spiega",
-   "fatto": [
-    "Google DeepMind ha pubblicato oltre 150 milioni di previsioni su come le proteine vengono accese e spente.",
-    "Riguardano l'uomo e altre cinque specie, gratis per la ricerca non commerciale."
-   ],
-   "forze": [
-    "Gli enzimi chiamati chinasi regolano molti segnali cellulari. Per oltre il 95 per cento dei punti noti non si sa quale agisca."
-   ],
-   "conta": "Molti farmaci contro i tumori agiscono proprio sulle chinasi.",
-   "analisi": "Il modello non dà la risposta, restringe la ricerca. L'enzima giusto compare di solito tra i primi 12 candidati, contro i primi 33 dei metodi di laboratorio. Un gruppo può così ridurre di quasi due terzi la lista da provare. È lo stesso schema della matematica raccontata a fine anno: l'IA produce ipotesi su una scala nuova, e il lavoro umano si sposta sulla verifica.",
-   "numeri": [
-    "Oltre 150 milioni di previsioni, 6 specie",
-    "Primi 12 candidati contro i primi 33 dei metodi di laboratorio",
-    "Oltre 95 per cento dei punti noti senza enzima identificato"
-   ],
-   "limiti": "Sono risultati dell'azienda, in un testo non ancora valutato da altri esperti. La conferma in cellule vive riguarda un solo caso, nel lievito.",
-   "verifica": "I dati sono di Google DeepMind, pubblicati nell'archivio dell'istituto europeo EMBL-EBI",
-   "fonti": [
-    {
-     "nome": "Google DeepMind",
-     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "orientamento": "Fonte primaria"
-    }
-   ],
-   "grafica": {
-    "tipo": "scena",
-    "fondo": "nero",
-    "idea": "Il modello taglia i candidati da provare in laboratorio.",
-    "descrizione": "Due barre: 33 candidati con i metodi di laboratorio, 12 con il modello in arancio",
-    "elementi": [
-     {
-      "cosa": "testo",
-      "testo": "Candidati da provare",
-      "x": 24,
-      "y": 30,
-      "misura": 17,
-      "colore": "carta",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "testo",
-      "testo": "In laboratorio",
-      "x": 24,
-      "y": 54.0,
-      "misura": 15,
-      "colore": "carta",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 159.0,
-      "y": 68.0,
-      "largo": 270.0,
-      "alto": 15,
-      "colore": "carta"
-     },
-     {
-      "cosa": "testo",
-      "testo": "33",
-      "x": 302.0,
-      "y": 74.0,
-      "misura": 18,
-      "colore": "carta",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "testo",
-      "testo": "Con il nuovo modello",
-      "x": 24,
-      "y": 139.0,
-      "misura": 15,
-      "colore": "arancio",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 73.0909090909091,
-      "y": 153.0,
-      "largo": 98.18181818181819,
-      "alto": 15,
-      "colore": "arancio",
-      "da": {
-       "x": 24,
-       "largo": 2
-      },
-      "quando": [
-       0.08,
-       0.34
-      ]
-     },
-     {
-      "cosa": "testo",
-      "testo": "12",
-      "x": 130.1818181818182,
-      "y": 159.0,
-      "misura": 18,
-      "colore": "arancio",
-      "allinea": "sinistra"
-     }
-    ]
-   }
-  },
-  {
    "filo": "fondi-difesa-europa",
    "nome": "Capitale",
    "titolo": "La difesa europea fa il pieno di capitali, spesso non europei",
@@ -2354,14 +2268,20 @@
     "9,4 miliardi di euro al 24 novembre, più 143,8 per cento sul 2025",
     "38,7 per cento a tre aziende",
     "Quasi 98 per cento del valore in operazioni con investitori non europei, al 19 giugno",
-    "500 milioni di euro: nuovo fondo europeo"
+    "500 milioni di euro: nuovo fondo europeo",
+    "Quasi metà: la quota dei fondi americani nei primi nove mesi del 2026 secondo Dealroom, contro il 17 per cento del 2020"
    ],
-   "limiti": "Sono dati di una sola società, PitchBook, su operazioni annunciate e con una definizione che include lo spazio. Non è un consiglio di investimento.",
-   "verifica": "I dati sono raccolti da PitchBook, che analizza i mercati privati",
+   "limiti": "I dati sono di due società che analizzano i mercati privati e usano perimetri diversi: PitchBook include anche lo spazio. Non è un consiglio di investimento.",
+   "verifica": "Le cifre principali sono di PitchBook. Dealroom, con un conteggio separato, conferma il peso dei capitali americani",
    "fonti": [
     {
      "nome": "PitchBook",
      "url": "https://pitchbook.com/news/articles/from-rearming-to-self-reliance-defence-capitals-next-test",
+     "orientamento": null
+    },
+    {
+     "nome": "Dealroom",
+     "url": "https://dealroom.co/news/178898-thiel-holds-defence-stakes-as-us-vcs-fund-47-of-europe-s-buildout/",
      "orientamento": null
     }
    ],
@@ -2492,31 +2412,30 @@
    "titolo": "Ferrari, su Horner decide Elkann, secondo Sky",
    "stato": "Da verificare",
    "tema": "Formula 1",
-   "cambiato": "Secondo Sky Sports, citata da GPFans, l'ultima parola sul nuovo team principal spetta al presidente John Elkann.",
+   "cambiato": "È il presidente John Elkann a decidere il nuovo team principal della Ferrari, scrive Sky Sports.",
    "fatto": [
-    "Elkann e Piero Ferrari valuterebbero con favore Christian Horner. L'amministratore delegato Benedetto Vigna sarebbe contrario."
+    "Ci sono stati colloqui esplorativi con Christian Horner, ma nessuna offerta.",
+    "Secondo la BBC, Piero Ferrari è favorevole e l'amministratore delegato Benedetto Vigna contrario."
    ],
    "conta": "La scelta del nome decide anche chi comanda a Maranello.",
-   "analisi": "Horner vorrebbe rispondere direttamente a Elkann e controllare la squadra, secondo la BBC. È il punto che divide: Vigna oggi guida l'azienda e ricopre anche il ruolo ad interim, dopo le dimissioni di Fred Vasseur. La sede è chiusa fino al 3 gennaio e GPFans non si aspetta una nomina entro sette giorni. Restano in gioco anche Jérôme D'Ambrosio e Massimo Rivola.",
+   "analisi": "Horner vorrebbe rispondere direttamente a Elkann e non a Vigna, che oggi ricopre anche il ruolo ad interim dopo le dimissioni di Fred Vasseur. È il punto che divide. La sede è chiusa fino al 3 gennaio e Sky non si aspetta una nomina entro sette giorni: la Ferrari promette solo un nome prima del via, a marzo. Restano in gioco Massimo Rivola, che guida l'Aprilia in MotoGP, e due interni, Jérôme D'Ambrosio e Antonello Coletta.",
    "numeri": [
     "14 dicembre: dimissioni di Vasseur",
     "3 gennaio: fine della chiusura invernale"
    ],
    "sappiamo": "Le ricostruzioni concordano sui contatti tra Ferrari e Horner.",
    "non_sappiamo": "Se Elkann accetterà le condizioni di Horner.",
-   "verifica": "Sono ricostruzioni di Sky Sports e BBC, riprese da GPFans e Oxford Mail. La Ferrari non ha annunciato nulla",
+   "verifica": "Sono ricostruzioni di Sky Sports e BBC. Né la Ferrari né Horner hanno confermato i colloqui",
    "fonti": [
     {
-     "nome": "GPFans",
-     "url": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/?language=en&page=article&uid=1094738",
-     "orientamento": null,
-     "origine": "Sky Sports"
+     "nome": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+     "orientamento": null
     },
     {
-     "nome": "Oxford Mail",
-     "url": "https://uk.news.yahoo.com/christian-horner-linked-shock-move-110000989.html",
-     "orientamento": null,
-     "origine": "BBC"
+     "nome": "BBC Sport",
+     "url": "https://sports.yahoo.com/f1/articles/horner-running-ferrari-team-boss-163111709.html",
+     "orientamento": null
     }
    ],
    "grafica": {
@@ -2550,7 +2469,7 @@
    ],
    "sappiamo": "Ben Sulayem lo ha detto in pubblico a Dubai.",
    "non_sappiamo": "Se BYD o Geely presenteranno davvero una candidatura.",
-   "verifica": "Le dichiarazioni sono riportate da The Race e Asian Motorsport",
+   "verifica": "Ben Sulayem ne ha parlato al World Sports Summit di Dubai, come riferiscono The National e The Race",
    "fonti": [
     {
      "nome": "The Race",
@@ -2558,8 +2477,8 @@
      "orientamento": null
     },
     {
-     "nome": "Asian Motorsport",
-     "url": "https://asianmotorsport.com/ben-sulayem-china-f1-team-fewer-races-dubai/",
+     "nome": "The National",
+     "url": "https://www.thenationalnews.com/sport/f1/2026/12/28/f1-needs-fewer-races-more-teams-and-a-chinese-entrant-says-mohammed-ben-sulayem/",
      "orientamento": null
     }
    ],
@@ -2727,11 +2646,6 @@
     {
      "nome": "Council on Foreign Relations",
      "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock",
-     "orientamento": null
-    },
-    {
-     "nome": "EUobserver",
-     "url": "https://euobserver.com/260502/why-trump-benefits-from-the-un-deadlock-even-if-his-candidate-loses/",
      "orientamento": null
     },
     {
@@ -3067,9 +2981,9 @@
      "orientamento": "Fonte primaria"
     },
     {
-     "nome": "Addis Standard",
-     "url": "https://addisstandard.com/deeply-concerned-uk-says-rsf-offensive-into-sudans-gedaref-launched-from-ethiopian-territory/",
-     "orientamento": null
+     "nome": "ONU",
+     "url": "https://www.ohchr.org/en/press-releases/2026/12/sudan-turk-warns-regional-spillover-fighting-intensifies-along-border",
+     "orientamento": "Fonte primaria"
     }
    ]
   },
@@ -3109,12 +3023,6 @@
      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
      "orientamento": null,
      "origine": "The Information"
-    },
-    {
-     "nome": "Quartz",
-     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
-     "orientamento": null,
-     "origine": "Oracle"
     }
    ]
   }
