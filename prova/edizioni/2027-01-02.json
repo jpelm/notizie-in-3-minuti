@@ -1,61 +1,61 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "apertura": {
-  "titolo": "Il 2027 comincia con gli alleati sotto pressione",
+  "titolo": "Il 2027 comincia con la guerra riaperta in Iran",
   "frasi": [
-   "Trump frena sull'Iran, alza i dazi al Canada e mette in difficoltà Taiwan.",
-   "Poi le serrature di internet, il gas russo e un primato della fisica."
+   "Attacchi sui vertici, missili sul Golfo, petroliere nel mirino e un Congresso che vuole fermare Trump.",
+   "Poi Cuba, i chip per la Cina, le serrature di internet e un primato della fisica."
   ]
  },
  "da_raccontare": [
-  "Dopo scoperte fatte con l'intelligenza artificiale, il governo americano chiede di abbandonare alcune delle cifrature che proteggono internet.",
-  "Il 2026 è stato il peggior anno dell'oro dal 2013, mentre una guerra faceva salire il petrolio del 48 per cento.",
-  "Nel 2026 la Russia ha guadagnato in Ucraina meno di 70 chilometri quadrati netti, secondo i dati dell'ISW: nel 2025 erano oltre 4.800."
+  "I Pasdaran hanno vietato alle petroliere di attraccare nei terminali del Golfo: chi disobbedisce diventa un bersaglio.",
+  "Cuba ha ammesso che nel sito bombardato dagli Stati Uniti si costruivano droni. Prima diceva che faceva stufe e stoviglie.",
+  "A dicembre i chip sono stati più della metà di tutto quello che la Corea del Sud ha esportato."
  ],
- "trama": "Una nostra lettura. Oggi la pressione più forte arriva dall'interno delle alleanze: il Canada tassato, Taiwan messa in discussione anche a parole, la difesa europea che cresce con soci esterni. Domenica un nuovo Congresso proverà a mettere limiti. Intanto l'intelligenza artificiale scopre crepe nei sistemi che usiamo, mentre chi la costruisce fatica a sorvegliarla.",
+ "trama": "Una nostra lettura. L'anno comincia con due poteri che si contendono la stessa decisione: la Casa Bianca apre una guerra, il Congresso si prepara a limitarla. Lo stesso schema vale per i chip, dove il Parlamento ha tolto al presidente una leva negoziale. Intorno, alleati come sauditi, canadesi e taiwanesi subiscono scelte che non controllano.",
  "storie": [
   {
-   "filo": "iran-decisione",
+   "filo": "iran-attacco",
    "nome": "Iran",
-   "titolo": "Iran, Trump frena ma non esclude nuovi attacchi",
+   "titolo": "Usa e Israele riaprono la guerra contro l'Iran",
    "stato": "Nuovo",
    "tema": "Conflitti",
-   "mattina": "oggi",
-   "cambiato": "Trump dice che contro l'Iran non c'è nulla di imminente, un giorno dopo aver discusso le opzioni militari.",
+   "mattina": "notte",
+   "cambiato": "Nella notte Stati Uniti e Israele hanno lanciato una nuova campagna di attacchi su gran parte dell'Iran.",
    "fatto": [
-    "Teheran si dice pronta alla guerra e annuncia un vertice regionale.",
-    "Il petrolio è salito del 7 per cento in un giorno."
+    "Tra i bersagli c'era la guida suprema Mojtaba Khamenei, la cui sorte è ignota.",
+    "Media di Stato iraniani danno per ucciso Saeed Jalili, suo rappresentante nel Consiglio di sicurezza."
    ],
-   "conta": "Basta l'ipotesi di un attacco a muovere il prezzo dell'energia.",
-   "analisi": "Le parole di Trump non escludono nulla: ha aggiunto che, se stesse per colpire, non lo direbbe. Il calendario però conta. Domenica si insedia un Congresso a maggioranza democratica che prepara voti per fermare la guerra, e nello stesso giorno cinque ministri degli Esteri della regione dovrebbero arrivare a Teheran, secondo Axios. Per pochi giorni la via militare e quella diplomatica restano entrambe aperte. L'Iran alza il prezzo in anticipo: promette una risposta immediata e illimitata a qualsiasi aggressione. La nostra lettura: entrambe le parti usano la minaccia per trattare, ma con le navi sotto attacco un incidente può decidere al posto loro.",
+   "conta": "Colpire i vertici cambia lo scopo: non solo fermare il nucleare, ma indebolire il regime.",
+   "analisi": "Il giorno prima Trump diceva che nulla era imminente. Ora parla di vittoria, non di accordo, e avverte che gli attacchi sono lontani dalla fine. Israele dichiara due obiettivi: degradare il programma nucleare e indebolire il regime. Sono scopi diversi, perché il primo si misura in impianti distrutti, mentre il secondo non ha una soglia che dica quando fermarsi. Anche il precedente pesa: a febbraio fu ucciso Ali Khamenei, padre dell'attuale guida, e il sistema iraniano nominò un successore senza crollare. La nostra lettura: se manca chi può firmare una resa o un'intesa, la guerra rischia di durare più a lungo di quanto promettano i suoi obiettivi.",
    "numeri": [
-    "7 per cento: rialzo del Brent il 31 dicembre, a 90,33 dollari",
-    "7 petroliere in fiamme su mine, secondo l'esercito iraniano",
-    "5 ministri degli Esteri attesi a Teheran secondo Axios"
+    "Almeno 27 province iraniane su 31 colpite, secondo la Mezzaluna Rossa",
+    "13 morti nella provincia di Fars, secondo i media di Stato",
+    "28 febbraio 2026: inizio della guerra"
    ],
-   "sappiamo": "Trump ha riunito i consiglieri e dice di non aver deciso.",
-   "non_sappiamo": "Se l'attacco sia rinviato o escluso. Sulle sette petroliere non c'è conferma indipendente.",
-   "verifica": "Le dichiarazioni sono pubbliche. Le petroliere in fiamme le annuncia solo l'esercito iraniano: Reuters non ha potuto verificarlo",
+   "sappiamo": "Washington e Israele hanno confermato l'operazione congiunta. La televisione di Stato iraniana ha confermato la morte di Jalili.",
+   "non_sappiamo": "Se Khamenei sia vivo. Trump parla di una probabilità tra il 50 e il 70 per cento che sia morto, senza prove pubbliche.",
+   "verifica": "Gli attacchi sono confermati dalle parti. I morti in Iran li riferiscono solo media di Stato e funzionari locali. Situazione alle 7:15 del 2 gennaio, ora italiana",
    "fonti": [
     {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
      "orientamento": "Sinistra"
     },
     {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "orientamento": null
-    },
-    {
      "nome": "Reuters",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz",
+     "url": "https://www.brecorder.com/news/40456442/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
      "orientamento": "Neutrale"
     },
     {
-     "nome": "Axios",
-     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
      "orientamento": null
+    },
+    {
+     "nome": "CNN",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+     "orientamento": "Sinistra"
     }
    ],
    "grafica": {
@@ -63,142 +63,239 @@
     "fondo": "nero",
     "gesto": "mappa",
     "tono": "sobrio",
-    "idea": "Lo stretto di Hormuz lega la guerra al prezzo del petrolio.",
-    "descrizione": "Mappa dell'Iran con lo stretto di Hormuz in evidenza, tra Oman ed Emirati",
+    "idea": "Gli attacchi riguardano tutto l'Iran, compreso il sito nucleare di Fordow.",
+    "descrizione": "Mappa dell'Iran con il sito nucleare di Fordow in evidenza",
     "paesi": [
      "Iran"
     ],
     "vicini": [
-     "Oman",
-     "Emirati Arabi Uniti"
+     "Iraq",
+     "Arabia Saudita",
+     "Afghanistan"
     ],
     "punto": {
-     "nome": "Hormuz",
-     "lon": 56.3,
-     "lat": 26.9
+     "nome": "Fordow",
+     "lon": 50.99,
+     "lat": 34.88
     },
     "centro": [
-     55,
-     29
+     53.5,
+     32
     ],
-    "largo": 2600
+    "largo": 3000
    },
    "forze": [
-    "Il negoziato è fermo e Hormuz resta pericoloso. Da domenica il Congresso avrà una maggioranza contraria alla guerra."
+    "Il negoziato su nucleare e Hormuz era fermo da mesi."
    ],
    "dettagli": [
-    "La guerra è cominciata a fine febbraio con gli attacchi di Stati Uniti e Israele. Un accordo preliminare raggiunto a giugno è crollato in poche settimane. Da allora i colpi sono intermittenti e i porti iraniani restano sotto blocco.",
-    "C'è una tesi opposta. Il senatore democratico Chris Murphy sostiene che gli Stati Uniti non possono distruggere droni e missili iraniani, e che riprendere gli attacchi sarebbe illegale e avventato."
+    "Il sito nucleare di Fordow è stato colpito, secondo l'agenzia atomica iraniana, che esclude pericoli di radiazioni. L'entità dei danni non è nota. Trump indica come possibile bersaglio anche Pickaxe Mountain, una struttura scavata nella montagna.",
+    "Washington giustifica l'azione con informazioni, in parte desecretate, su piani iraniani per assassinare funzionari americani. Il democratico Mark Warner, che guiderà la commissione Intelligence del Senato, parla di attacchi senza una strategia chiara. Il premier britannico Andy Burnham aveva chiesto alternative all'azione militare."
    ],
    "guardare": {
-    "testo": "Se la visita dei cinque ministri a Teheran si farà.",
-    "data": "2027-01-03"
+    "testo": "La conferenza stampa di Trump, alle 15 ora italiana.",
+    "data": "2027-01-02"
    },
-   "distinta": "Riguarda la decisione su una nuova campagna militare, non il programma nucleare raccontato a dicembre."
+   "distinta": "È la ripresa della guerra aperta, non il negoziato sul nucleare raccontato a dicembre."
   },
   {
-   "filo": "taiwan-capodanno",
-   "nome": "Taiwan",
-   "titolo": "Taiwan deve rispondere a Pechino e anche a Washington",
+   "filo": "golfo-petrolio",
+   "nome": "Golfo",
+   "titolo": "L'Iran colpisce il Golfo e minaccia i porti del petrolio",
    "stato": "Nuovo",
-   "tema": "Mondo",
+   "tema": "Conflitti",
    "mattina": "oggi",
-   "cambiato": "Il presidente Lai respinge le parole di Trump, che ha parlato di Taiwan come parte della Cina.",
+   "cambiato": "L'Iran risponde con missili verso Israele e verso Paesi che ospitano basi americane.",
    "fatto": [
-    "Xi ha chiesto la riunificazione nel discorso di fine anno, con toni più morbidi del solito.",
-    "Armi americane per 14 miliardi di dollari aspettano il sì di Trump."
+    "L'Arabia Saudita dice di averne abbattuti cinque, la Giordania sette.",
+    "I Pasdaran vietano alle petroliere di attraccare nei terminali del Golfo dalle 14:30 italiane."
    ],
-   "conta": "La deterrenza dipende anche da ciò che un alleato è disposto a dire.",
-   "analisi": "Washington prende atto della posizione cinese su Taiwan senza farla propria. Trump ha rotto questa cautela in un messaggio sui chip, scrivendo che quasi tutti sono fatti in Cina e aggiungendo Taiwan tra parentesi. Lai risponde con un argomento economico: se l'isola fosse Cina, Pechino non avrebbe lasciato investire TSMC negli Stati Uniti. La politica americana, però, non coincide con le frasi del presidente. Il 30 dicembre lo stesso Trump ha firmato una legge che dimezza i tempi con cui il Congresso esamina alcune vendite di armi a Taiwan. Il segnale è doppio: le leggi vanno in una direzione, le parole nell'altra. La nostra lettura: il tono più morbido di Xi indica che Pechino vede il vantaggio e aspetta.",
+   "conta": "Il rischio passa dalle navi in transito agli impianti dove il petrolio si carica.",
+   "analisi": "Finora l'arma iraniana era lo stretto di Hormuz. La minaccia ai terminali va oltre: non serve fermare una nave in mare se nessuno osa caricarla in porto. Basta che armatori e assicuratori la prendano sul serio. Per i Paesi del Golfo è la posizione peggiore. Il principe saudita Mohammed bin Salman aveva chiesto a Trump di aspettare, e ora Riad si riserva di rispondere. Trump a sua volta minaccia le centrali elettriche iraniane se verranno colpiti gli impianti energetici della regione. La nostra lettura: il prossimo passo dipende meno dai missili e più da quante petroliere attraccheranno questo pomeriggio.",
    "numeri": [
-    "14 miliardi di dollari: pacchetto di armi in attesa",
-    "15 giorni invece di 30 per l'esame del Congresso con la nuova legge",
-    "100 anni dell'esercito cinese nel 2027"
+    "5 missili abbattuti dall'Arabia Saudita, 7 dalla Giordania",
+    "1 morto e 2 feriti a Dubai per i detriti di un'intercettazione",
+    "Almeno 5 morti in Iraq nelle sedi delle milizie filo-iraniane",
+    "Circa 8 per cento: rialzo del greggio americano negli scambi ridotti del fine settimana",
+    "90,33 dollari: il Brent prima dell'attacco"
    ],
-   "sappiamo": "Lai ha respinto le parole di Trump, Xi ha chiesto di nuovo la riunificazione.",
-   "non_sappiamo": "Se e quando Trump sbloccherà le armi. Il Dipartimento di Stato non ha risposto a Reuters.",
-   "verifica": "I discorsi di Lai e Xi sono pubblici. Lo stato del pacchetto di armi è riferito da Reuters",
+   "sappiamo": "Arabia Saudita, Giordania, Kuwait, Qatar e Bahrein segnalano attacchi o intercettazioni.",
+   "non_sappiamo": "Se i Pasdaran possano far rispettare il divieto, e chi abbia colpito le milizie in Iraq.",
+   "verifica": "Le intercettazioni sono dichiarate dai singoli governi. Il divieto è un annuncio dei Pasdaran. Situazione alle 7:15 del 2 gennaio, ora italiana",
    "fonti": [
     {
      "nome": "Reuters",
-     "url": "https://www.aol.com/articles/taiwan-president-says-taiwan-taiwan-020557000.html",
+     "url": "https://www.brecorder.com/news/40456442/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
      "orientamento": "Neutrale"
     },
     {
-     "nome": "Focus Taiwan",
-     "url": "https://focustaiwan.tw/politics/202612310005",
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "The Times of Israel",
+     "url": "https://timesofisrael.com/liveblog-january-2-2027",
      "orientamento": null
     },
     {
-     "nome": "NBC News",
-     "url": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332",
-     "orientamento": "Sinistra",
-     "origine": "Associated Press"
+     "nome": "Reuters",
+     "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices",
+     "orientamento": "Neutrale"
     }
    ],
    "grafica": {
-    "tipo": "idea",
+    "tipo": "scena",
     "fondo": "giallo",
-    "gesto": "parentesi",
-    "idea": "Taiwan rifiuta di stare tra parentesi accanto alla Cina.",
-    "descrizione": "Il nome Taiwan esce dalle parentesi in cui era stato messo accanto a Cina",
-    "nome_chi": "Taiwan",
-    "nome_con": "Cina"
+    "tono": "sobrio",
+    "idea": "La petroliera non può avvicinarsi al terminale.",
+    "descrizione": "Una petroliera separata dal terminale di carico da una barriera arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Terminali del Golfo",
+      "x": 24,
+      "y": 36,
+      "misura": 20,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "gasiera",
+      "x": 92,
+      "y": 132,
+      "misura": 124,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 206,
+      "y": 122,
+      "largo": 16,
+      "alto": 112,
+      "colore": "arancio",
+      "da": {
+       "y": 176,
+       "alto": 2
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 306,
+      "y": 150,
+      "largo": 120,
+      "alto": 12,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 270,
+      "y": 166,
+      "largo": 10,
+      "alto": 24,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 342,
+      "y": 166,
+      "largo": 10,
+      "alto": 24,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 282,
+      "y": 118,
+      "largo": 36,
+      "alto": 52,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 330,
+      "y": 126,
+      "largo": 36,
+      "alto": 36,
+      "colore": "nero"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        20,
+        178
+       ],
+       [
+        380,
+        178
+       ]
+      ],
+      "spessore": 4,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "vietato dalle 14:30",
+      "x": 206,
+      "y": 204,
+      "misura": 17,
+      "colore": "arancio",
+      "allinea": "centro"
+     }
+    ]
    },
    "forze": [
-    "Trump tratta con Xi e considera quelle armi una leva negoziale."
+    "I terminali che disobbediscono saranno considerati bersagli."
    ],
    "dettagli": [
-    "Funzionari della sicurezza di Taiwan hanno detto a Reuters di temere più esercitazioni nel 2027, quando l'esercito cinese compie cent'anni.",
-    "La legge sulle armi è passata senza opposizioni al Senato. Mette Taiwan, per i tempi di esame, al livello dei membri della NATO e di altri alleati stretti. È il segno che il sostegno del Congresso regge più delle parole della Casa Bianca."
+    "Prima della guerra da Hormuz passava circa il 20 per cento del petrolio mondiale. Le forniture del Golfo erano tornate vicine ai livelli precedenti, ma le scorte globali non si sono ancora riprese. I mercati principali riaprono nella notte tra domenica e lunedì.",
+    "In Iraq sono state colpite le milizie filo-iraniane che fanno parte dell'apparato di sicurezza dello Stato, compreso il loro quartier generale a Baghdad. Nessuno ha rivendicato l'attacco."
    ],
    "guardare": {
-    "testo": "La firma di Trump sul pacchetto di armi.",
-    "data": null
+    "testo": "Le petroliere dopo l'inizio del divieto.",
+    "data": "2027-01-02"
    }
   },
   {
-   "filo": "congresso-usa",
-   "nome": "Stati Uniti",
-   "titolo": "Da domenica il Congresso può frenare Trump, a metà",
+   "filo": "congresso-guerra",
+   "nome": "Congresso",
+   "titolo": "Domani il nuovo Congresso sfida Trump sulla guerra",
    "stato": "Nuovo",
    "tema": "Mondo",
-   "mattina": "spiega",
-   "cambiato": "Domenica 3 gennaio i democratici prendono il controllo di Camera e Senato.",
+   "mattina": "oggi",
+   "cambiato": "I democratici prendono domani Camera e Senato e promettono una legge per fermare la guerra con l'Iran.",
    "fatto": [
-    "Hanno vinto 260 seggi su 435 alla Camera e ne avranno 56 su 100 al Senato.",
-    "Il 5 gennaio puntano a votare lo stop alle azioni militari contro Cuba. Poi toccherà all'Iran."
+    "Hakeem Jeffries, atteso presidente della Camera, la vuole a inizio settimana.",
+    "La maggioranza sarà di 260 seggi su 435 alla Camera e 56 su 100 al Senato."
    ],
-   "conta": "Trump conserva il veto, ma perde il controllo di indagini e bilancio.",
-   "analisi": "I numeri dicono che cosa cambia e che cosa no. Con la maggioranza i democratici decidono quali leggi si votano e chi viene convocato. Per superare un veto servono però i due terzi di ogni aula, e da soli non li hanno. Una risoluzione su Cuba potrebbe quindi passare e fermarsi alla Casa Bianca; una versione non vincolante eviterebbe il veto, ma non obbligherebbe nessuno. Il potere più concreto è il denaro, e i democratici valutano di tagliare i fondi alle operazioni nella regione. Per gli alleati la conseguenza è pratica: dazi, armi e impegni militari avranno due interlocutori a Washington, spesso in disaccordo.",
+   "conta": "Il voto dirà se il Congresso può ancora limitare una guerra già in corso.",
+   "analisi": "La differenza sta in una parola: vincolante. Una risoluzione simbolica costerebbe poco a Trump, una legge lo obbligherebbe a mettere il veto e a difendere la guerra da solo. Per superare quel veto servono però i due terzi di ogni aula, quindi decine di voti repubblicani. Di recente è già successo su un altro tema, la legge sui documenti del caso Epstein. Sulla guerra il partito è più compatto: John Thune e Tom Cotton hanno approvato gli attacchi. Resta l'arma del bilancio, più lenta ma nelle mani della maggioranza. Per gli alleati la conseguenza è un'America con due politiche estere nello stesso momento.",
    "numeri": [
-    "260 seggi su 435 alla Camera",
-    "56 seggi su 100 al Senato",
-    "Due terzi: maggioranza per superare un veto",
-    "5 gennaio: voto previsto su Cuba"
+    "260 seggi su 435 alla Camera, 56 su 100 al Senato",
+    "Due terzi: la maggioranza per superare un veto",
+    "Meno di 48 ore tra l'attacco e l'insediamento"
    ],
-   "sappiamo": "Le maggioranze sono definite e il voto su Cuba è annunciato.",
-   "non_sappiamo": "Quanti repubblicani voteranno con i democratici, e se il Congresso taglierà davvero i fondi.",
-   "verifica": "Le date dei voti sono annunciate dai futuri presidenti di commissione e possono slittare",
+   "sappiamo": "I democratici hanno annunciato la legge e Thune ha appoggiato gli attacchi.",
+   "non_sappiamo": "Quanti repubblicani voteranno con i democratici, e il testo della proposta.",
+   "verifica": "Le dichiarazioni sono pubbliche. Il calendario del voto è annunciato da Jeffries e può cambiare",
    "fonti": [
     {
-     "nome": "Axios",
-     "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
-     "orientamento": null
-    },
-    {
      "nome": "The Hill",
-     "url": "https://thehill.com/newsletters/morning-report/6307403-us-cuba-relations-early-flashpoint-120th-congress",
+     "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/amp",
      "orientamento": null
     },
     {
      "nome": "CBS News",
-     "url": "https://cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
      "orientamento": "Sinistra"
     },
     {
-     "nome": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
      "orientamento": null
     }
    ],
@@ -210,105 +307,238 @@
     "descrizione": "L'emiciclo della Camera con 260 seggi democratici su 435",
     "n": 260,
     "su": 435,
-    "numero": "260 su 435",
-    "testo": "seggi ai democratici"
+    "numero": "260",
+    "testo": "seggi su 435"
    },
    "forze": [
-    "Gli attacchi a Cuba sono partiti senza un voto del Congresso."
+    "Trump ha attaccato meno di 48 ore prima del cambio."
    ],
    "dettagli": [
-    "La legge sui poteri di guerra è del 1973. Fu approvata superando il veto di Nixon, mentre finiva l'impegno americano in Vietnam. Da allora presidenti e Congresso ne discutono i limiti.",
-    "Gran parte dei repubblicani sostiene gli attacchi, con alcune eccezioni. Anche tra i democratici ci sono cautele: gli eletti della Florida chiedono di restare duri con il governo cubano. Secondo CBS News è la maggioranza più larga alla Camera da trent'anni."
+    "I capi del Congresso sono stati avvisati circa dieci minuti prima dell'annuncio pubblico, secondo CBS News. Jim Himes e Mark Warner, che guideranno le commissioni Intelligence, hanno criticato l'operazione.",
+    "L'attacco all'Iran è il secondo ordinato da Trump in cinque giorni, dopo quello a Cuba. Anche su Cuba i democratici preparano un voto, previsto il 5 gennaio. The Hill legge i due raid anche come un messaggio alla nuova maggioranza."
    ],
    "guardare": {
-    "testo": "Il voto della Camera su Cuba.",
-    "data": "2027-01-05"
+    "testo": "L'insediamento del Congresso e l'elezione dello speaker.",
+    "data": "2027-01-03"
    }
   },
   {
-   "filo": "canada-dazi-auto",
-   "nome": "Canada",
-   "titolo": "Trump alza i dazi sulle auto canadesi",
+   "filo": "cuba-droni",
+   "nome": "Cuba",
+   "titolo": "Cuba ammette la fabbrica di droni colpita dagli Usa",
    "stato": "Nuovo",
-   "tema": "Economia",
-   "mattina": "deciso",
-   "cambiato": "I dazi americani su auto e componenti canadesi salgono dal 25 al 35 per cento.",
+   "tema": "Conflitti",
+   "mattina": "notte",
+   "cambiato": "L'Avana conferma che nel sito bombardato il 28 dicembre si costruivano droni, e li definisce solo difensivi.",
    "fatto": [
-    "Per i prodotti che rispettano l'accordo nordamericano si paga solo sulla parte non americana.",
-    "Il Canada parla di violazione dell'accordo e promette una risposta."
+    "Il direttore parla di circa 50 droni navali e di 20 o 30 aerei.",
+    "Per Trump era un programma offensivo."
    ],
-   "conta": "Una filiera divisa tra alleati diventa un'arma negoziale.",
-   "analisi": "I costruttori americani comprano in Canada miliardi di dollari di componenti, motori compresi: il dazio pesa quindi anche sulle fabbriche negli Stati Uniti. Le più esposte sono Toyota e Honda, che producono in Canada modelli venduti oltre confine. L'associazione che rappresenta GM, Ford e Stellantis chiede certezze e un'intesa. L'aumento scatta entro una settimana dalla pubblicazione ufficiale, e lo stesso Trump dice che un accordo è probabile. Il segnale politico va oltre le auto. Lo stesso giorno la Cina ha prolungato fino al 2028 la sospensione dei dazi su pesce e prodotti agricoli canadesi. La nostra lettura: se Washington alza il costo dell'alleanza, Pechino può abbassare quello della distanza.",
+   "conta": "Una parte dell'accusa è confermata. La minaccia, cioè la ragione dell'attacco, no.",
+   "analisi": "Finora i media di Stato descrivevano quel complesso come una fabbrica di stufe e stoviglie. L'ammissione dà ragione a Washington su un fatto, ma non risolve la questione che conta: se quei droni fossero un pericolo per gli Stati Uniti. Nelle parti della valutazione riportate da Reuters si parla di dipendenza da Cina e Russia e di test su mezzi navali, non di un attacco in preparazione. Il punto riguarda tutti i governi: se basta possedere un'arma difendibile come difensiva per essere colpiti, la soglia dell'uso della forza si abbassa. È la nostra lettura. Il nuovo Congresso la discuterà già martedì.",
    "numeri": [
-    "Dal 25 al 35 per cento: il dazio su auto e componenti",
-    "50 per cento: la minaccia di agosto",
-    "Circa 280 miliardi di dollari l'anno: il valore dell'industria dell'auto nordamericana",
-    "125.000 lavoratori dell'auto in Canada, 1 milione negli Stati Uniti, secondo Carney"
+    "Circa 50 droni navali, 20 o 30 aerei, secondo il direttore",
+    "16 bombe sul complesso",
+    "2 edifici distrutti, 2 danneggiati"
    ],
-   "sappiamo": "La Casa Bianca ha firmato l'aumento, il Canada lo contesta.",
-   "non_sappiamo": "In quale giorno entrerà in vigore e quali contromisure sceglierà Ottawa.",
-   "verifica": "Il provvedimento è della Casa Bianca. La risposta canadese è nelle parole del primo ministro Mark Carney",
+   "sappiamo": "Il direttore Lázaro Hernández ha confermato che le foto americane sono autentiche.",
+   "non_sappiamo": "Quale fosse la gittata dei droni, e se ci fossero piani per usarli contro gli Stati Uniti.",
+   "verifica": "Reuters ha visitato il sito insieme ad altri giornalisti, accompagnata dalle autorità cubane. I numeri dei droni sono del direttore",
    "fonti": [
     {
      "nome": "Reuters",
-     "url": "https://www.brecorder.com/news/40456314/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+     "url": "https://www.yahoo.com/news/articles/cuba-says-drones-built-bombed-161852007.html",
      "orientamento": "Neutrale"
     },
     {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
-     "orientamento": "Sinistra"
+     "nome": "USA Today",
+     "url": "https://www.usatoday.com/story/news/world/2027/01/01/cuba-drone-weapons-us-intelligence/93447543007/",
+     "orientamento": "Neutrale"
     },
     {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
      "orientamento": null
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
-     "orientamento": "Neutrale"
     }
    ],
    "grafica": {
     "tipo": "scena",
-    "fondo": "giallo",
-    "idea": "La barriera davanti alle auto canadesi si alza.",
-    "descrizione": "Un'auto davanti a due gradini: il dazio al 25 per cento e quello nuovo, più alto, al 35 in arancio",
+    "fondo": "carta",
+    "idea": "Nel sito c'erano soprattutto droni navali.",
+    "descrizione": "Due barre: circa 50 droni navali in arancio, 20 o 30 aerei",
     "elementi": [
      {
       "cosa": "testo",
-      "testo": "Auto dal Canada",
+      "testo": "Droni nel sito, per Cuba",
       "x": 24,
-      "y": 46,
+      "y": 30,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Navali",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 149.0,
+      "y": 68.0,
+      "largo": 250.0,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "circa 50",
+      "x": 282.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Aerei",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 99.0,
+      "y": 153.0,
+      "largo": 150.0,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "20 o 30",
+      "x": 182.0,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     }
+    ],
+    "tono": "sobrio"
+   },
+   "forze": [
+    "Secondo l'intelligence americana, Cuba dipende dalla Cina per i componenti e dalla Russia per formazione e assistenza."
+   ],
+   "dettagli": [
+    "La valutazione è firmata dai capi della CIA e dell'intelligence nazionale. Dice che Pechino considera probabilmente poco rischioso spedire componenti a Cuba e Nicaragua. Aggiunge che all'inizio del 2026 funzionari cubani chiesero con più urgenza droni a un altro Paese, non nominato.",
+    "Il complesso produceva anche migliaia di stufe a gas al mese, secondo il direttore, e gran parte di quella capacità è andata distrutta. Camion hanno rimosso detriti prima dell'arrivo dei giornalisti, un limite per chi cerca verifiche indipendenti."
+   ],
+   "guardare": {
+    "testo": "Il voto della Camera americana su Cuba.",
+    "data": "2027-01-05"
+   },
+   "distinta": "È la prima ammissione cubana sulla fabbrica di droni, non la rottura dei rapporti già raccontata."
+  },
+  {
+   "filo": "legge-chip",
+   "nome": "Chip",
+   "titolo": "Il blocco dei chip per la Cina diventa legge",
+   "stato": "Nuovo",
+   "tema": "Tecnologia",
+   "mattina": "deciso",
+   "cambiato": "Il divieto di vendere alla Cina i chip più avanzati per l'IA diventa legge senza la firma di Trump.",
+   "fatto": [
+    "Il Congresso l'ha approvata all'unanimità a dicembre.",
+    "Pechino promette contromisure e valuta limiti alle terre rare."
+   ],
+   "conta": "Un presidente non potrà più cedere questi chip in cambio di un accordo.",
+   "analisi": "Finora i limiti erano regole del governo, che la Casa Bianca poteva allentare durante una trattativa. Da legge, per cambiarli serve il Congresso. Trump l'ha definita non necessaria e dannosa per i rapporti con Pechino, ma un veto sarebbe stato superato facilmente. Il blocco non è totale: alcuni modelli meno avanzati di Nvidia restano vendibili con licenza. Per l'Europa conta un'altra parte, quella che stringe sulle macchine per produrre chip vendute dagli alleati e riguarda l'olandese ASML. La nostra lettura: il vero scambio non è tra chip e chip, ma tra chip e terre rare, dove il coltello dalla parte del manico lo ha Pechino.",
+   "numeri": [
+    "1,2 milioni di dollari: multa massima per violazione, da circa 374.000",
+    "10 anni, non più 5, per perseguire le violazioni",
+    "Entro 1 anno i chip esportati dovranno poter dimostrare dove si trovano"
+   ],
+   "sappiamo": "La legge è passata all'unanimità e Trump ha rinunciato al veto.",
+   "non_sappiamo": "La data formale: secondo CBS News e AP è il 1° gennaio, secondo Bloomberg il 2. Non è nota la risposta cinese.",
+   "verifica": "Il contenuto è riferito da CBS News e Reuters. Il numero ufficiale della legge non risulta ancora pubblicato",
+   "fonti": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.aol.com/articles/us-chip-curbs-china-set-143115000.html",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Congresso degli Stati Uniti",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "carta",
+    "idea": "I chip più avanzati si fermano, gli altri passano.",
+    "descrizione": "Due frecce verso la Cina: quella dei chip avanzati si ferma contro una barriera arancio, quella degli altri passa",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Verso la Cina",
+      "x": 24,
+      "y": 34,
       "misura": 20,
       "colore": "nero",
       "allinea": "sinistra"
      },
      {
-      "cosa": "auto",
-      "x": 82,
-      "y": 158,
-      "misura": 104,
+      "cosa": "testo",
+      "testo": "Chip più avanzati",
+      "x": 24,
+      "y": 72,
+      "misura": 16,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        24,
+        98
+       ],
+       [
+        222,
+        98
+       ]
+      ],
+      "spessore": 10,
       "colore": "nero"
      },
      {
       "cosa": "rettangolo",
-      "x": 224,
-      "y": 147,
-      "largo": 62,
-      "alto": 90,
-      "colore": "nero"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 322,
-      "y": 129,
-      "largo": 62,
-      "alto": 126,
+      "x": 240,
+      "y": 98,
+      "largo": 18,
+      "alto": 62,
       "colore": "arancio",
       "da": {
-       "y": 191,
+       "y": 68,
        "alto": 2
       },
       "quando": [
@@ -318,66 +548,65 @@
      },
      {
       "cosa": "testo",
-      "testo": "25%",
-      "x": 224,
-      "y": 92,
-      "misura": 22,
-      "colore": "nero",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "35%",
-      "x": 322,
-      "y": 56,
-      "misura": 26,
+      "testo": "vietati",
+      "x": 262,
+      "y": 104,
+      "misura": 18,
       "colore": "arancio",
-      "allinea": "centro"
+      "allinea": "sinistra"
      },
      {
       "cosa": "testo",
-      "testo": "prima",
-      "x": 224,
-      "y": 212,
-      "misura": 15,
+      "testo": "Modelli inferiori",
+      "x": 24,
+      "y": 150,
+      "misura": 16,
       "colore": "nero",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "ora",
-      "x": 322,
-      "y": 212,
-      "misura": 15,
-      "colore": "arancio",
-      "allinea": "centro"
+      "allinea": "sinistra"
      },
      {
       "cosa": "linea",
       "punti": [
        [
-        20,
-        192
+        24,
+        178
        ],
        [
-        380,
-        192
+        346,
+        178
        ]
       ],
-      "spessore": 4,
+      "spessore": 10,
       "colore": "nero"
+     },
+     {
+      "cosa": "tracciato",
+      "x": 358,
+      "y": 178,
+      "misura": 30,
+      "colore": "nero",
+      "d": "M-40 -50L50 0L-40 50Z"
+     },
+     {
+      "cosa": "testo",
+      "testo": "con licenza",
+      "x": 262,
+      "y": 206,
+      "misura": 16,
+      "colore": "nero",
+      "allinea": "sinistra"
      }
     ]
    },
    "forze": [
-    "I negoziati si sono rotti in agosto, e Trump aveva minacciato il 50 per cento."
+    "Lo scandalo sui chip Nvidia arrivati in Cina ha unito i due partiti."
    ],
    "dettagli": [
-    "Le trattative si sono rotte anche sul trattamento dei camion medi e pesanti. La Casa Bianca ha pubblicato l'aumento, lo ha cancellato e poi ripubblicato: secondo fonti di Reuters, probabilmente un errore di comunicazione.",
-    "Dal Congresso arriva la tesi contraria. Il democratico Ron Wyden, che guiderà la commissione Finanze del Senato, prevede più inflazione negli Stati Uniti e vuole riportare al Congresso il potere sui dazi."
+    "La legge chiede anche regole sull'accesso a distanza: un'azienda cinese non dovrebbe poter affittare all'estero la potenza di calcolo che non può comprare. Cuba, Iran, Russia, Bielorussia e Corea del Nord sono nello stesso elenco.",
+    "Gli effetti immediati su Nvidia sarebbero limitati, perché le sue previsioni escludono già i ricavi dai centri dati cinesi. Il 23 dicembre Washington e Pechino avevano prolungato di sei mesi la tregua commerciale, che non copre i controlli sulle esportazioni."
    ],
    "guardare": {
-    "testo": "La pubblicazione del dazio e la risposta del Canada.",
+    "testo": "Le contromisure di Pechino e i regolamenti del governo americano.",
     "data": null
    }
   },
@@ -390,15 +619,16 @@
    "mattina": "deciso",
    "cambiato": "Il governo americano indica per la prima volta quali cifrature sono a rischio dopo le scoperte di laboratori di IA.",
    "fatto": [
-    "Tre famiglie vanno messe in sicurezza subito. Una quarta, usata anche dai siti web, in fretta."
+    "Tre famiglie vanno messe in sicurezza subito.",
+    "Le curve più corte, usate anche dai siti web, non saranno più ammesse dopo il 2027, salvo eccezioni."
    ],
    "conta": "Banche, Stati e imprese devono cambiare serratura prima del previsto.",
    "analisi": "Da anni si prepara il passaggio a cifrature che resistano ai computer quantistici, considerati una minaccia futura. La novità è che il pericolo arriva da un'altra parte: la ricerca matematica fatta dall'intelligenza artificiale. Il 2 dicembre la NSA aveva lanciato l'allarme senza dire che cosa fosse a rischio. Ora c'è un elenco, e comprende la P-256, molto usata per proteggere i dati tra browser e siti. Secondo le due aziende i nuovi standard non sono toccati. Non è quindi un crollo, ma una corsa, e chi ha sistemi vecchi parte più indietro. Resta un problema di fiducia: i dettagli non sono pubblici, e il resto del mondo deve credere a Washington e a due aziende.",
    "numeri": [
     "4 famiglie di cifratura indicate, 3 da mettere in sicurezza subito",
-    "P-256: la curva più nota dell'elenco",
-    "2 dicembre: primo allarme della NSA",
-    "30 dicembre: elenco pubblicato"
+    "31 dicembre 2027: fine delle curve più corte, come la P-256",
+    "Dopo il 2032: fine prevista di tutte le cifrature esposte ai computer quantistici",
+    "2 dicembre: primo allarme della NSA"
    ],
    "sappiamo": "Cinque enti americani hanno firmato l'elenco e le azioni richieste.",
    "non_sappiamo": "Quanto siano gravi le debolezze: le agenzie non dicono di quanto si riduce la protezione.",
@@ -407,6 +637,11 @@
     {
      "nome": "NIST",
      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "NIST",
+     "url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
      "orientamento": "Fonte primaria"
     },
     {
@@ -539,80 +774,13 @@
     "Modelli non pubblici di Anthropic e OpenAI hanno trovato debolezze matematiche."
    ],
    "dettagli": [
-    "Le tre famiglie più esposte hanno nomi tecnici: DSA, vecchi gruppi Diffie-Hellman e crittografia basata sugli accoppiamenti. La quarta raccoglie le curve ellittiche più corte. Le curve P-384 e P-521 non sono nell'elenco.",
+    "Le tre famiglie più esposte hanno nomi tecnici: DSA, vecchi gruppi Diffie-Hellman e crittografia basata sugli accoppiamenti. Le curve più lunghe, P-384 e P-521, e il sistema RSA restano ammessi più a lungo, ma saranno sconsigliati dopo il 2028.",
     "Le agenzie chiedono di cominciare dai beni di maggior valore e da ciò che deve restare segreto a lungo. Il motivo è semplice: dati rubati oggi e conservati possono essere letti domani, quando la difesa si sarà indebolita."
    ],
    "guardare": {
     "testo": "I piani di aggiornamento di browser, banche e governi europei.",
     "data": null
    }
-  },
-  {
-   "filo": "gnl-russo",
-   "nome": "Energia",
-   "titolo": "L'Europa chiude al gas russo via nave",
-   "stato": "Aggiornamento",
-   "tema": "Europa",
-   "mattina": "oggi",
-   "cambiato": "Da oggi l'Unione Europea vieta ogni importazione di gas liquefatto dalla Russia.",
-   "fatto": [
-    "Nel 2026 la Russia forniva circa il 12 per cento di quel gas.",
-    "Via tubo il gas russo può arrivare ancora per alcuni mesi."
-   ],
-   "conta": "Mosca perde un cliente ricco, l'Europa perde margine in pieno inverno.",
-   "analisi": "Il divieto arriva dopo un paradosso: nella prima metà del 2026 i Paesi europei hanno comprato dall'impianto russo di Yamal quantità mai viste, secondo dati europei riportati da Reuters. Compravano finché era legale. Ora gli stessi volumi vanno trovati altrove, mentre la crisi di Hormuz disturba le forniture mondiali. Il regolamento prevede una valvola, cioè la sospensione temporanea in caso di emergenza. La nostra lettura: la scelta è politica, ma la prova sarà il prezzo. Se l'inverno sarà freddo, qualche governo chiederà di usare quella valvola, e si capirà se l'unità europea tiene anche quando costa.",
-   "numeri": [
-    "Circa 12 per cento: quota russa nel gas liquefatto importato nel 2026",
-    "25 aprile 2026: stop ai contratti brevi",
-    "30 settembre 2027: stop ai contratti lunghi via tubo, rinviabile al 1° novembre"
-   ],
-   "sappiamo": "Il divieto è in vigore dalla mezzanotte.",
-   "non_sappiamo": "Se servirà la sospensione di emergenza, e a quale prezzo si sostituiranno i carichi.",
-   "verifica": "Le date sono nel testo della Commissione europea. La quota del 2026 è riportata da RTÉ",
-   "fonti": [
-    {
-     "nome": "Commissione europea",
-     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2860/IP_25_2860_EN.pdf",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "RTÉ",
-     "url": "https://www.rte.ie/news/2027/0101/1604443-eu-russian-gas/",
-     "orientamento": null
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://live.euronext.com/en/financial-news/eu-imports-record-lng-volumes-russias-biggest-plant",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "Euronews",
-     "url": "https://euronews.com/my-europe/2025/12/03/eu-lawmakers-agree-to-ban-russian-gas-imports-by-2027",
-     "orientamento": "Neutrale"
-    }
-   ],
-   "grafica": {
-    "tipo": "idea",
-    "fondo": "carta",
-    "gesto": "muro",
-    "chi": "gasiera",
-    "idea": "La nave del gas russo trova il porto europeo chiuso.",
-    "descrizione": "Una nave gasiera si ferma davanti a un muro con scritto Europa",
-    "nome_con": "Europa",
-    "testo": "chiusa dal 1° gennaio"
-   },
-   "forze": [
-    "Dopo l'invasione dell'Ucraina l'Europa ha tagliato i tubi, ma ha continuato a comprare via nave."
-   ],
-   "dettagli": [
-    "Il percorso è stato graduale: per il gas via nave i contratti brevi sono finiti in aprile, quelli lunghi oggi. Nella prima metà del 2025 la Russia copriva ancora il 13 per cento di tutto il gas importato dall'Unione, contro il 45 di prima della guerra.",
-    "L'impegno politico è del marzo 2022, poche settimane dopo l'invasione. La proposta di legge è arrivata solo nel giugno 2025. Tra la promessa e il divieto via mare sono passati quasi cinque anni."
-   ],
-   "guardare": {
-    "testo": "L'andamento di prezzi e scorte europee nelle prossime settimane.",
-    "data": null
-   },
-   "rientra": "Il divieto è entrato in vigore oggi: a dicembre era solo una scadenza."
   },
   {
    "filo": "superconduttori",
@@ -810,6 +978,59 @@
  ],
  "altre": [
   {
+   "filo": "taiwan-capodanno",
+   "nome": "Taiwan",
+   "titolo": "Taiwan deve rispondere a Pechino e anche a Washington",
+   "stato": "Nuovo",
+   "tema": "Mondo",
+   "mattina": "spiega",
+   "cambiato": "Il presidente Lai respinge le parole di Trump, che ha parlato di Taiwan come parte della Cina.",
+   "fatto": [
+    "Xi ha chiesto la riunificazione nel discorso di fine anno, con toni più morbidi del solito.",
+    "Armi americane per 14 miliardi di dollari aspettano il sì di Trump."
+   ],
+   "conta": "La deterrenza dipende anche da ciò che un alleato è disposto a dire.",
+   "analisi": "In un messaggio di Trump quasi tutti i chip risultano fatti in Cina, con Taiwan tra parentesi. Lai risponde con un argomento economico: se l'isola fosse Cina, Pechino non avrebbe lasciato investire TSMC negli Stati Uniti. Eppure il 30 dicembre Trump ha firmato una legge che dimezza i tempi con cui il Congresso esamina alcune vendite di armi a Taiwan. La nostra lettura: con Washington assorbita dall'Iran, il tono più morbido di Xi indica che Pechino può permettersi di aspettare.",
+   "numeri": [
+    "14 miliardi di dollari: pacchetto di armi in attesa",
+    "15 giorni invece di 30 per l'esame del Congresso con la nuova legge",
+    "100 anni dell'esercito cinese nel 2027"
+   ],
+   "sappiamo": "Lai ha respinto le parole di Trump, Xi ha chiesto di nuovo la riunificazione.",
+   "non_sappiamo": "Se e quando Trump sbloccherà le armi. Il Dipartimento di Stato non ha risposto a Reuters.",
+   "verifica": "I discorsi di Lai e Xi sono pubblici. Lo stato del pacchetto di armi è riferito da Reuters",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.aol.com/articles/taiwan-president-says-taiwan-taiwan-020557000.html",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/politics/202612310005",
+     "orientamento": null
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332",
+     "orientamento": "Sinistra",
+     "origine": "Associated Press"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "giallo",
+    "gesto": "parentesi",
+    "idea": "Taiwan rifiuta di stare tra parentesi accanto alla Cina.",
+    "descrizione": "Il nome Taiwan esce dalle parentesi in cui era stato messo accanto a Cina",
+    "nome_chi": "Taiwan",
+    "nome_con": "Cina"
+   },
+   "forze": [
+    "Trump tratta con Xi e considera quelle armi una leva negoziale."
+   ]
+  },
+  {
    "filo": "fronte-ucraino",
    "nome": "Ucraina",
    "titolo": "Nel 2026 il fronte ucraino si è quasi fermato",
@@ -819,7 +1040,7 @@
    "cambiato": "L'avanzata russa del 2026 è stata la più piccola dall'inizio dell'invasione, secondo i dati dell'ISW.",
    "fatto": [
     "Il guadagno netto è sotto i 70 chilometri quadrati, contro oltre 4.800 nel 2025.",
-    "Kiev e Mosca si accusano di violare la tregua di Capodanno."
+    "La tregua di Capodanno è finita senza grandi attacchi aerei. La prossima è prevista dal 6 all'8 gennaio."
    ],
    "conta": "Mosca arriva ai colloqui di gennaio senza una vittoria da mostrare.",
    "analisi": "Il dato va letto con il metodo. L'ISW conta il territorio sulla base di prove visive. Il gruppo finlandese Black Bird stima 562 chilometri quadrati netti in undici mesi, e anche lo Stato maggiore ucraino arriva a circa 600. Il più alto generale russo ne rivendica 3.500 solo da settembre, cifra respinta dagli analisti occidentali. Le stime indipendenti divergono, ma descrivono tutte un crollo rispetto al 2025. La guerra pesa sempre più su energia, acqua e riscaldamento delle città lontane dal fronte.",
@@ -955,36 +1176,42 @@
    ]
   },
   {
-   "filo": "congo-ruanda",
+   "filo": "congo-tregua",
    "nome": "Congo",
-   "titolo": "In Congo il Ruanda rafforza le truppe invece di ritirarle",
+   "titolo": "Congo, un mese di tregua ma non dove Ebola colpisce di più",
    "stato": "Nuovo",
    "tema": "Conflitti",
-   "mattina": "spiega",
-   "cambiato": "Gli esperti dell'ONU scrivono che il Ruanda ha aumentato la presenza militare nell'est del Congo.",
+   "mattina": "deciso",
+   "cambiato": "Governo e ribelli sospendono i combattimenti per un mese nel Nord e nel Sud Kivu.",
    "fatto": [
-    "Da luglio è entrata da Kamanyola una divisione, circa 2.700 soldati.",
-    "I ribelli hanno cambiato nome e sono guidati dall'ex presidente Kabila."
+    "La pausa serve a far arrivare gli aiuti ed è rinnovabile.",
+    "Non comprende l'Ituri, la provincia con più casi e morti di Ebola."
    ],
-   "conta": "Un accordo di pace senza controlli può coprire la guerra che doveva chiudere.",
-   "analisi": "Secondo il rapporto il nuovo nome serve a presentare la rivolta come un fatto interno congolese e a tenere il Ruanda lontano dalla scena diplomatica. Kigali ha sempre negato di sostenere i ribelli e non ha risposto a Reuters. Gli Stati Uniti hanno sanzionato il suo ministero della Difesa in ottobre, ma a dicembre i ribelli hanno spinto verso Uvira, al confine con il Burundi. Il caso misura quanto vale una mediazione americana quando nessuno ne verifica l'applicazione sul terreno.",
+   "conta": "Guerra ed epidemia si alimentano a vicenda. La tregua ne affronta solo una parte.",
+   "analisi": "I ribelli, guidati dall'ex presidente Joseph Kabila, avanzavano da novembre verso Uvira, al confine con il Burundi. Gli esperti dell'ONU scrivono che il Ruanda li sostiene con truppe e droni, e che da luglio ha mandato circa 2.700 soldati in più. Kigali nega di sostenerli. Le tregue precedenti nella regione sono crollate in fretta. La misura utile sarà semplice: quanti convogli passano nelle prossime settimane, non quante firme ci sono sul documento.",
    "numeri": [
-    "Circa 2.700 soldati entrati da luglio",
-    "7 basi ruandesi principali nel Nord Kivu"
+    "Oltre 665.000 persone in fuga nel Sud Kivu da novembre, secondo l'ONU",
+    "Oltre 7.000 morti di Ebola da maggio",
+    "Circa 2.700 soldati ruandesi entrati da luglio, secondo gli esperti dell'ONU"
    ],
-   "sappiamo": "Il rapporto è stato discusso dal comitato sanzioni del Consiglio di sicurezza.",
-   "non_sappiamo": "Quanti soldati ruandesi siano in tutto nel Paese.",
-   "verifica": "Il rapporto è degli esperti nominati dall'ONU, riferito da Reuters. Il Ruanda nega il sostegno ai ribelli",
+   "sappiamo": "La dichiarazione congiunta è pubblica e la pausa è cominciata il 31 dicembre.",
+   "non_sappiamo": "Se le armi tacciano davvero su tutti i fronti.",
+   "verifica": "L'accordo è una dichiarazione congiunta delle parti, riferita da Reuters e Associated Press",
    "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.yahoo.com/news/articles/congo-rwanda-backed-rebels-announce-193745024.html",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Associated Press",
+     "url": "https://www.yahoo.com/news/world/articles/congo-rebel-groups-agree-one-202941424.html",
+     "orientamento": "Neutrale"
+    },
     {
      "nome": "ONU",
      "url": "https://press.un.org/en/2026/sc16558.doc.htm",
      "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.yahoo.com/news/world/articles/rwanda-deepens-role-congo-conflict-102514370.html",
-     "orientamento": "Neutrale"
     }
    ],
    "grafica": {
@@ -992,8 +1219,8 @@
     "fondo": "carta",
     "gesto": "mappa",
     "tono": "sobrio",
-    "idea": "Le truppe passano il confine tra Ruanda e Congo.",
-    "descrizione": "Mappa del confine tra Congo e Ruanda con Kamanyola, dove sono entrate le truppe, in evidenza",
+    "idea": "La tregua copre i due Kivu, lungo il confine con il Ruanda.",
+    "descrizione": "Mappa dell'est del Congo con Uvira, verso cui avanzavano i ribelli, in evidenza",
     "paesi": [
      "RD Congo"
     ],
@@ -1003,18 +1230,341 @@
      "Uganda"
     ],
     "punto": {
-     "nome": "Kamanyola",
-     "lon": 29.0,
-     "lat": -2.74
+     "nome": "Uvira",
+     "lon": 29.1,
+     "lat": -3.38
     },
     "centro": [
      27.9,
-     -2.4
+     -3.0
     ],
     "largo": 1300
    },
    "forze": [
-    "L'est del Congo è ricco di minerali. L'accordo firmato a Washington nel 2025 doveva portare al ritiro."
+    "Hanno mediato Stati Uniti e Qatar."
+   ]
+  },
+  {
+   "filo": "gnl-russo",
+   "nome": "Energia",
+   "titolo": "L'Europa chiude al gas russo via nave",
+   "stato": "Aggiornamento",
+   "tema": "Europa",
+   "mattina": "deciso",
+   "cambiato": "Dal 1° gennaio l'Unione Europea vieta ogni importazione di gas liquefatto dalla Russia.",
+   "fatto": [
+    "Nel 2026 la Russia forniva circa il 12 per cento di quel gas.",
+    "Via tubo il gas russo può arrivare ancora per alcuni mesi."
+   ],
+   "conta": "Mosca perde un cliente ricco, l'Europa perde margine in pieno inverno.",
+   "analisi": "Nella prima metà del 2026 i Paesi europei hanno comprato dall'impianto russo di Yamal quantità mai viste, secondo dati riportati da Reuters. Ora quei volumi vanno trovati altrove, proprio mentre la guerra con l'Iran torna a minacciare il Golfo, da cui parte molto gas liquefatto. Il regolamento prevede una sospensione temporanea in caso di emergenza. La scelta è politica, ma la prova sarà il prezzo: se sale, qualche governo chiederà di usare quella valvola.",
+   "numeri": [
+    "Circa 12 per cento: quota russa nel gas liquefatto importato nel 2026",
+    "25 aprile 2026: stop ai contratti brevi",
+    "30 settembre 2027: stop ai contratti lunghi via tubo, rinviabile al 1° novembre"
+   ],
+   "sappiamo": "Il divieto è in vigore dal 1° gennaio.",
+   "non_sappiamo": "Se servirà la sospensione di emergenza, e a quale prezzo si sostituiranno i carichi.",
+   "verifica": "Le date sono nel testo della Commissione europea. La quota del 2026 è riportata da RTÉ",
+   "fonti": [
+    {
+     "nome": "Commissione europea",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2860/IP_25_2860_EN.pdf",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/2027/0101/1604443-eu-russian-gas/",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://live.euronext.com/en/financial-news/eu-imports-record-lng-volumes-russias-biggest-plant",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://euronews.com/my-europe/2025/12/03/eu-lawmakers-agree-to-ban-russian-gas-imports-by-2027",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "idea",
+    "fondo": "carta",
+    "gesto": "muro",
+    "chi": "gasiera",
+    "idea": "La nave del gas russo trova il porto europeo chiuso.",
+    "descrizione": "Una nave gasiera si ferma davanti a un muro con scritto Europa",
+    "nome_con": "Europa",
+    "testo": "chiusa dal 1° gennaio"
+   },
+   "forze": [
+    "Dopo l'invasione dell'Ucraina l'Europa ha tagliato i tubi, ma ha continuato a comprare via nave."
+   ],
+   "rientra": "Il divieto è entrato in vigore: a dicembre era solo una scadenza."
+  },
+  {
+   "filo": "corea-export",
+   "nome": "Commercio",
+   "titolo": "L'IA raddoppia l'export della Corea del Sud",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "spiega",
+   "cambiato": "A dicembre la Corea del Sud ha esportato per 141,3 miliardi di dollari, il 103,3 per cento in più di un anno prima.",
+   "fatto": [
+    "I chip valgono 74,45 miliardi, più della metà del totale.",
+    "Nel 2026 l'export è cresciuto del 68,2 per cento, l'aumento più forte dal 1973."
+   ],
+   "conta": "È la misura più concreta di quanto l'IA muova l'economia reale.",
+   "analisi": "Questi numeri contano valore, non quantità: una parte della crescita viene dal prezzo della memoria, non da più chip spediti. Il rovescio si vede già, perché schermi e telefoni calano proprio a causa della memoria più cara. Seul guadagna molto, ma dipende da un solo prodotto e dagli investimenti di pochi gruppi americani e cinesi. Se quella spesa rallenta, rallenta un intero Paese.",
+   "numeri": [
+    "141,3 miliardi di dollari a dicembre, più 103,3 per cento",
+    "74,45 miliardi di chip, più 258,5 per cento",
+    "404,8 miliardi: avanzo commerciale del 2026"
+   ],
+   "sappiamo": "I dati sono del ministero del Commercio sudcoreano.",
+   "non_sappiamo": "Quanto della crescita venga dai prezzi e quanto dai volumi.",
+   "verifica": "I dati del 2026 sono riferiti da Reuters, quelli di dicembre 2025 da The Korea Herald. Non è un consiglio di investimento",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10647072",
+     "orientamento": null
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "In un anno l'export è più che raddoppiato.",
+    "descrizione": "Due barre: 100 a dicembre 2025, 203,3 a dicembre 2026 in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Export, base 100",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Dicembre 2025",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 86.71519921298574,
+      "y": 68.0,
+      "largo": 125.43039842597148,
+      "alto": 15,
+      "colore": "nero"
+     },
+     {
+      "cosa": "testo",
+      "testo": "100",
+      "x": 157.43039842597148,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Dicembre 2026",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 151.5,
+      "y": 153.0,
+      "largo": 255.0,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "203,3",
+      "x": 287.0,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     }
+    ]
+   },
+   "forze": [
+    "I centri dati per l'IA comprano memoria, e i prezzi sono saliti."
+   ],
+   "distinta": "Riguarda il commercio della Corea del Sud, non i missili della Corea del Nord."
+  },
+  {
+   "filo": "canada-dazi-auto",
+   "nome": "Canada",
+   "titolo": "Trump alza i dazi sulle auto canadesi",
+   "stato": "Nuovo",
+   "tema": "Economia",
+   "mattina": "deciso",
+   "cambiato": "I dazi americani su auto e componenti canadesi salgono dal 25 al 35 per cento.",
+   "fatto": [
+    "Per i prodotti che rispettano l'accordo nordamericano si paga solo sulla parte non americana.",
+    "Il Canada parla di violazione dell'accordo e promette una risposta."
+   ],
+   "conta": "Una filiera divisa tra alleati diventa un'arma negoziale.",
+   "analisi": "I costruttori americani comprano in Canada componenti e motori, quindi il dazio pesa anche sulle fabbriche negli Stati Uniti. Le più esposte sono Toyota e Honda. L'aumento scatta entro una settimana dalla pubblicazione ufficiale, e lo stesso Trump dice che un accordo è probabile. Lo stesso giorno la Cina ha prolungato fino al 2028 la sospensione dei dazi su pesce e prodotti agricoli canadesi. La nostra lettura: se Washington alza il costo dell'alleanza, Pechino può abbassare quello della distanza.",
+   "numeri": [
+    "Dal 25 al 35 per cento: il dazio su auto e componenti",
+    "50 per cento: la minaccia di agosto",
+    "Circa 280 miliardi di dollari l'anno: il valore dell'industria dell'auto nordamericana",
+    "125.000 lavoratori dell'auto in Canada, 1 milione negli Stati Uniti, secondo Carney"
+   ],
+   "sappiamo": "La Casa Bianca ha firmato l'aumento, il Canada lo contesta.",
+   "non_sappiamo": "In quale giorno entrerà in vigore e quali contromisure sceglierà Ottawa.",
+   "verifica": "Il provvedimento è della Casa Bianca. La risposta canadese è nelle parole del primo ministro Mark Carney",
+   "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.brecorder.com/news/40456314/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+     "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "orientamento": null
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+     "orientamento": "Neutrale"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "giallo",
+    "idea": "La barriera davanti alle auto canadesi si alza.",
+    "descrizione": "Un'auto davanti a due gradini: il dazio al 25 per cento e quello nuovo, più alto, al 35 in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Auto dal Canada",
+      "x": 24,
+      "y": 46,
+      "misura": 20,
+      "colore": "nero",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "auto",
+      "x": 82,
+      "y": 158,
+      "misura": 104,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 224,
+      "y": 147,
+      "largo": 62,
+      "alto": 90,
+      "colore": "nero"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 322,
+      "y": 129,
+      "largo": 62,
+      "alto": 126,
+      "colore": "arancio",
+      "da": {
+       "y": 191,
+       "alto": 2
+      },
+      "quando": [
+       0.1,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "25%",
+      "x": 224,
+      "y": 92,
+      "misura": 22,
+      "colore": "nero",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "35%",
+      "x": 322,
+      "y": 56,
+      "misura": 26,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "prima",
+      "x": 224,
+      "y": 212,
+      "misura": 15,
+      "colore": "nero",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "testo",
+      "testo": "ora",
+      "x": 322,
+      "y": 212,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "centro"
+     },
+     {
+      "cosa": "linea",
+      "punti": [
+       [
+        20,
+        192
+       ],
+       [
+        380,
+        192
+       ]
+      ],
+      "spessore": 4,
+      "colore": "nero"
+     }
+    ]
+   },
+   "forze": [
+    "I negoziati si sono rotti in agosto, e Trump aveva minacciato il 50 per cento."
    ]
   },
   {
@@ -1130,141 +1680,6 @@
    },
    "forze": [
     "Il ministero cita l'attività militare di Cina e Russia intorno al Paese."
-   ]
-  },
-  {
-   "filo": "petrolio-oro-2026",
-   "nome": "Mercati",
-   "titolo": "Il 2026 premia il petrolio e punisce l'oro",
-   "stato": "Nuovo",
-   "tema": "Economia",
-   "mattina": "spiega",
-   "cambiato": "Il petrolio Brent chiude l'anno a più 48 per cento, l'oro a circa meno 17.",
-   "fatto": [
-    "Per il petrolio è il rialzo più forte dal 2021, per l'oro il calo più forte dal 2013."
-   ],
-   "conta": "In questa crisi il rifugio non è stato l'oro.",
-   "analisi": "Di solito nelle crisi l'oro sale. Stavolta la guerra ha rincarato l'energia, l'energia ha portato inflazione e le banche centrali hanno alzato i tassi. Chi tiene oro rinuncia a interessi che ora sono più alti. Il calo è ancora più netto dal massimo di gennaio: circa il 36 per cento. Per il petrolio l'ultima seduta ricorda quanto basti poco: più 7 per cento per la sola ipotesi di nuovi attacchi.",
-   "numeri": [
-    "Brent: più 48 per cento nell'anno, a 90,33 dollari",
-    "Brent: più 7 per cento il 31 dicembre",
-    "Greggio americano: più 41 per cento",
-    "Oro: circa meno 17 per cento nell'anno, circa meno 36 dal massimo di gennaio"
-   ],
-   "sappiamo": "I prezzi di fine anno.",
-   "non_sappiamo": "Se la tensione con l'Iran farà risalire ancora il petrolio a gennaio.",
-   "verifica": "I prezzi sono di mercato, riportati da CNBC e Reuters. Il dato dell'oro è rilevato durante l'ultima seduta. Non è un consiglio di investimento",
-   "fonti": [
-    {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "orientamento": null
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.brecorder.com/news/40456135/oil-surges-7-as-trump-weighs-resuming-iran-strikes",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine.html",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "scena",
-    "fondo": "nero",
-    "idea": "La stessa guerra alza il petrolio e abbassa l'oro.",
-    "descrizione": "Dalla linea dello zero sale il petrolio, più 48 per cento in arancio, e scende l'oro, meno 17",
-    "elementi": [
-     {
-      "cosa": "testo",
-      "testo": "Variazione nel 2026",
-      "x": 24,
-      "y": 34,
-      "misura": 18,
-      "colore": "carta",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        30,
-        148
-       ],
-       [
-        374,
-        148
-       ]
-      ],
-      "spessore": 4,
-      "colore": "carta"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 110,
-      "y": 98,
-      "largo": 84,
-      "alto": 96,
-      "colore": "arancio",
-      "da": {
-       "y": 146,
-       "alto": 2
-      },
-      "quando": [
-       0.08,
-       0.34
-      ]
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 280,
-      "y": 167,
-      "largo": 84,
-      "alto": 34,
-      "colore": "carta"
-     },
-     {
-      "cosa": "testo",
-      "testo": "+48%",
-      "x": 164,
-      "y": 100,
-      "misura": 26,
-      "colore": "arancio",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "testo",
-      "testo": "-17%",
-      "x": 334,
-      "y": 192,
-      "misura": 22,
-      "colore": "carta",
-      "allinea": "sinistra"
-     },
-     {
-      "cosa": "testo",
-      "testo": "Petrolio",
-      "x": 110,
-      "y": 174,
-      "misura": 17,
-      "colore": "arancio",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "Oro",
-      "x": 280,
-      "y": 136,
-      "misura": 17,
-      "colore": "carta",
-      "allinea": "centro"
-     }
-    ]
-   },
-   "forze": [
-    "La guerra con l'Iran ha colpito i traffici a Hormuz. L'inflazione ha spinto i tassi e il dollaro."
    ]
   },
   {
@@ -1703,346 +2118,112 @@
    ]
   },
   {
-   "filo": "atlas-fabbrica",
-   "nome": "Robotica",
-   "titolo": "Il robot Atlas fa il lavoro, ma a metà velocità",
-   "stato": "Nuovo",
-   "tema": "Tecnologia",
+   "filo": "domyn-gigafactory",
+   "nome": "Italia",
+   "titolo": "Domyn guida la corsa italiana alla fabbrica europea di IA",
+   "stato": "Da verificare",
+   "tema": "Italia",
    "mattina": "spiega",
-   "cambiato": "L'umanoide di Boston Dynamics ha svolto dall'inizio alla fine un compito di fabbrica per Hyundai, in Georgia.",
+   "cambiato": "È l'azienda italiana Domyn ad aver presentato la candidatura per una delle sette gigafactory europee, secondo una fonte di Reuters.",
    "fatto": [
-    "In una settimana ha completato il 98 per cento delle sequenze, con un aiuto umano ogni 20 minuti circa.",
-    "Sposta circa 30 pezzi l'ora: ne servono almeno 60."
+    "La Commissione ha ricevuto cinque candidature, tra cui quella italiana.",
+    "Telecom Italia, attesa alla guida, si è fermata per dubbi sui rendimenti."
    ],
-   "conta": "Il limite non è più muoversi, è tenere il ritmo.",
-   "analisi": "La prova riguardava un solo tipo di pezzo, in quattro varianti, da ordinare prima del montaggio. Una fabbrica ne usa migliaia. L'azienda punta a essere pronta nel 2027, mentre Hyundai prevede l'impiego dal 2028 e il montaggio dal 2030. Il merito è aver pubblicato una misura: pezzi in un'ora. È il dato da chiedere a ogni produttore di umanoidi, perché dice quanto manca al lavoro vero più di qualunque filmato.",
+   "conta": "Senza privati convinti, la sovranità tecnologica resta un capitolo di spesa.",
+   "analisi": "Il segnale più utile non è chi si candida, ma chi si ritira. Il piano conta sul denaro privato per almeno due terzi: se un grande operatore non vede un ritorno, il rischio si sposta sul pubblico. Domyn sviluppa modelli per settori regolati come la finanza, e per il 2027 ha promesso un modello del tutto aperto. Deve ancora dire con quali soci, dove e con quanta energia costruirebbe l'impianto.",
    "numeri": [
-    "98 per cento delle sequenze completate",
-    "Circa 30 pezzi l'ora, ne servono almeno 60",
-    "Un intervento umano ogni 20 minuti circa",
-    "4 varianti di un solo pezzo",
-    "2028: avvio previsto da Hyundai"
+    "Oltre 30 miliardi di euro da mobilitare, almeno 20 dai privati",
+    "7 gigafactory previste, 5 candidature"
    ],
-   "sappiamo": "La prova è durata una settimana.",
-   "non_sappiamo": "Quanto costa il robot per ogni pezzo spostato, e se il ritmo può davvero raddoppiare.",
-   "verifica": "Le cifre sono dell'azienda, spiegate a The Robot Report. Nessun ente indipendente risulta averle misurate",
+   "sappiamo": "La Commissione ha confermato le cinque candidature.",
+   "non_sappiamo": "I soci, il luogo e il costo del progetto italiano.",
+   "verifica": "Il ruolo di Domyn e il ritiro di Telecom Italia vengono da fonti anonime di Reuters",
    "fonti": [
     {
-     "nome": "The Robot Report",
-     "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-     "orientamento": null
-    },
-    {
-     "nome": "The Korea Herald",
-     "url": "https://koreaherald.com/article/10972825",
-     "orientamento": null
+     "nome": "Reuters",
+     "url": "https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory",
+     "orientamento": "Neutrale"
     }
    ],
    "grafica": {
     "tipo": "scena",
-    "fondo": "giallo",
-    "idea": "Il robot fa il lavoro, ma a metà del ritmo che serve.",
-    "descrizione": "Un robot accanto a due pile: 30 pezzi l'ora in arancio, 60 necessari",
+    "fondo": "nero",
+    "idea": "Due terzi del piano dipendono dai privati.",
+    "descrizione": "Due barre: oltre 30 miliardi in totale, almeno 20 dai privati in arancio",
     "elementi": [
      {
-      "cosa": "robot",
-      "x": 78,
-      "y": 122,
-      "misura": 130,
-      "colore": "nero"
+      "cosa": "testo",
+      "testo": "Miliardi di euro",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "carta",
+      "allinea": "sinistra"
      },
      {
       "cosa": "testo",
-      "testo": "Pezzi in un'ora",
-      "x": 160,
-      "y": 38,
-      "misura": 18,
-      "colore": "nero",
+      "testo": "Da mobilitare",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "carta",
       "allinea": "sinistra"
      },
      {
       "cosa": "rettangolo",
-      "x": 206,
-      "y": 176,
-      "largo": 64,
+      "x": 144.0,
+      "y": 68.0,
+      "largo": 240.0,
+      "alto": 15,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "oltre 30",
+      "x": 272.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Almeno dai privati",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 104.0,
+      "y": 153.0,
+      "largo": 160.0,
       "alto": 15,
       "colore": "arancio",
       "da": {
-       "opaco": 0
+       "x": 24,
+       "largo": 2
       },
       "quando": [
        0.08,
-       0.16
-      ]
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 206,
-      "y": 156,
-      "largo": 64,
-      "alto": 15,
-      "colore": "arancio",
-      "da": {
-       "opaco": 0
-      },
-      "quando": [
-       0.14,
-       0.22
-      ]
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 206,
-      "y": 136,
-      "largo": 64,
-      "alto": 15,
-      "colore": "arancio",
-      "da": {
-       "opaco": 0
-      },
-      "quando": [
-       0.2,
-       0.28
-      ]
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 312,
-      "y": 176,
-      "largo": 64,
-      "alto": 15,
-      "colore": "nero"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 312,
-      "y": 156,
-      "largo": 64,
-      "alto": 15,
-      "colore": "nero"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 312,
-      "y": 136,
-      "largo": 64,
-      "alto": 15,
-      "colore": "nero"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 312,
-      "y": 116,
-      "largo": 64,
-      "alto": 15,
-      "colore": "nero"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 312,
-      "y": 96,
-      "largo": 64,
-      "alto": 15,
-      "colore": "nero"
-     },
-     {
-      "cosa": "rettangolo",
-      "x": 312,
-      "y": 76,
-      "largo": 64,
-      "alto": 15,
-      "colore": "nero"
-     },
-     {
-      "cosa": "testo",
-      "testo": "30",
-      "x": 206,
-      "y": 120,
-      "misura": 24,
-      "colore": "arancio",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "60",
-      "x": 312,
-      "y": 62,
-      "misura": 24,
-      "colore": "nero",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "oggi",
-      "x": 206,
-      "y": 208,
-      "misura": 16,
-      "colore": "arancio",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "servono",
-      "x": 312,
-      "y": 208,
-      "misura": 16,
-      "colore": "nero",
-      "allinea": "centro"
-     }
-    ]
-   },
-   "forze": [
-    "Hyundai controlla Boston Dynamics e vuole robot che lavorino in spazi pensati per le persone."
-   ]
-  },
-  {
-   "filo": "mattarella-potenze",
-   "nome": "Italia",
-   "titolo": "Mattarella: la pace non va confusa con il vassallaggio",
-   "stato": "Nuovo",
-   "tema": "Italia",
-   "mattina": "notte",
-   "cambiato": "Nel messaggio di fine anno il presidente della Repubblica respinge il ritorno alla politica delle cannoniere.",
-   "fatto": [
-    "Dice che l'ordine internazionale rischia di andare in frantumi.",
-    "Avverte che i benefici dell'intelligenza artificiale possono volgersi in negativo."
-   ],
-   "conta": "Il capo dello Stato fissa un limite: nessun Paese satellite.",
-   "analisi": "Il discorso descrive un mondo diviso tra una guida e i suoi satelliti, e dichiara quel tempo finito. Letto accanto alle notizie di oggi, da Taiwan al Canada, parla agli alleati quanto agli avversari: è la nostra lettura. Sulla tecnologia il tono è altrettanto netto: chi sviluppa l'intelligenza artificiale avrebbe messo profitto e primato davanti alla persona. Giorgia Meloni ha telefonato per esprimere apprezzamento, a nome suo e del governo.",
-   "numeri": [
-    "31 dicembre 2026: il dodicesimo messaggio di fine anno di Mattarella"
-   ],
-   "sappiamo": "Il messaggio è stato trasmesso la sera del 31 dicembre.",
-   "non_sappiamo": "Se questa linea cambierà qualcosa nei rapporti concreti dell'Italia con Washington.",
-   "verifica": "Il messaggio è pubblico. Le citazioni sono riportate da AGI e ANSA",
-   "fonti": [
-    {
-     "nome": "AGI",
-     "url": "https://www.agi.it/politica/news/2026-12-31/mattarella-messaggio-fine-anno-40756859/",
-     "orientamento": "Neutrale"
-    },
-    {
-     "nome": "ANSA",
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
-     "orientamento": "Neutrale"
-    }
-   ],
-   "grafica": {
-    "tipo": "scena",
-    "fondo": "carta",
-    "idea": "Un Paese alleato non gira intorno a una potenza.",
-    "descrizione": "Un grande cerchio con piccoli cerchi legati intorno, uno arancio si stacca e resta libero",
-    "elementi": [
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        130,
-        110
-       ],
-       [
-        60,
-        60
-       ]
-      ],
-      "spessore": 4,
-      "colore": "grigio"
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        130,
-        110
-       ],
-       [
-        56,
-        160
-       ]
-      ],
-      "spessore": 4,
-      "colore": "grigio"
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        130,
-        110
-       ],
-       [
-        196,
-        176
-       ]
-      ],
-      "spessore": 4,
-      "colore": "grigio"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 130,
-      "y": 110,
-      "misura": 88,
-      "colore": "nero"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 60,
-      "y": 60,
-      "misura": 26,
-      "colore": "nero"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 56,
-      "y": 160,
-      "misura": 26,
-      "colore": "nero"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 196,
-      "y": 176,
-      "misura": 26,
-      "colore": "nero"
-     },
-     {
-      "cosa": "cerchio",
-      "x": 304,
-      "y": 88,
-      "misura": 46,
-      "colore": "arancio",
-      "da": {
-       "x": 200,
-       "y": 60
-      },
-      "quando": [
-       0.1,
-       0.36
+       0.34
       ]
      },
      {
       "cosa": "testo",
-      "testo": "Potenza",
-      "x": 130,
-      "y": 116,
-      "misura": 16,
-      "colore": "carta",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "Non satellite",
-      "x": 304,
-      "y": 142,
+      "testo": "20",
+      "x": 192.0,
+      "y": 159.0,
       "misura": 18,
       "colore": "arancio",
-      "allinea": "centro"
+      "allinea": "sinistra"
      }
     ]
    },
    "forze": [
-    "L'anno si chiude con attacchi decisi da singole potenze e guerre senza una fine vicina."
+    "Bruxelles vuole potenza di calcolo che non dipenda da America e Cina."
    ]
   }
  ],
@@ -2061,7 +2242,7 @@
     "Gli enzimi chiamati chinasi regolano molti segnali cellulari. Per oltre il 95 per cento dei punti noti non si sa quale agisca."
    ],
    "conta": "Molti farmaci contro i tumori agiscono proprio sulle chinasi.",
-   "analisi": "Il modello non dà la risposta, restringe la ricerca. L'enzima giusto compare di solito tra i primi 12 candidati, contro i primi 33 dei metodi di laboratorio. Un gruppo può così ridurre di quasi due terzi la lista da provare. È lo stesso schema della matematica raccontata ieri: l'IA produce ipotesi su una scala nuova, e il lavoro umano si sposta sulla verifica.",
+   "analisi": "Il modello non dà la risposta, restringe la ricerca. L'enzima giusto compare di solito tra i primi 12 candidati, contro i primi 33 dei metodi di laboratorio. Un gruppo può così ridurre di quasi due terzi la lista da provare. È lo stesso schema della matematica raccontata a fine anno: l'IA produce ipotesi su una scala nuova, e il lavoro umano si sposta sulla verifica.",
    "numeri": [
     "Oltre 150 milioni di previsioni, 6 specie",
     "Primi 12 candidati contro i primi 33 dei metodi di laboratorio",
@@ -2150,133 +2331,6 @@
       "misura": 18,
       "colore": "arancio",
       "allinea": "sinistra"
-     }
-    ]
-   }
-  },
-  {
-   "filo": "carbonio-terra",
-   "nome": "Clima",
-   "titolo": "Le terre assorbono meno, la CO2 corre",
-   "tema": "Scienza",
-   "mattina": "spiega",
-   "fatto": [
-    "Da agosto la CO2 si accumula nell'aria a ritmi record, quasi il doppio della media degli ultimi dieci anni, scrive Nature.",
-    "I ricercatori indicano El Niño, insieme al cambiamento climatico."
-   ],
-   "forze": [
-    "Caldo e siccità indeboliscono la capacità degli ecosistemi di assorbire carbonio."
-   ],
-   "conta": "La natura toglie dall'aria una parte di ciò che emettiamo. Quest'anno ne toglie meno.",
-   "analisi": "Suoli e foreste sono un servizio gratuito su cui contano i piani climatici. Quando si indeboliscono, le stesse emissioni pesano di più. Secondo uno scienziato della NASA sentito da Nature, un accumulo così rapido non si era visto in nessun El Niño del passato. La questione politica è quanto un Paese possa contare su foreste che dipendono dal clima che dovrebbero stabilizzare.",
-   "numeri": [
-    "Quasi il doppio: ritmo di accumulo da agosto rispetto alla media di dieci anni"
-   ],
-   "limiti": "Sono dati preliminari. Uno studio non ancora rivisto, diffuso in ottobre, prevedeva per il 2026 un indebolimento medio minore di quelli del 2015 e del 2023, con un margine di incertezza ampio.",
-   "verifica": "Lo spiega Nature in un articolo del 18 dicembre. La stima più prudente è su arXiv",
-   "fonti": [
-    {
-     "nome": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-04094-9",
-     "orientamento": "Fonte primaria"
-    },
-    {
-     "nome": "arXiv",
-     "url": "https://arxiv.org/pdf/2610.16714",
-     "orientamento": null
-    }
-   ],
-   "grafica": {
-    "tipo": "scena",
-    "fondo": "giallo",
-    "idea": "L'albero assorbe meno e più carbonio resta nell'aria.",
-    "descrizione": "Un albero con una freccia scura sottile che entra e una freccia arancio più grande che resta in alto",
-    "elementi": [
-     {
-      "cosa": "albero",
-      "x": 110,
-      "y": 122,
-      "misura": 150,
-      "colore": "nero"
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        240,
-        70
-       ],
-       [
-        240,
-        112
-       ]
-      ],
-      "spessore": 8,
-      "colore": "nero"
-     },
-     {
-      "cosa": "tracciato",
-      "x": 240,
-      "y": 124,
-      "misura": 30,
-      "colore": "nero",
-      "d": "M-50 -40L50 -40L0 50Z"
-     },
-     {
-      "cosa": "linea",
-      "punti": [
-       [
-        324,
-        170
-       ],
-       [
-        324,
-        82
-       ]
-      ],
-      "spessore": 16,
-      "colore": "arancio",
-      "traccia": 1,
-      "da": {
-       "traccia": 0
-      },
-      "quando": [
-       0.1,
-       0.34
-      ]
-     },
-     {
-      "cosa": "tracciato",
-      "x": 324,
-      "y": 64,
-      "misura": 46,
-      "colore": "arancio",
-      "d": "M-50 40L50 40L0 -50Z",
-      "da": {
-       "opaco": 0
-      },
-      "quando": [
-       0.28,
-       0.38
-      ]
-     },
-     {
-      "cosa": "testo",
-      "testo": "Assorbita",
-      "x": 240,
-      "y": 160,
-      "misura": 16,
-      "colore": "nero",
-      "allinea": "centro"
-     },
-     {
-      "cosa": "testo",
-      "testo": "CO2 nell'aria",
-      "x": 318,
-      "y": 202,
-      "misura": 17,
-      "colore": "arancio",
-      "allinea": "centro"
      }
     ]
    }
@@ -2394,10 +2448,10 @@
   {
    "filo": "wheatley-aston",
    "nome": "Aston Martin",
-   "titolo": "Wheatley guida l'Aston Martin da oggi",
+   "titolo": "Wheatley prende il comando dell'Aston Martin",
    "stato": "Nuovo",
    "tema": "Formula 1",
-   "cambiato": "Jonathan Wheatley diventa oggi team principal dell'Aston Martin e libera Adrian Newey per la tecnica.",
+   "cambiato": "Jonathan Wheatley è dal 1° gennaio team principal dell'Aston Martin e libera Adrian Newey per la tecnica.",
    "fatto": [
     "Wheatley e Newey hanno lavorato insieme per anni alla Red Bull.",
     "Enrico Cardile sale alla direzione di prestazioni e tecnica."
@@ -2408,7 +2462,7 @@
     "7 punti in 23 gare nel 2026",
     "Decimo posto su 11 squadre"
    ],
-   "sappiamo": "L'incarico è ufficiale e comincia oggi.",
+   "sappiamo": "L'incarico è ufficiale ed è cominciato il 1° gennaio.",
    "non_sappiamo": "Quanto tempo servirà per vedere l'effetto in pista.",
    "verifica": "L'annuncio è della squadra, pubblicato da Formula1.com e raccontato da Sky Sports",
    "fonti": [
@@ -2631,8 +2685,8 @@
   }
  ],
  "blindspot": {
-  "filo": "crittografia-nsa",
-  "testo": "Sulle cifrature a rischio parlano il governo americano e le aziende che hanno trovato le debolezze. Nelle fonti consultate non ci sono verifiche indipendenti pubbliche."
+  "filo": "iran-attacco",
+  "testo": "Quasi tutto ciò che si sa sui danni viene da chi combatte. Nelle fonti consultate mancano verifiche indipendenti sui morti in Iran e sui siti colpiti."
  },
  "dossier": [
   {
@@ -2642,7 +2696,7 @@
    "punto": "Catherine Pollard guida l'organizzazione per due mesi. Secondo la stampa, Stati Uniti e Russia fermano Rebeca Grynspan e sostengono, con la Francia, l'emiratina Lana Nusseibeh. Londra si oppone per il Sudan.",
    "decide": "Il voto di Londra su Nusseibeh, oppure un terzo nome accettato da tutti e cinque.",
    "mosso": "2027-01-01",
-   "cambio": "Da oggi guida l'ONU la reggente Catherine Pollard.",
+   "cambio": "Dal 1° gennaio guida l'ONU la reggente Catherine Pollard.",
    "tappe": [
     {
      "data": "2026-12-16",
@@ -2693,8 +2747,8 @@
    "domanda": "La guerra si chiude con un accordo o si allarga ai confini europei?",
    "punto": "Nel 2026 l'avanzata russa è stata la più piccola dall'inizio dell'invasione, secondo i dati dell'ISW. Le tregue brevi reggono gli scambi di prigionieri, non una trattativa su territorio e garanzie.",
    "decide": "L'agenda dei colloqui di gennaio ad Abu Dhabi, e la risposta della NATO al prossimo sconfinamento.",
-   "mosso": "2027-01-01",
-   "cambio": "Kiev e Mosca si accusano di violare la tregua di Capodanno.",
+   "mosso": "2027-01-02",
+   "cambio": "La tregua di Capodanno è finita. La prossima è prevista dal 6 all'8 gennaio.",
    "tappe": [
     {
      "data": "2026-12-23",
@@ -2711,6 +2765,10 @@
     {
      "data": "2027-01-01",
      "testo": "Accuse reciproche sulla tregua di Capodanno"
+    },
+    {
+     "data": "2027-01-02",
+     "testo": "Finisce la tregua di Capodanno, senza grandi attacchi aerei"
     }
    ],
    "fili": [
@@ -2741,6 +2799,11 @@
      "nome": "The Japan Times",
      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
      "orientamento": null
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+     "orientamento": null
     }
    ]
   },
@@ -2750,8 +2813,7 @@
    "domanda": "Chi garantisce i confini quando se ne vanno gli osservatori?",
    "punto": "Il Libano perde i caschi blu con truppe israeliane ancora sul suo territorio. A Gaza i morti registrati superano i 75.000, secondo il ministero della Salute locale. In Yemen Houthi e Arabia Saudita si combattono di nuovo.",
    "decide": "Una forza che sostituisca l'ONU in Libano, e un canale tra Riad e gli Houthi.",
-   "mosso": "2026-12-31",
-   "cambio": "È scaduto ieri il mandato dei caschi blu in Libano.",
+   "mosso": "2027-01-02",
    "tappe": [
     {
      "data": "2026-12-18",
@@ -2764,9 +2826,14 @@
     {
      "data": "2026-12-31",
      "testo": "Finisce il mandato in Libano"
+    },
+    {
+     "data": "2027-01-02",
+     "testo": "La guerra con l'Iran si allarga a Golfo e Iraq"
     }
    ],
    "fili": [
+    "golfo-petrolio",
     "libano",
     "gaza",
     "yemen-arabia"
@@ -2787,17 +2854,23 @@
      "nome": "Reuters",
      "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
      "orientamento": "Neutrale"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.brecorder.com/news/40456442/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+     "orientamento": "Neutrale"
     }
-   ]
+   ],
+   "cambio": "Missili iraniani verso Israele e diversi Paesi del Golfo. In Iraq colpite le milizie filo-iraniane."
   },
   {
    "id": "iran-hormuz",
    "nome": "Iran e stretto di Hormuz",
    "domanda": "Si torna a trattare o a combattere?",
-   "punto": "Trump valuta nuovi attacchi e dice che nulla è imminente. Teheran si dichiara pronta alla guerra e prepara un vertice regionale. Nello stretto continuano gli attacchi alle navi.",
-   "decide": "La visita dei ministri della regione a Teheran, la scelta di Trump e i voti del nuovo Congresso.",
-   "mosso": "2027-01-01",
-   "cambio": "Trump frena: nulla di imminente, ma nessuna esclusione.",
+   "punto": "Stati Uniti e Israele hanno ripreso la guerra con attacchi su gran parte dell'Iran, compresi i vertici. Teheran risponde su Israele e Golfo e minaccia i terminali petroliferi.",
+   "decide": "La sorte di Khamenei, il divieto alle petroliere e il voto del nuovo Congresso.",
+   "mosso": "2027-01-02",
+   "cambio": "Ripresa la guerra aperta. I Pasdaran vietano l'attracco alle petroliere nel Golfo.",
    "tappe": [
     {
      "data": "2026-12-10",
@@ -2818,13 +2891,28 @@
     {
      "data": "2026-12-31",
      "testo": "L'Iran parla di sette petroliere in fiamme su mine, senza conferme"
+    },
+    {
+     "data": "2027-01-02",
+     "testo": "Stati Uniti e Israele riprendono gli attacchi, l'Iran risponde sul Golfo"
     }
    ],
    "fili": [
-    "iran-decisione",
+    "iran-attacco",
+    "golfo-petrolio",
     "iran-nucleare"
    ],
    "fonti": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "orientamento": "Sinistra"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.brecorder.com/news/40456442/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+     "orientamento": "Neutrale"
+    },
     {
      "nome": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
@@ -2834,16 +2922,6 @@
      "nome": "CNBC",
      "url": "https://cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
      "orientamento": null
-    },
-    {
-     "nome": "Quartz",
-     "url": "https://qz.com/things-to-know-about-the-strait-of-hormuz",
-     "orientamento": null
-    },
-    {
-     "nome": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
-     "orientamento": "Neutrale"
     }
    ]
   },
@@ -2853,8 +2931,8 @@
    "domanda": "Chi avrà il vantaggio tecnologico quando si deciderà di Taiwan?",
    "punto": "Una legge americana vieta alla Cina i chip più avanzati di Nvidia. Trump parla di Taiwan come parte della Cina, ma ha firmato una legge che accelera alcune vendite di armi all'isola.",
    "decide": "La firma di Trump sulle armi per Taiwan, e le contromisure cinesi sui chip.",
-   "mosso": "2027-01-01",
-   "cambio": "Lai risponde a Trump: Taiwan è Taiwan, la Cina è la Cina.",
+   "mosso": "2027-01-02",
+   "cambio": "Il blocco dei chip diventa legge senza la firma di Trump.",
    "tappe": [
     {
      "data": "2026-12-28",
@@ -2874,11 +2952,17 @@
     }
    ],
    "fili": [
+    "legge-chip",
     "taiwan-capodanno",
     "chip-usa-cina",
     "cina-pentagono"
    ],
    "fonti": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "orientamento": "Sinistra"
+    },
     {
      "nome": "Reuters",
      "url": "https://www.aol.com/articles/taiwan-president-says-taiwan-taiwan-020557000.html",
@@ -2906,10 +2990,9 @@
    "id": "cuba-forza",
    "nome": "Cuba e la forza americana",
    "domanda": "Fin dove arriva la nuova dottrina americana nei Caraibi?",
-   "punto": "Dopo il raid del 28 dicembre i rapporti sono interrotti. Trump parla di ottimi colloqui, L'Avana nega trattative formali. L'ONU considera l'attacco contrario al diritto internazionale.",
+   "punto": "Dopo il raid del 28 dicembre i rapporti sono interrotti. L'Avana ammette che nel sito si costruivano droni, ma li definisce difensivi. L'ONU considera l'attacco contrario al diritto internazionale.",
    "decide": "Il voto del nuovo Congresso, e la scelta tra un secondo attacco e un negoziato riconosciuto da entrambi.",
-   "mosso": "2026-12-31",
-   "cambio": "La Camera americana punta a votare il 5 gennaio lo stop agli attacchi.",
+   "mosso": "2027-01-01",
    "tappe": [
     {
      "data": "2026-12-28",
@@ -2918,13 +3001,23 @@
     {
      "data": "2026-12-29",
      "testo": "Guterres condanna il raid in Consiglio di sicurezza"
+    },
+    {
+     "data": "2027-01-01",
+     "testo": "Cuba mostra il sito colpito e ammette la produzione di droni"
     }
    ],
    "fili": [
-    "congresso-usa",
+    "cuba-droni",
+    "congresso-guerra",
     "cuba"
    ],
    "fonti": [
+    {
+     "nome": "Reuters",
+     "url": "https://www.yahoo.com/news/articles/cuba-says-drones-built-bombed-161852007.html",
+     "orientamento": "Neutrale"
+    },
     {
      "nome": "CNBC",
      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
@@ -2940,7 +3033,8 @@
      "url": "https://thehill.com/newsletters/morning-report/6307403-us-cuba-relations-early-flashpoint-120th-congress",
      "orientamento": null
     }
-   ]
+   ],
+   "cambio": "Cuba conferma la fabbrica di droni nel sito colpito."
   },
   {
    "id": "sudan-etiopia",
