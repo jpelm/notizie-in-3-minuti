@@ -46,12 +46,13 @@ japantimes.co.jp asia.nikkei.com nhk.or.jp scmp.com straitstimes.com yna.co.kr e
 defensenews.com janes.com breakingdefense.com navalnews.com military.com tass.com globaltimes.cn xinhuanet.com err.ee reflect.ee addisstandard.com
 understandingwar.org iiss.org csis.org cfr.org chathamhouse.org rand.org sipri.org crisisgroup.org securitycouncilreport.org ispionline.it carnegieendowment.org brookings.edu bruegel.org
 nature.com science.org cell.com thelancet.com nejm.org pnas.org arxiv.org eurekalert.org esa.int nasa.gov cern.ch eso.org noirlab.edu mpg.de mpia.de
-un.org wmo.int who.int imf.org worldbank.org oecd.org iea.org iaea.org nato.int europa.eu copernicus.eu ecb.europa.eu bis.org federalreserve.gov bancaditalia.it istat.it sec.gov
+un.org ohchr.org wmo.int who.int imf.org worldbank.org oecd.org iea.org iaea.org nato.int europa.eu copernicus.eu ecb.europa.eu bis.org federalreserve.gov bancaditalia.it istat.it sec.gov
 airandspaceforces.com defensescoop.com defenseone.com militarytimes.com twz.com spacenews.com spacepolicyonline.com nasaspaceflight.com
 quantamagazine.org scientificamerican.com sciencenews.org newscientist.com technologyreview.com ieee.org physicsworld.com aps.org arstechnica.com wired.com theinformation.com semafor.com therobotreport.com eetimes.com
 statnews.com endpoints.news endpts.com biopharmadive.com medtechdive.com fiercebiotech.com
 crunchbase.com pitchbook.com sifted.eu techcrunch.com dealroom.co privateequityinternational.com
-openai.com anthropic.com deepmind.google claymath.org
+openai.com anthropic.com deepmind.google claymath.org metr.org bostondynamics.com usni.org jamanetwork.com
+rte.ie focustaiwan.tw agi.it
 quirinale.it governo.it arera.it gazzettaufficiale.it'''.split())
 UFFICIALI = re.compile(r'(\.|^)(gov|mil|edu|int)$|\.gov\.[a-z]{2}$|(^|\.)gov\.uk$|(^|\.)gouv\.fr$|(^|\.)uni-[a-z]+\.de$')
 def primo(url):
@@ -62,7 +63,7 @@ def livello(e, err):
     for gruppo in ('storie', 'altre', 'approfondimenti', 'dossier'):
         for s in e.get(gruppo) or []:
             for f in s.get('fonti') or []:
-                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP', 'Politico') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
+                if f.get('nome') in ('Reuters', 'Associated Press', 'AFP', 'Politico') and re.search(r'//(?:[a-z]+\.)?(ahram\.org\.eg|investing\.com|yahoo\.com|usnews\.com|aol\.com|live\.euronext\.com)/', f.get('url') or ''): continue   # testo integrale dell'agenzia
                 if re.match(r'https://github\.com/(openai|google-deepmind|anthropics)/', f.get('url') or ''): continue   # archivio ufficiale di chi pubblica
                 if not primo(f.get('url')): err(f'{s.get("filo") or s.get("id")}: "{f.get("nome")}" non e\' una fonte di primo livello ({f.get("url")}). Risali a chi ha dato la notizia: ente, rivista, agenzia, grande testata, centro studi. L\'elenco e\' PRIMO, in controlla.py')
 
