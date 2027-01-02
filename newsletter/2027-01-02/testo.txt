@@ -1,0 +1,95 @@
+NOTIZIE IN 3 MINUTI
+Sabato 2 gennaio
+
+Il 2027 comincia con la guerra riaperta in Iran
+
+I Pasdaran hanno vietato alle petroliere di attraccare nei terminali del Golfo: chi disobbedisce diventa un bersaglio.
+
+Cuba ha ammesso che nel sito bombardato dagli Stati Uniti si costruivano droni. Prima diceva che faceva stufe e stoviglie.
+
+A dicembre i chip sono stati più della metà di tutto quello che la Corea del Sud ha esportato.
+
+7. USA E ISRAELE RIAPRONO LA GUERRA CONTRO L'IRAN
+Cosa è cambiato: Nella notte Stati Uniti e Israele hanno lanciato una nuova campagna di attacchi su gran parte dell'Iran.
+Tra i bersagli c'era la guida suprema Mojtaba Khamenei, la cui sorte è ignota. Media di Stato iraniani danno per ucciso Saeed Jalili, suo rappresentante nel Consiglio di sicurezza.
+Come ci si arriva: Il negoziato su nucleare e Hormuz era fermo da mesi.
+Perché conta: Colpire i vertici cambia lo scopo: non solo fermare il nucleare, ma indebolire il regime.
+Fonti: CBS News, Reuters, France 24, CNN, The Times of Israel
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_iran-attacco
+
+6. L'IRAN COLPISCE IL GOLFO E MINACCIA I PORTI DEL PETROLIO
+Cosa è cambiato: L'Iran risponde con missili verso Israele e verso Paesi che ospitano basi americane.
+L'Arabia Saudita dice di averne abbattuti cinque, la Giordania sette. I Pasdaran vietano alle petroliere di attraccare nei terminali del Golfo dalle 14:30 italiane.
+Come ci si arriva: I terminali che disobbediscono saranno considerati bersagli.
+Perché conta: Il rischio passa dalle navi in transito agli impianti dove il petrolio si carica.
+Fonti: Reuters, CBS News, The Times of Israel, Reuters
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_golfo-petrolio
+
+5. DOMANI IL NUOVO CONGRESSO SFIDA TRUMP SULLA GUERRA
+Cosa è cambiato: I democratici prendono domani Camera e Senato e promettono una legge per fermare la guerra con l'Iran.
+Hakeem Jeffries, atteso presidente della Camera, la vuole a inizio settimana. La maggioranza sarà di 260 seggi su 435 alla Camera e 56 su 100 al Senato.
+Come ci si arriva: Trump ha attaccato meno di 48 ore prima del cambio.
+Perché conta: Il voto dirà se il Congresso può ancora limitare una guerra già in corso.
+Fonti: The Hill, CBS News, Axios
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_congresso-guerra
+
+4. CUBA AMMETTE LA FABBRICA DI DRONI COLPITA DAGLI USA
+Cosa è cambiato: L'Avana conferma che nel sito bombardato il 28 dicembre si costruivano droni, e li definisce solo difensivi.
+Il direttore parla di circa 50 droni navali e di 20 o 30 aerei. Per Trump era un programma offensivo.
+Come ci si arriva: Secondo l'intelligence americana, Cuba dipende dalla Cina per i componenti e dalla Russia per formazione e assistenza.
+Perché conta: Una parte dell'accusa è confermata. La minaccia, cioè la ragione dell'attacco, no.
+Fonti: Reuters, USA Today, Axios
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_cuba-droni
+
+3. IL BLOCCO DEI CHIP PER LA CINA DIVENTA LEGGE
+Cosa è cambiato: Il divieto di vendere alla Cina i chip più avanzati per l'IA diventa legge senza la firma di Trump.
+Il Congresso l'ha approvata all'unanimità a dicembre. Pechino promette contromisure e valuta limiti alle terre rare.
+Come ci si arriva: Lo scandalo sui chip Nvidia arrivati in Cina ha unito i due partiti.
+Perché conta: Un presidente non potrà più cedere questi chip in cambio di un accordo.
+Fonti: CBS News, Reuters, Congresso degli Stati Uniti
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_legge-chip
+
+2. L'IA TROVA CREPE NEI LUCCHETTI DI INTERNET
+Cosa è cambiato: Il governo americano indica per la prima volta quali cifrature sono a rischio dopo le scoperte di laboratori di IA.
+Tre famiglie vanno messe in sicurezza subito. Le curve più corte, usate anche dai siti web, non saranno più ammesse dopo il 2027, salvo eccezioni.
+Come ci si arriva: Modelli non pubblici di Anthropic e OpenAI hanno trovato debolezze matematiche.
+Perché conta: Banche, Stati e imprese devono cambiare serratura prima del previsto.
+Fonti: NIST, NIST, NBC News, CNN
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_crittografia-nsa
+
+1. SUPERCONDUTTORI, IL PRIMATO ARRIVA VICINO A ZERO GRADI
+Cosa è cambiato: Tre gruppi di ricerca vedono comparire la superconduttività a circa 3 gradi sotto zero, il valore più alto misurato finora.
+Succede solo sotto circa due milioni di atmosfere. Il primato precedente era 20 gradi più basso.
+Come ci si arriva: La ricetta unisce lantanio, scandio e molto idrogeno.
+Perché conta: La temperatura non è più l'ostacolo principale. Ora lo è la pressione.
+Fonti: Nature, Physics, American Physical Society
+https://jpelm.github.io/notizie-in-3-minuti/#2027-01-02_superconduttori
+
+LE ALTRE 11
+- Taiwan deve rispondere a Pechino e anche a Washington. La deterrenza dipende anche da ciò che un alleato è disposto a dire.
+- Nel 2026 il fronte ucraino si è quasi fermato. Mosca arriva ai colloqui di gennaio senza una vittoria da mostrare.
+- Congo, un mese di tregua ma non dove Ebola colpisce di più. Guerra ed epidemia si alimentano a vicenda. La tregua ne affronta solo una parte.
+- L'Europa chiude al gas russo via nave. Mosca perde un cliente ricco, l'Europa perde margine in pieno inverno.
+- L'IA raddoppia l'export della Corea del Sud. È la misura più concreta di quanto l'IA muova l'economia reale.
+- Trump alza i dazi sulle auto canadesi. Una filiera divisa tra alleati diventa un'arma negoziale.
+- Il Giappone alza la spesa militare di quasi la metà. L'equilibrio militare in Asia non dipende più solo da Cina e Stati Uniti.
+- Centri di calcolo in orbita, arriva il secondo permesso. Le orbite basse diventano terreno industriale.
+- Anthropic non ha visto gli attacchi simulati degli agenti. Chi costruisce l'IA non sa ancora garantire di accorgersi se viene aggirato.
+- Obesità, negli Usa il primo farmaco a doppia azione. Nuovo non vuol dire migliore di tutti quelli già disponibili.
+- Domyn guida la corsa italiana alla fabbrica europea di IA. Senza privati convinti, la sovranità tecnologica resta un capitolo di spesa.
+
+PER CHI HA TEMPO
+- L'IA mappa gli interruttori delle cellule. Molti farmaci contro i tumori agiscono proprio sulle chinasi.
+- La difesa europea fa il pieno di capitali, spesso non europei. L'autonomia militare dell'Europa dipende anche da soci che stanno altrove.
+
+FORMULA 1
+- Wheatley prende il comando dell'Aston Martin. Il progettista più celebre della Formula 1 torna a fare solo il progettista.
+- Ferrari, su Horner decide Elkann, secondo Sky. La scelta del nome decide anche chi comanda a Maranello.
+- La FIA vuole una squadra cinese e meno gare. Più squadre vuol dire una fetta di premi più piccola per ognuna.
+
+0. HAI FINITO.
+Edizione completa: https://jpelm.github.io/notizie-in-3-minuti/
+Telegram: https://t.me/TreMinuti_bot/Notizie3
+
+Annulla l'iscrizione: {{unsubscribe_url}}
+{{sender_address}}
