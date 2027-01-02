@@ -2250,6 +2250,118 @@
  ],
  "approfondimenti": [
   {
+   "filo": "alphafold-chinasi",
+   "nome": "Cellule",
+   "titolo": "L'IA mappa gli interruttori delle cellule",
+   "tema": "Scienza",
+   "mattina": "spiega",
+   "fatto": [
+    "Google DeepMind ha pubblicato oltre 150 milioni di previsioni su come le proteine vengono accese e spente.",
+    "Riguardano l'uomo e altre cinque specie, gratis per la ricerca non commerciale."
+   ],
+   "forze": [
+    "Gli enzimi chiamati chinasi regolano molti segnali cellulari. Per oltre il 95 per cento dei punti noti non si sa quale agisca."
+   ],
+   "conta": "Molti farmaci contro i tumori agiscono proprio sulle chinasi.",
+   "analisi": "Il modello non dà la risposta, restringe la ricerca. L'enzima giusto compare di solito tra i primi 12 candidati, contro i primi 33 dei metodi di laboratorio. Un gruppo può così ridurre di quasi due terzi la lista da provare. È lo stesso schema della matematica raccontata a fine anno: l'IA produce ipotesi su una scala nuova, e il lavoro umano si sposta sulla verifica.",
+   "numeri": [
+    "Oltre 150 milioni di previsioni, 6 specie",
+    "Primi 12 candidati contro i primi 33 dei metodi di laboratorio",
+    "Oltre 95 per cento dei punti noti senza enzima identificato"
+   ],
+   "limiti": "Sono risultati dell'azienda, in un testo non ancora valutato da altri esperti. La conferma in cellule vive riguarda un solo caso, nel lievito.",
+   "verifica": "I dati sono di Google DeepMind, pubblicati nell'archivio dell'istituto europeo EMBL-EBI. Ne ha scritto Nature il 10 dicembre",
+   "fonti": [
+    {
+     "nome": "Google DeepMind",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "orientamento": "Fonte primaria"
+    },
+    {
+     "nome": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04042-7",
+     "orientamento": "Fonte primaria"
+    }
+   ],
+   "grafica": {
+    "tipo": "scena",
+    "fondo": "nero",
+    "idea": "Il modello taglia i candidati da provare in laboratorio.",
+    "descrizione": "Due barre: 33 candidati con i metodi di laboratorio, 12 con il modello in arancio",
+    "elementi": [
+     {
+      "cosa": "testo",
+      "testo": "Candidati da provare",
+      "x": 24,
+      "y": 30,
+      "misura": 17,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "In laboratorio",
+      "x": 24,
+      "y": 54.0,
+      "misura": 15,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 159.0,
+      "y": 68.0,
+      "largo": 270.0,
+      "alto": 15,
+      "colore": "carta"
+     },
+     {
+      "cosa": "testo",
+      "testo": "33",
+      "x": 302.0,
+      "y": 74.0,
+      "misura": 18,
+      "colore": "carta",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "testo",
+      "testo": "Con il nuovo modello",
+      "x": 24,
+      "y": 139.0,
+      "misura": 15,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     },
+     {
+      "cosa": "rettangolo",
+      "x": 73.0909090909091,
+      "y": 153.0,
+      "largo": 98.18181818181819,
+      "alto": 15,
+      "colore": "arancio",
+      "da": {
+       "x": 24,
+       "largo": 2
+      },
+      "quando": [
+       0.08,
+       0.34
+      ]
+     },
+     {
+      "cosa": "testo",
+      "testo": "12",
+      "x": 130.1818181818182,
+      "y": 159.0,
+      "misura": 18,
+      "colore": "arancio",
+      "allinea": "sinistra"
+     }
+    ]
+   }
+  },
+  {
    "filo": "fondi-difesa-europa",
    "nome": "Capitale",
    "titolo": "La difesa europea fa il pieno di capitali, spesso non europei",
