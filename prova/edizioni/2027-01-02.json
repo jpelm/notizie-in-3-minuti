@@ -35,7 +35,7 @@
    ],
    "sappiamo": "Washington e Israele hanno confermato l'operazione congiunta. La televisione di Stato iraniana ha confermato la morte di Jalili.",
    "non_sappiamo": "Se Khamenei sia vivo. Trump parla di una probabilità tra il 50 e il 70 per cento che sia morto, senza prove pubbliche.",
-   "verifica": "Gli attacchi sono confermati dalle parti. I morti in Iran li riferiscono solo media di Stato e funzionari locali. Situazione alle 7:15 del 2 gennaio, ora italiana",
+   "verifica": "Gli attacchi sono confermati dalle parti. I morti in Iran li riferiscono solo media di Stato e funzionari locali. Situazione alle 7:45 del 2 gennaio, ora italiana",
    "fonti": [
     {
      "nome": "CBS News",
@@ -56,6 +56,11 @@
      "nome": "CNN",
      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
      "orientamento": "Sinistra"
+    },
+    {
+     "nome": "The Times of Israel",
+     "url": "https://timesofisrael.com/liveblog-january-2-2027",
+     "orientamento": null
     }
    ],
    "grafica": {
@@ -89,7 +94,7 @@
    ],
    "dettagli": [
     "Il sito nucleare di Fordow è stato colpito, secondo l'agenzia atomica iraniana, che esclude pericoli di radiazioni. L'entità dei danni non è nota. Trump indica come possibile bersaglio anche Pickaxe Mountain, una struttura scavata nella montagna.",
-    "Washington giustifica l'azione con informazioni, in parte desecretate, su piani iraniani per assassinare funzionari americani. Il democratico Mark Warner, che guiderà la commissione Intelligence del Senato, parla di attacchi senza una strategia chiara. Il premier britannico Andy Burnham aveva chiesto alternative all'azione militare."
+    "Washington giustifica l'azione con informazioni, in parte desecretate, su piani iraniani per assassinare funzionari americani, e con un'accusa sulle armi chimiche. Il democratico Mark Warner, che guiderà la commissione Intelligence del Senato, parla di attacchi senza una strategia chiara. Il premier britannico Andy Burnham aveva chiesto alternative all'azione militare."
    ],
    "guardare": {
     "testo": "La conferenza stampa di Trump, alle 15 ora italiana.",
@@ -113,6 +118,7 @@
    "analisi": "Finora l'arma iraniana era lo stretto di Hormuz. La minaccia ai terminali va oltre: non serve fermare una nave in mare se nessuno osa caricarla in porto. Basta che armatori e assicuratori la prendano sul serio. Per i Paesi del Golfo è la posizione peggiore. Il principe saudita Mohammed bin Salman aveva chiesto a Trump di aspettare, e ora Riad si riserva di rispondere. Trump a sua volta minaccia le centrali elettriche iraniane se verranno colpiti gli impianti energetici della regione. La nostra lettura: il prossimo passo dipende meno dai missili e più da quante petroliere attraccheranno questo pomeriggio.",
    "numeri": [
     "5 missili abbattuti dall'Arabia Saudita, 7 dalla Giordania",
+    "Decine di missili verso Israele, in gran parte intercettati secondo l'esercito israeliano",
     "1 morto e 2 feriti a Dubai per i detriti di un'intercettazione",
     "Almeno 5 morti in Iraq nelle sedi delle milizie filo-iraniane",
     "Circa 8 per cento: rialzo del greggio americano negli scambi ridotti del fine settimana",
@@ -120,7 +126,7 @@
    ],
    "sappiamo": "Arabia Saudita, Giordania, Kuwait, Qatar e Bahrein segnalano attacchi o intercettazioni.",
    "non_sappiamo": "Se i Pasdaran possano far rispettare il divieto, e chi abbia colpito le milizie in Iraq.",
-   "verifica": "Le intercettazioni sono dichiarate dai singoli governi. Il divieto è un annuncio dei Pasdaran. Situazione alle 7:15 del 2 gennaio, ora italiana",
+   "verifica": "Le intercettazioni sono dichiarate dai singoli governi. Il divieto è un annuncio dei Pasdaran. Situazione alle 7:45 del 2 gennaio, ora italiana",
    "fonti": [
     {
      "nome": "Reuters",
